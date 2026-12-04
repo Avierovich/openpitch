@@ -83,7 +83,18 @@ def load_watchlist() -> list[dict]:
         for c in (yaml.safe_load(disc.read_text()) or {}).get("companies", []):
             if c.get("id") and c["id"] not in have:
                 out.append({**c, "segment": c.get("segment", "global"), "discovered": True})
-    return [apply_taxonomy(c) for c in out]
+    return [apply_taxonomy(c) for c in out if not c.get("listing")]
+
+
+@lru_cache(maxsize=1)
+def load_public_listings() -> dict[str, dict]:
+    """Curated graduations; kept separate from the active collection queue."""
+    raw = yaml.safe_load(_config_file("watchlist.yaml").read_text())
+    return {
+        c["id"]: c["listing"]
+        for c in [*raw.get("companies", []), *raw.get("mena", [])]
+        if c.get("listing")
+    }
 
 
 @lru_cache(maxsize=1)

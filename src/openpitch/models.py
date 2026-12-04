@@ -14,8 +14,9 @@ from __future__ import annotations
 
 from datetime import date, datetime
 from enum import Enum
+from typing import Literal
 
-from pydantic import BaseModel, Field
+from pydantic import BaseModel, Field, HttpUrl
 
 SCHEMA_VERSION = "1.0"
 
@@ -138,6 +139,14 @@ class ResolvedValue(BaseModel):
 # ── Company profile (FRD §3.3) ───────────────────────────────────────────────
 
 
+class PublicListing(BaseModel):
+    status: Literal["public"] = "public"
+    exchange: str
+    ticker: str
+    trading_since: date
+    source_url: HttpUrl
+
+
 class Company(BaseModel):
     id: str
     name: str
@@ -148,6 +157,7 @@ class Company(BaseModel):
     specialty: str | None = None             # free-text nuance ("AI video for marketers")
     summary: str | None = None               # 1-2 sentence plain-English business description
     segment: str | None = None       # global | mena
+    listing: PublicListing | None = None
     in_universe: bool = True
     vc_attention_score: float | None = None
     universe_rank: int | None = None

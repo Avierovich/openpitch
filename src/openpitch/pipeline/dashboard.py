@@ -332,10 +332,25 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
                                   f'{_year_badge(rv.as_of)}{_range_bar(rv)}{_sparkline(c.id, m)}')
         blocks += (f'<div class="card"><div class="m"><span class="k">{_metric_label(m)}{warn}</span>'
                    f'<span class="v">{body}</span></div>{srcs}</div>')
+    classification = (
+        f'{_tier(rank)} · {_taxon_label(c.category, c.subcategory)}'
+        f'{(" · " + escape(c.specialty)) if c.specialty else ""}'
+        f' · rank {_display_rank(rank or 0)} · VC-attention {c.vc_attention_score}'
+    )
+    archive = ""
+    if c.listing is not None:
+        listing = c.listing
+        classification = (
+            f'Public · {escape(listing.exchange)}: {escape(listing.ticker)}'
+            f' · Trading since {listing.trading_since.isoformat()}'
+            f' · <a href="{escape(str(listing.source_url), quote=True)}">IPO source</a>'
+        )
+        archive = ('<h2>Historical private-company data</h2>'
+                   '<p>Valuation figures below are historical private estimates, not market cap.</p>')
     return _html(f"{escape(c.name)} — OpenPitch", f'<a href="../index.html">← all companies</a><h1>{escape(c.name)}</h1>'
-                 f'<p class="sub">{_tier(rank)} · {_taxon_label(c.category, c.subcategory)}{(" · " + escape(c.specialty)) if c.specialty else ""} · rank {_display_rank(rank or 0)} · VC-attention {c.vc_attention_score}</p>'
+                 f'<p class="sub">{classification}</p>'
                  f'{("<p class=" + chr(34) + "desc" + chr(34) + ">" + escape(c.summary) + "</p>") if c.summary else ""}'
-                 f'<div class="grid">{blocks}</div>{_DISCLAIMER}')
+                 f'{archive}<div class="grid">{blocks}</div>{_DISCLAIMER}')
 
 
 _DISCLAIMER = ('<div class="disc">OpenPitch is public-source, probabilistic intelligence — '
@@ -428,7 +443,7 @@ def build() -> str:
     verdicts = ({c.id: gate.guarded(c, store.read_claims) for c in companies_raw}
                 if gate.enabled() else {})
     companies = sorted(
-        companies_raw,
+        (c for c in companies_raw if c.listing is None),
         key=lambda c: (-_metric_number(c, "valuation", verdicts.get(c.id)), c.universe_rank or 1e9, c.name),
     )
     universe_size = int(load_scoring().get("universe_size", 50))
@@ -481,6 +496,10 @@ def build() -> str:
     store.atomic_write_text(DIST / "market.html", _market_map(companies, verdicts))
     for rank, c in display_companies:
         store.atomic_write_text(DIST / "company" / f"{c.id}.html", _company_page(c, rank, verdicts.get(c.id)))
+    for c in companies_raw:
+        if c.listing is not None:
+            store.atomic_write_text(DIST / "company" / f"{c.id}.html",
+                                    _company_page(c, verdicts=verdicts.get(c.id)))
     store.atomic_write_text(DIST / ".well-known" / "agent.json", json.dumps(_agent_card(), indent=2))
     store.atomic_write_text(DIST / "quality.html", render_html(quality))
     return str(DIST)

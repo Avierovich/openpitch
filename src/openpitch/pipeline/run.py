@@ -20,8 +20,8 @@ from datetime import date, datetime
 import typer
 
 from .. import store
-from ..config import load_metrics, metric_keys
-from ..models import Claim, Company, Source, SourceType, Speaker, SpeakerRole
+from ..config import load_metrics, load_public_listings, metric_keys
+from ..models import Claim, Company, PublicListing, Source, SourceType, Speaker, SpeakerRole
 from ..paths import data_dir
 from ..reconcile.confidence import base_confidence
 from ..reconcile.derive import derive_claims
@@ -152,8 +152,18 @@ def _finalize(pairs: list[tuple[Company, list[Claim]]], *, now: datetime, as_of:
     run's, so incremental runs (e.g. `run --companies 2`) produce one consistent
     ranking instead of duplicate ranks per batch.
     """
-    new_by_id = {c.id: c for c, _ in pairs}
     all_by_id = {c.id: c for c in store.read_all_companies()}
+    listings = load_public_listings()
+    for cid, listing in listings.items():
+        if cid in all_by_id:
+            all_by_id[cid].listing = PublicListing.model_validate(listing)
+    # Older seed claims must not overwrite a graduated company's archived profile.
+    pairs = [(c, claims) for c, claims in pairs
+             if c.id not in all_by_id or all_by_id[c.id].listing is None]
+    for company, _ in pairs:
+        if company.id in listings:
+            company.listing = PublicListing.model_validate(listings[company.id])
+    new_by_id = {c.id: c for c, _ in pairs}
     all_by_id.update(new_by_id)  # this run's freshly-reconciled objects win
     everyone = list(all_by_id.values())
 

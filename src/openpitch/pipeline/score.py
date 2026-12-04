@@ -30,7 +30,12 @@ def select_universe(
     cfg = load_scoring()
     size = size or int(cfg.get("universe_size", 50))
 
-    scored = sorted(companies, key=_signal, reverse=True)
+    for c in companies:
+        if c.listing is not None:
+            c.in_universe = False
+            c.universe_rank = None
+            c.vc_attention_score = None
+    scored = sorted((c for c in companies if c.listing is None), key=_signal, reverse=True)
     raw = [_signal(c) for c in scored]
     hi = max(raw) if raw else 0.0
     for rank, c in enumerate(scored, start=1):

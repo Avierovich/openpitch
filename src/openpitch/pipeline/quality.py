@@ -92,7 +92,7 @@ def _metric_number(company, metric: str) -> float:
 
 def _ranked_companies():
     return sorted(
-        store.read_all_companies(),
+        (c for c in store.read_all_companies() if c.listing is None),
         key=lambda c: (-_metric_number(c, "valuation"), -_metric_number(c, "arr"), c.name),
     )
 

@@ -80,7 +80,11 @@ def _read_jsonl(path: Path | None) -> list[dict]:
 
 
 def write_company(company: Company) -> None:
-    _write_json(data_dir() / "companies" / f"{company.id}.json", company.model_dump(mode="json"))
+    exclude = {"listing"} if company.listing is None else None
+    _write_json(
+        data_dir() / "companies" / f"{company.id}.json",
+        company.model_dump(mode="json", exclude=exclude),
+    )
 
 
 def read_company(company_id: str) -> Company | None:

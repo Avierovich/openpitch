@@ -13,7 +13,16 @@
 companies:
   # ── Foundation-model labs ────────────────────────────────────────────
   - { id: openai,            name: OpenAI,                 category: foundation-model, domain: openai.com }
-  - { id: anthropic,         name: Anthropic,              category: foundation-model, domain: anthropic.com }
+  # Graduated: preserve identity to prevent rediscovery, but skip private refreshes.
+  - id: anthropic
+    name: Anthropic
+    category: foundation-model
+    domain: anthropic.com
+    listing:
+      exchange: Nasdaq
+      ticker: ANT
+      trading_since: 2026-11-19
+      source_url: https://www.anthropic.com/news/ipo-close
   - { id: mistral,           name: Mistral AI,             category: foundation-model, domain: mistral.ai }
   - { id: xai,               name: xAI,                    category: foundation-model, domain: x.ai }
   - { id: cohere,            name: Cohere,                 category: foundation-model, domain: cohere.com }

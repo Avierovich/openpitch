@@ -56,7 +56,7 @@ def _headline(company, verdicts: dict | None = None) -> dict:
 
 def list_companies(filter: str | None = None, segment: str = "all",
                    sort_by: str = "universe_rank", limit: int = 50) -> dict:
-    comps = store.read_all_companies()
+    comps = [c for c in store.read_all_companies() if c.listing is None]
     if segment in ("global", "mena"):
         comps = [c for c in comps if (c.segment or "global") == segment]
     if filter:

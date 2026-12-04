@@ -5,7 +5,12 @@ name: daily-refresh
 on:
   schedule:
     - cron: "0 5 * * *"        # 05:00 UTC daily (cadence rationale: BRD §8 [A4])
-  workflow_dispatch: {}         # allow manual runs
+  workflow_dispatch:
+    inputs:
+      publish_only:
+        description: Rebuild Pages from committed data without collecting sources
+        type: boolean
+        default: false
 
 # Prevent overlapping runs.
 concurrency:
@@ -14,7 +19,6 @@ concurrency:
 
 permissions:
   contents: write               # commit refreshed data
-  administration: read          # repo traffic API (views/clones) for the adoption snapshot
   pages: write
   id-token: write
 
@@ -48,16 +52,17 @@ jobs:
       - name: Discover new AI startups (funding news + ranking lists)
         # Grows the universe automatically so new companies don't need manual adds.
         # Needs an LLM key; skipped (and the run falls back to seed) when absent.
-        if: ${{ env.LLM_API_KEY != '' }}
+        if: ${{ !inputs.publish_only && env.LLM_API_KEY != '' }}
         run: openpitch discover
 
       - name: Classify new companies (taxonomy + summaries)
         # Assigns main/subcategory + business summary to any newly-discovered companies
         # so the dashboard's two-level taxonomy stays populated. Only fills gaps.
-        if: ${{ env.LLM_API_KEY != '' }}
+        if: ${{ !inputs.publish_only && env.LLM_API_KEY != '' }}
         run: openpitch classify
 
       - name: Run pipeline (collect → … → publish)
+        if: ${{ !inputs.publish_only }}
         # Live run needs LLM_API_KEY for extraction; GROQ_API_KEY and
         # OPENPITCH_SEC_USER_AGENT improve transcription and EDGAR reliability.
         # Falls back to the committed seed (offline) when no LLM key is configured.
@@ -78,12 +83,18 @@ jobs:
       # GitHub keeps traffic for 14 days only and offers no export, so snapshot it
       # daily into the repo. Fail-soft: adoption stats must never break the refresh.
       - name: Snapshot adoption metrics
+        if: ${{ !inputs.publish_only }}
         continue-on-error: true
         env:
-          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_TOKEN: ${{ secrets.OPENPITCH_TRAFFIC_TOKEN || github.token }}
         run: |
           mkdir -p data/traffic
           R=${{ github.repository }}
+          # Traffic endpoints require repository Administration: read on a separate
+          # fine-grained token; the built-in Actions token cannot request that scope.
+          if ! gh api "repos/$R/traffic/views" --silent 2>/dev/null; then
+            echo "::warning::Repository traffic is unavailable to the configured token."
+          fi
           v=$(gh api "repos/$R/traffic/views"  --jq '{count,uniques}'  2>/dev/null || echo '{}')
           c=$(gh api "repos/$R/traffic/clones" --jq '{count,uniques}'  2>/dev/null || echo '{}')
           f=$(gh api "repos/$R/traffic/popular/referrers"              2>/dev/null || echo '[]')
@@ -96,6 +107,7 @@ jobs:
             >> data/traffic/github.jsonl
 
       - name: Commit refreshed data
+        if: ${{ !inputs.publish_only }}
         run: |
           git config user.name  "openpitch-bot"
           git config user.email "bot@users.noreply.github.com"

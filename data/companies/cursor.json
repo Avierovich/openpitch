@@ -19,10 +19,10 @@
       "range": null,
       "as_of": "2026-08-20",
       "estimate_type": "consensus",
-      "confidence": 0.64,
+      "confidence": 0.619,
       "supporting_claims": [
-        "clm_633b437239",
         "clm_5ea7602f65",
+        "clm_633b437239",
         "clm_ee409506ce",
         "clm_9eeda48e13",
         "clm_0d357d9735",
@@ -39,6 +39,24 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "headcount": {
+      "metric": "headcount",
+      "value": 40000.0,
+      "unit": "count",
+      "range": null,
+      "as_of": "2026-12-05",
+      "estimate_type": "reported",
+      "confidence": 0.4,
+      "supporting_claims": [
+        "clm_b240d6a737"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/cursor/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "arr": {
       "metric": "arr",
       "value": 2000000000.0,
@@ -46,7 +64,7 @@
       "range": null,
       "as_of": "2026-04-18",
       "estimate_type": "reported",
-      "confidence": 0.064,
+      "confidence": 0.055,
       "supporting_claims": [
         "clm_51b055e693"
       ],
@@ -68,7 +86,7 @@
       "range": null,
       "as_of": "2025-11-13",
       "estimate_type": "consensus",
-      "confidence": 0.346,
+      "confidence": 0.331,
       "supporting_claims": [
         "clm_4872b5a173",
         "clm_63eaea0886"
@@ -91,7 +109,7 @@
       "range": null,
       "as_of": "2024-08-22",
       "estimate_type": "reported",
-      "confidence": 0.04,
+      "confidence": 0.038,
       "supporting_claims": [
         "clm_e5fadf41cb"
       ],
@@ -113,7 +131,7 @@
       "range": null,
       "as_of": "2025-12-11",
       "estimate_type": "reported",
-      "confidence": 0.015,
+      "confidence": 0.013,
       "supporting_claims": [
         "drv_8ed556c040"
       ],
@@ -129,5 +147,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-05"
 }

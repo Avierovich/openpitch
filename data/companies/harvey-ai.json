@@ -10,7 +10,7 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 84.3,
-  "universe_rank": 41,
+  "universe_rank": 40,
   "metrics": {
     "arr": {
       "metric": "arr",
@@ -19,7 +19,7 @@
       "range": null,
       "as_of": "2026-07-03",
       "estimate_type": "reported",
-      "confidence": 0.121,
+      "confidence": 0.103,
       "supporting_claims": [
         "clm_f0ae503ffa"
       ],
@@ -42,18 +42,19 @@
         "low": 11000000000.0,
         "high": 15500000000.0
       },
-      "as_of": "2026-09-10",
+      "as_of": "2026-09-11",
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
         "clm_bc67ee07a4",
         "clm_b66fc3e8c8",
+        "clm_9155b0f320",
+        "clm_e50a234566",
         "clm_15f61e4e91",
         "clm_7b69c6e8ae",
         "clm_7b69c6e8ae",
         "clm_7b69c6e8ae",
         "clm_7b69c6e8ae",
-        "clm_9155b0f320",
         "clm_29bb72d60a",
         "clm_0c7bfa62ff",
         "clm_3fe75dc87b",
@@ -74,7 +75,7 @@
     },
     "total_funding": {
       "metric": "total_funding",
-      "value": 541812027.1,
+      "value": 540602970.69,
       "unit": "USD",
       "range": {
         "low": 550000000.0,
@@ -82,21 +83,21 @@
       },
       "as_of": "2026-09-09",
       "estimate_type": "consensus",
-      "confidence": 0.904,
+      "confidence": 0.908,
       "supporting_claims": [
         "clm_1a3e533faf",
         "clm_404a47d2e6",
         "clm_ca0a5003d1",
+        "clm_6d08df8883",
         "clm_d97f6bcc74",
         "clm_d97f6bcc74",
         "clm_d97f6bcc74",
-        "clm_d97f6bcc74",
-        "clm_6d08df8883"
+        "clm_d97f6bcc74"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 540969893.53,
-        "change_pct": 0.2,
+        "previous": 541812027.1,
+        "change_pct": -0.2,
         "since": "2026-09-09"
       },
       "history_ref": "history/harvey-ai/total_funding.jsonl",
@@ -106,17 +107,18 @@
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 544849455.0,
+      "value": 546065540.11,
       "unit": "USD",
       "range": {
         "low": 550000000.0,
         "high": 550000000.0
       },
-      "as_of": "2026-09-10",
+      "as_of": "2026-09-11",
       "estimate_type": "consensus",
-      "confidence": 0.83,
+      "confidence": 0.891,
       "supporting_claims": [
         "clm_87dd8d9ac4",
+        "clm_8d37ed8ef2",
         "clm_0fee9e27da",
         "clm_bbe8dd402b",
         "clm_aba5e38ff1",
@@ -124,8 +126,8 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 544847042.23,
-        "change_pct": 0.0,
+        "previous": 544849455.0,
+        "change_pct": 0.2,
         "since": "2026-09-10"
       },
       "history_ref": "history/harvey-ai/round_amount.jsonl",
@@ -135,19 +137,19 @@
     },
     "latest_round": {
       "metric": "latest_round",
-      "value": 1.0,
+      "value": 8.0,
       "unit": "object",
       "range": null,
-      "as_of": "2023-04-26",
+      "as_of": "2026-09-11",
       "estimate_type": "reported",
-      "confidence": 0.015,
+      "confidence": 0.416,
       "supporting_claims": [
-        "clm_b525e6db38"
+        "clm_708805f8f6"
       ],
       "contradiction": false,
       "delta": {
         "previous": 1.0,
-        "change_pct": 0.0,
+        "change_pct": 700.0,
         "since": "2023-04-26"
       },
       "history_ref": "history/harvey-ai/latest_round.jsonl",
@@ -162,7 +164,7 @@
       "range": null,
       "as_of": "2025-02-14",
       "estimate_type": "reported",
-      "confidence": 0.073,
+      "confidence": 0.069,
       "supporting_claims": [
         "clm_afc560b0fe"
       ],
@@ -184,7 +186,7 @@
       "range": null,
       "as_of": "2026-07-03",
       "estimate_type": "reported",
-      "confidence": 0.058,
+      "confidence": 0.05,
       "supporting_claims": [
         "drv_00a8b1275e"
       ],
@@ -200,5 +202,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-05"
 }

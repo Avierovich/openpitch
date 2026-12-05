@@ -72,53 +72,75 @@
     "derivation": null
   },
   {
-    "id": "clm_887f0fb12f",
+    "id": "clm_6d4b89bc0a",
     "company_id": "mistral",
-    "metric": "headcount",
-    "value": 900.0,
-    "unit": "employees",
-    "raw_text": "900+ employees",
-    "qualifiers": [
-      "approximate"
-    ],
+    "metric": "latest_round",
+    "value": 4.0,
+    "unit": "Series D",
+    "raw_text": "Series D",
+    "qualifiers": [],
     "speaker": {
       "name": null,
       "role": "unknown"
     },
     "source": {
-      "type": "web",
-      "name": "mistral.ai",
-      "url": "https://mistral.ai/careers",
+      "type": "news",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWljNlJzZ052dkc5SHRzM2lBQzgxLW43bWctUWNRTGpJTFA3ZkdCZ0loajhFZG9iUEpxZGJQVmV6bWVxbTJqbWxWUVhCTGF6aDdGQk9PVlBkdVQ1eVZzX3lwR1dIMEJEQVpuLUM0S29CalJqSWw4dHVyaVF0TlJOV2E4VHU1MXhxeDJXMFNVZVc3dGVHQlFF?oc=5",
       "locator": null,
-      "published_at": null
+      "published_at": "2026-09-08"
     },
-    "extracted_at": "2026-11-13T13:13:08.574545",
+    "extracted_at": "2026-09-09T09:51:11.595604",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2125,
+    "base_confidence": 0.375,
     "derivation": null
   },
   {
-    "id": "clm_53d9999a3d",
+    "id": "clm_bc656be2c1",
     "company_id": "mistral",
-    "metric": "valuation",
-    "value": 2000000000.0,
-    "unit": null,
-    "raw_text": "Valued at $2 Billion",
+    "metric": "round_amount",
+    "value": 3500000000.0,
+    "unit": "USD",
+    "raw_text": "$3.5bn",
     "qualifiers": [],
     "speaker": {
       "name": null,
-      "role": "journalist"
+      "role": "unknown"
     },
     "source": {
       "type": "news",
-      "name": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sZDBJdDMyVVc0a2NkX19Oazg5c01NRXJfZGpBOEFVYzlvMzhhLV9VbzlvdlVsN1I0Z3JEbUdYb05ZMFFCb2xLYnVINURFMjJzUU5JY0VNU1k2RFJKb3pOcWxzUXFnSGFfM1FtLWZfVk5hYUFQR1drZg?oc=5",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWljNlJzZ052dkc5SHRzM2lBQzgxLW43bWctUWNRTGpJTFA3ZkdCZ0loajhFZG9iUEpxZGJQVmV6bWVxbTJqbWxWUVhCTGF6aDdGQk9PVlBkdVQ1eVZzX3lwR1dIMEJEQVpuLUM0S29CalJqSWw4dHVyaVF0TlJOV2E4VHU1MXhxeDJXMFNVZVc3dGVHQlFF?oc=5",
       "locator": null,
-      "published_at": "2023-12-10"
+      "published_at": "2026-09-08"
     },
-    "extracted_at": "2026-10-30T12:02:43.452733",
+    "extracted_at": "2026-09-09T09:51:11.595604",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_cb7a40cacd",
+    "company_id": "mistral",
+    "metric": "valuation",
+    "value": 24000000000.0,
+    "unit": "USD",
+    "raw_text": "$24bn valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWljNlJzZ052dkc5SHRzM2lBQzgxLW43bWctUWNRTGpJTFA3ZkdCZ0loajhFZG9iUEpxZGJQVmV6bWVxbTJqbWxWUVhCTGF6aDdGQk9PVlBkdVQ1eVZzX3lwR1dIMEJEQVpuLUM0S29CalJqSWw4dHVyaVF0TlJOV2E4VHU1MXhxeDJXMFNVZVc3dGVHQlFF?oc=5",
+      "locator": null,
+      "published_at": "2026-09-08"
+    },
+    "extracted_at": "2026-09-09T09:51:11.595604",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -194,30 +216,6 @@
     "derivation": null
   },
   {
-    "id": "clm_4496a91970",
-    "company_id": "mistral",
-    "metric": "latest_round",
-    "value": 640000000.0,
-    "unit": "USD",
-    "raw_text": "Mistral AI Lands Huge $640M Round",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Crunchbase News",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fLTNWNVZlY2ZvNGNJNHA4OEk3ZmV5WXFDTXpEVGVVM3dYN2R4QmVQRDBSSzFRMXN3a2tMdEhJZ2pFR21kUng4SmtwV3hNQ2NaU1Y0dGs1NHN6WnZlY092aE43ZkRYTC1fUUw3SnYyZw?oc=5",
-      "locator": null,
-      "published_at": "2024-06-11"
-    },
-    "extracted_at": "2026-11-13T13:13:08.574545",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_108a8e923c",
     "company_id": "mistral",
     "metric": "valuation",
@@ -239,6 +237,131 @@
     "extracted_at": "2026-09-08T09:45:47.974558",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_a0046a0559",
+    "company_id": "mistral",
+    "metric": "valuation",
+    "value": 24000000000.0,
+    "unit": "USD",
+    "raw_text": "$24B Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2V1UUoyUmpqOHZyaG5HZi1sTlN0bkFDdHR4Xzk5bUp4djN2R2ZfUjRNdjBwajFqb3BvZVd5YTUwTmpabndkWWxBMnhhMDRuYWdlS3hxU1IyTUF4NDNNcDYwOGdWTXJ2Mm9qVUpKY2lDUWVNcHA2bzRkNWpuWlJqeDFERUMtaEZ0OEQwQlNjNloxM0VXUmFpaWZOQXZ1eDZqLVE?oc=5",
+      "locator": null,
+      "published_at": "2026-09-08"
+    },
+    "extracted_at": "2026-09-30T11:06:00.704755",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_887f0fb12f",
+    "company_id": "mistral",
+    "metric": "headcount",
+    "value": 900.0,
+    "unit": null,
+    "raw_text": "900+ employees",
+    "qualifiers": [
+      "rounded",
+      "run_rate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "mistral.ai",
+      "url": "https://mistral.ai/careers",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2025,
+    "derivation": null
+  },
+  {
+    "id": "clm_b18a2e2321",
+    "company_id": "mistral",
+    "metric": "total_funding",
+    "value": 100000000.0,
+    "unit": null,
+    "raw_text": "$100M+ seed financing",
+    "qualifiers": [
+      "run_rate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "investor"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "No Priors",
+      "url": null,
+      "locator": null,
+      "published_at": "2023-11-09"
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.432,
+    "derivation": null
+  },
+  {
+    "id": "clm_53d9999a3d",
+    "company_id": "mistral",
+    "metric": "valuation",
+    "value": 2000000000.0,
+    "unit": null,
+    "raw_text": "Valued at $2 Billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1sZDBJdDMyVVc0a2NkX19Oazg5c01NRXJfZGpBOEFVYzlvMzhhLV9VbzlvdlVsN1I0Z3JEbUdYb05ZMFFCb2xLYnVINURFMjJzUU5JY0VNU1k2RFJKb3pOcWxzUXFnSGFfM1FtLWZfVk5hYUFQR1drZg?oc=5",
+      "locator": null,
+      "published_at": "2023-12-10"
+    },
+    "extracted_at": "2026-10-30T12:02:43.452733",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_4496a91970",
+    "company_id": "mistral",
+    "metric": "latest_round",
+    "value": 640000000.0,
+    "unit": "USD",
+    "raw_text": "Mistral AI Lands Huge $640M Round",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Crunchbase News",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1fLTNWNVZlY2ZvNGNJNHA4OEk3ZmV5WXFDTXpEVGVVM3dYN2R4QmVQRDBSSzFRMXN3a2tMdEhJZ2pFR21kUng4SmtwV3hNQ2NaU1Y0dGs1NHN6WnZlY092aE43ZkRYTC1fUUw3SnYyZw?oc=5",
+      "locator": null,
+      "published_at": "2024-06-11"
+    },
+    "extracted_at": "2026-11-13T13:13:08.574545",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
     "derivation": null
   },
   {
@@ -311,104 +434,6 @@
     "extracted_at": "2026-11-06T13:17:56.700625",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_b18a2e2321",
-    "company_id": "mistral",
-    "metric": "total_funding",
-    "value": 100000000.0,
-    "unit": "USD",
-    "raw_text": "$100M+",
-    "qualifiers": [
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "No Priors",
-      "url": null,
-      "locator": null,
-      "published_at": "2023-11-09"
-    },
-    "extracted_at": "2026-11-16T14:10:18.144807",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.294,
-    "derivation": null
-  },
-  {
-    "id": "clm_6d4b89bc0a",
-    "company_id": "mistral",
-    "metric": "latest_round",
-    "value": 4.0,
-    "unit": "Series D",
-    "raw_text": "Series D",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWljNlJzZ052dkc5SHRzM2lBQzgxLW43bWctUWNRTGpJTFA3ZkdCZ0loajhFZG9iUEpxZGJQVmV6bWVxbTJqbWxWUVhCTGF6aDdGQk9PVlBkdVQ1eVZzX3lwR1dIMEJEQVpuLUM0S29CalJqSWw4dHVyaVF0TlJOV2E4VHU1MXhxeDJXMFNVZVc3dGVHQlFF?oc=5",
-      "locator": null,
-      "published_at": "2026-09-08"
-    },
-    "extracted_at": "2026-09-09T09:51:11.595604",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_bc656be2c1",
-    "company_id": "mistral",
-    "metric": "round_amount",
-    "value": 3500000000.0,
-    "unit": "USD",
-    "raw_text": "$3.5bn",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWljNlJzZ052dkc5SHRzM2lBQzgxLW43bWctUWNRTGpJTFA3ZkdCZ0loajhFZG9iUEpxZGJQVmV6bWVxbTJqbWxWUVhCTGF6aDdGQk9PVlBkdVQ1eVZzX3lwR1dIMEJEQVpuLUM0S29CalJqSWw4dHVyaVF0TlJOV2E4VHU1MXhxeDJXMFNVZVc3dGVHQlFF?oc=5",
-      "locator": null,
-      "published_at": "2026-09-08"
-    },
-    "extracted_at": "2026-09-09T09:51:11.595604",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_cb7a40cacd",
-    "company_id": "mistral",
-    "metric": "valuation",
-    "value": 24000000000.0,
-    "unit": "USD",
-    "raw_text": "$24bn valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWljNlJzZ052dkc5SHRzM2lBQzgxLW43bWctUWNRTGpJTFA3ZkdCZ0loajhFZG9iUEpxZGJQVmV6bWVxbTJqbWxWUVhCTGF6aDdGQk9PVlBkdVQ1eVZzX3lwR1dIMEJEQVpuLUM0S29CalJqSWw4dHVyaVF0TlJOV2E4VHU1MXhxeDJXMFNVZVc3dGVHQlFF?oc=5",
-      "locator": null,
-      "published_at": "2026-09-08"
-    },
-    "extracted_at": "2026-09-09T09:51:11.595604",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -705,30 +730,6 @@
     "extracted_at": "2026-09-16T10:35:49.404557",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_a0046a0559",
-    "company_id": "mistral",
-    "metric": "valuation",
-    "value": 24000000000.0,
-    "unit": "USD",
-    "raw_text": "$24B Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPM2V1UUoyUmpqOHZyaG5HZi1sTlN0bkFDdHR4Xzk5bUp4djN2R2ZfUjRNdjBwajFqb3BvZVd5YTUwTmpabndkWWxBMnhhMDRuYWdlS3hxU1IyTUF4NDNNcDYwOGdWTXJ2Mm9qVUpKY2lDUWVNcHA2bzRkNWpuWlJqeDFERUMtaEZ0OEQwQlNjNloxM0VXUmFpaWZOQXZ1eDZqLVE?oc=5",
-      "locator": null,
-      "published_at": "2026-09-08"
-    },
-    "extracted_at": "2026-09-30T11:06:00.704755",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
     "derivation": null
   },
   {
@@ -2106,10 +2107,10 @@
     "derivation": null
   },
   {
-    "id": "drv_0c31787551",
+    "id": "drv_f00eedbe63",
     "company_id": "mistral",
     "metric": "revenue_multiple",
-    "value": 5.0,
+    "value": 34.25,
     "unit": "x",
     "raw_text": "revenue_multiple = valuation ÷ ARR",
     "qualifiers": [],
@@ -2124,14 +2125,14 @@
       "locator": null,
       "published_at": "2026-02-11"
     },
-    "extracted_at": "2026-11-16T14:10:18.144807",
+    "extracted_at": "2026-12-05T14:15:59.379048",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {
       "kind": "identity",
       "formula": "revenue_multiple = valuation ÷ ARR",
       "inputs": [
-        "clm_53d9999a3d",
+        "clm_319d09f440",
         "clm_f5ac8ef2ee"
       ]
     }

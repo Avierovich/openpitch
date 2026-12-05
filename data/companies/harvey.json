@@ -10,7 +10,7 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 84.3,
-  "universe_rank": 40,
+  "universe_rank": 39,
   "metrics": {
     "arr": {
       "metric": "arr",
@@ -19,7 +19,7 @@
       "range": null,
       "as_of": "2026-02-09",
       "estimate_type": "reported",
-      "confidence": 0.046,
+      "confidence": 0.039,
       "supporting_claims": [
         "clm_1a7ff164fc"
       ],
@@ -47,6 +47,9 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_d01754aed2",
+        "clm_f302c73dcc",
+        "clm_bab3279b69",
+        "clm_b4f0d9ac91",
         "clm_fa8e506ccd",
         "clm_f79fadbe43",
         "clm_26ec1ada19",
@@ -56,9 +59,6 @@
         "clm_7adf8bf127",
         "clm_2dc6d6aa2e",
         "clm_026dfa8ae0",
-        "clm_f302c73dcc",
-        "clm_b4f0d9ac91",
-        "clm_bab3279b69",
         "clm_c96745d9b2",
         "clm_9880f118d8",
         "clm_039fcc4196",
@@ -105,12 +105,12 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_069ba21114",
+        "clm_d46065fa74",
         "clm_133181f788",
         "clm_40a7650ab2",
         "clm_40a7650ab2",
         "clm_40a7650ab2",
         "clm_40a7650ab2",
-        "clm_d46065fa74",
         "clm_1d7d38e636",
         "clm_c0ae25de27",
         "clm_e31eddc81c",
@@ -130,6 +130,43 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 548875206.87,
+      "unit": "USD",
+      "range": {
+        "low": 550000000.0,
+        "high": 550000000.0
+      },
+      "as_of": "2026-09-11",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_33d529f676",
+        "clm_ba79201266",
+        "clm_411369013f",
+        "clm_411369013f",
+        "clm_411369013f",
+        "clm_ac1b8e371d",
+        "clm_1157aed489",
+        "clm_f8258607ff",
+        "clm_71eca75fb5",
+        "clm_e754286bd7",
+        "clm_d66363bec3",
+        "clm_6142542301",
+        "clm_4fb31c70b1"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 548858203.27,
+        "change_pct": 0.0,
+        "since": "2026-09-11"
+      },
+      "history_ref": "history/harvey/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "latest_round": {
       "metric": "latest_round",
       "value": 550000000.0,
@@ -140,7 +177,7 @@
       },
       "as_of": "2026-10-12",
       "estimate_type": "consensus",
-      "confidence": 0.919,
+      "confidence": 0.905,
       "supporting_claims": [
         "clm_63d9aadca2",
         "clm_dc28405498",
@@ -159,53 +196,16 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 548858203.27,
-      "unit": "USD",
-      "range": {
-        "low": 550000000.0,
-        "high": 550000000.0
-      },
-      "as_of": "2026-09-11",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_33d529f676",
-        "clm_411369013f",
-        "clm_411369013f",
-        "clm_411369013f",
-        "clm_ba79201266",
-        "clm_ac1b8e371d",
-        "clm_1157aed489",
-        "clm_f8258607ff",
-        "clm_71eca75fb5",
-        "clm_e754286bd7",
-        "clm_d66363bec3",
-        "clm_6142542301",
-        "clm_4fb31c70b1"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 548857318.78,
-        "change_pct": 0.0,
-        "since": "2026-09-11"
-      },
-      "history_ref": "history/harvey/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "revenue_multiple": {
       "metric": "revenue_multiple",
       "value": 155.0,
       "unit": "x",
       "range": null,
-      "as_of": "2026-08-07",
+      "as_of": "2026-10-02",
       "estimate_type": "reported",
-      "confidence": 0.109,
+      "confidence": 0.149,
       "supporting_claims": [
-        "drv_6478ca5265"
+        "drv_cc0380794c"
       ],
       "contradiction": false,
       "delta": {
@@ -219,5 +219,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-05"
 }

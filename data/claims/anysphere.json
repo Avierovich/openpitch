@@ -1,5 +1,53 @@
 [
   {
+    "id": "clm_07a76ab04a",
+    "company_id": "anysphere",
+    "metric": "open_roles",
+    "value": 0.0,
+    "unit": "roles",
+    "raw_text": "No open positions at this time.",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "cursor.com",
+      "url": "https://cursor.com/careers",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.25,
+    "derivation": null
+  },
+  {
+    "id": "clm_dbf391f210",
+    "company_id": "anysphere",
+    "metric": "arr",
+    "value": 2000000000.0,
+    "unit": "USD",
+    "raw_text": "Cursor Breaks $2 Billion in Annual Revenue",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "www.trendingtopics.eu",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5KMWRHbFVnZEZvWWdJRjYzMVR5ZEFrNExmMnJWVlhaMDFkQ1RPaWFpaHFHWFhfZHRpUlFJSy1ybzZEaXdGaklMUmFZSmxPSVZCanRrNG1kN29hcDJzaUEwZEVLZ1ExajJXc1J6aVhtR3g4R3VnRC02UVk5SGI?oc=5",
+      "locator": null,
+      "published_at": "2026-03-03"
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
     "id": "clm_69db9deda9",
     "company_id": "anysphere",
     "metric": "valuation",
@@ -843,10 +891,10 @@
     "derivation": null
   },
   {
-    "id": "drv_f849f9647d",
+    "id": "drv_24f173f566",
     "company_id": "anysphere",
     "metric": "revenue_multiple",
-    "value": 15.0,
+    "value": 30.0,
     "unit": "x",
     "raw_text": "revenue_multiple = valuation ÷ ARR",
     "qualifiers": [],
@@ -861,7 +909,7 @@
       "locator": null,
       "published_at": "2026-06-16"
     },
-    "extracted_at": "2026-11-16T14:10:18.144807",
+    "extracted_at": "2026-12-05T14:15:59.379048",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {
@@ -869,7 +917,7 @@
       "formula": "revenue_multiple = valuation ÷ ARR",
       "inputs": [
         "clm_69db9deda9",
-        "clm_b9c75ebd29"
+        "clm_dbf391f210"
       ]
     }
   }

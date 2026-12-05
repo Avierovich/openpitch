@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-11-16
+# OpenPitch Data Quality Report - 2026-12-05
 
 ## Summary
 
-- Profiles generated: 699
-- Watchlist candidates: 1455
+- Profiles generated: 698
+- Watchlist candidates: 1456
 - Top-50 cards: 50
-- Profiles with at least one metric: 684
-- Critical issues: 125
-- Warnings: 15
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 754
+- Profiles with at least one metric: 683
+- Critical issues: 179
+- Warnings: 19
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 756
 
 ## Top-50 Companies With No Metrics
 
@@ -155,9 +155,70 @@ None.
 - Yassir
 - construction
 
+## Implausible Figures Withheld From Display (critical — wrong numbers)
+
+- DeepSeek: valuation (unit_not_normalized): it equals a source figure stated in "CNY" that was never converted to USD
+- DeepSeek: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
+- Enflame Technology: valuation (unit_not_normalized): it equals a source figure stated in "CNY" that was never converted to USD
+- Deepseek AI: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
+- Devin: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
+- Figure AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
+- Figure AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
+- Safe Superintelligence: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Reflection AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
+- Mercor: headcount (out_of_bounds): outside the believable range 1 to 2.5e+05
+- Aleph Alpha: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Nscale: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
+- Nscale: arr (cross_metric): revenue exceeds 2x the valuation; arr is the less reliable side
+- Hugging Face: round_amount (below_floor): below the $100K floor for round_amount; the magnitude was probably lost
+- Baseten: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
+- Cyera: arr (unit_not_normalized): it equals a source figure stated in "x" that was never converted to USD
+- OpenEvidence: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Chainalysis: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Flexport: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Biren Technology: round_amount (unit_not_normalized): it equals a source figure stated in "HKD" that was never converted to USD
+- AGIBOT: revenue_growth (out_of_bounds): outside the believable range -100 to 5,000
+- DataRobot: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Inflection AI: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
+- Prometheus: valuation (cross_metric): total raised exceeds the valuation; valuation is the less reliable side
+- Figure Technologies: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
+- Ironclad: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Govini: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Reka AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- ClimaCell: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Eliyan: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Arize AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- 1X Technologies: total_funding (cross_metric): total raised exceeds the valuation; total_funding is the less reliable side
+- Cleo: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- AiDash: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Element AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Yellow.ai: arr (unit_not_normalized): the source states it in "million USD" but the scale was never applied
+- Yellow.ai: valuation (unit_not_normalized): the source states it in "million USD" but the scale was never applied
+- Yellow.ai: total_funding (unit_not_normalized): the source states it in "million USD" but the scale was never applied
+- Functionize: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Camus Energy: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Bland AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- AIVA: arr (below_floor): below the $10K floor for arr; the magnitude was probably lost
+- Foodics: arr (below_floor): below the $10K floor for arr; the magnitude was probably lost
+- Comp AI: arr (unit_not_normalized): it equals a source figure stated in "multiplier" that was never converted to USD
+- Callosum: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Cellarity: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Chemify: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Cohere Health: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Floodbase: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Forethought: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Iambic Therapeutics: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Infinigence AI: total_funding (unit_not_normalized): it equals a source figure stated in "CNY" that was never converted to USD
+- Kargo: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Pika: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+
+Malformed values withheld by the shape rule: latest_round: 353, notable_customers: 28.
+
 ## Single-Source Core Metrics
 
 - OpenAI: headcount
+- Cursor: headcount
+- Devin: headcount
 - Figure AI: headcount
 - Figure AI: headcount
 - Scale AI: headcount
@@ -165,10 +226,12 @@ None.
 - Fireworks AI: arr
 - Fireworks AI: total_funding
 - Fireworks AI: headcount
+- Applied Intuition: headcount
 - Lovable: headcount
 - Celonis: arr
 - Celonis: headcount
 - Hugging Face: headcount
+- Shield AI: total_funding
 
 ## Review Rule
 

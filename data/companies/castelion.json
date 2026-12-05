@@ -10,7 +10,7 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 83.7,
-  "universe_rank": 50,
+  "universe_rank": 48,
   "metrics": {
     "round_amount": {
       "metric": "round_amount",
@@ -25,8 +25,8 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_49cbdef3a7",
-        "clm_76580e3e0f",
         "clm_3e276f7396",
+        "clm_76580e3e0f",
         "clm_81b9e29e04",
         "clm_e7d2bf4bde",
         "clm_d79e97b3f3",
@@ -45,34 +45,6 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "valuation": {
-      "metric": "valuation",
-      "value": 12947846395.72,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-08-21",
-      "estimate_type": "consensus",
-      "confidence": 0.908,
-      "supporting_claims": [
-        "clm_6bd5139b09",
-        "clm_ec36b9c6d1",
-        "clm_75e930dc34",
-        "clm_ed417cdb45",
-        "clm_0e8c1d3310",
-        "clm_9752bbd8e4",
-        "clm_12c552ba0b"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 12947846395.72,
-        "change_pct": 0.0,
-        "since": "2026-08-21"
-      },
-      "history_ref": "history/castelion/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "latest_round": {
       "metric": "latest_round",
       "value": 3.0,
@@ -83,11 +55,11 @@
       },
       "as_of": "2026-09-02",
       "estimate_type": "consensus",
-      "confidence": 0.931,
+      "confidence": 0.918,
       "supporting_claims": [
         "clm_333e6cd48e",
-        "clm_2486027bf1",
         "clm_96dc9aecbb",
+        "clm_2486027bf1",
         "clm_8448909a2e",
         "clm_ffc1b1ec8d",
         "clm_9af84f0fb7"
@@ -102,7 +74,41 @@
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
+    },
+    "valuation": {
+      "metric": "valuation",
+      "value": 12967858544.6,
+      "unit": "USD",
+      "range": {
+        "low": 13000000000.0,
+        "high": 13000000000.0
+      },
+      "as_of": "2026-08-21",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_6bd5139b09",
+        "clm_75e930dc34",
+        "clm_ec36b9c6d1",
+        "clm_0e8c1d3310",
+        "clm_9752bbd8e4",
+        "clm_12c552ba0b",
+        "clm_07803811d0",
+        "clm_5705ef1e7c",
+        "clm_85fb6d9b22",
+        "clm_ed417cdb45"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 12947846395.72,
+        "change_pct": 0.2,
+        "since": "2026-08-21"
+      },
+      "history_ref": "history/castelion/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-05"
 }

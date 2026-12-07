@@ -12,39 +12,6 @@
   "vc_attention_score": 86.0,
   "universe_rank": 29,
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 2000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 2000000000.0,
-        "high": 2000000000.0
-      },
-      "as_of": "2026-04-08",
-      "estimate_type": "consensus",
-      "confidence": 0.957,
-      "supporting_claims": [
-        "clm_aa3ef5dd7b",
-        "clm_1b3303d785",
-        "clm_8b4ccef88a",
-        "clm_7787044b25",
-        "clm_4ca2e2a17e",
-        "clm_43f7bb8c70",
-        "clm_47b2e80a00",
-        "clm_f5959906af",
-        "clm_f2e156f5cd"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-08"
-      },
-      "history_ref": "history/reflection-ai/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
       "metric": "valuation",
       "value": 24746534379.08,
@@ -59,10 +26,10 @@
       "supporting_claims": [
         "clm_51059079c9",
         "clm_97e42542c7",
-        "clm_1775f644c6",
-        "clm_50d8832bbd",
         "clm_a0256d0d1e",
+        "clm_50d8832bbd",
         "clm_f0aba26aef",
+        "clm_1775f644c6",
         "clm_30393a5b66",
         "clm_429213ea05",
         "clm_60a917bbbe",
@@ -99,6 +66,36 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "total_funding": {
+      "metric": "total_funding",
+      "value": 2000000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-04-08",
+      "estimate_type": "consensus",
+      "confidence": 0.952,
+      "supporting_claims": [
+        "clm_aa3ef5dd7b",
+        "clm_1b3303d785",
+        "clm_8b4ccef88a",
+        "clm_7787044b25",
+        "clm_4ca2e2a17e",
+        "clm_43f7bb8c70",
+        "clm_47b2e80a00",
+        "clm_f5959906af",
+        "clm_f2e156f5cd"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 2000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-04-08"
+      },
+      "history_ref": "history/reflection-ai/total_funding.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "round_amount": {
       "metric": "round_amount",
       "value": 2500000000.0,
@@ -106,7 +103,7 @@
       "range": null,
       "as_of": "2026-03-27",
       "estimate_type": "consensus",
-      "confidence": 0.659,
+      "confidence": 0.636,
       "supporting_claims": [
         "clm_22595e4d77",
         "clm_8881ca7ca1",
@@ -134,7 +131,7 @@
       "range": null,
       "as_of": "2025-10-09",
       "estimate_type": "consensus",
-      "confidence": 0.233,
+      "confidence": 0.221,
       "supporting_claims": [
         "clm_7ee3f17fb6",
         "clm_d6772a2972"
@@ -151,5 +148,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-07"
 }

@@ -1,53 +1,5 @@
 [
   {
-    "id": "clm_2f0403b605",
-    "company_id": "nscale",
-    "metric": "valuation",
-    "value": 14600000000.0,
-    "unit": null,
-    "raw_text": "$14.6bn valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmtTQmVMTVdmVnFUQzQ3UDdNNTBRTVJmS3lPRUhvZlZuTFpLTWxLUmpkMDEtTXpYdGluazRsOURqOFZ5Rmx1ZWhDNGlFcDJ4WWdqelV3cW1HdktFTDg4R0R0RVJ0Z1hFUHdlUE9LcVFGdzBBWGtiR2Z4UTBfdVY1Sk1ubEo?oc=5",
-      "locator": null,
-      "published_at": "2026-03-10"
-    },
-    "extracted_at": "2026-08-20T05:29:24.095297",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_11d9ee113c",
-    "company_id": "nscale",
-    "metric": "round_amount",
-    "value": 2000000000.0,
-    "unit": null,
-    "raw_text": "$2bn Series C",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmtTQmVMTVdmVnFUQzQ3UDdNNTBRTVJmS3lPRUhvZlZuTFpLTWxLUmpkMDEtTXpYdGluazRsOURqOFZ5Rmx1ZWhDNGlFcDJ4WWdqelV3cW1HdktFTDg4R0R0RVJ0Z1hFUHdlUE9LcVFGdzBBWGtiR2Z4UTBfdVY1Sk1ubEo?oc=5",
-      "locator": null,
-      "published_at": "2026-03-10"
-    },
-    "extracted_at": "2026-08-20T05:29:24.095297",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
     "id": "clm_6d8ad398ba",
     "company_id": "nscale",
     "metric": "latest_round",
@@ -96,6 +48,60 @@
     "derivation": null
   },
   {
+    "id": "clm_e4abf1fb1a",
+    "company_id": "nscale",
+    "metric": "valuation",
+    "value": 35000000000.0,
+    "unit": "USD",
+    "raw_text": "Nscale wants a $35 billion valuation.",
+    "qualifiers": [
+      "unconfirmed",
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZG1aRVUxaWRuV2NMN2szdm1KOUw2dm9RTGtON19xNkpCUFM1ZkVfOFJOWUUyYnFPWWxEeUU2MTloaXhxMXk2RTBMVVl4V3ZDRThjbFgtZ3cxeG5SMFRualJXckNtX3V6NTB0LUljX0hsbjVaUW5ieUs5U2VqZHBKUmVvWmRSOFhzOWFja2xENDhDU1ltRUJhQXVnTFhvdGc0?oc=5",
+      "locator": null,
+      "published_at": "2026-09-24"
+    },
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2205,
+    "derivation": null
+  },
+  {
+    "id": "clm_8129909a1a",
+    "company_id": "nscale",
+    "metric": "valuation",
+    "value": 35000000000.0,
+    "unit": "USD",
+    "raw_text": "$35bn valuation target",
+    "qualifiers": [
+      "forward_looking",
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Computing UK",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUlRZNFZZQy1LYzRhUlQxMldOeUxzUVRuTGtielRoQnVlYVBkQUp6WFhCNmx2VmVacUcyT09HdER1V3ZlbWo4RmlMMkRudmVCVEF2d2ExeVNEcHcyOHJXOGl4LWJMVzFaOU5NVzd1djlxNmw5bnBQUVZmc1ZKQ0hETjZDU1hKNlZjWjc2LVhmUEJjTnRQX2NB?oc=5",
+      "locator": null,
+      "published_at": "2026-09-21"
+    },
+    "extracted_at": "2026-09-21T10:38:28.440880",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2205,
+    "derivation": null
+  },
+  {
     "id": "clm_e0662b1bb1",
     "company_id": "nscale",
     "metric": "valuation",
@@ -120,6 +126,229 @@
     "extracted_at": "2026-11-13T13:13:08.574545",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.2205,
+    "derivation": null
+  },
+  {
+    "id": "clm_43470b0b7e",
+    "company_id": "nscale",
+    "metric": "valuation",
+    "value": 30000000000.0,
+    "unit": null,
+    "raw_text": "$30B IPO valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZkFKUXFFdkZZVmczQ1MwNDllVS13eE9TRTVkeFNwWWQyNVh4OGFRUklVMDA2MnNkUk94TTRJOTNNSnhxVEpCVWgyeFlWWm9UYUozQVpCTlViWWtOWWFNNkN6VTZUQTdCam1jRXpfcVVVU1FN?oc=5",
+      "locator": null,
+      "published_at": "2026-10-19"
+    },
+    "extracted_at": "2026-10-19T11:06:35.602420",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_fea1ff8f11",
+    "company_id": "nscale",
+    "metric": "valuation",
+    "value": 30000000000.0,
+    "unit": null,
+    "raw_text": "Nscale targets $30 billion valuation",
+    "qualifiers": [
+      "forward_looking",
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "jawlah.co",
+      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GRC11SzZWbXQtSTgxZHJxbjBvWlRvZVdvWW5SZWhnak5LQTFoNERHU2tGRnpWOElVMHR5RGNHcw?oc=5",
+      "locator": null,
+      "published_at": "2026-10-29"
+    },
+    "extracted_at": "2026-10-31T11:19:55.382595",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2205,
+    "derivation": null
+  },
+  {
+    "id": "clm_4859071d2b",
+    "company_id": "nscale",
+    "metric": "valuation",
+    "value": 14600000000.0,
+    "unit": null,
+    "raw_text": "$14.6B valuation",
+    "qualifiers": [
+      "rounded"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Tech Funding News",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejFHRXNaSGdPcHhreFIxX2o3eGkzWmhGdGFzczA1QTRUMEtTOENPdDhHSmJYRzd4bW54RkFHNHZleDRtdFJaWFAxSGRvRk1uNzdQaFVyeThGZEY5S1FPNGxTM056Z1hmdk1MNndzZWxhNDZjOU1oZHJYbGxNWTl4QWNPUVJCbkRuS1Z4TzdIblo2cGh4ZlJZaW4wbHFhemZOalR4RjFmTkxiNXFlRFNMMkNETnVYWDQ?oc=5",
+      "locator": null,
+      "published_at": "2026-09-21"
+    },
+    "extracted_at": "2026-09-22T09:56:18.399410",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.4725,
+    "derivation": null
+  },
+  {
+    "id": "clm_7070204690",
+    "company_id": "nscale",
+    "metric": "round_amount",
+    "value": 3360000000.0,
+    "unit": "USD",
+    "raw_text": "AI data center builder Nscale raises $3.36B ahead of IPO",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWVaQnBWSGhHcmh4R0JpNUJrMXJ2dEl0aUhhYWlLTTVkaFhYR3NveU5USjh6Uzl5YlU3Y1JxZGN2T0t4WnpSekxjdGZlQkNPaUUxd0RzQnBseksxd2Z5OEUtZ3FaMEFoZjkzaGp3WXcteGVNVVZWNVpUYVd5Rm1GZ3ZxRm8xREFEckI1NzZCeXVLZ3JoX3cw?oc=5",
+      "locator": null,
+      "published_at": "2026-09-26"
+    },
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_d8f34a09a3",
+    "company_id": "nscale",
+    "metric": "round_amount",
+    "value": 3360000000.0,
+    "unit": "USD",
+    "raw_text": "AI cloud and data center firm Nscale raises $3.36bn ahead of its IPO",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Data Center Dynamics",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGVKTXNIWHVHb2RZU3NGLThUUWpqUTJxTllqSFM1b0tmaVZhQ2doekZKUEhiQmRDTWpKdm5PYVBEZ2g3aTZqSkhGQ2dOOExmQS1GUF9FUG5xRi01U2p3c1REbnJGLVJhVndEaVc3UmJRX3h2Unpac3NFSjBFVy1udmxKV0w5U2VPaVdUMWt6eVhnMHJqWkZhNHV2S0NScU5hc19WUDdMcXF3X1lJM3dJ?oc=5",
+      "locator": null,
+      "published_at": "2026-09-25"
+    },
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_2934b42ed1",
+    "company_id": "nscale",
+    "metric": "round_amount",
+    "value": 3360000000.0,
+    "unit": "USD",
+    "raw_text": "Nscale Raises $3.36 Billion in Pre-IPO Round Led by Third Point",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ183TmVpcmtqUDQxay1ZbFlKWEUzdjZPUkk3NHVNX2dKQnBaQkhoYVF3ZURZbUZZLXVTNG1NUmFUUDkxV2t1UzhieV9HUi1ONHZsZk5UNDVsbWdvSXFnTzR4dW1mTF9lcHFhQlk4My0wOWdBN1MzV2tna0hMVmU4czZkdDhuZVlUZ0wwRFdrbkpDT3I3OTVrV3RXblJvMDVkcDRVSXVZdG0zemdISFdCNmkxRQ?oc=5",
+      "locator": null,
+      "published_at": "2026-09-25"
+    },
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_87d5724d06",
+    "company_id": "nscale",
+    "metric": "total_funding",
+    "value": 3400000000.0,
+    "unit": "USD",
+    "raw_text": "Nscale raises $3.4B ahead of planned IPO",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Mobile World Live",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVB1TEJmall2d0Y0RWV3QTMyS1BzWjJNRFpSeHUtNmdwQmpjQnNwbnd0VERlakJVQnlQUGd4MU5Iemd3R1ZvV3pmLTJQS2tTV1kwSEo5RjJpQ0Jfb3ljc3ZYTkhXalBrcm9aTld4ZklELUFPc2hPaGpwVmU3SzAwTHAxYzY1ektx?oc=5",
+      "locator": null,
+      "published_at": "2026-09-28"
+    },
+    "extracted_at": "2026-10-15T10:02:10.844942",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_2f0403b605",
+    "company_id": "nscale",
+    "metric": "valuation",
+    "value": 14600000000.0,
+    "unit": null,
+    "raw_text": "$14.6bn valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmtTQmVMTVdmVnFUQzQ3UDdNNTBRTVJmS3lPRUhvZlZuTFpLTWxLUmpkMDEtTXpYdGluazRsOURqOFZ5Rmx1ZWhDNGlFcDJ4WWdqelV3cW1HdktFTDg4R0R0RVJ0Z1hFUHdlUE9LcVFGdzBBWGtiR2Z4UTBfdVY1Sk1ubEo?oc=5",
+      "locator": null,
+      "published_at": "2026-03-10"
+    },
+    "extracted_at": "2026-08-20T05:29:24.095297",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_11d9ee113c",
+    "company_id": "nscale",
+    "metric": "round_amount",
+    "value": 2000000000.0,
+    "unit": null,
+    "raw_text": "$2bn Series C",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWmtTQmVMTVdmVnFUQzQ3UDdNNTBRTVJmS3lPRUhvZlZuTFpLTWxLUmpkMDEtTXpYdGluazRsOURqOFZ5Rmx1ZWhDNGlFcDJ4WWdqelV3cW1HdktFTDg4R0R0RVJ0Z1hFUHdlUE9LcVFGdzBBWGtiR2Z4UTBfdVY1Sk1ubEo?oc=5",
+      "locator": null,
+      "published_at": "2026-03-10"
+    },
+    "extracted_at": "2026-08-20T05:29:24.095297",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -461,59 +690,6 @@
     "derivation": null
   },
   {
-    "id": "clm_fea1ff8f11",
-    "company_id": "nscale",
-    "metric": "valuation",
-    "value": 30000000000.0,
-    "unit": null,
-    "raw_text": "Nscale targets $30 billion valuation",
-    "qualifiers": [
-      "forward_looking",
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "jawlah.co",
-      "url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE1GRC11SzZWbXQtSTgxZHJxbjBvWlRvZVdvWW5SZWhnak5LQTFoNERHU2tGRnpWOElVMHR5RGNHcw?oc=5",
-      "locator": null,
-      "published_at": "2026-10-29"
-    },
-    "extracted_at": "2026-10-31T11:19:55.382595",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
-    "id": "clm_43470b0b7e",
-    "company_id": "nscale",
-    "metric": "valuation",
-    "value": 30000000000.0,
-    "unit": null,
-    "raw_text": "$30B IPO valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tZkFKUXFFdkZZVmczQ1MwNDllVS13eE9TRTVkeFNwWWQyNVh4OGFRUklVMDA2MnNkUk94TTRJOTNNSnhxVEpCVWgyeFlWWm9UYUozQVpCTlViWWtOWWFNNkN6VTZUQTdCam1jRXpfcVVVU1FN?oc=5",
-      "locator": null,
-      "published_at": "2026-10-19"
-    },
-    "extracted_at": "2026-10-19T11:06:35.602420",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
     "id": "clm_68ad36e9c1",
     "company_id": "nscale",
     "metric": "valuation",
@@ -538,158 +714,6 @@
     "extracted_at": "2026-10-20T10:08:21.911749",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
-    "id": "clm_e4abf1fb1a",
-    "company_id": "nscale",
-    "metric": "valuation",
-    "value": 35000000000.0,
-    "unit": "USD",
-    "raw_text": "Nscale wants a $35 billion valuation.",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Fortune",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZG1aRVUxaWRuV2NMN2szdm1KOUw2dm9RTGtON19xNkpCUFM1ZkVfOFJOWUUyYnFPWWxEeUU2MTloaXhxMXk2RTBMVVl4V3ZDRThjbFgtZ3cxeG5SMFRualJXckNtX3V6NTB0LUljX0hsbjVaUW5ieUs5U2VqZHBKUmVvWmRSOFhzOWFja2xENDhDU1ltRUJhQXVnTFhvdGc0?oc=5",
-      "locator": null,
-      "published_at": "2026-09-24"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
-    "id": "clm_8129909a1a",
-    "company_id": "nscale",
-    "metric": "valuation",
-    "value": 35000000000.0,
-    "unit": "USD",
-    "raw_text": "$35bn valuation target",
-    "qualifiers": [
-      "forward_looking",
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Computing UK",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUlRZNFZZQy1LYzRhUlQxMldOeUxzUVRuTGtielRoQnVlYVBkQUp6WFhCNmx2VmVacUcyT09HdER1V3ZlbWo4RmlMMkRudmVCVEF2d2ExeVNEcHcyOHJXOGl4LWJMVzFaOU5NVzd1djlxNmw5bnBQUVZmc1ZKQ0hETjZDU1hKNlZjWjc2LVhmUEJjTnRQX2NB?oc=5",
-      "locator": null,
-      "published_at": "2026-09-21"
-    },
-    "extracted_at": "2026-09-21T10:38:28.440880",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
-    "id": "clm_4859071d2b",
-    "company_id": "nscale",
-    "metric": "valuation",
-    "value": 14600000000.0,
-    "unit": null,
-    "raw_text": "$14.6B valuation",
-    "qualifiers": [
-      "rounded"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Tech Funding News",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQejFHRXNaSGdPcHhreFIxX2o3eGkzWmhGdGFzczA1QTRUMEtTOENPdDhHSmJYRzd4bW54RkFHNHZleDRtdFJaWFAxSGRvRk1uNzdQaFVyeThGZEY5S1FPNGxTM056Z1hmdk1MNndzZWxhNDZjOU1oZHJYbGxNWTl4QWNPUVJCbkRuS1Z4TzdIblo2cGh4ZlJZaW4wbHFhemZOalR4RjFmTkxiNXFlRFNMMkNETnVYWDQ?oc=5",
-      "locator": null,
-      "published_at": "2026-09-21"
-    },
-    "extracted_at": "2026-09-22T09:56:18.399410",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.4725,
-    "derivation": null
-  },
-  {
-    "id": "clm_7070204690",
-    "company_id": "nscale",
-    "metric": "round_amount",
-    "value": 3360000000.0,
-    "unit": "USD",
-    "raw_text": "AI data center builder Nscale raises $3.36B ahead of IPO",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNNWVaQnBWSGhHcmh4R0JpNUJrMXJ2dEl0aUhhYWlLTTVkaFhYR3NveU5USjh6Uzl5YlU3Y1JxZGN2T0t4WnpSekxjdGZlQkNPaUUxd0RzQnBseksxd2Z5OEUtZ3FaMEFoZjkzaGp3WXcteGVNVVZWNVpUYVd5Rm1GZ3ZxRm8xREFEckI1NzZCeXVLZ3JoX3cw?oc=5",
-      "locator": null,
-      "published_at": "2026-09-26"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_d8f34a09a3",
-    "company_id": "nscale",
-    "metric": "round_amount",
-    "value": 3360000000.0,
-    "unit": "USD",
-    "raw_text": "AI cloud and data center firm Nscale raises $3.36bn ahead of its IPO",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Data Center Dynamics",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNGVKTXNIWHVHb2RZU3NGLThUUWpqUTJxTllqSFM1b0tmaVZhQ2doekZKUEhiQmRDTWpKdm5PYVBEZ2g3aTZqSkhGQ2dOOExmQS1GUF9FUG5xRi01U2p3c1REbnJGLVJhVndEaVc3UmJRX3h2Unpac3NFSjBFVy1udmxKV0w5U2VPaVdUMWt6eVhnMHJqWkZhNHV2S0NScU5hc19WUDdMcXF3X1lJM3dJ?oc=5",
-      "locator": null,
-      "published_at": "2026-09-25"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_2934b42ed1",
-    "company_id": "nscale",
-    "metric": "round_amount",
-    "value": 3360000000.0,
-    "unit": "USD",
-    "raw_text": "Nscale Raises $3.36 Billion in Pre-IPO Round Led by Third Point",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZ183TmVpcmtqUDQxay1ZbFlKWEUzdjZPUkk3NHVNX2dKQnBaQkhoYVF3ZURZbUZZLXVTNG1NUmFUUDkxV2t1UzhieV9HUi1ONHZsZk5UNDVsbWdvSXFnTzR4dW1mTF9lcHFhQlk4My0wOWdBN1MzV2tna0hMVmU4czZkdDhuZVlUZ0wwRFdrbkpDT3I3OTVrV3RXblJvMDVkcDRVSXVZdG0zemdISFdCNmkxRQ?oc=5",
-      "locator": null,
-      "published_at": "2026-09-25"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
     "derivation": null
   },
   {
@@ -787,30 +811,6 @@
       "published_at": "2026-09-25"
     },
     "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_87d5724d06",
-    "company_id": "nscale",
-    "metric": "total_funding",
-    "value": 3400000000.0,
-    "unit": "USD",
-    "raw_text": "Nscale raises $3.4B ahead of planned IPO",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Mobile World Live",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNQVB1TEJmall2d0Y0RWV3QTMyS1BzWjJNRFpSeHUtNmdwQmpjQnNwbnd0VERlakJVQnlQUGd4MU5Iemd3R1ZvV3pmLTJQS2tTV1kwSEo5RjJpQ0Jfb3ljc3ZYTkhXalBrcm9aTld4ZklELUFPc2hPaGpwVmU3SzAwTHAxYzY1ektx?oc=5",
-      "locator": null,
-      "published_at": "2026-09-28"
-    },
-    "extracted_at": "2026-10-15T10:02:10.844942",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
     "derivation": null
@@ -2672,7 +2672,7 @@
       "locator": null,
       "published_at": "2026-09-02"
     },
-    "extracted_at": "2026-11-16T14:10:18.144807",
+    "extracted_at": "2026-12-07T16:59:41.002816",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2282,
     "derivation": {

@@ -9,15 +9,92 @@
   "summary": "Moonshot is a company that uses AI to develop large language models for various applications.",
   "segment": "global",
   "in_universe": true,
-  "vc_attention_score": 88.5,
-  "universe_rank": 16,
+  "vc_attention_score": 87.0,
+  "universe_rank": 21,
   "metrics": {
+    "arr": {
+      "metric": "arr",
+      "value": 200000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-05-07",
+      "estimate_type": "consensus",
+      "confidence": 0.242,
+      "supporting_claims": [
+        "clm_348cf6bfec",
+        "clm_87df7a759e",
+        "clm_4cdb16be52"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 200000000.0,
+        "change_pct": 0.0,
+        "since": "2026-05-07"
+      },
+      "history_ref": "history/moonshot/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
+      "metric": "valuation",
+      "value": 33168733295.34,
+      "unit": "USD",
+      "range": {
+        "low": 3500000000.0,
+        "high": 50000000000.0
+      },
+      "as_of": "2026-09-29",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_9e78645bae",
+        "clm_d785154228",
+        "clm_4dc677a0a0",
+        "clm_bcc238024e",
+        "clm_2dfa250dab",
+        "clm_84ed6e38cf",
+        "clm_df9dd3a2a7",
+        "clm_7be716e5b8",
+        "clm_66706febd6",
+        "clm_85f223da3c",
+        "clm_9c12767a8a",
+        "clm_f76dc085f5",
+        "clm_12c7436640",
+        "clm_911eb0b230",
+        "clm_4841726055",
+        "clm_4ffc037f6b",
+        "clm_f61325f567",
+        "clm_11f18bfd54",
+        "clm_c3faf6bdb5",
+        "clm_4bfba58275",
+        "clm_8e436b4a23",
+        "clm_181cd8848d",
+        "clm_61f9de6680",
+        "clm_18d3397f07",
+        "clm_09ef38246a",
+        "clm_56f0110826",
+        "clm_dcb1f2b0b6",
+        "clm_ac6fd5f4fc",
+        "clm_8a4c2dc727"
+      ],
+      "contradiction": true,
+      "delta": {
+        "previous": 49806362115.75,
+        "change_pct": -33.4,
+        "since": "2026-11-16"
+      },
+      "history_ref": "history/moonshot/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "latest_round": {
       "metric": "latest_round",
       "value": 3500000000.0,
       "unit": "object",
       "range": {
-        "low": 2000000000.0,
+        "low": 3500000000.0,
         "high": 3500000000.0
       },
       "as_of": "2026-08-07",
@@ -25,9 +102,10 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_b3a424eb0c",
-        "clm_183f1296b5",
-        "clm_62bf4d7a68",
         "clm_0424231d23",
+        "clm_62bf4d7a68",
+        "clm_bf422c51b3",
+        "clm_183f1296b5",
         "clm_044d1b18b8",
         "clm_eb75d07580",
         "clm_fb260a2919",
@@ -44,66 +122,35 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "valuation": {
-      "metric": "valuation",
-      "value": 49806362115.75,
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 3500000000.0,
       "unit": "USD",
       "range": {
         "low": 3500000000.0,
-        "high": 50000000000.0
+        "high": 3500000000.0
       },
-      "as_of": "2026-11-16",
+      "as_of": "2026-07-30",
       "estimate_type": "consensus",
-      "confidence": 0.97,
+      "confidence": 0.955,
       "supporting_claims": [
-        "clm_b93abaed45",
-        "clm_107d297a33",
-        "clm_e248a02b0f",
-        "clm_53859b2c7f",
-        "clm_49c6965814",
-        "clm_76bf0f69ee",
-        "clm_38f8e78ec8",
-        "clm_49dd16f6e2",
-        "clm_d6e55f64de",
-        "clm_6a07b1670f",
-        "clm_d8401766a5",
-        "clm_68e4bf89e4",
-        "clm_a3cd724515",
-        "clm_1cfebb751e",
-        "clm_6d00d28230",
-        "clm_881c63da7c",
-        "clm_71f001a27f",
-        "clm_9759b88606",
-        "clm_bc91d9ccf8",
-        "clm_bd6566548b",
-        "clm_17b8a435b0",
-        "clm_49c32518cc",
-        "clm_2e9a86e7f8",
-        "clm_305b76f927",
-        "clm_40f9de454d",
-        "clm_33e016e715",
-        "clm_7c35fe7ac6",
-        "clm_0177ddaa5a",
-        "clm_29ab08018f",
-        "clm_6b05c045fd",
-        "clm_cf9a820756",
-        "clm_80031d1771",
-        "clm_d79f6c4904",
-        "clm_cccb8e4c50",
-        "clm_6dd90495f5",
-        "clm_7ae839841c",
-        "clm_10755bbab2",
-        "clm_debe537c59",
-        "clm_17bb1a2c45"
+        "clm_401c0e9aad",
+        "clm_0cc06da7e3",
+        "clm_e6dd35f5b7",
+        "clm_8ef762c213",
+        "clm_2a2422b64a",
+        "clm_8130414f6c",
+        "clm_8642677aca",
+        "clm_632c55a3c1"
       ],
-      "contradiction": true,
+      "contradiction": false,
       "delta": {
-        "previous": 49799812426.03,
+        "previous": 3500000000.0,
         "change_pct": 0.0,
-        "since": "2026-10-24"
+        "since": "2026-07-30"
       },
-      "history_ref": "history/moonshot/valuation.jsonl",
-      "unconfirmed": true,
+      "history_ref": "history/moonshot/round_amount.jsonl",
+      "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     },
@@ -117,10 +164,10 @@
       },
       "as_of": "2026-07-29",
       "estimate_type": "consensus",
-      "confidence": 0.95,
+      "confidence": 0.944,
       "supporting_claims": [
-        "clm_b74a9756f0",
         "clm_da056e95ee",
+        "clm_b74a9756f0",
         "clm_52f6bab356",
         "clm_e33f8bc73a",
         "clm_182894d9c5"
@@ -136,62 +183,6 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 3500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 2000000000.0,
-        "high": 3500000000.0
-      },
-      "as_of": "2026-07-30",
-      "estimate_type": "consensus",
-      "confidence": 0.964,
-      "supporting_claims": [
-        "clm_e6dd35f5b7",
-        "clm_8ef762c213",
-        "clm_2a2422b64a",
-        "clm_0cc06da7e3",
-        "clm_8130414f6c",
-        "clm_8642677aca",
-        "clm_632c55a3c1",
-        "clm_401c0e9aad"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-07-30"
-      },
-      "history_ref": "history/moonshot/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 200000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-05-07",
-      "estimate_type": "consensus",
-      "confidence": 0.283,
-      "supporting_claims": [
-        "clm_348cf6bfec",
-        "clm_87df7a759e",
-        "clm_4cdb16be52"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 200000000.0,
-        "change_pct": 0.0,
-        "since": "2026-05-07"
-      },
-      "history_ref": "history/moonshot/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "revenue_multiple": {
       "metric": "revenue_multiple",
       "value": 175.0,
@@ -199,9 +190,9 @@
       "range": null,
       "as_of": "2026-07-29",
       "estimate_type": "reported",
-      "confidence": 0.101,
+      "confidence": 0.085,
       "supporting_claims": [
-        "drv_9a9142786a"
+        "drv_77d077a578"
       ],
       "contradiction": false,
       "delta": {
@@ -215,5 +206,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-07"
 }

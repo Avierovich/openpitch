@@ -25,6 +25,7 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_fbba91aafc",
+        "clm_80c775812e",
         "clm_21a425b57f",
         "clm_da28ed0c33",
         "clm_3727a05e75",
@@ -32,7 +33,6 @@
         "clm_4927848104",
         "clm_8ad0bb3b29",
         "clm_3e9568dc1d",
-        "clm_80c775812e",
         "clm_dfbe3fd14d",
         "clm_a3d388b915",
         "clm_89ec939de8",
@@ -47,13 +47,13 @@
       "contradiction": false,
       "delta": {
         "previous": 1000000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-09-07"
       },
       "history_ref": "history/thinking-machines/round_amount.jsonl",
       "unconfirmed": true,
-      "confirmed_value": 3000000000.0,
-      "confirmed_as_of": "2026-09-07"
+      "confirmed_value": 5000000000.0,
+      "confirmed_as_of": "2026-11-08"
     },
     "valuation": {
       "metric": "valuation",
@@ -62,7 +62,7 @@
       "range": null,
       "as_of": "2026-06-05",
       "estimate_type": "consensus",
-      "confidence": 0.774,
+      "confidence": 0.753,
       "supporting_claims": [
         "clm_52909847e2",
         "clm_5558984c3f",
@@ -90,6 +90,27 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "open_roles": {
+      "metric": "open_roles",
+      "value": 4.75,
+      "unit": "count",
+      "range": null,
+      "as_of": "2026-12-07",
+      "estimate_type": "reported",
+      "confidence": 0.684,
+      "supporting_claims": [
+        "clm_6008bada15",
+        "clm_586257105a",
+        "clm_586257105a",
+        "clm_586257105a"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/thinking-machines/open_roles.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "total_funding": {
       "metric": "total_funding",
       "value": 2000000000.0,
@@ -100,7 +121,7 @@
       },
       "as_of": "2025-07-16",
       "estimate_type": "consensus",
-      "confidence": 0.781,
+      "confidence": 0.77,
       "supporting_claims": [
         "clm_64343e2d56",
         "clm_089f0f5131",
@@ -120,5 +141,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-07"
 }

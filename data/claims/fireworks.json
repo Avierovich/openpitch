@@ -72,6 +72,30 @@
     "derivation": null
   },
   {
+    "id": "clm_c29e553cf3",
+    "company_id": "fireworks",
+    "metric": "open_roles",
+    "value": 104.0,
+    "unit": null,
+    "raw_text": "Showing 104 positions",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "fireworks.ai",
+      "url": "https://fireworks.ai/careers",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.25,
+    "derivation": null
+  },
+  {
     "id": "clm_db6464301b",
     "company_id": "fireworks",
     "metric": "round_amount",
@@ -440,27 +464,29 @@
     "derivation": null
   },
   {
-    "id": "clm_c29e553cf3",
+    "id": "clm_9f83fa2051",
     "company_id": "fireworks",
-    "metric": "open_roles",
-    "value": 104.0,
+    "metric": "valuation",
+    "value": 15000000000.0,
     "unit": null,
-    "raw_text": "Showing 104 positions",
-    "qualifiers": [],
+    "raw_text": "Fireworks AI in Talks for Funding at $15 Billion Valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
     "speaker": {
       "name": null,
-      "role": "unknown"
+      "role": "journalist"
     },
     "source": {
-      "type": "web",
-      "name": "fireworks.ai",
-      "url": "https://fireworks.ai/careers",
+      "type": "news",
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlQzUV9rQm5JZFctVkVNX0VuZjk5bW1seUNmYjlCU2JUWlJqbnhCWWdfblhLM29ObVAwTHRCbW9EU01zbTA5MVlGMk1zR3QtVGQ3Y1pSaW83YS1ySFdJRko2VlhmX0EzamJxS3IwdTRuQm5fQW1wM1FqT2Q3RnVNTmhxeFByTFVtUGJ4QlkyT3JuNERLbHBhNi0zU3FaNVcxb0VhcUlYNzNWYnZB?oc=5",
       "locator": null,
-      "published_at": null
+      "published_at": "2026-05-26"
     },
-    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extracted_at": "2026-12-07T16:59:41.002816",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.25,
+    "base_confidence": 0.315,
     "derivation": null
   },
   {
@@ -2293,32 +2319,6 @@
     "derivation": null
   },
   {
-    "id": "clm_9f83fa2051",
-    "company_id": "fireworks",
-    "metric": "valuation",
-    "value": 15000000000.0,
-    "unit": null,
-    "raw_text": "Fireworks AI in Talks for Funding at $15 Billion Valuation - Bloomberg",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQWlQzUV9rQm5JZFctVkVNX0VuZjk5bW1seUNmYjlCU2JUWlJqbnhCWWdfblhLM29ObVAwTHRCbW9EU01zbTA5MVlGMk1zR3QtVGQ3Y1pSaW83YS1ySFdJRko2VlhmX0EzamJxS3IwdTRuQm5fQW1wM1FqT2Q3RnVNTmhxeFByTFVtUGJ4QlkyT3JuNERLbHBhNi0zU3FaNVcxb0VhcUlYNzNWYnZB?oc=5",
-      "locator": null,
-      "published_at": "2026-05-26"
-    },
-    "extracted_at": "2026-06-16T16:50:00.765056",
-    "extractor_model": "gemini-2.5-flash-lite",
-    "base_confidence": 0.225,
-    "derivation": null
-  },
-  {
     "id": "clm_7fa2bbebd4",
     "company_id": "fireworks",
     "metric": "valuation",
@@ -2581,7 +2581,7 @@
       "locator": null,
       "published_at": "2026-07-21"
     },
-    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extracted_at": "2026-12-07T16:59:41.002816",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2029,
     "derivation": {

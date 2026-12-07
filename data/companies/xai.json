@@ -19,7 +19,7 @@
       "range": null,
       "as_of": "2026-01-07",
       "estimate_type": "consensus",
-      "confidence": 0.852,
+      "confidence": 0.834,
       "supporting_claims": [
         "clm_3769f513df",
         "clm_3086cec304",
@@ -46,6 +46,24 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "open_roles": {
+      "metric": "open_roles",
+      "value": 363.0,
+      "unit": "count",
+      "range": null,
+      "as_of": "2026-12-07",
+      "estimate_type": "reported",
+      "confidence": 0.25,
+      "supporting_claims": [
+        "clm_82affc8f40"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/xai/open_roles.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "round_amount": {
       "metric": "round_amount",
       "value": 15000000000.0,
@@ -53,7 +71,7 @@
       "range": null,
       "as_of": "2025-11-26",
       "estimate_type": "consensus",
-      "confidence": 0.344,
+      "confidence": 0.328,
       "supporting_claims": [
         "clm_d980f290aa",
         "clm_0a3041ec94",
@@ -78,7 +96,7 @@
       "range": null,
       "as_of": "2025-09-19",
       "estimate_type": "consensus",
-      "confidence": 0.223,
+      "confidence": 0.211,
       "supporting_claims": [
         "clm_3ac62f83a3",
         "clm_20b8252419"
@@ -104,7 +122,7 @@
       },
       "as_of": "2026-01-07",
       "estimate_type": "consensus",
-      "confidence": 0.876,
+      "confidence": 0.867,
       "supporting_claims": [
         "clm_b81b784064",
         "clm_4789f663e2",
@@ -115,7 +133,7 @@
       "contradiction": false,
       "delta": {
         "previous": 20000000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-01-07"
       },
       "history_ref": "history/xai/total_funding.jsonl",
@@ -124,5 +142,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-11-16"
+  "last_updated": "2026-12-07"
 }

@@ -220,56 +220,6 @@
     "derivation": null
   },
   {
-    "id": "clm_65504e5518",
-    "company_id": "harvey-ai",
-    "metric": "valuation",
-    "value": 5000000000.0,
-    "unit": null,
-    "raw_text": "$5 billion valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0RTclJ1ai1sQTI1cDdWRkxORk9MaGh3WXlKUlNCaWFfME1KTEF6VGR3RE9LWWtfU210Qm5UeFFNTEU0b05zdmN6dFRZc181bG05RHl1cjhOQTM0YVFqYlk4VFI3ckZjVWJEeGV5MkV4ZGZrbTlVMG1Zb0hQWnlBVmJSZjdoMXJ3em1laUxjTDJ0VWtPOW41Z3pMRjNKZmh4NVdORVB2b09YSGhaVG84?oc=5",
-      "locator": null,
-      "published_at": "2025-05-14"
-    },
-    "extracted_at": "2026-09-20T09:44:05.979383",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.225,
-    "derivation": null
-  },
-  {
-    "id": "clm_1a3e533faf",
-    "company_id": "harvey-ai",
-    "metric": "total_funding",
-    "value": 500000000.0,
-    "unit": "USD",
-    "raw_text": "over $500M in funding",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "investor"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "No Priors",
-      "url": null,
-      "locator": null,
-      "published_at": "2025-02-14"
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.48,
-    "derivation": null
-  },
-  {
     "id": "clm_8d37ed8ef2",
     "company_id": "harvey-ai",
     "metric": "round_amount",
@@ -339,6 +289,59 @@
     "extracted_at": "2026-12-05T14:15:59.379048",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_65504e5518",
+    "company_id": "harvey-ai",
+    "metric": "valuation",
+    "value": 5000000000.0,
+    "unit": null,
+    "raw_text": "$5 billion valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPY0RTclJ1ai1sQTI1cDdWRkxORk9MaGh3WXlKUlNCaWFfME1KTEF6VGR3RE9LWWtfU210Qm5UeFFNTEU0b05zdmN6dFRZc181bG05RHl1cjhOQTM0YVFqYlk4VFI3ckZjVWJEeGV5MkV4ZGZrbTlVMG1Zb0hQWnlBVmJSZjdoMXJ3em1laUxjTDJ0VWtPOW41Z3pMRjNKZmh4NVdORVB2b09YSGhaVG84?oc=5",
+      "locator": null,
+      "published_at": "2025-05-14"
+    },
+    "extracted_at": "2026-09-20T09:44:05.979383",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.225,
+    "derivation": null
+  },
+  {
+    "id": "clm_1a3e533faf",
+    "company_id": "harvey-ai",
+    "metric": "total_funding",
+    "value": 500000000.0,
+    "unit": "USD",
+    "raw_text": "over $500M in funding",
+    "qualifiers": [
+      "rounded",
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "No Priors",
+      "url": null,
+      "locator": null,
+      "published_at": "2025-02-14"
+    },
+    "extracted_at": "2026-12-07T16:59:41.002816",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3213,
     "derivation": null
   },
   {
@@ -1590,7 +1593,7 @@
       "locator": null,
       "published_at": "2026-07-03"
     },
-    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extracted_at": "2026-12-07T16:59:41.002816",
     "extractor_model": "derive-engine",
     "base_confidence": 0.1811,
     "derivation": {

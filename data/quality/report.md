@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-05
+# OpenPitch Data Quality Report - 2026-12-07
 
 ## Summary
 
-- Profiles generated: 698
-- Watchlist candidates: 1456
+- Profiles generated: 706
+- Watchlist candidates: 1461
 - Top-50 cards: 50
-- Profiles with at least one metric: 683
-- Critical issues: 179
-- Warnings: 19
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 756
+- Profiles with at least one metric: 691
+- Critical issues: 180
+- Warnings: 20
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 753
 
 ## Top-50 Companies With No Metrics
 
@@ -35,6 +35,7 @@ None.
 - G42
 - FourKites
 - Carbon Robotics
+- Cera
 - Insilico Medicine
 - Gladly
 - Amelia
@@ -103,6 +104,7 @@ None.
 - Cowbell Cyber
 - Deep Genomics
 - DeepInfra
+- Defense Unicorns
 - Demandbase
 - Descript
 - Dexory
@@ -161,7 +163,6 @@ None.
 - DeepSeek: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
 - Enflame Technology: valuation (unit_not_normalized): it equals a source figure stated in "CNY" that was never converted to USD
 - Deepseek AI: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
-- Devin: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
 - Figure AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
 - Figure AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
 - Safe Superintelligence: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
@@ -212,11 +213,13 @@ None.
 - Kargo: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Pika: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 
-Malformed values withheld by the shape rule: latest_round: 353, notable_customers: 28.
+Malformed values withheld by the shape rule: latest_round: 354, notable_customers: 28.
 
 ## Single-Source Core Metrics
 
 - OpenAI: headcount
+- Databricks: headcount
+- Anysphere (Cursor): headcount
 - Cursor: headcount
 - Devin: headcount
 - Figure AI: headcount
@@ -226,7 +229,6 @@ Malformed values withheld by the shape rule: latest_round: 353, notable_customer
 - Fireworks AI: arr
 - Fireworks AI: total_funding
 - Fireworks AI: headcount
-- Applied Intuition: headcount
 - Lovable: headcount
 - Celonis: arr
 - Celonis: headcount

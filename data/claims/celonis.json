@@ -1,5 +1,31 @@
 [
   {
+    "id": "clm_7a48667a3d",
+    "company_id": "celonis",
+    "metric": "subscribers",
+    "value": 1400.0,
+    "unit": "companies",
+    "raw_text": "More than 1,400 companies around the world use the Celonis Platform",
+    "qualifiers": [
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "celonis.com",
+      "url": "https://celonis.com",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.2125,
+    "derivation": null
+  },
+  {
     "id": "clm_bb916ad4d6",
     "company_id": "celonis",
     "metric": "headcount",
@@ -53,6 +79,30 @@
     "derivation": null
   },
   {
+    "id": "clm_0b81e88e78",
+    "company_id": "celonis",
+    "metric": "valuation",
+    "value": 13000000000.0,
+    "unit": "USD",
+    "raw_text": "Qatar Wealth Fund Invests in Celonis at $13 Billion Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlhZYnZZZVcxTUU0elVEQ2FSdFFlVkdvQlhwRWRrWWo4Tmg5NnhVN2h6YkNyOXpSRlAzaE5FQUZ0eHVsZlV2eF9MbGVKMi10UldhQ1RZZFRsUUJlWW1yRTBvZF92UE1JVGRIOXIyQ2VGV2lyV1pZZkZsOUFjeW5DUHktNVc5NmpXc2wyN01XR1VjUy1VdDczdlFaR3I1ajRaQVVCbllWb1BwOVJtMmxGU1FkUU4?oc=5",
+      "locator": null,
+      "published_at": "2022-08-23"
+    },
+    "extracted_at": "2026-08-24T06:11:52.835308",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
     "id": "clm_abdd22d911",
     "company_id": "celonis",
     "metric": "valuation",
@@ -73,6 +123,54 @@
     },
     "extracted_at": "2026-08-23T05:59:54.335804",
     "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_344f876c8b",
+    "company_id": "celonis",
+    "metric": "round_amount",
+    "value": 1000000000.0,
+    "unit": "USD",
+    "raw_text": "$1B funding round",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb1piNGxVajZNN2dOMlFhWWtjcnYxYk1zOVZMYzVlMlJRWTBJci03LTJDZTN4WnBDRVhXeWpxU2tGUTJCSGRMSGkyelRUZDhGT19UNTdPQlJjNWJFOXBfVnZvMDQxZzl2Z0trLTZTUEp1SnphTDlOSTExWjVkU291bFRXR3pkYWJvcGt3cXZJR1cxTklnNGhfYVpLOVUyejMzVzh2VDhqX3NldUdYd3c?oc=5",
+      "locator": null,
+      "published_at": "2021-10-05"
+    },
+    "extracted_at": "2026-08-21T05:50:03.226228",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_7e06d636ec",
+    "company_id": "celonis",
+    "metric": "round_amount",
+    "value": 400000000.0,
+    "unit": "USD",
+    "raw_text": "Celonis’ US$400 Million Series D Financing",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Latham & Watkins LLP",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmNZX0U1cFh4Q3VobzVtZVZMcEU2WXF0b25OZUJKUG9IQk5WcU56bjVES3hsZVRGQVJWM3N6MHk2YWlLMFpwanRhQkpFaW5vZG85T0tQMjgxX1MxTjBtbm5KVTNZZlVGTnZiZG9FUnpHLWhWaWF0QVpFZFBGUi16LWlRTndoamhXUGt1ZUVwWHVvbldVeW1TWC1ZT2gwRGpRZHZFMVpRU2FQLTRzdjdF?oc=5",
+      "locator": null,
+      "published_at": "2022-09-06"
+    },
+    "extracted_at": "2026-10-27T11:13:23.267375",
+    "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
     "derivation": null
   },
@@ -121,80 +219,6 @@
     },
     "extracted_at": "2026-09-28T11:35:42.398874",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_344f876c8b",
-    "company_id": "celonis",
-    "metric": "round_amount",
-    "value": 1000000000.0,
-    "unit": "USD",
-    "raw_text": "$1B funding round",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb1piNGxVajZNN2dOMlFhWWtjcnYxYk1zOVZMYzVlMlJRWTBJci03LTJDZTN4WnBDRVhXeWpxU2tGUTJCSGRMSGkyelRUZDhGT19UNTdPQlJjNWJFOXBfVnZvMDQxZzl2Z0trLTZTUEp1SnphTDlOSTExWjVkU291bFRXR3pkYWJvcGt3cXZJR1cxTklnNGhfYVpLOVUyejMzVzh2VDhqX3NldUdYd3c?oc=5",
-      "locator": null,
-      "published_at": "2021-10-05"
-    },
-    "extracted_at": "2026-08-21T05:50:03.226228",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_7a48667a3d",
-    "company_id": "celonis",
-    "metric": "subscribers",
-    "value": 1400.0,
-    "unit": "companies",
-    "raw_text": "More than 1,400 companies around the world use the Celonis Platform",
-    "qualifiers": [
-      "approximate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "web",
-      "name": "celonis.com",
-      "url": "https://celonis.com",
-      "locator": null,
-      "published_at": null
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.7-flash",
-    "base_confidence": 0.2125,
-    "derivation": null
-  },
-  {
-    "id": "clm_0b81e88e78",
-    "company_id": "celonis",
-    "metric": "valuation",
-    "value": 13000000000.0,
-    "unit": "USD",
-    "raw_text": "Qatar Wealth Fund Invests in Celonis at $13 Billion Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQMlhZYnZZZVcxTUU0elVEQ2FSdFFlVkdvQlhwRWRrWWo4Tmg5NnhVN2h6YkNyOXpSRlAzaE5FQUZ0eHVsZlV2eF9MbGVKMi10UldhQ1RZZFRsUUJlWW1yRTBvZF92UE1JVGRIOXIyQ2VGV2lyV1pZZkZsOUFjeW5DUHktNVc5NmpXc2wyN01XR1VjUy1VdDczdlFaR3I1ajRaQVVCbllWb1BwOVJtMmxGU1FkUU4?oc=5",
-      "locator": null,
-      "published_at": "2022-08-23"
-    },
-    "extracted_at": "2026-08-24T06:11:52.835308",
-    "extractor_model": "gemini-3.7-flash",
     "base_confidence": 0.525,
     "derivation": null
   },
@@ -266,30 +290,6 @@
       "published_at": "2026-08-17"
     },
     "extracted_at": "2026-08-27T17:02:21.670041",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_7e06d636ec",
-    "company_id": "celonis",
-    "metric": "round_amount",
-    "value": 400000000.0,
-    "unit": "USD",
-    "raw_text": "Celonis’ US$400 Million Series D Financing",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Latham & Watkins LLP",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOQmNZX0U1cFh4Q3VobzVtZVZMcEU2WXF0b25OZUJKUG9IQk5WcU56bjVES3hsZVRGQVJWM3N6MHk2YWlLMFpwanRhQkpFaW5vZG85T0tQMjgxX1MxTjBtbm5KVTNZZlVGTnZiZG9FUnpHLWhWaWF0QVpFZFBGUi16LWlRTndoamhXUGt1ZUVwWHVvbldVeW1TWC1ZT2gwRGpRZHZFMVpRU2FQLTRzdjdF?oc=5",
-      "locator": null,
-      "published_at": "2022-09-06"
-    },
-    "extracted_at": "2026-10-27T11:13:23.267375",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
     "derivation": null
@@ -1284,7 +1284,7 @@
     "derivation": null
   },
   {
-    "id": "drv_5bd6129f33",
+    "id": "drv_31aaf85ca4",
     "company_id": "celonis",
     "metric": "revenue_multiple",
     "value": 16.86,
@@ -1302,14 +1302,14 @@
       "locator": null,
       "published_at": "2026-07-03"
     },
-    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extracted_at": "2026-12-07T16:59:41.002816",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2054,
     "derivation": {
       "kind": "identity",
       "formula": "revenue_multiple = valuation ÷ ARR",
       "inputs": [
-        "clm_abdd22d911",
+        "clm_0b81e88e78",
         "clm_4a9d9165ee"
       ]
     }

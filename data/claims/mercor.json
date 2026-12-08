@@ -1,5 +1,53 @@
 [
   {
+    "id": "clm_3198c745a5",
+    "company_id": "mercor",
+    "metric": "valuation",
+    "value": 20000000000.0,
+    "unit": null,
+    "raw_text": "$20 billion valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "mercor.com",
+      "url": "https://mercor.com/careers",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-07T16:59:41.002816",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.25,
+    "derivation": null
+  },
+  {
+    "id": "clm_12671bb5d1",
+    "company_id": "mercor",
+    "metric": "latest_round",
+    "value": 4.0,
+    "unit": null,
+    "raw_text": "Series D",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "mercor.com",
+      "url": "https://mercor.com/careers",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-07T16:59:41.002816",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.25,
+    "derivation": null
+  },
+  {
     "id": "clm_49376ad18c",
     "company_id": "mercor",
     "metric": "valuation",
@@ -318,6 +366,54 @@
     "derivation": null
   },
   {
+    "id": "clm_c26cfcb623",
+    "company_id": "mercor",
+    "metric": "round_amount",
+    "value": 750000000.0,
+    "unit": "USD",
+    "raw_text": "$750 Million",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "theaisoftwarereport.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWVJcXphdUhhdVFOdkE0SF9UQmNBX2RSWHJzeENFbUhBMzltMzVock54enQ3YjF0eU5pLV8yZFpDdlBPdGdZRUItcUtGWlpKU2U2LXNRTEJrN1c0VzJjcHZUcVRlWkpOMTg5SVRtcVlpZjZPZnl3ZnpVQ285UHJUeXVhaDFxZFdDSVRqUU5YSjRPM202VHVOcTNTQ0lmTUVBZXM4VUpRX251aTY1YzNiUDA3dmtRSGRublByWkdlUjNPNHBXRjVaNzFB?oc=5",
+      "locator": null,
+      "published_at": "2026-11-30"
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_dbf1e17b49",
+    "company_id": "mercor",
+    "metric": "valuation",
+    "value": 20000000000.0,
+    "unit": "USD",
+    "raw_text": "$20 Billion Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "theaisoftwarereport.com",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWVJcXphdUhhdVFOdkE0SF9UQmNBX2RSWHJzeENFbUhBMzltMzVock54enQ3YjF0eU5pLV8yZFpDdlBPdGdZRUItcUtGWlpKU2U2LXNRTEJrN1c0VzJjcHZUcVRlWkpOMTg5SVRtcVlpZjZPZnl3ZnpVQ285UHJUeXVhaDFxZFdDSVRqUU5YSjRPM202VHVOcTNTQ0lmTUVBZXM4VUpRX251aTY1YzNiUDA3dmtRSGRublByWkdlUjNPNHBXRjVaNzFB?oc=5",
+      "locator": null,
+      "published_at": "2026-11-30"
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
     "id": "clm_0962f80bcb",
     "company_id": "mercor",
     "metric": "total_funding",
@@ -385,54 +481,6 @@
       "published_at": "2026-11-10"
     },
     "extracted_at": "2026-11-13T13:13:08.574545",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_c26cfcb623",
-    "company_id": "mercor",
-    "metric": "round_amount",
-    "value": 750000000.0,
-    "unit": "USD",
-    "raw_text": "$750 Million",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "theaisoftwarereport.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWVJcXphdUhhdVFOdkE0SF9UQmNBX2RSWHJzeENFbUhBMzltMzVock54enQ3YjF0eU5pLV8yZFpDdlBPdGdZRUItcUtGWlpKU2U2LXNRTEJrN1c0VzJjcHZUcVRlWkpOMTg5SVRtcVlpZjZPZnl3ZnpVQ285UHJUeXVhaDFxZFdDSVRqUU5YSjRPM202VHVOcTNTQ0lmTUVBZXM4VUpRX251aTY1YzNiUDA3dmtRSGRublByWkdlUjNPNHBXRjVaNzFB?oc=5",
-      "locator": null,
-      "published_at": "2026-11-30"
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_dbf1e17b49",
-    "company_id": "mercor",
-    "metric": "valuation",
-    "value": 20000000000.0,
-    "unit": "USD",
-    "raw_text": "$20 Billion Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "theaisoftwarereport.com",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPbWVJcXphdUhhdVFOdkE0SF9UQmNBX2RSWHJzeENFbUhBMzltMzVock54enQ3YjF0eU5pLV8yZFpDdlBPdGdZRUItcUtGWlpKU2U2LXNRTEJrN1c0VzJjcHZUcVRlWkpOMTg5SVRtcVlpZjZPZnl3ZnpVQ285UHJUeXVhaDFxZFdDSVRqUU5YSjRPM202VHVOcTNTQ0lmTUVBZXM4VUpRX251aTY1YzNiUDA3dmtRSGRublByWkdlUjNPNHBXRjVaNzFB?oc=5",
-      "locator": null,
-      "published_at": "2026-11-30"
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
     "derivation": null
@@ -507,54 +555,6 @@
     "extracted_at": "2026-11-13T13:13:08.574545",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_3198c745a5",
-    "company_id": "mercor",
-    "metric": "valuation",
-    "value": 20000000000.0,
-    "unit": null,
-    "raw_text": "$20 billion valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "web",
-      "name": "mercor.com",
-      "url": "https://mercor.com/careers",
-      "locator": null,
-      "published_at": null
-    },
-    "extracted_at": "2026-12-07T16:59:41.002816",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.25,
-    "derivation": null
-  },
-  {
-    "id": "clm_12671bb5d1",
-    "company_id": "mercor",
-    "metric": "latest_round",
-    "value": 4.0,
-    "unit": null,
-    "raw_text": "Series D",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "web",
-      "name": "mercor.com",
-      "url": "https://mercor.com/careers",
-      "locator": null,
-      "published_at": null
-    },
-    "extracted_at": "2026-12-07T16:59:41.002816",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.25,
     "derivation": null
   },
   {
@@ -1903,7 +1903,7 @@
       "locator": null,
       "published_at": "2026-07-25"
     },
-    "extracted_at": "2026-12-07T16:59:41.002816",
+    "extracted_at": "2026-12-08T16:40:54.089264",
     "extractor_model": "derive-engine",
     "base_confidence": 0.3312,
     "derivation": {

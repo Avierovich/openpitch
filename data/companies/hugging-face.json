@@ -23,10 +23,10 @@
       "supporting_claims": [
         "clm_3673158f0f",
         "clm_a67b3fcea3",
+        "clm_738352be7c",
         "clm_c514cd8828",
         "clm_bc562e180f",
         "clm_5ee78e8b47",
-        "clm_738352be7c",
         "clm_ab9c8336bd",
         "clm_3da072090d",
         "clm_78e3c0fbfe",
@@ -65,6 +65,35 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "arr": {
+      "metric": "arr",
+      "value": 150000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-08-27",
+      "estimate_type": "consensus",
+      "confidence": 0.8,
+      "supporting_claims": [
+        "clm_277167e9bd",
+        "clm_d75f52f65c",
+        "clm_140b53041b",
+        "clm_82f978a20b",
+        "clm_f0b328f5f9",
+        "clm_16d5ad852f",
+        "clm_7ddb6c5be9",
+        "clm_0422b97aaa"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 150000000.0,
+        "change_pct": -0.0,
+        "since": "2026-08-27"
+      },
+      "history_ref": "history/hugging-face/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "revenue_growth": {
       "metric": "revenue_growth",
       "value": 50.0,
@@ -72,10 +101,10 @@
       "range": null,
       "as_of": "2026-08-26",
       "estimate_type": "consensus",
-      "confidence": 0.711,
+      "confidence": 0.708,
       "supporting_claims": [
-        "clm_9647c55ff9",
         "clm_96e2e603c3",
+        "clm_9647c55ff9",
         "clm_d52d5eba1d",
         "clm_7ab6b15720",
         "clm_bbea2d4a11"
@@ -91,35 +120,6 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "arr": {
-      "metric": "arr",
-      "value": 150000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-08-27",
-      "estimate_type": "consensus",
-      "confidence": 0.803,
-      "supporting_claims": [
-        "clm_d75f52f65c",
-        "clm_277167e9bd",
-        "clm_140b53041b",
-        "clm_82f978a20b",
-        "clm_f0b328f5f9",
-        "clm_16d5ad852f",
-        "clm_7ddb6c5be9",
-        "clm_0422b97aaa"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 150000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-27"
-      },
-      "history_ref": "history/hugging-face/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "subscribers": {
       "metric": "subscribers",
       "value": 16000.0,
@@ -127,14 +127,14 @@
       "range": null,
       "as_of": "2026-09-18",
       "estimate_type": "reported",
-      "confidence": 0.352,
+      "confidence": 0.175,
       "supporting_claims": [
         "clm_6f99945da2"
       ],
       "contradiction": false,
       "delta": {
         "previous": 16000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-09-18"
       },
       "history_ref": "history/hugging-face/subscribers.jsonl",
@@ -159,7 +159,7 @@
       "contradiction": false,
       "delta": {
         "previous": 235000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2023-08-28"
       },
       "history_ref": "history/hugging-face/total_funding.jsonl",
@@ -174,7 +174,7 @@
       "range": null,
       "as_of": "2026-09-18",
       "estimate_type": "reported",
-      "confidence": 0.241,
+      "confidence": 0.24,
       "supporting_claims": [
         "clm_662041e652"
       ],
@@ -218,7 +218,7 @@
       "range": null,
       "as_of": "2026-09-18",
       "estimate_type": "reported",
-      "confidence": 0.269,
+      "confidence": 0.268,
       "supporting_claims": [
         "clm_18b5e66658"
       ],
@@ -240,7 +240,7 @@
       "range": null,
       "as_of": "2026-08-27",
       "estimate_type": "reported",
-      "confidence": 0.108,
+      "confidence": 0.107,
       "supporting_claims": [
         "drv_5e45b8a507"
       ],
@@ -256,5 +256,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-07"
+  "last_updated": "2026-12-08"
 }

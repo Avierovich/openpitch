@@ -1,5 +1,29 @@
 [
   {
+    "id": "clm_ac5400b1a9",
+    "company_id": "anysphere",
+    "metric": "headcount",
+    "value": 40000.0,
+    "unit": null,
+    "raw_text": "Every one of our engineers, some 40,000, are now assisted by AI a",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "cursor.com",
+      "url": "https://cursor.com",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-07T16:59:41.002816",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.25,
+    "derivation": null
+  },
+  {
     "id": "clm_07a76ab04a",
     "company_id": "anysphere",
     "metric": "open_roles",
@@ -96,27 +120,27 @@
     "derivation": null
   },
   {
-    "id": "clm_ac5400b1a9",
+    "id": "clm_f83b793890",
     "company_id": "anysphere",
-    "metric": "headcount",
-    "value": 40000.0,
-    "unit": null,
-    "raw_text": "Every one of our engineers, some 40,000, are now assisted by AI a",
+    "metric": "valuation",
+    "value": 60000000000.0,
+    "unit": "USD",
+    "raw_text": "SpaceX’s $60bn Acquisition of Anysphere (Cursor)",
     "qualifiers": [],
     "speaker": {
       "name": null,
-      "role": "unknown"
+      "role": "journalist"
     },
     "source": {
-      "type": "web",
-      "name": "cursor.com",
-      "url": "https://cursor.com",
+      "type": "news",
+      "name": "MergerSight Group",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNb2IzWjFCbW52VXM4TXRBWndzSThvN1lmbjdyWDZaQmpIQ2pqMjRfZW0waFM2Rlg3eEtDenN3ZVRnMEplNmV2U2ZQbFp2aE1LZFFzekZ6MTBFVFYySjh3cGFrNFotZ2I4LWxVckZvUUVncFBzWkFKbG9KU25nQXRuSDl4Sk8?oc=5",
       "locator": null,
-      "published_at": null
+      "published_at": "2026-11-03"
     },
-    "extracted_at": "2026-12-07T16:59:41.002816",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.25,
+    "extracted_at": "2026-12-08T16:40:54.089264",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
     "derivation": null
   },
   {
@@ -933,7 +957,7 @@
       "locator": null,
       "published_at": "2026-06-16"
     },
-    "extracted_at": "2026-12-07T16:59:41.002816",
+    "extracted_at": "2026-12-08T16:40:54.089264",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

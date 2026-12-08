@@ -102,6 +102,33 @@
     "derivation": null
   },
   {
+    "id": "clm_69e70108ab",
+    "company_id": "perplexity",
+    "metric": "valuation",
+    "value": 30000000000.0,
+    "unit": "USD",
+    "raw_text": "NVIDIA Moves to Back Mercor at $20BN and Perplexity at $30BN",
+    "qualifiers": [
+      "unconfirmed",
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "20VC (Harry Stebbings)",
+      "url": "https://thetwentyminutevc.libsyn.com/20vc-nvidia-bonanza-buys-poolside-invests-in-mercor-and-perplexity-anthropics-30trn-revenue-assumption-openai-confirms-ipo-why-customer-service-defence-and-robotics-are-overinflated",
+      "locator": null,
+      "published_at": "2026-08-27"
+    },
+    "extracted_at": "2026-08-27T17:02:21.670041",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.126,
+    "derivation": null
+  },
+  {
     "id": "clm_679cf68660",
     "company_id": "perplexity",
     "metric": "valuation",
@@ -129,30 +156,59 @@
     "derivation": null
   },
   {
-    "id": "clm_69e70108ab",
+    "id": "clm_5d96f588f6",
     "company_id": "perplexity",
     "metric": "valuation",
-    "value": 30000000000.0,
+    "value": 20000000000.0,
     "unit": "USD",
-    "raw_text": "NVIDIA Moves to Back Mercor at $20BN and Perplexity at $30BN",
+    "raw_text": "$20B–$30B Valuation",
     "qualifiers": [
+      "forward_looking",
       "unconfirmed",
-      "forward_looking"
+      "rounded"
     ],
     "speaker": {
       "name": null,
-      "role": "unknown"
+      "role": "journalist"
     },
     "source": {
-      "type": "podcast",
-      "name": "20VC (Harry Stebbings)",
-      "url": "https://thetwentyminutevc.libsyn.com/20vc-nvidia-bonanza-buys-poolside-invests-in-mercor-and-perplexity-anthropics-30trn-revenue-assumption-openai-confirms-ipo-why-customer-service-defence-and-robotics-are-overinflated",
+      "type": "news",
+      "name": "theoptimist.news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aFNlc1pDaXdWeHpwalpwMm8xWE10ME5jbXJBbF9lcjg2M3ZtNlJQQXJWQVJ0dG8ycXJzSEQxYnFzZ1FHWHBHOEstWVQ5V1Q3OW40VVFJUGNIMi1nc1NWanJkdzJMY0V6b1hLNERZcU1tOTVteVE?oc=5",
       "locator": null,
-      "published_at": "2026-08-27"
+      "published_at": "2026-12-07"
     },
-    "extracted_at": "2026-08-27T17:02:21.670041",
+    "extracted_at": "2026-12-08T16:40:54.089264",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.126,
+    "base_confidence": 0.1984,
+    "derivation": null
+  },
+  {
+    "id": "clm_278794cc49",
+    "company_id": "perplexity",
+    "metric": "arr",
+    "value": 1000000000.0,
+    "unit": "USD",
+    "raw_text": "$1B+ Revenue Run Rate",
+    "qualifiers": [
+      "run_rate",
+      "forward_looking",
+      "rounded"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "theoptimist.news",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12aFNlc1pDaXdWeHpwalpwMm8xWE10ME5jbXJBbF9lcjg2M3ZtNlJQQXJWQVJ0dG8ycXJzSEQxYnFzZ1FHWHBHOEstWVQ5V1Q3OW40VVFJUGNIMi1nc1NWanJkdzJMY0V6b1hLNERZcU1tOTVteVE?oc=5",
+      "locator": null,
+      "published_at": "2026-12-07"
+    },
+    "extracted_at": "2026-12-08T16:40:54.089264",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2977,
     "derivation": null
   },
   {
@@ -1487,7 +1543,7 @@
       "locator": null,
       "published_at": "2026-08-25"
     },
-    "extracted_at": "2026-12-07T16:59:41.002816",
+    "extracted_at": "2026-12-08T16:40:54.089264",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

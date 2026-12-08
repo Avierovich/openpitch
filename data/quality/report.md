@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-07
+# OpenPitch Data Quality Report - 2026-12-08
 
 ## Summary
 
-- Profiles generated: 706
-- Watchlist candidates: 1461
+- Profiles generated: 708
+- Watchlist candidates: 1484
 - Top-50 cards: 50
-- Profiles with at least one metric: 691
+- Profiles with at least one metric: 693
 - Critical issues: 180
-- Warnings: 20
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 753
+- Warnings: 22
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 774
 
 ## Top-50 Companies With No Metrics
 
@@ -213,7 +213,7 @@ None.
 - Kargo: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Pika: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 
-Malformed values withheld by the shape rule: latest_round: 354, notable_customers: 28.
+Malformed values withheld by the shape rule: latest_round: 355, notable_customers: 28.
 
 ## Single-Source Core Metrics
 
@@ -221,6 +221,7 @@ Malformed values withheld by the shape rule: latest_round: 354, notable_customer
 - Databricks: headcount
 - Anysphere (Cursor): headcount
 - Cursor: headcount
+- Cognition AI: headcount
 - Devin: headcount
 - Figure AI: headcount
 - Figure AI: headcount
@@ -229,6 +230,7 @@ Malformed values withheld by the shape rule: latest_round: 354, notable_customer
 - Fireworks AI: arr
 - Fireworks AI: total_funding
 - Fireworks AI: headcount
+- Applied Intuition: headcount
 - Lovable: headcount
 - Celonis: arr
 - Celonis: headcount

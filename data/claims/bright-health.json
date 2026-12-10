@@ -51,6 +51,30 @@
     "derivation": null
   },
   {
+    "id": "clm_1900ac697c",
+    "company_id": "bright-health",
+    "metric": "latest_round",
+    "value": 750000000.0,
+    "unit": null,
+    "raw_text": "raises $750M",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "MobiHealthNews",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWDdPVmVDX21PSWlyaHNCQXZTSjBXdzdjcS1MQ1h2ZS05bGNKSzc3c3c4a2dncHduRGFsOVpBS1VZU0J3akk0RHpCZDA5Y29nVmxKYWhkMFpFcFZXTXR2akN3b2N5dTktRzRsVUd1VVlsbnI4akRwbGlLWV9BeFpqUllpX0dhU0pC?oc=5",
+      "locator": null,
+      "published_at": "2021-12-09"
+    },
+    "extracted_at": "2026-08-19T12:30:22.754661",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
     "id": "clm_2d01f47ebc",
     "company_id": "bright-health",
     "metric": "latest_round",
@@ -96,30 +120,6 @@
     "extracted_at": "2026-08-21T05:50:03.226228",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_b4d86289bc",
-    "company_id": "bright-health",
-    "metric": "round_amount",
-    "value": 500000000.0,
-    "unit": null,
-    "raw_text": "$500 Million Series E Funding",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "PR Newswire",
-      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQaDNnWDhGUUhtZGZ4RjNzSUV5YnlJRk1ZU1JpZGZaMkNyeW9teWNXUjlsUFJNWWpORmUwTnhnZmQ5SW9pWWdQbDczMElfX0h1aTRkOUw5Yk5tOXg1ajRuemdnY0tXR1JXdVhFWURCRk9zb2Jleno1bXU2TjJTaklZX0dDanNRQjlfSi03enBzMXowa2ktQmdndkJ6bWQ3Mkdvc0YtcWx4NTVfRXRNTk05NWFRNGRQY3pnMDVWTmc3RlFhSFBWMWg2S0NURzl1Ny1mb3ZEUmlDWjdlSl9xQ1RQTklRQ2hPTHpVRjNJYTVocDh6bDNIYmdpS0pLSkVFS243RFlFOVAxMUVBc2ZlM0xqODFVUzZqcTZQd0w3X2gxdzJqemNGX1RyeWNaMDhIc2ZLbS1JWTZ5TkpndGR4bXRFY0s0ckxHNHBDOE5TS3hNdE9BR21kbUEzcTlrVEprclE?oc=5",
-      "locator": null,
-      "published_at": "2020-09-22"
-    },
-    "extracted_at": "2026-08-19T12:30:22.754661",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -171,6 +171,54 @@
     "derivation": null
   },
   {
+    "id": "clm_8024d3d570",
+    "company_id": "bright-health",
+    "metric": "round_amount",
+    "value": 200000000.0,
+    "unit": "USD",
+    "raw_text": "Bright Health raises another $200 million",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RcDhIR2pvTXJCYzBNTG4ycWNUYmJzSHVfRXMzOV9oUkpoRFdlYnF4a3lnMHBxekdnVzZheHVSZjJKZmlCeE0wUWVwSkZqMmswV3hYMklQZERVeVFoZEs3UzA0ZGZvdFlmVVMtaUFxQU5LajQ?oc=5",
+      "locator": null,
+      "published_at": "2018-11-29"
+    },
+    "extracted_at": "2026-12-10T21:06:43.108960",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_b4d86289bc",
+    "company_id": "bright-health",
+    "metric": "round_amount",
+    "value": 500000000.0,
+    "unit": null,
+    "raw_text": "$500 Million Series E Funding",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "PR Newswire",
+      "url": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxQaDNnWDhGUUhtZGZ4RjNzSUV5YnlJRk1ZU1JpZGZaMkNyeW9teWNXUjlsUFJNWWpORmUwTnhnZmQ5SW9pWWdQbDczMElfX0h1aTRkOUw5Yk5tOXg1ajRuemdnY0tXR1JXdVhFWURCRk9zb2Jleno1bXU2TjJTaklZX0dDanNRQjlfSi03enBzMXowa2ktQmdndkJ6bWQ3Mkdvc0YtcWx4NTVfRXRNTk05NWFRNGRQY3pnMDVWTmc3RlFhSFBWMWg2S0NURzl1Ny1mb3ZEUmlDWjdlSl9xQ1RQTklRQ2hPTHpVRjNJYTVocDh6bDNIYmdpS0pLSkVFS243RFlFOVAxMUVBc2ZlM0xqODFVUzZqcTZQd0w3X2gxdzJqemNGX1RyeWNaMDhIc2ZLbS1JWTZ5TkpndGR4bXRFY0s0ckxHNHBDOE5TS3hNdE9BR21kbUEzcTlrVEprclE?oc=5",
+      "locator": null,
+      "published_at": "2020-09-22"
+    },
+    "extracted_at": "2026-08-19T12:30:22.754661",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
     "id": "clm_eccf294647",
     "company_id": "bright-health",
     "metric": "round_amount",
@@ -194,30 +242,6 @@
     "extracted_at": "2026-12-07T16:59:41.002816",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
-    "id": "clm_1900ac697c",
-    "company_id": "bright-health",
-    "metric": "latest_round",
-    "value": 750000000.0,
-    "unit": null,
-    "raw_text": "raises $750M",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "MobiHealthNews",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWDdPVmVDX21PSWlyaHNCQXZTSjBXdzdjcS1MQ1h2ZS05bGNKSzc3c3c4a2dncHduRGFsOVpBS1VZU0J3akk0RHpCZDA5Y29nVmxKYWhkMFpFcFZXTXR2akN3b2N5dTktRzRsVUd1VVlsbnI4akRwbGlLWV9BeFpqUllpX0dhU0pC?oc=5",
-      "locator": null,
-      "published_at": "2021-12-09"
-    },
-    "extracted_at": "2026-08-19T12:30:22.754661",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
     "derivation": null
   },
   {

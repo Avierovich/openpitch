@@ -48,30 +48,6 @@
     "derivation": null
   },
   {
-    "id": "clm_41ee993293",
-    "company_id": "enflame-technology",
-    "metric": "valuation",
-    "value": 185000000000.0,
-    "unit": "CNY",
-    "raw_text": "Valuation Tops CNY185 Billion",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "kaohoon international",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoaVJyeklObFh6YW81ZTdDM3lzWjgtMVZjTGE2dGd3Q3NfME13c18tRFZzZnFpMmR5QURzX1NyY1JkdWxvQ21DaGo1RVhmek5rLUNHQkMyc2Nfd0ZqTUE1WA?oc=5",
-      "locator": null,
-      "published_at": "2026-09-11"
-    },
-    "extracted_at": "2026-09-12T09:20:27.932122",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_5d260806af",
     "company_id": "enflame-technology",
     "metric": "total_funding",
@@ -96,12 +72,12 @@
     "derivation": null
   },
   {
-    "id": "clm_fe02fa2e27",
+    "id": "clm_41ee993293",
     "company_id": "enflame-technology",
-    "metric": "round_amount",
-    "value": 911000000.0,
-    "unit": "USD",
-    "raw_text": "after $911 Million IPO",
+    "metric": "valuation",
+    "value": 185000000000.0,
+    "unit": "CNY",
+    "raw_text": "Valuation Tops CNY185 Billion",
     "qualifiers": [],
     "speaker": {
       "name": null,
@@ -109,8 +85,8 @@
     },
     "source": {
       "type": "news",
-      "name": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjFjX1RYTTlIeE9kVEw5bU9WbEFtaG5OamRCTXV1RlpDeWRicXpDOFZ4WDhuRW1jVFNPWFF0S1pOS0FlRk40Y2VWNUFuckk1bUt4WEk0YzJjUlFqMDl3dU1UakxibHdrdFMtcGZIZ2FQOE9GVkZ3YkxSSFE3M2thWVRNZnlkMk0tSnVPWkQ5RjI2RW5EOHFTRVJLSGpKWU5JRGk5Q2dnY1FJMGplamo5VWN2bUs?oc=5",
+      "name": "kaohoon international",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoaVJyeklObFh6YW81ZTdDM3lzWjgtMVZjTGE2dGd3Q3NfME13c18tRFZzZnFpMmR5QURzX1NyY1JkdWxvQ21DaGo1RVhmek5rLUNHQkMyc2Nfd0ZqTUE1WA?oc=5",
       "locator": null,
       "published_at": "2026-09-11"
     },
@@ -194,6 +170,33 @@
     "derivation": null
   },
   {
+    "id": "clm_d22b6a5140",
+    "company_id": "enflame-technology",
+    "metric": "round_amount",
+    "value": 911000000.0,
+    "unit": "USD",
+    "raw_text": "$911 Million IPO",
+    "qualifiers": [
+      "forward_looking",
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjFjX1RYTTlIeE9kVEw5bU9WbEFtaG5OamRCTXV1RlpDeWRicXpDOFZ4WDhuRW1jVFNPWFF0S1pOS0FlRk40Y2VWNUFuckk1bUt4WEk0YzJjUlFqMDl3dU1UakxibHdrdFMtcGZIZ2FQOE9GVkZ3YkxSSFE3M2thWVRNZnlkMk0tSnVPWkQ5RjI2RW5EOHFTRVJLSGpKWU5JRGk5Q2dnY1FJMGplamo5VWN2bUs?oc=5",
+      "locator": null,
+      "published_at": "2026-09-11"
+    },
+    "extracted_at": "2026-09-17T10:01:41.438182",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2205,
+    "derivation": null
+  },
+  {
     "id": "clm_efd8d41802",
     "company_id": "enflame-technology",
     "metric": "round_amount",
@@ -213,6 +216,30 @@
       "published_at": "2026-08-31"
     },
     "extracted_at": "2026-09-13T10:11:10.741230",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_fe02fa2e27",
+    "company_id": "enflame-technology",
+    "metric": "round_amount",
+    "value": 911000000.0,
+    "unit": "USD",
+    "raw_text": "after $911 Million IPO",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjFjX1RYTTlIeE9kVEw5bU9WbEFtaG5OamRCTXV1RlpDeWRicXpDOFZ4WDhuRW1jVFNPWFF0S1pOS0FlRk40Y2VWNUFuckk1bUt4WEk0YzJjUlFqMDl3dU1UakxibHdrdFMtcGZIZ2FQOE9GVkZ3YkxSSFE3M2thWVRNZnlkMk0tSnVPWkQ5RjI2RW5EOHFTRVJLSGpKWU5JRGk5Q2dnY1FJMGplamo5VWN2bUs?oc=5",
+      "locator": null,
+      "published_at": "2026-09-11"
+    },
+    "extracted_at": "2026-09-12T09:20:27.932122",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
     "derivation": null
@@ -239,33 +266,6 @@
     "extracted_at": "2026-09-29T11:15:32.501222",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_d22b6a5140",
-    "company_id": "enflame-technology",
-    "metric": "round_amount",
-    "value": 911000000.0,
-    "unit": "USD",
-    "raw_text": "$911 Million IPO",
-    "qualifiers": [
-      "forward_looking",
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Bloomberg",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjFjX1RYTTlIeE9kVEw5bU9WbEFtaG5OamRCTXV1RlpDeWRicXpDOFZ4WDhuRW1jVFNPWFF0S1pOS0FlRk40Y2VWNUFuckk1bUt4WEk0YzJjUlFqMDl3dU1UakxibHdrdFMtcGZIZ2FQOE9GVkZ3YkxSSFE3M2thWVRNZnlkMk0tSnVPWkQ5RjI2RW5EOHFTRVJLSGpKWU5JRGk5Q2dnY1FJMGplamo5VWN2bUs?oc=5",
-      "locator": null,
-      "published_at": "2026-09-11"
-    },
-    "extracted_at": "2026-09-17T10:01:41.438182",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
     "derivation": null
   },
   {

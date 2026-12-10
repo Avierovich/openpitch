@@ -312,6 +312,33 @@
     "derivation": null
   },
   {
+    "id": "clm_6bd5139b09",
+    "company_id": "castelion",
+    "metric": "valuation",
+    "value": 12000000000.0,
+    "unit": "USD",
+    "raw_text": "Targets $12 Billion Valuation",
+    "qualifiers": [
+      "forward_looking",
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Information",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUM3UERpMVdMcUViUjdITlhyM3ZQbEcxNHI2N2dBS2hHc0FRc3l0MlZ5ekE0NkFhTHR5eElqTlZpandCWWF2RkFjTFpRYUFnZm54cmw3Rnl1WDR5aDhWVHVQU2F1WVJHNWoxcjVqYXBnbVNJenJRV0I1am9UR2h5c3ZKQkgtZU1tSWl0VUd3clczMm44di1vWGJ2UjlpQkZ2MXFEZzdob0Q1Zw?oc=5",
+      "locator": null,
+      "published_at": "2026-06-17"
+    },
+    "extracted_at": "2026-11-06T13:17:56.700625",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.1575,
+    "derivation": null
+  },
+  {
     "id": "clm_5705ef1e7c",
     "company_id": "castelion",
     "metric": "valuation",
@@ -360,30 +387,55 @@
     "derivation": null
   },
   {
-    "id": "clm_6bd5139b09",
+    "id": "clm_512baf0868",
     "company_id": "castelion",
-    "metric": "valuation",
-    "value": 12000000000.0,
+    "metric": "round_amount",
+    "value": 1000000000.0,
     "unit": "USD",
-    "raw_text": "Targets $12 Billion Valuation",
+    "raw_text": "raising $1 billion",
     "qualifiers": [
-      "forward_looking",
       "unconfirmed"
     ],
     "speaker": {
       "name": null,
-      "role": "unknown"
+      "role": "journalist"
     },
     "source": {
       "type": "news",
-      "name": "The Information",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMUM3UERpMVdMcUViUjdITlhyM3ZQbEcxNHI2N2dBS2hHc0FRc3l0MlZ5ekE0NkFhTHR5eElqTlZpandCWWF2RkFjTFpRYUFnZm54cmw3Rnl1WDR5aDhWVHVQU2F1WVJHNWoxcjVqYXBnbVNJenJRV0I1am9UR2h5c3ZKQkgtZU1tSWl0VUd3clczMm44di1vWGJ2UjlpQkZ2MXFEZzdob0Q1Zw?oc=5",
+      "name": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzZ2xnTmxBaUpUQ3hnalFuQ3BHMlI1NWRaeTNubGdqd3dxX0d6S19acUFrQzVqc2YxVVRWd3RLS1RweFNFYzVpd19WaGtlUzB1NjJpZ3FyQ3U5cElEdHdycG9iV2VISnNDNWk1T3dqaTliSzRNSmc?oc=5",
       "locator": null,
-      "published_at": "2026-06-17"
+      "published_at": "2026-08-20"
     },
-    "extracted_at": "2026-11-06T13:17:56.700625",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.1575,
+    "extracted_at": "2026-12-10T21:06:43.108960",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_594d12def3",
+    "company_id": "castelion",
+    "metric": "valuation",
+    "value": 13000000000.0,
+    "unit": "USD",
+    "raw_text": "a $13 billion valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzZ2xnTmxBaUpUQ3hnalFuQ3BHMlI1NWRaeTNubGdqd3dxX0d6S19acUFrQzVqc2YxVVRWd3RLS1RweFNFYzVpd19WaGtlUzB1NjJpZ3FyQ3U5cElEdHdycG9iV2VISnNDNWk1T3dqaTliSzRNSmc?oc=5",
+      "locator": null,
+      "published_at": "2026-08-20"
+    },
+    "extracted_at": "2026-12-10T21:06:43.108960",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.315,
     "derivation": null
   },
   {
@@ -551,30 +603,6 @@
     },
     "extracted_at": "2026-11-06T13:17:56.700625",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_512baf0868",
-    "company_id": "castelion",
-    "metric": "round_amount",
-    "value": 1000000000.0,
-    "unit": "USD",
-    "raw_text": "Castelion raises $1 billion Series C",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Quartz",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBzZ2xnTmxBaUpUQ3hnalFuQ3BHMlI1NWRaeTNubGdqd3dxX0d6S19acUFrQzVqc2YxVVRWd3RLS1RweFNFYzVpd19WaGtlUzB1NjJpZ3FyQ3U5cElEdHdycG9iV2VISnNDNWk1T3dqaTliSzRNSmc?oc=5",
-      "locator": null,
-      "published_at": "2026-08-20"
-    },
-    "extracted_at": "2026-11-15T13:08:25.214807",
-    "extractor_model": "gemini-3.7-flash",
     "base_confidence": 0.525,
     "derivation": null
   },

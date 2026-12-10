@@ -12,6 +12,74 @@
   "vc_attention_score": 84.3,
   "universe_rank": 38,
   "metrics": {
+    "valuation": {
+      "metric": "valuation",
+      "value": 15600924094.74,
+      "unit": "USD",
+      "range": {
+        "low": 30000000000.0,
+        "high": 30000000000.0
+      },
+      "as_of": "2026-10-30",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_5e9bf2147b",
+        "clm_9b9e6cc50a",
+        "clm_7a2d77572c",
+        "clm_32e3800539",
+        "clm_51542bf61c",
+        "clm_4bfed7babb",
+        "clm_61819173d3",
+        "clm_3874c1f450",
+        "clm_92a56ce141",
+        "clm_654f357f88",
+        "clm_542484b71f",
+        "clm_e715ec72bc",
+        "clm_7d64211ae3",
+        "clm_796bb9e3e0",
+        "clm_5c59139a4e",
+        "clm_5433f26e39",
+        "clm_1a50d433d3",
+        "clm_5a0b6eca6a",
+        "clm_1da4157e92",
+        "clm_0f6b0c2bab",
+        "clm_7db364c710",
+        "clm_688925c708"
+      ],
+      "contradiction": true,
+      "delta": {
+        "previous": 15600924094.74,
+        "change_pct": -0.0,
+        "since": "2026-10-30"
+      },
+      "history_ref": "history/sierra/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
+      "metric": "revenue_multiple",
+      "value": 75.0,
+      "unit": "x",
+      "range": null,
+      "as_of": "2026-11-24",
+      "estimate_type": "reported",
+      "confidence": 0.276,
+      "supporting_claims": [
+        "clm_5ab110cb5a"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 100.0,
+        "change_pct": -25.0,
+        "since": "2025-11-21"
+      },
+      "history_ref": "history/sierra/revenue_multiple.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": 300.0,
+      "confirmed_as_of": "2026-11-23"
+    },
     "total_funding": {
       "metric": "total_funding",
       "value": 954583233.52,
@@ -46,45 +114,24 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "valuation": {
-      "metric": "valuation",
-      "value": 15600924094.74,
-      "unit": "USD",
+    "latest_round": {
+      "metric": "latest_round",
+      "value": 6.0,
+      "unit": "object",
       "range": null,
-      "as_of": "2026-10-30",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
+      "as_of": "2026-11-23",
+      "estimate_type": "reported",
+      "confidence": 0.501,
       "supporting_claims": [
-        "clm_5e9bf2147b",
-        "clm_9b9e6cc50a",
-        "clm_7a2d77572c",
-        "clm_32e3800539",
-        "clm_51542bf61c",
-        "clm_4bfed7babb",
-        "clm_61819173d3",
-        "clm_3874c1f450",
-        "clm_92a56ce141",
-        "clm_654f357f88",
-        "clm_542484b71f",
-        "clm_e715ec72bc",
-        "clm_7d64211ae3",
-        "clm_796bb9e3e0",
-        "clm_5c59139a4e",
-        "clm_5433f26e39",
-        "clm_1a50d433d3",
-        "clm_5a0b6eca6a",
-        "clm_1da4157e92",
-        "clm_0f6b0c2bab",
-        "clm_7db364c710",
-        "clm_688925c708"
+        "clm_2bc91eceb1"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 15600924094.74,
-        "change_pct": -0.0,
-        "since": "2026-10-30"
+        "previous": 964897939.57,
+        "change_pct": -100.0,
+        "since": "2026-05-05"
       },
-      "history_ref": "history/sierra/valuation.jsonl",
+      "history_ref": "history/sierra/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -128,7 +175,7 @@
       "range": null,
       "as_of": "2026-07-04",
       "estimate_type": "consensus",
-      "confidence": 0.157,
+      "confidence": 0.154,
       "supporting_claims": [
         "clm_aeca3ef343",
         "clm_6287c882d8"
@@ -149,7 +196,7 @@
       "value": 0.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-08",
+      "as_of": "2026-12-10",
       "estimate_type": "reported",
       "confidence": 0.438,
       "supporting_claims": [
@@ -162,29 +209,7 @@
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 100.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-11-21",
-      "estimate_type": "reported",
-      "confidence": 0.011,
-      "supporting_claims": [
-        "drv_319113f4f9"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100.0,
-        "change_pct": -0.0,
-        "since": "2025-11-21"
-      },
-      "history_ref": "history/sierra/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-08"
+  "last_updated": "2026-12-10"
 }

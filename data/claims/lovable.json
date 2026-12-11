@@ -48,6 +48,30 @@
     "derivation": null
   },
   {
+    "id": "clm_c5e1a27430",
+    "company_id": "lovable",
+    "metric": "round_amount",
+    "value": 400000000.0,
+    "unit": null,
+    "raw_text": "Lovable Raises Another $400 Million",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Maddyness",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3dKaWtESmNsY2lmcEFjR29aVXVqNXgxZ1ZYck1zV1o5eEFqTXhmUmpiemlRMnY2OEQ2VlBLRWdDcl9oU3NhZHlvRlRHcnNTQ1drTXl3WUhwQ3hubnB4ME41d0JoeTU4ZUdmM0VfbUZvb2xlZWxOTXlCaEhna2xTTlFYV0pFT29VeXEzOGxmS2tjOTgzMXlNdVh3TnZIaW5xZzVv?oc=5",
+      "locator": null,
+      "published_at": "2026-08-18"
+    },
+    "extracted_at": "2026-09-07T10:15:07.048991",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
     "id": "clm_e404856477",
     "company_id": "lovable",
     "metric": "round_amount",
@@ -96,27 +120,51 @@
     "derivation": null
   },
   {
-    "id": "clm_c5e1a27430",
+    "id": "clm_b1024af8de",
     "company_id": "lovable",
-    "metric": "round_amount",
-    "value": 400000000.0,
+    "metric": "valuation",
+    "value": 13300000000.0,
     "unit": null,
-    "raw_text": "Lovable Raises Another $400 Million",
+    "raw_text": "$13.3B valuation",
     "qualifiers": [],
     "speaker": {
       "name": null,
-      "role": "journalist"
+      "role": "unknown"
     },
     "source": {
       "type": "news",
-      "name": "Maddyness",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ3dKaWtESmNsY2lmcEFjR29aVXVqNXgxZ1ZYck1zV1o5eEFqTXhmUmpiemlRMnY2OEQ2VlBLRWdDcl9oU3NhZHlvRlRHcnNTQ1drTXl3WUhwQ3hubnB4ME41d0JoeTU4ZUdmM0VfbUZvb2xlZWxOTXlCaEhna2xTTlFYV0pFT29VeXEzOGxmS2tjOTgzMXlNdVh3TnZIaW5xZzVv?oc=5",
+      "name": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzR4alhoN3YzcnZnTjIyOWJ5ZlZLOVp1Q1RvbTZ0NmVZS3dRUkNWbnNGSXhmWWZubVAydWtRdzZCc1oxenUwZUp4RFFnb2tfUk1iT21hV0hodS1CSjA1WXFBTmVoQU1YNDhESTNoUjZaNC1xRFpKdDZ2NkcyUTRub0NtV3FQWDBIb1RDTzNpeDVJeFlqREE?oc=5",
       "locator": null,
-      "published_at": "2026-08-18"
+      "published_at": "2026-08-12"
     },
-    "extracted_at": "2026-09-07T10:15:07.048991",
+    "extracted_at": "2026-08-20T05:29:24.095297",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_f8f6a06719",
+    "company_id": "lovable",
+    "metric": "total_funding",
+    "value": 400000000.0,
+    "unit": null,
+    "raw_text": "raises another $400M",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzR4alhoN3YzcnZnTjIyOWJ5ZlZLOVp1Q1RvbTZ0NmVZS3dRUkNWbnNGSXhmWWZubVAydWtRdzZCc1oxenUwZUp4RFFnb2tfUk1iT21hV0hodS1CSjA1WXFBTmVoQU1YNDhESTNoUjZaNC1xRFpKdDZ2NkcyUTRub0NtV3FQWDBIb1RDTzNpeDVJeFlqREE?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-08-20T05:29:24.095297",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -168,174 +216,6 @@
     "derivation": null
   },
   {
-    "id": "clm_dc3928f507",
-    "company_id": "lovable",
-    "metric": "round_amount",
-    "value": 400000000.0,
-    "unit": "USD",
-    "raw_text": "Lovable Raises $400M in Series C Funding",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "FinSMEs",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1dSTko0RWROMEVPZGczb3ZHd0hBOG5TWk1SMEY5VmtRV016YzluZE1oMDVlbHk4Y2RiNHJIWnluSkhjODBCTkFpb01SQ3BWWi13bDl4MWZtQ3YySWYwaXpHWUJNVEVwUEtjOF9EM0MyY0hGWGJaR2NsanQwWl81UnE4SU1TM19qTmg0aU5WRUR5RVlfQ29mbEtxUnhWRUJ2RG9WVg?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-08-24T06:11:52.835308",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_60ac4b0c40",
-    "company_id": "lovable",
-    "metric": "valuation",
-    "value": 13300000000.0,
-    "unit": "USD",
-    "raw_text": "$13.3 Billion Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "FinSMEs",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1dSTko0RWROMEVPZGczb3ZHd0hBOG5TWk1SMEY5VmtRV016YzluZE1oMDVlbHk4Y2RiNHJIWnluSkhjODBCTkFpb01SQ3BWWi13bDl4MWZtQ3YySWYwaXpHWUJNVEVwUEtjOF9EM0MyY0hGWGJaR2NsanQwWl81UnE4SU1TM19qTmg0aU5WRUR5RVlfQ29mbEtxUnhWRUJ2RG9WVg?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-08-24T06:11:52.835308",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_89cc02103a",
-    "company_id": "lovable",
-    "metric": "round_amount",
-    "value": 400000000.0,
-    "unit": "USD",
-    "raw_text": "Raises $400M",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkd5NEkwYzY3MmMzdTFrZHJZWUkxLUVUNExYYlNEYm5CVjlrUVpGZXRGX3BVUkxpMHNsWU50QkNGSXZzVmhYb2tEZzRiV0NQZFZ3VkJFUi1RS20xeVpwenBPc242UnN3TEx0Mkt0WXpFZm1pT0dCQlh1VS1fdlVucmR6M0l4b2hmdElzdE5NczBNOEd2d3VNUlR6Q0phUQ?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-09-04T09:41:05.539009",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_2f26a17f73",
-    "company_id": "lovable",
-    "metric": "latest_round",
-    "value": 3.0,
-    "unit": "Series",
-    "raw_text": "Series C",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkd5NEkwYzY3MmMzdTFrZHJZWUkxLUVUNExYYlNEYm5CVjlrUVpGZXRGX3BVUkxpMHNsWU50QkNGSXZzVmhYb2tEZzRiV0NQZFZ3VkJFUi1RS20xeVpwenBPc242UnN3TEx0Mkt0WXpFZm1pT0dCQlh1VS1fdlVucmR6M0l4b2hmdElzdE5NczBNOEd2d3VNUlR6Q0phUQ?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-09-04T09:41:05.539009",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_6e248c910d",
-    "company_id": "lovable",
-    "metric": "valuation",
-    "value": 13300000000.0,
-    "unit": "USD",
-    "raw_text": "$13.3B Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkd5NEkwYzY3MmMzdTFrZHJZWUkxLUVUNExYYlNEYm5CVjlrUVpGZXRGX3BVUkxpMHNsWU50QkNGSXZzVmhYb2tEZzRiV0NQZFZ3VkJFUi1RS20xeVpwenBPc242UnN3TEx0Mkt0WXpFZm1pT0dCQlh1VS1fdlVucmR6M0l4b2hmdElzdE5NczBNOEd2d3VNUlR6Q0phUQ?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-09-04T09:41:05.539009",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_ecec6d12c3",
-    "company_id": "lovable",
-    "metric": "latest_round",
-    "value": 400000000.0,
-    "unit": "USD",
-    "raw_text": "Lovable raises $400M",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YYlZpLTBrQmFhNnJ5TDZRRXdiRV81MHFtVWFhMTJRQkJyemNta1NFc3ZQT2lFT3dnemdxdl8wZnNiZGhqaW94d3REUUtZay1nNmtQV1RCQ0VPMGVwUXBIcGh3ZVVPTG8?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_31ac82d50e",
-    "company_id": "lovable",
-    "metric": "valuation",
-    "value": 13300000000.0,
-    "unit": "USD",
-    "raw_text": "$13.3B valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YYlZpLTBrQmFhNnJ5TDZRRXdiRV81MHFtVWFhMTJRQkJyemNta1NFc3ZQT2lFT3dnemdxdl8wZnNiZGhqaW94d3REUUtZay1nNmtQV1RCQ0VPMGVwUXBIcGh3ZVVPTG8?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
     "id": "clm_262b6537e3",
     "company_id": "lovable",
     "metric": "round_amount",
@@ -381,6 +261,54 @@
     "extracted_at": "2026-09-05T09:07:28.177448",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_dc3928f507",
+    "company_id": "lovable",
+    "metric": "round_amount",
+    "value": 400000000.0,
+    "unit": "USD",
+    "raw_text": "Lovable Raises $400M in Series C Funding",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "FinSMEs",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1dSTko0RWROMEVPZGczb3ZHd0hBOG5TWk1SMEY5VmtRV016YzluZE1oMDVlbHk4Y2RiNHJIWnluSkhjODBCTkFpb01SQ3BWWi13bDl4MWZtQ3YySWYwaXpHWUJNVEVwUEtjOF9EM0MyY0hGWGJaR2NsanQwWl81UnE4SU1TM19qTmg0aU5WRUR5RVlfQ29mbEtxUnhWRUJ2RG9WVg?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-08-24T06:11:52.835308",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_60ac4b0c40",
+    "company_id": "lovable",
+    "metric": "valuation",
+    "value": 13300000000.0,
+    "unit": "USD",
+    "raw_text": "$13.3 Billion Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "FinSMEs",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc1dSTko0RWROMEVPZGczb3ZHd0hBOG5TWk1SMEY5VmtRV016YzluZE1oMDVlbHk4Y2RiNHJIWnluSkhjODBCTkFpb01SQ3BWWi13bDl4MWZtQ3YySWYwaXpHWUJNVEVwUEtjOF9EM0MyY0hGWGJaR2NsanQwWl81UnE4SU1TM19qTmg0aU5WRUR5RVlfQ29mbEtxUnhWRUJ2RG9WVg?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-08-24T06:11:52.835308",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
     "derivation": null
   },
   {
@@ -528,6 +456,200 @@
     "derivation": null
   },
   {
+    "id": "clm_bee4e74405",
+    "company_id": "lovable",
+    "metric": "valuation",
+    "value": 12000000000.0,
+    "unit": "USD",
+    "raw_text": "in talks to raise funding at $12B valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Tech Funding News",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRHdIRlNKTUotc2lRa3N2eVVjaTl1TmlueHJRWlJIODVzUEJQMGRzdm14b1pIZ1BEbXJGMnQ1OU0wZC0yOS1XME1iQWhpOU9XMFdneXZNY0ZaT0o2ZVQ5Q3JuRGFfMlVLdDlyRlRJRnpyWTlOZkhKdC05TUtlU05VYQ?oc=5",
+      "locator": null,
+      "published_at": "2026-07-08"
+    },
+    "extracted_at": "2026-09-01T10:16:51.580984",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_b1024af8de",
+    "company_id": "lovable",
+    "metric": "valuation",
+    "value": 13300000000.0,
+    "unit": "USD",
+    "raw_text": "$13.3B valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbENickZTN3FvUXZxaS12UGRjbzFSOFE2cFR1ODJvWnlMVDB3MlRMaU5QYzVENlhzaVBxeXpPRmNmNTFpZUZHelRhMzNGUzQ4NkNWY3N3WHNDWndndFRweE5adzlyN0hBZDdYVld5MEJqV04xU3NGcWk0SEpBZGRCNjd4Qk42YXRVX3pTSlM2S3RhQUtoZUJHT0pNMkhIZ051ZW9qTXQ1RUhHWXM5Vl9UV2NVZXZEcDA0M2FhckI2YXRRbVFVeUE3cTNMbTIxMUxpZTJBcVpnNFAwcmFzajFzdV9BYTZNeFo1SXhCUlZGQVlhMnduVTlRTnN1RWNFZDZS?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_a45b397aa5",
+    "company_id": "lovable",
+    "metric": "round_amount",
+    "value": 400000000.0,
+    "unit": "USD",
+    "raw_text": "raises another $400M",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbENickZTN3FvUXZxaS12UGRjbzFSOFE2cFR1ODJvWnlMVDB3MlRMaU5QYzVENlhzaVBxeXpPRmNmNTFpZUZHelRhMzNGUzQ4NkNWY3N3WHNDWndndFRweE5adzlyN0hBZDdYVld5MEJqV04xU3NGcWk0SEpBZGRCNjd4Qk42YXRVX3pTSlM2S3RhQUtoZUJHT0pNMkhIZ051ZW9qTXQ1RUhHWXM5Vl9UV2NVZXZEcDA0M2FhckI2YXRRbVFVeUE3cTNMbTIxMUxpZTJBcVpnNFAwcmFzajFzdV9BYTZNeFo1SXhCUlZGQVlhMnduVTlRTnN1RWNFZDZS?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_89cc02103a",
+    "company_id": "lovable",
+    "metric": "round_amount",
+    "value": 400000000.0,
+    "unit": "USD",
+    "raw_text": "Raises $400M",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkd5NEkwYzY3MmMzdTFrZHJZWUkxLUVUNExYYlNEYm5CVjlrUVpGZXRGX3BVUkxpMHNsWU50QkNGSXZzVmhYb2tEZzRiV0NQZFZ3VkJFUi1RS20xeVpwenBPc242UnN3TEx0Mkt0WXpFZm1pT0dCQlh1VS1fdlVucmR6M0l4b2hmdElzdE5NczBNOEd2d3VNUlR6Q0phUQ?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-09-04T09:41:05.539009",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_2f26a17f73",
+    "company_id": "lovable",
+    "metric": "latest_round",
+    "value": 3.0,
+    "unit": "Series",
+    "raw_text": "Series C",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkd5NEkwYzY3MmMzdTFrZHJZWUkxLUVUNExYYlNEYm5CVjlrUVpGZXRGX3BVUkxpMHNsWU50QkNGSXZzVmhYb2tEZzRiV0NQZFZ3VkJFUi1RS20xeVpwenBPc242UnN3TEx0Mkt0WXpFZm1pT0dCQlh1VS1fdlVucmR6M0l4b2hmdElzdE5NczBNOEd2d3VNUlR6Q0phUQ?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-09-04T09:41:05.539009",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_6e248c910d",
+    "company_id": "lovable",
+    "metric": "valuation",
+    "value": 13300000000.0,
+    "unit": "USD",
+    "raw_text": "$13.3B Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVkd5NEkwYzY3MmMzdTFrZHJZWUkxLUVUNExYYlNEYm5CVjlrUVpGZXRGX3BVUkxpMHNsWU50QkNGSXZzVmhYb2tEZzRiV0NQZFZ3VkJFUi1RS20xeVpwenBPc242UnN3TEx0Mkt0WXpFZm1pT0dCQlh1VS1fdlVucmR6M0l4b2hmdElzdE5NczBNOEd2d3VNUlR6Q0phUQ?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-09-04T09:41:05.539009",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_ecec6d12c3",
+    "company_id": "lovable",
+    "metric": "latest_round",
+    "value": 400000000.0,
+    "unit": "USD",
+    "raw_text": "Lovable raises $400M",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YYlZpLTBrQmFhNnJ5TDZRRXdiRV81MHFtVWFhMTJRQkJyemNta1NFc3ZQT2lFT3dnemdxdl8wZnNiZGhqaW94d3REUUtZay1nNmtQV1RCQ0VPMGVwUXBIcGh3ZVVPTG8?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_31ac82d50e",
+    "company_id": "lovable",
+    "metric": "valuation",
+    "value": 13300000000.0,
+    "unit": "USD",
+    "raw_text": "$13.3B valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YYlZpLTBrQmFhNnJ5TDZRRXdiRV81MHFtVWFhMTJRQkJyemNta1NFc3ZQT2lFT3dnemdxdl8wZnNiZGhqaW94d3REUUtZay1nNmtQV1RCQ0VPMGVwUXBIcGh3ZVVPTG8?oc=5",
+      "locator": null,
+      "published_at": "2026-08-12"
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
     "id": "clm_a43fbb3c39",
     "company_id": "lovable",
     "metric": "total_funding",
@@ -569,54 +691,6 @@
       "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQenhDbTdjOEQxbWltVnZ6Q3lKbEFIeHNoemd2R2dzY2tpX3ZXNElpVGhFcWtyRjloemx3Um1iUmJLV3JjNDZSRTNCcllUR1poV1dKaXV3dy01bENNWnZtWFF5MnEtR1BYczNKX0YyclM3LWVYdG14MEhiWURIRlN6UmxkTkM3elBZZHc?oc=5",
       "locator": null,
       "published_at": "2026-08-18"
-    },
-    "extracted_at": "2026-08-20T05:29:24.095297",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_b1024af8de",
-    "company_id": "lovable",
-    "metric": "valuation",
-    "value": 13300000000.0,
-    "unit": null,
-    "raw_text": "$13.3B valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzR4alhoN3YzcnZnTjIyOWJ5ZlZLOVp1Q1RvbTZ0NmVZS3dRUkNWbnNGSXhmWWZubVAydWtRdzZCc1oxenUwZUp4RFFnb2tfUk1iT21hV0hodS1CSjA1WXFBTmVoQU1YNDhESTNoUjZaNC1xRFpKdDZ2NkcyUTRub0NtV3FQWDBIb1RDTzNpeDVJeFlqREE?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-08-20T05:29:24.095297",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_f8f6a06719",
-    "company_id": "lovable",
-    "metric": "total_funding",
-    "value": 400000000.0,
-    "unit": null,
-    "raw_text": "raises another $400M",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUzR4alhoN3YzcnZnTjIyOWJ5ZlZLOVp1Q1RvbTZ0NmVZS3dRUkNWbnNGSXhmWWZubVAydWtRdzZCc1oxenUwZUp4RFFnb2tfUk1iT21hV0hodS1CSjA1WXFBTmVoQU1YNDhESTNoUjZaNC1xRFpKdDZ2NkcyUTRub0NtV3FQWDBIb1RDTzNpeDVJeFlqREE?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
     },
     "extracted_at": "2026-08-20T05:29:24.095297",
     "extractor_model": "gemini-3.5-flash-lite",
@@ -1299,30 +1373,6 @@
     "derivation": null
   },
   {
-    "id": "clm_a45b397aa5",
-    "company_id": "lovable",
-    "metric": "round_amount",
-    "value": 400000000.0,
-    "unit": "USD",
-    "raw_text": "raises another $400M",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRzMtUHp3Q3RrRVhqOS1lMXFZelctV3pUT21mX1VpZHdiVkRIVVhndmJpNjVta2JiZGQ1MEEtdmxNcjhzcHBiZ2g2bDR5Y0dkMk9kSDdIY0JGSzU5cl9KNVVFZy1ZMXRrWnFwX1RuQkpZOXF5UE9QNFR2TUQ3VWFvZGs0VzhSWE9KSUJuMXFqQmUtZzFJbFZjeW1EdU5nWWZoT05Ja2xSMHlUUVl3SHFtcVN0NDJKUXZyQUVhNUNESkU?oc=5",
-      "locator": null,
-      "published_at": "2026-08-12"
-    },
-    "extracted_at": "2026-10-27T11:13:23.267375",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
     "id": "clm_2e02ce7ac9",
     "company_id": "lovable",
     "metric": "latest_round",
@@ -1949,32 +1999,6 @@
     "extracted_at": "2026-09-30T11:06:00.704755",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_bee4e74405",
-    "company_id": "lovable",
-    "metric": "valuation",
-    "value": 12000000000.0,
-    "unit": "USD",
-    "raw_text": "in talks to raise funding at $12B valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Tech Funding News",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRHdIRlNKTUotc2lRa3N2eVVjaTl1TmlueHJRWlJIODVzUEJQMGRzdm14b1pIZ1BEbXJGMnQ1OU0wZC0yOS1XME1iQWhpOU9XMFdneXZNY0ZaT0o2ZVQ5Q3JuRGFfMlVLdDlyRlRJRnpyWTlOZkhKdC05TUtlU05VYQ?oc=5",
-      "locator": null,
-      "published_at": "2026-07-08"
-    },
-    "extracted_at": "2026-09-01T10:16:51.580984",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.315,
     "derivation": null
   },
   {
@@ -3326,7 +3350,7 @@
       "locator": null,
       "published_at": "2026-08-12"
     },
-    "extracted_at": "2026-12-10T21:06:43.108960",
+    "extracted_at": "2026-12-11T22:13:37.438938",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

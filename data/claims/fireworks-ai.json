@@ -120,58 +120,6 @@
     "derivation": null
   },
   {
-    "id": "clm_09f086039d",
-    "company_id": "fireworks-ai",
-    "metric": "latest_round",
-    "value": 1500000000.0,
-    "unit": "USD",
-    "raw_text": "Fireworks AI Raises $1.5B Series D at $17.5B valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Portal ERP",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWdyWGlBMWVKUUVJVmlXMzNpam5jcGM3cmZNdndzdlNhUTBhVVFVMllnUmN5Uk8tTms4T2JnVWNXempXS2lqRk00b3hQWDJLRFE5cHk0RzlldWdLdVgzMHViZzhoUkRiVEE3aXgteU5GQjAxVFhHTXpXWWRlUWVvN1JCU1BGQVBKVVE?oc=5",
-      "locator": null,
-      "published_at": "2026-07-18"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
-    "id": "clm_d79dfacd90",
-    "company_id": "fireworks-ai",
-    "metric": "valuation",
-    "value": 17500000000.0,
-    "unit": "USD",
-    "raw_text": "$17.5B valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Portal ERP",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWdyWGlBMWVKUUVJVmlXMzNpam5jcGM3cmZNdndzdlNhUTBhVVFVMllnUmN5Uk8tTms4T2JnVWNXempXS2lqRk00b3hQWDJLRFE5cHk0RzlldWdLdVgzMHViZzhoUkRiVEE3aXgteU5GQjAxVFhHTXpXWWRlUWVvN1JCU1BGQVBKVVE?oc=5",
-      "locator": null,
-      "published_at": "2026-07-18"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
     "id": "clm_763ef0c4b7",
     "company_id": "fireworks-ai",
     "metric": "valuation",
@@ -250,6 +198,80 @@
     "extracted_at": "2026-12-05T14:15:59.379048",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.1575,
+    "derivation": null
+  },
+  {
+    "id": "clm_220ae03a53",
+    "company_id": "fireworks-ai",
+    "metric": "round_amount",
+    "value": 1500000000.0,
+    "unit": "USD",
+    "raw_text": "Raises $1.5B Series D",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Portal ERP",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQanVBUWc0aVZXY0xnWTFGcnRhd3BXdjBDbmZrdzktOGZzSDJMRzdQWml6ZmN3OWN4OEVjZXI4em9ZaVRRVkF1RWtYdDdWUkUzdTB1TkNJdU5TTmwyS25uYW40bXNucFJ6RUVkYWdnc3FDcXVDWmcyZjZxVU91cnpnb0FKOVdkUQ?oc=5",
+      "locator": null,
+      "published_at": "2026-07-18"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_d79dfacd90",
+    "company_id": "fireworks-ai",
+    "metric": "valuation",
+    "value": 17500000000.0,
+    "unit": "USD",
+    "raw_text": "$17.5B valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Portal ERP",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQanVBUWc0aVZXY0xnWTFGcnRhd3BXdjBDbmZrdzktOGZzSDJMRzdQWml6ZmN3OWN4OEVjZXI4em9ZaVRRVkF1RWtYdDdWUkUzdTB1TkNJdU5TTmwyS25uYW40bXNucFJ6RUVkYWdnc3FDcXVDWmcyZjZxVU91cnpnb0FKOVdkUQ?oc=5",
+      "locator": null,
+      "published_at": "2026-07-18"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_09f086039d",
+    "company_id": "fireworks-ai",
+    "metric": "latest_round",
+    "value": 1500000000.0,
+    "unit": "USD",
+    "raw_text": "Fireworks AI Raises $1.5B Series D at $17.5B valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Portal ERP",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUWdyWGlBMWVKUUVJVmlXMzNpam5jcGM3cmZNdndzdlNhUTBhVVFVMllnUmN5Uk8tTms4T2JnVWNXempXS2lqRk00b3hQWDJLRFE5cHk0RzlldWdLdVgzMHViZzhoUkRiVEE3aXgteU5GQjAxVFhHTXpXWWRlUWVvN1JCU1BGQVBKVVE?oc=5",
+      "locator": null,
+      "published_at": "2026-07-18"
+    },
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
     "derivation": null
   },
   {

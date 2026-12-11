@@ -27,6 +27,32 @@
     "derivation": null
   },
   {
+    "id": "clm_11c09f4309",
+    "company_id": "hugging-face",
+    "metric": "valuation",
+    "value": 13000000000.0,
+    "unit": null,
+    "raw_text": "exploring sale at $13 billion valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wSE11aVRna3BSM2JDS2RwYldSVlRja1BNUms5YmRSZWh1VmFsZWhsV0hHaHM4eHg5dWRrdW5ZemxNT0MwYVlWYlZ6OHQwWTAzdHlJcjN5TEZEWC1aOFNOMUZwQWdSeW42TG5qaDlaN3lDTS1pQVM4Y3RIZzQ?oc=5",
+      "locator": null,
+      "published_at": "2026-08-24"
+    },
+    "extracted_at": "2026-10-16T09:45:26.622667",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.225,
+    "derivation": null
+  },
+  {
     "id": "clm_3673158f0f",
     "company_id": "hugging-face",
     "metric": "valuation",
@@ -74,32 +100,6 @@
       "published_at": "2026-08-27"
     },
     "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
-    "id": "clm_5ee78e8b47",
-    "company_id": "hugging-face",
-    "metric": "valuation",
-    "value": 12900000000.0,
-    "unit": null,
-    "raw_text": "$12.9 Billion",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGFzUlZFbDltNmFBV3l2R3c2R3lmRHRKTkQyTE5DY2R2d29lZDJFeFQ0ck9IVWNaRDNqNGY0bUZJY1plVVh4b3F2dFlNLWpmQW50UHE2TjJBWThmVEUyY2IxN29IVV9HMmdxbFg5YjRDcnh1M1VORl8wbXQ2U0JkWXlRVUF3REFKbEJDUV8zQXUxclJLWHRWNUJMbw?oc=5",
-      "locator": null,
-      "published_at": "2026-08-27"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.315,
     "derivation": null
@@ -224,9 +224,35 @@
       "locator": null,
       "published_at": "2026-09-18"
     },
-    "extracted_at": "2026-12-10T21:06:43.108960",
+    "extracted_at": "2026-12-11T22:13:37.438938",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.3,
+    "derivation": null
+  },
+  {
+    "id": "clm_5ee78e8b47",
+    "company_id": "hugging-face",
+    "metric": "valuation",
+    "value": 12900000000.0,
+    "unit": null,
+    "raw_text": "$12.9 Billion",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTGFzUlZFbDltNmFBV3l2R3c2R3lmRHRKTkQyTE5DY2R2d29lZDJFeFQ0ck9IVWNaRDNqNGY0bUZJY1plVVh4b3F2dFlNLWpmQW50UHE2TjJBWThmVEUyY2IxN29IVV9HMmdxbFg5YjRDcnh1M1VORl8wbXQ2U0JkWXlRVUF3REFKbEJDUV8zQXUxclJLWHRWNUJMbw?oc=5",
+      "locator": null,
+      "published_at": "2026-08-27"
+    },
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
     "derivation": null
   },
   {
@@ -672,33 +698,6 @@
     "extracted_at": "2026-11-09T14:24:11.277617",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.3,
-    "derivation": null
-  },
-  {
-    "id": "clm_11c09f4309",
-    "company_id": "hugging-face",
-    "metric": "valuation",
-    "value": 13000000000.0,
-    "unit": null,
-    "raw_text": "exploring a sale that could value it at $13 billion",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Quartz",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wSE11aVRna3BSM2JDS2RwYldSVlRja1BNUms5YmRSZWh1VmFsZWhsV0hHaHM4eHg5dWRrdW5ZemxNT0MwYVlWYlZ6OHQwWTAzdHlJcjN5TEZEWC1aOFNOMUZwQWdSeW42TG5qaDlaN3lDTS1pQVM4Y3RIZzQ?oc=5",
-      "locator": null,
-      "published_at": "2026-08-24"
-    },
-    "extracted_at": "2026-11-09T14:24:11.277617",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
     "derivation": null
   },
   {
@@ -1615,7 +1614,7 @@
       "locator": null,
       "published_at": "2026-08-27"
     },
-    "extracted_at": "2026-12-10T21:06:43.108960",
+    "extracted_at": "2026-12-11T22:13:37.438938",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

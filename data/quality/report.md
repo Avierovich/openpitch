@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-10
+# OpenPitch Data Quality Report - 2026-12-11
 
 ## Summary
 
-- Profiles generated: 711
-- Watchlist candidates: 1487
+- Profiles generated: 718
+- Watchlist candidates: 1489
 - Top-50 cards: 50
-- Profiles with at least one metric: 695
+- Profiles with at least one metric: 702
 - Critical issues: 180
 - Warnings: 22
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 774
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 769
 
 ## Top-50 Companies With No Metrics
 
@@ -114,6 +114,7 @@ None.
 - Esperanto Technologies
 - EvolutionaryScale
 - Exscientia
+- Federato
 - Flex Logix
 - Form Energy
 - Félix
@@ -164,12 +165,11 @@ None.
 - Deepseek AI: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
 - Figure AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
 - Figure AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
+- Nscale: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
 - Safe Superintelligence: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Reflection AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
 - Mercor: headcount (out_of_bounds): outside the believable range 1 to 2.5e+05
 - Aleph Alpha: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Nscale: arr (cross_metric): revenue exceeds 2x the valuation; arr is the less reliable side
-- Nscale: revenue_multiple (depends_on_withheld): revenue_multiple is computed from a withheld input
 - Hugging Face: round_amount (below_floor): below the $100K floor for round_amount; the magnitude was probably lost
 - Baseten: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
 - Cyera: arr (unit_not_normalized): it equals a source figure stated in "x" that was never converted to USD
@@ -213,7 +213,7 @@ None.
 - Kargo: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Pika: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 
-Malformed values withheld by the shape rule: latest_round: 357, notable_customers: 28.
+Malformed values withheld by the shape rule: latest_round: 362, notable_customers: 29.
 
 ## Single-Source Core Metrics
 
@@ -225,12 +225,12 @@ Malformed values withheld by the shape rule: latest_round: 357, notable_customer
 - Devin: headcount
 - Figure AI: headcount
 - Figure AI: headcount
+- Applied Intuition: headcount
 - Scale AI: headcount
 - Mercor: headcount
 - Fireworks AI: arr
 - Fireworks AI: total_funding
 - Fireworks AI: headcount
-- Applied Intuition: headcount
 - Lovable: headcount
 - Celonis: arr
 - Celonis: headcount

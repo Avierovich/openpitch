@@ -9,61 +9,75 @@
   "summary": "Nscale is a company that uses AI to create a cloud infrastructure for businesses and organizations.",
   "segment": "global",
   "in_universe": true,
-  "vc_attention_score": 84.1,
-  "universe_rank": 43,
+  "vc_attention_score": 87.0,
+  "universe_rank": 22,
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 14600000000.0,
-      "unit": "USD",
+    "latest_round": {
+      "metric": "latest_round",
+      "value": 3360000000.0,
+      "unit": "object",
       "range": {
-        "low": 14600000000.0,
-        "high": 106000000000.0
+        "low": 3360000000.0,
+        "high": 3360000000.0
       },
-      "as_of": "2026-09-21",
+      "as_of": "2026-09-26",
       "estimate_type": "consensus",
-      "confidence": 0.97,
+      "confidence": 0.836,
       "supporting_claims": [
-        "clm_f5e0eb6eaf",
-        "clm_4859071d2b",
-        "clm_2f0403b605",
-        "clm_2358e1779a",
-        "clm_87d69e5029",
-        "clm_38763d5315",
-        "clm_a704835097",
-        "clm_7608f35b48",
-        "clm_bedb697b91",
-        "clm_70f4f74b18",
-        "clm_4297eb0d3e",
-        "clm_3ab2953bcf",
-        "clm_a6824c384b",
-        "clm_11cd6421ef",
-        "clm_709b25e974",
-        "clm_12a0a5c2bc",
-        "clm_b3262d5b82",
-        "clm_b09ece551d",
-        "clm_f2820b3a44",
-        "clm_d9ab8d96d1",
-        "clm_f6b1324568",
-        "clm_93c50e051a",
-        "clm_a06d966094",
-        "clm_0707d150f1",
-        "clm_a868b1f756",
-        "clm_5cd62120f1",
-        "clm_2eef84d917",
-        "clm_a99c98e0a0",
-        "clm_134a69db8a"
+        "clm_cadf8cb693",
+        "clm_08bcbe65ad",
+        "clm_29be7def3d",
+        "clm_81e4a53def",
+        "clm_183055e400"
       ],
-      "contradiction": true,
+      "contradiction": false,
       "delta": {
-        "previous": 14600000000.0,
-        "change_pct": -0.0,
-        "since": "2026-05-05"
+        "previous": 3360000000.0,
+        "change_pct": 0.0,
+        "since": "2026-09-26"
       },
-      "history_ref": "history/nscale/valuation.jsonl",
+      "history_ref": "history/nscale/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
+    },
+    "valuation": {
+      "metric": "valuation",
+      "value": 32776387492.35,
+      "unit": "USD",
+      "range": {
+        "low": 30000000000.0,
+        "high": 106000000000.0
+      },
+      "as_of": "2026-12-10",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_fea1ff8f11",
+        "clm_43470b0b7e",
+        "clm_68ad36e9c1",
+        "clm_e5c61678cb",
+        "clm_5b0bf1adae",
+        "clm_d6354f274d",
+        "clm_e4abf1fb1a",
+        "clm_a3d2486db1",
+        "clm_8129909a1a",
+        "clm_e0662b1bb1",
+        "clm_9ce34c137a",
+        "clm_d740a1f0ad",
+        "clm_381d25a1f3",
+        "clm_e00e0c5ca2"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 14600000000.0,
+        "change_pct": 124.5,
+        "since": "2026-05-05"
+      },
+      "history_ref": "history/nscale/valuation.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": 106000000000.0,
+      "confirmed_as_of": "2026-12-10"
     },
     "round_amount": {
       "metric": "round_amount",
@@ -108,7 +122,7 @@
       "unit": "USD",
       "range": {
         "low": 300000000.0,
-        "high": 3400000000.0
+        "high": 106000000000.0
       },
       "as_of": "2026-10-14",
       "estimate_type": "consensus",
@@ -139,35 +153,6 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3360000000.0,
-      "unit": "object",
-      "range": {
-        "low": 3360000000.0,
-        "high": 3360000000.0
-      },
-      "as_of": "2026-09-26",
-      "estimate_type": "consensus",
-      "confidence": 0.837,
-      "supporting_claims": [
-        "clm_cadf8cb693",
-        "clm_08bcbe65ad",
-        "clm_29be7def3d",
-        "clm_81e4a53def",
-        "clm_183055e400"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3360000000.0,
-        "change_pct": 0.0,
-        "since": "2026-09-26"
-      },
-      "history_ref": "history/nscale/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "revenue_growth": {
       "metric": "revenue_growth",
       "value": 1400.0,
@@ -175,14 +160,14 @@
       "range": null,
       "as_of": "2026-11-13",
       "estimate_type": "reported",
-      "confidence": 0.419,
+      "confidence": 0.416,
       "supporting_claims": [
         "clm_532e80bc95"
       ],
       "contradiction": false,
       "delta": {
         "previous": 1400.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-11-13"
       },
       "history_ref": "history/nscale/revenue_growth.jsonl",
@@ -197,7 +182,7 @@
       "range": null,
       "as_of": "2026-09-02",
       "estimate_type": "consensus",
-      "confidence": 0.306,
+      "confidence": 0.303,
       "supporting_claims": [
         "clm_ccae9f8568",
         "clm_a773856afb"
@@ -215,20 +200,20 @@
     },
     "revenue_multiple": {
       "metric": "revenue_multiple",
-      "value": 1.03,
+      "value": 0.14,
       "unit": "x",
       "range": null,
-      "as_of": "2026-12-10",
+      "as_of": "2026-09-02",
       "estimate_type": "reported",
-      "confidence": 0.228,
+      "confidence": 0.099,
       "supporting_claims": [
-        "drv_0911b4c7b7"
+        "drv_dd93c477ec"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 0.14,
-        "change_pct": 635.7,
-        "since": "2026-09-02"
+        "previous": 1.03,
+        "change_pct": -86.4,
+        "since": "2026-12-10"
       },
       "history_ref": "history/nscale/revenue_multiple.jsonl",
       "unconfirmed": false,
@@ -236,5 +221,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-10"
+  "last_updated": "2026-12-11"
 }

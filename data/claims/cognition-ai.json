@@ -74,80 +74,6 @@
     "derivation": null
   },
   {
-    "id": "clm_506800d222",
-    "company_id": "cognition-ai",
-    "metric": "round_amount",
-    "value": 3000000000.0,
-    "unit": "USD",
-    "raw_text": "Cognition raised more than $3 billion",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Quartz",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnSVd6VkIxV2FvNjVuOVNJalJOakRmVEs2YjE4WWNmRkZkUnNXS0otMjEyVlR3TlpwZHFnVlR3M1IwTFpJcG5WLXg4RndXZXd1cGJKQXZnMldlcWJxdHh2V1g2VE9QRUZ6U2pMRDVVV0k?oc=5",
-      "locator": null,
-      "published_at": "2026-12-03"
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.7-flash",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_2c7dde8437",
-    "company_id": "cognition-ai",
-    "metric": "valuation",
-    "value": 78000000000.0,
-    "unit": "USD",
-    "raw_text": "$78 billion valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Quartz",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnSVd6VkIxV2FvNjVuOVNJalJOakRmVEs2YjE4WWNmRkZkUnNXS0otMjEyVlR3TlpwZHFnVlR3M1IwTFpJcG5WLXg4RndXZXd1cGJKQXZnMldlcWJxdHh2V1g2VE9QRUZ6U2pMRDVVV0k?oc=5",
-      "locator": null,
-      "published_at": "2026-12-03"
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.7-flash",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_fe47ccfe07",
-    "company_id": "cognition-ai",
-    "metric": "headcount",
-    "value": 130.0,
-    "unit": "people",
-    "raw_text": "130+",
-    "qualifiers": [
-      "approximate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "web",
-      "name": "cognition-labs.com",
-      "url": "https://cognition-labs.com/about",
-      "locator": null,
-      "published_at": null
-    },
-    "extracted_at": "2026-12-08T16:40:54.089264",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2125,
-    "derivation": null
-  },
-  {
     "id": "clm_95f793e081",
     "company_id": "cognition-ai",
     "metric": "valuation",
@@ -412,6 +338,178 @@
     "extracted_at": "2026-10-11T11:49:13.286274",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.1575,
+    "derivation": null
+  },
+  {
+    "id": "clm_4cec129a5a",
+    "company_id": "cognition-ai",
+    "metric": "round_amount",
+    "value": 3000000000.0,
+    "unit": "USD",
+    "raw_text": "raised more than $3 billion",
+    "qualifiers": [
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "qz.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnSVd6VkIxV2FvNjVuOVNJalJOakRmVEs2YjE4WWNmRkZkUnNXS0otMjEyVlR3TlpwZHFnVlR3M1IwTFpJcG5WLXg4RndXZXd1cGJKQXZnMldlcWJxdHh2V1g2VE9QRUZ6U2pMRDVVV0k?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.4462,
+    "derivation": null
+  },
+  {
+    "id": "clm_a632842c41",
+    "company_id": "cognition-ai",
+    "metric": "valuation",
+    "value": 78000000000.0,
+    "unit": "USD",
+    "raw_text": "$78 billion valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "qz.com",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnSVd6VkIxV2FvNjVuOVNJalJOakRmVEs2YjE4WWNmRkZkUnNXS0otMjEyVlR3TlpwZHFnVlR3M1IwTFpJcG5WLXg4RndXZXd1cGJKQXZnMldlcWJxdHh2V1g2VE9QRUZ6U2pMRDVVV0k?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_e58fc0621f",
+    "company_id": "cognition-ai",
+    "metric": "round_amount",
+    "value": 3000000000.0,
+    "unit": "USD",
+    "raw_text": "raises $3B",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Investing.com Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNzVad2hkbXRvcXBBTTB6NTlLb3RScDk3VFFnY1lGOGRWUFhRUDEtT0dBWDhHalh6LTcyNURKT0xSM1YydzFIR0UtaVYzeV9jYWhjbGRRUEZ2dFFZMFR6N2dMUTQ4QWtRYzJnZU1PYU4zU21fbjJIUEtHUnRkaW9za3pxVHB1cDZkd0kycHRTbEN2X3RQQUQtYVduOA?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_4621ea8345",
+    "company_id": "cognition-ai",
+    "metric": "valuation",
+    "value": 78000000000.0,
+    "unit": "USD",
+    "raw_text": "$78B valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Investing.com Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNzVad2hkbXRvcXBBTTB6NTlLb3RScDk3VFFnY1lGOGRWUFhRUDEtT0dBWDhHalh6LTcyNURKT0xSM1YydzFIR0UtaVYzeV9jYWhjbGRRUEZ2dFFZMFR6N2dMUTQ4QWtRYzJnZU1PYU4zU21fbjJIUEtHUnRkaW9za3pxVHB1cDZkd0kycHRTbEN2X3RQQUQtYVduOA?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_506800d222",
+    "company_id": "cognition-ai",
+    "metric": "round_amount",
+    "value": 3000000000.0,
+    "unit": "USD",
+    "raw_text": "Cognition raised more than $3 billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnSVd6VkIxV2FvNjVuOVNJalJOakRmVEs2YjE4WWNmRkZkUnNXS0otMjEyVlR3TlpwZHFnVlR3M1IwTFpJcG5WLXg4RndXZXd1cGJKQXZnMldlcWJxdHh2V1g2VE9QRUZ6U2pMRDVVV0k?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_2c7dde8437",
+    "company_id": "cognition-ai",
+    "metric": "valuation",
+    "value": 78000000000.0,
+    "unit": "USD",
+    "raw_text": "$78 billion valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBnSVd6VkIxV2FvNjVuOVNJalJOakRmVEs2YjE4WWNmRkZkUnNXS0otMjEyVlR3TlpwZHFnVlR3M1IwTFpJcG5WLXg4RndXZXd1cGJKQXZnMldlcWJxdHh2V1g2VE9QRUZ6U2pMRDVVV0k?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-05T14:15:59.379048",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_fe47ccfe07",
+    "company_id": "cognition-ai",
+    "metric": "headcount",
+    "value": 130.0,
+    "unit": "people",
+    "raw_text": "130+",
+    "qualifiers": [
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "cognition-labs.com",
+      "url": "https://cognition-labs.com/about",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-08T16:40:54.089264",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2125,
     "derivation": null
   },
   {

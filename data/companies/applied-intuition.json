@@ -12,6 +12,31 @@
   "vc_attention_score": 86.7,
   "universe_rank": 26,
   "metrics": {
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 1500000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-11-12",
+      "estimate_type": "consensus",
+      "confidence": 0.745,
+      "supporting_claims": [
+        "clm_6fd701249f",
+        "clm_d5e92c5b4a",
+        "clm_820c8ca438",
+        "clm_98561b9978"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1500000000.0,
+        "change_pct": 0.0,
+        "since": "2026-11-12"
+      },
+      "history_ref": "history/applied-intuition/round_amount.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": 600000000.0,
+      "confirmed_as_of": "2025-06-25"
+    },
     "valuation": {
       "metric": "valuation",
       "value": 30000000000.0,
@@ -21,14 +46,14 @@
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
+        "clm_db3e68eae8",
+        "clm_dd53134121",
         "clm_fd380f2625",
         "clm_d7a6e9d888",
         "clm_d2eba6e680",
         "clm_0c2f1d6719",
         "clm_f078f0878a",
         "clm_c883802881",
-        "clm_dd53134121",
-        "clm_db3e68eae8",
         "clm_e3d7965578",
         "clm_c5b3950445",
         "clm_1b5c464577",
@@ -37,9 +62,9 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 15000000000.0,
-        "change_pct": 100.0,
-        "since": "2026-03-16"
+        "previous": 30000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-11-12"
       },
       "history_ref": "history/applied-intuition/valuation.jsonl",
       "unconfirmed": true,
@@ -48,50 +73,27 @@
     },
     "headcount": {
       "metric": "headcount",
-      "value": 1300.0,
+      "value": 1000.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "estimate_type": "reported",
-      "confidence": 0.25,
+      "confidence": 0.535,
       "supporting_claims": [
-        "clm_8128fd91ef"
+        "clm_da8f3aa7bb",
+        "clm_da8f3aa7bb",
+        "clm_da8f3aa7bb"
       ],
       "contradiction": false,
       "delta": {
         "previous": 1300.0,
-        "change_pct": 0.0,
+        "change_pct": -23.1,
         "since": "2026-12-08"
       },
       "history_ref": "history/applied-intuition/headcount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-11-12",
-      "estimate_type": "consensus",
-      "confidence": 0.746,
-      "supporting_claims": [
-        "clm_d5e92c5b4a",
-        "clm_6fd701249f",
-        "clm_820c8ca438",
-        "clm_98561b9978"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1500000000.0,
-        "change_pct": -0.0,
-        "since": "2026-11-12"
-      },
-      "history_ref": "history/applied-intuition/round_amount.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": 600000000.0,
-      "confirmed_as_of": "2025-06-25"
     },
     "latest_round": {
       "metric": "latest_round",
@@ -109,7 +111,7 @@
       "contradiction": false,
       "delta": {
         "previous": 6.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2025-06-17"
       },
       "history_ref": "history/applied-intuition/latest_round.jsonl",
@@ -118,5 +120,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

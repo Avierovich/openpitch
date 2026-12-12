@@ -12,39 +12,6 @@
   "vc_attention_score": 86.7,
   "universe_rank": 28,
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-04-24",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_d32880da7b",
-        "clm_c043a54fea",
-        "clm_e40e19afc6",
-        "clm_090a97029c",
-        "clm_594993835a",
-        "clm_d3b3df8d7e",
-        "clm_251979d29d",
-        "clm_dff8cd92ec",
-        "clm_77e769c483",
-        "clm_3569899476",
-        "clm_13dd2d942a",
-        "clm_157c3d73d9"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-04-23"
-      },
-      "history_ref": "history/vast-data/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
       "metric": "valuation",
       "value": 30000000000.0,
@@ -54,13 +21,13 @@
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
-        "clm_fdc09c21ab",
         "clm_7de5a9213f",
         "clm_923d229aaa",
-        "clm_6cd23a27d8",
-        "clm_3de37e8011",
-        "clm_0b0d076194",
         "clm_e4f8e2852b",
+        "clm_3de37e8011",
+        "clm_6cd23a27d8",
+        "clm_fdc09c21ab",
+        "clm_0b0d076194",
         "clm_5fbf71c771",
         "clm_c677a417f5",
         "clm_a204a31fa9",
@@ -96,7 +63,7 @@
       "contradiction": false,
       "delta": {
         "previous": 30000000000.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2026-04-23"
       },
       "history_ref": "history/vast-data/valuation.jsonl",
@@ -144,7 +111,7 @@
       "range": null,
       "as_of": "2026-04-23",
       "estimate_type": "consensus",
-      "confidence": 0.795,
+      "confidence": 0.794,
       "supporting_claims": [
         "clm_cae460fc06",
         "clm_38ee5863ab",
@@ -155,10 +122,43 @@
       "contradiction": false,
       "delta": {
         "previous": 6.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2026-04-23"
       },
       "history_ref": "history/vast-data/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 1000000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-04-24",
+      "estimate_type": "consensus",
+      "confidence": 0.969,
+      "supporting_claims": [
+        "clm_d32880da7b",
+        "clm_c043a54fea",
+        "clm_e40e19afc6",
+        "clm_090a97029c",
+        "clm_594993835a",
+        "clm_d3b3df8d7e",
+        "clm_251979d29d",
+        "clm_dff8cd92ec",
+        "clm_77e769c483",
+        "clm_3569899476",
+        "clm_13dd2d942a",
+        "clm_157c3d73d9"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-04-23"
+      },
+      "history_ref": "history/vast-data/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -168,7 +168,7 @@
       "value": 100.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-11",
+      "as_of": "2026-12-12",
       "estimate_type": "reported",
       "confidence": 0.191,
       "supporting_claims": [
@@ -200,7 +200,7 @@
       "contradiction": false,
       "delta": {
         "previous": 2000000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-03-10"
       },
       "history_ref": "history/vast-data/arr.jsonl",
@@ -231,5 +231,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-11"
+  "last_updated": "2026-12-12"
 }

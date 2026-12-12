@@ -1,5 +1,29 @@
 [
   {
+    "id": "clm_b8596474e8",
+    "company_id": "mistral",
+    "metric": "valuation",
+    "value": 24000000000.0,
+    "unit": null,
+    "raw_text": "Mistral AI Raises ‶3B, Reaches $24B Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Channel Insider",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQk9NWkhpUUhCRzctc0NTOExlaGF5Y2FYVTJlX295ZzQyRmktdG1HR20tRm42WUFPbkk2OEhZYVFPZDZjd3B2di02YV9JWjM4X0FYb3JsUFY1bVgtWUc3NV9CaHZFc1hUdWR2TzcyOTBlbWlBaVVvY01aaUQ1NXVpcGQ0THlLdkl1Y2VsZTlfT2pEWFJELW1feQ?oc=5",
+      "locator": null,
+      "published_at": "2026-09-08"
+    },
+    "extracted_at": "2026-09-16T10:35:49.404557",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
     "id": "clm_2941890832",
     "company_id": "mistral",
     "metric": "valuation",
@@ -67,30 +91,6 @@
       "published_at": "2026-09-08"
     },
     "extracted_at": "2026-09-09T09:51:11.595604",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_b8596474e8",
-    "company_id": "mistral",
-    "metric": "valuation",
-    "value": 24000000000.0,
-    "unit": null,
-    "raw_text": "Mistral AI Raises ‶3B, Reaches $24B Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Channel Insider",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQk9NWkhpUUhCRzctc0NTOExlaGF5Y2FYVTJlX295ZzQyRmktdG1HR20tRm42WUFPbkk2OEhZYVFPZDZjd3B2di02YV9JWjM4X0FYb3JsUFY1bVgtWUc3NV9CaHZFc1hUdWR2TzcyOTBlbWlBaVVvY01aaUQ1NXVpcGQ0THlLdkl1Y2VsZTlfT2pEWFJELW1feQ?oc=5",
-      "locator": null,
-      "published_at": "2026-09-08"
-    },
-    "extracted_at": "2026-09-16T10:35:49.404557",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
     "derivation": null
@@ -221,7 +221,7 @@
     "metric": "total_funding",
     "value": 100000000.0,
     "unit": "USD",
-    "raw_text": "$100M+",
+    "raw_text": "$100M+ seed financing",
     "qualifiers": [
       "forward_looking"
     ],
@@ -236,7 +236,7 @@
       "locator": null,
       "published_at": "2023-11-09"
     },
-    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extracted_at": "2026-12-12T20:40:45.609352",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.294,
     "derivation": null
@@ -2125,7 +2125,7 @@
       "locator": null,
       "published_at": "2026-02-11"
     },
-    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extracted_at": "2026-12-12T20:40:45.609352",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

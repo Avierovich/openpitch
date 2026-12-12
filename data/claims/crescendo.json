@@ -1,0 +1,105 @@
+[
+  {
+    "id": "clm_21e3837912",
+    "company_id": "crescendo",
+    "metric": "valuation",
+    "value": 500000000.0,
+    "unit": null,
+    "raw_text": "$500 Million Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNNkpPODRjcFdRODJfMzhSQ0lBZVhHS3VpeWFyc0VKakw2RC1PU2lIU1RxRzVHMkZXVTh2ZFJqMEdhalB0Y2hUdVczdDhkb21Db1IxYW45MFJvRFpSR2p2ekd3QVFXWlF3dE5vTmhYZnJkazhVbE5oOThOMl83NlJSb3F1eUtvLVNzalNRTUdzSlNjRmJYSE0xcUc0TTRFeWx0NTVEdlZKUFd3RF9kOWZ2QlJ1cw?oc=5",
+      "locator": null,
+      "published_at": "2024-10-02"
+    },
+    "extracted_at": "2026-12-12T20:40:45.609352",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_6f3bbbe9ac",
+    "company_id": "crescendo",
+    "metric": "arr",
+    "value": 100000000.0,
+    "unit": null,
+    "raw_text": "$100 Million ARR",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Pulse 2.0",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSjVCR3ZaR3VhUnVMZFAxVmw4dTdjdndJRGszNkNUdjVwZHdKN1JsTmwwLVZTUDBhOG9MZGVyQWlBZTZCcFVGUzdKd1BLaFVQdFBBenRqZ0VHd01PaVZOeEdNdlp1YmVXRXAyamMyMkFocTVaWDJpRFhsS0RoWUFOdXJyU3I0b0l2NUZVcEtDQXI5amZNM3E0SGxR0gGfAUFVX3lxTFBoWFI2djNZcEh5NTR5RlNTTXJjUGFGWGQ3VUtiVEM1b200a1BudnNlNTVfZHpJVEExTl9SWU9HZ1JmVGI1a0o2V1hiYWdqU1ZXZldtdVNUVHJlQ0c2dFhiRGNvN0dScll2UFhELVNVUWVkQW9BRWNvcHhZRHdySTBGdDlMaHlENlVtZVVsOTBYZjUtRVVBd2hPV1FQMUROYw?oc=5",
+      "locator": null,
+      "published_at": "2026-04-22"
+    },
+    "extracted_at": "2026-12-12T20:40:45.609352",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_c2a7401577",
+    "company_id": "crescendo",
+    "metric": "round_amount",
+    "value": 50000000.0,
+    "unit": "USD",
+    "raw_text": "Crescendo raises $50M for its AI-powered customer service platform",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "SiliconANGLE",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYjJLRExhelZrY1AtaVNRa1QxcjBHME9nS2c4VXRWWm9XVGQ3TUZXOUZncEQ2aXYtc1g2aGV6akZGbl8xRjhCQV9Wb3p3VGpIT2E1RVI0R2dtRFdZcElZendvT2hGdUFscjRNX1FKWTJzb1ZnckZSX3BoRDVNa3NvUFRTbWwwS0o0M2Q2Q0YwZ0JLZFRvWUowY1d3?oc=5",
+      "locator": null,
+      "published_at": "2024-10-02"
+    },
+    "extracted_at": "2026-12-12T20:40:45.609352",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "drv_9759636dea",
+    "company_id": "crescendo",
+    "metric": "revenue_multiple",
+    "value": 5.0,
+    "unit": "x",
+    "raw_text": "revenue_multiple = valuation ÷ ARR",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "derived",
+      "name": "derived:revenue_multiple",
+      "url": null,
+      "locator": null,
+      "published_at": "2026-04-22"
+    },
+    "extracted_at": "2026-12-12T20:40:45.609352",
+    "extractor_model": "derive-engine",
+    "base_confidence": 0.1294,
+    "derivation": {
+      "kind": "identity",
+      "formula": "revenue_multiple = valuation ÷ ARR",
+      "inputs": [
+        "clm_21e3837912",
+        "clm_6f3bbbe9ac"
+      ]
+    }
+  }
+]

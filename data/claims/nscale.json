@@ -122,32 +122,6 @@
     "derivation": null
   },
   {
-    "id": "clm_3a26f32b79",
-    "company_id": "nscale",
-    "metric": "total_funding",
-    "value": 45000000000.0,
-    "unit": "USD",
-    "raw_text": "$45 Billion",
-    "qualifiers": [
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVFR3dDNElxSms4MG9rb3F0cTBleS1PQjZTT1dZZ2E3UnpSRllRU0hWendtbXpLQ2k1eGZiaUtmdUN6U3BFY1JyOFY5RVNwU3JQZVB4aDZKeWphbmpkQ1VhY3FXQTJNQ3lfblN5VUQ4eUQyZEVHWkpVdktzWks2RE05aTNDZzdJSmFreG13eU01U1MyNVB0QmpVbl8tQm5ySzc1dzR3?oc=5",
-      "locator": null,
-      "published_at": "2026-12-10"
-    },
-    "extracted_at": "2026-12-11T22:13:37.438938",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.3675,
-    "derivation": null
-  },
-  {
     "id": "clm_e2b24e39cd",
     "company_id": "nscale",
     "metric": "total_funding",
@@ -223,6 +197,56 @@
     "extracted_at": "2026-12-10T21:06:43.108960",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_6f330d1cdf",
+    "company_id": "nscale",
+    "metric": "valuation",
+    "value": 106000000000.0,
+    "unit": "USD",
+    "raw_text": "$106 Billion in AI Contracts",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3F6NzRybXdFZk5YSjF6U2JwRkpocjBHM3E0a091ZUpVdHRyekY4WlFIaVpvMmVMb3FjZjdELTNyY3NwbmRYd2lCVFBBOUZCTDRhc3NLVFhuZHl6a2k3Umowbks4TmUxUFVGT0FPNDFvUU5PcmdXancyQm55b2lGZVFTd0NEOFVvaUlOX3l5Y3FvMnA5cjVkNGstc1I5ZllST05LejI5blFuZGNkZU1sZHRCa3VIaUk3cUFtV1NDSDZOQQ?oc=5",
+      "locator": null,
+      "published_at": "2026-12-10"
+    },
+    "extracted_at": "2026-12-10T21:06:43.108960",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_3a26f32b79",
+    "company_id": "nscale",
+    "metric": "total_funding",
+    "value": 45000000000.0,
+    "unit": "USD",
+    "raw_text": "$45 Billion",
+    "qualifiers": [
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPZmVFR3dDNElxSms4MG9rb3F0cTBleS1PQjZTT1dZZ2E3UnpSRllRU0hWendtbXpLQ2k1eGZiaUtmdUN6U3BFY1JyOFY5RVNwU3JQZVB4aDZKeWphbmpkQ1VhY3FXQTJNQ3lfblN5VUQ4eUQyZEVHWkpVdktzWks2RE05aTNDZzdJSmFreG13eU01U1MyNVB0QmpVbl8tQm5ySzc1dzR3?oc=5",
+      "locator": null,
+      "published_at": "2026-12-10"
+    },
+    "extracted_at": "2026-12-11T22:13:37.438938",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3675,
     "derivation": null
   },
   {
@@ -375,30 +399,6 @@
     "extracted_at": "2026-12-10T21:06:43.108960",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
-    "id": "clm_6f330d1cdf",
-    "company_id": "nscale",
-    "metric": "valuation",
-    "value": 106000000000.0,
-    "unit": "USD",
-    "raw_text": "$106 Billion in AI Contracts",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Coinpaper",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQd3F6NzRybXdFZk5YSjF6U2JwRkpocjBHM3E0a091ZUpVdHRyekY4WlFIaVpvMmVMb3FjZjdELTNyY3NwbmRYd2lCVFBBOUZCTDRhc3NLVFhuZHl6a2k3Umowbks4TmUxUFVGT0FPNDFvUU5PcmdXancyQm55b2lGZVFTd0NEOFVvaUlOX3l5Y3FvMnA5cjVkNGstc1I5ZllST05LejI5blFuZGNkZU1sZHRCa3VIaUk3cUFtV1NDSDZOQQ?oc=5",
-      "locator": null,
-      "published_at": "2026-12-10"
-    },
-    "extracted_at": "2026-12-10T21:06:43.108960",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
     "derivation": null
   },
   {
@@ -2879,7 +2879,7 @@
       "locator": null,
       "published_at": "2026-09-02"
     },
-    "extracted_at": "2026-12-12T20:40:45.609352",
+    "extracted_at": "2026-12-13T20:12:52.312531",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2282,
     "derivation": {

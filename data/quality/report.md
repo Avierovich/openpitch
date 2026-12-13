@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-12
+# OpenPitch Data Quality Report - 2026-12-13
 
 ## Summary
 
-- Profiles generated: 721
-- Watchlist candidates: 1495
+- Profiles generated: 722
+- Watchlist candidates: 1497
 - Top-50 cards: 50
-- Profiles with at least one metric: 705
+- Profiles with at least one metric: 706
 - Critical issues: 180
 - Warnings: 21
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 772
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 773
 
 ## Top-50 Companies With No Metrics
 

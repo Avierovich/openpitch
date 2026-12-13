@@ -76,15 +76,16 @@
     "derivation": null
   },
   {
-    "id": "clm_8da62c6e53",
+    "id": "clm_0d64bb2755",
     "company_id": "deepseek-ai",
     "metric": "valuation",
     "value": 50000000000.0,
-    "unit": null,
-    "raw_text": "valued at more than $50 bn",
+    "unit": "USD",
+    "raw_text": "DeepSeek valued at more than $50 bn after funding round",
     "qualifiers": [
       "unconfirmed",
-      "rounded"
+      "rounded",
+      "approximate"
     ],
     "speaker": {
       "name": null,
@@ -92,14 +93,14 @@
     },
     "source": {
       "type": "news",
-      "name": "The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXlId0czTVZzQzU1XzNTcmpYek15NDkwTENpdkQtRzM5UWVISDBOWjIyVmhrRnc3c1ktQVJIcllHc2t4c295T0dsMGVLYUxGN05sdUlaUF9GdmcwbWl4VEwwZUFFYVhLQlEtTW4zM3FJNHpiSGEwVjVsX2JhUUVTbnBaOFhIbUZBcFZJTmJiQ2pIbjFtTXZXWHdUR2lPcVZnMjBnSTdxTmdDNzZhZXhuU3N1b3M?oc=5",
+      "name": "Nepalnews.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzFkOGxrUnhiaTFzclNGQ0FGbGlmRjhfeC1kR1ZqbF9BWlMxeVN2MEMySUdZeGIyOVR2WXQzbUJ5cENtM3F4LVBzMXZKWDRCYmxCRXRDemI0NFVSWDhmb0J5ZDVjQV9mcFdsekhEV1Fib1pBRF9fRzdsUThWdnYwbW1RU09Eam5tNWlaNHFCN3JqZEc3VjBidUFMeWFYY3dneDJhdW10LTFrM1JxMGhZY0xUMVM?oc=5",
       "locator": null,
       "published_at": "2026-06-17"
     },
-    "extracted_at": "2026-09-19T09:29:15.949394",
+    "extracted_at": "2026-10-21T10:17:02.064836",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2835,
+    "base_confidence": 0.241,
     "derivation": null
   },
   {
@@ -289,6 +290,57 @@
     "derivation": null
   },
   {
+    "id": "clm_309be87a59",
+    "company_id": "deepseek-ai",
+    "metric": "total_funding",
+    "value": 100000000000.0,
+    "unit": "yuan",
+    "raw_text": "doubles funding round to 100bn yuan",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOejN4cW10eGdiSmNhUWpUd1pZb0hBWFhJNjk4N3ZMNllEeHFDQzJPVHhBczNFU0UzbUFZN1pCNFN6ZzJzcWlEczgyRkJPOWRlclRaTjAtSU00WWFWc0ZGZm1MVWpZLW9MYnBwcFU3cVg0aUpWY0RpaE43aUpEYzY3QmpzeWJmbjE5cEViVVp4U2x1bzd6Tjdzd0tMcEhiUXdfNllPQ3N0UTdZbnZBNHVObVl3RmZZZWk3VklpZktvR2g0Zw?oc=5",
+      "locator": null,
+      "published_at": "2026-10-13"
+    },
+    "extracted_at": "2026-10-30T12:02:43.452733",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_8da62c6e53",
+    "company_id": "deepseek-ai",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": null,
+    "raw_text": "valued at more than $50 bn",
+    "qualifiers": [
+      "unconfirmed",
+      "rounded"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Standard (HK)",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXlId0czTVZzQzU1XzNTcmpYek15NDkwTENpdkQtRzM5UWVISDBOWjIyVmhrRnc3c1ktQVJIcllHc2t4c295T0dsMGVLYUxGN05sdUlaUF9GdmcwbWl4VEwwZUFFYVhLQlEtTW4zM3FJNHpiSGEwVjVsX2JhUUVTbnBaOFhIbUZBcFZJTmJiQ2pIbjFtTXZXWHdUR2lPcVZnMjBnSTdxTmdDNzZhZXhuU3N1b3M?oc=5",
+      "locator": null,
+      "published_at": "2026-06-17"
+    },
+    "extracted_at": "2026-09-19T09:29:15.949394",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2835,
+    "derivation": null
+  },
+  {
     "id": "clm_58ceaf8e5c",
     "company_id": "deepseek-ai",
     "metric": "arr",
@@ -418,58 +470,6 @@
     "extracted_at": "2026-11-02T13:46:40.731910",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
-    "id": "clm_309be87a59",
-    "company_id": "deepseek-ai",
-    "metric": "total_funding",
-    "value": 100000000000.0,
-    "unit": "yuan",
-    "raw_text": "doubles funding round to 100bn yuan",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "The Standard (HK)",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOejN4cW10eGdiSmNhUWpUd1pZb0hBWFhJNjk4N3ZMNllEeHFDQzJPVHhBczNFU0UzbUFZN1pCNFN6ZzJzcWlEczgyRkJPOWRlclRaTjAtSU00WWFWc0ZGZm1MVWpZLW9MYnBwcFU3cVg0aUpWY0RpaE43aUpEYzY3QmpzeWJmbjE5cEViVVp4U2x1bzd6Tjdzd0tMcEhiUXdfNllPQ3N0UTdZbnZBNHVObVl3RmZZZWk3VklpZktvR2g0Zw?oc=5",
-      "locator": null,
-      "published_at": "2026-10-13"
-    },
-    "extracted_at": "2026-10-30T12:02:43.452733",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_0d64bb2755",
-    "company_id": "deepseek-ai",
-    "metric": "valuation",
-    "value": 50000000000.0,
-    "unit": "USD",
-    "raw_text": "DeepSeek valued at more than $50 bn after funding round",
-    "qualifiers": [
-      "unconfirmed",
-      "rounded",
-      "approximate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Nepalnews.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSzFkOGxrUnhiaTFzclNGQ0FGbGlmRjhfeC1kR1ZqbF9BWlMxeVN2MEMySUdZeGIyOVR2WXQzbUJ5cENtM3F4LVBzMXZKWDRCYmxCRXRDemI0NFVSWDhmb0J5ZDVjQV9mcFdsekhEV1Fib1pBRF9fRzdsUThWdnYwbW1RU09Eam5tNWlaNHFCN3JqZEc3VjBidUFMeWFYY3dneDJhdW10LTFrM1JxMGhZY0xUMVM?oc=5",
-      "locator": null,
-      "published_at": "2026-06-17"
-    },
-    "extracted_at": "2026-10-21T10:17:02.064836",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.241,
     "derivation": null
   },
   {
@@ -2387,7 +2387,7 @@
       "locator": null,
       "published_at": "2026-10-27"
     },
-    "extracted_at": "2026-12-12T20:40:45.609352",
+    "extracted_at": "2026-12-13T20:12:52.312531",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

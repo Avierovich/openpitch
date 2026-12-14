@@ -99,7 +99,7 @@
       },
       "as_of": "2026-11-24",
       "estimate_type": "consensus",
-      "confidence": 0.66,
+      "confidence": 0.656,
       "supporting_claims": [
         "clm_678dca508d",
         "clm_19373b6d2b",
@@ -109,10 +109,40 @@
       "contradiction": true,
       "delta": {
         "previous": 1000000000.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2026-11-24"
       },
       "history_ref": "history/devin/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 2000000000.0,
+      "unit": "USD",
+      "range": {
+        "low": 1000000000.0,
+        "high": 2000000000.0
+      },
+      "as_of": "2026-09-09",
+      "estimate_type": "consensus",
+      "confidence": 0.927,
+      "supporting_claims": [
+        "clm_703cda8563",
+        "clm_0e1fd3c94a",
+        "clm_cda6a88752",
+        "clm_cd9b1ed880",
+        "clm_6c323274d8",
+        "clm_066b993098"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 2000000000.0,
+        "change_pct": -0.0,
+        "since": "2026-09-09"
+      },
+      "history_ref": "history/devin/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -138,40 +168,10 @@
       "contradiction": false,
       "delta": {
         "previous": 1000000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-09-13"
       },
       "history_ref": "history/devin/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 2000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1000000000.0,
-        "high": 2000000000.0
-      },
-      "as_of": "2026-09-09",
-      "estimate_type": "consensus",
-      "confidence": 0.928,
-      "supporting_claims": [
-        "clm_703cda8563",
-        "clm_0e1fd3c94a",
-        "clm_cda6a88752",
-        "clm_cd9b1ed880",
-        "clm_6c323274d8",
-        "clm_066b993098"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-09-09"
-      },
-      "history_ref": "history/devin/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -183,7 +183,7 @@
       "range": null,
       "as_of": "2026-11-24",
       "estimate_type": "reported",
-      "confidence": 0.34,
+      "confidence": 0.338,
       "supporting_claims": [
         "clm_36bdd6ef66"
       ],
@@ -221,5 +221,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-14"
 }

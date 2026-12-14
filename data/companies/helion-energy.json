@@ -22,7 +22,7 @@
       },
       "as_of": "2026-06-08",
       "estimate_type": "consensus",
-      "confidence": 0.962,
+      "confidence": 0.961,
       "supporting_claims": [
         "clm_fa1ca25dfb",
         "clm_1a9e9ccc7a",
@@ -61,8 +61,8 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_bc73d753ed",
-        "clm_d9b4f60a43",
         "clm_1407cd0069",
+        "clm_d9b4f60a43",
         "clm_9a24a0d9b3",
         "clm_4b164dda40",
         "clm_7a6ea93bc7",
@@ -98,35 +98,6 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 453593080.91,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-06-08",
-      "estimate_type": "consensus",
-      "confidence": 0.79,
-      "supporting_claims": [
-        "clm_0509cb482b",
-        "clm_fd78978f46",
-        "clm_5859e3f0a6",
-        "clm_ec7784c5af",
-        "clm_50496f000a",
-        "clm_adba20c2c5",
-        "clm_d3dc4cc1ce",
-        "clm_6d02d79cd0"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 453593080.91,
-        "change_pct": 0.0,
-        "since": "2026-06-08"
-      },
-      "history_ref": "history/helion-energy/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "latest_round": {
       "metric": "latest_round",
       "value": 7.0,
@@ -148,7 +119,36 @@
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
+    },
+    "total_funding": {
+      "metric": "total_funding",
+      "value": 453593080.91,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-06-08",
+      "estimate_type": "consensus",
+      "confidence": 0.789,
+      "supporting_claims": [
+        "clm_0509cb482b",
+        "clm_fd78978f46",
+        "clm_5859e3f0a6",
+        "clm_ec7784c5af",
+        "clm_50496f000a",
+        "clm_adba20c2c5",
+        "clm_d3dc4cc1ce",
+        "clm_6d02d79cd0"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 453593080.91,
+        "change_pct": 0.0,
+        "since": "2026-06-08"
+      },
+      "history_ref": "history/helion-energy/total_funding.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-14"
 }

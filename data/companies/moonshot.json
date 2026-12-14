@@ -47,7 +47,7 @@
     },
     "valuation": {
       "metric": "valuation",
-      "value": 33168733295.34,
+      "value": 33122728077.78,
       "unit": "USD",
       "range": {
         "low": 3500000000.0,
@@ -58,8 +58,9 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_9e78645bae",
-        "clm_d785154228",
         "clm_7be716e5b8",
+        "clm_d785154228",
+        "clm_8254cc997b",
         "clm_4dc677a0a0",
         "clm_bcc238024e",
         "clm_2dfa250dab",
@@ -90,7 +91,7 @@
       "contradiction": true,
       "delta": {
         "previous": 33168733295.34,
-        "change_pct": 0.0,
+        "change_pct": -0.1,
         "since": "2026-09-29"
       },
       "history_ref": "history/moonshot/valuation.jsonl",
@@ -105,7 +106,7 @@
       "range": null,
       "as_of": "2026-05-07",
       "estimate_type": "consensus",
-      "confidence": 0.231,
+      "confidence": 0.23,
       "supporting_claims": [
         "clm_348cf6bfec",
         "clm_87df7a759e",
@@ -132,7 +133,7 @@
       },
       "as_of": "2026-07-30",
       "estimate_type": "consensus",
-      "confidence": 0.952,
+      "confidence": 0.951,
       "supporting_claims": [
         "clm_401c0e9aad",
         "clm_0cc06da7e3",
@@ -146,7 +147,7 @@
       "contradiction": false,
       "delta": {
         "previous": 3500000000.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2026-07-30"
       },
       "history_ref": "history/moonshot/round_amount.jsonl",
@@ -164,7 +165,7 @@
       },
       "as_of": "2026-07-29",
       "estimate_type": "consensus",
-      "confidence": 0.943,
+      "confidence": 0.942,
       "supporting_claims": [
         "clm_da056e95ee",
         "clm_182894d9c5",
@@ -190,7 +191,7 @@
       "range": null,
       "as_of": "2026-07-30",
       "estimate_type": "reported",
-      "confidence": 0.082,
+      "confidence": 0.081,
       "supporting_claims": [
         "drv_fde74173bd"
       ],
@@ -206,5 +207,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-13"
+  "last_updated": "2026-12-14"
 }

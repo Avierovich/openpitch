@@ -102,14 +102,14 @@
     "derivation": null
   },
   {
-    "id": "clm_00ef841f43",
+    "id": "clm_d5af4ba0a2",
     "company_id": "ssi",
     "metric": "headcount",
     "value": 50.0,
     "unit": null,
     "raw_text": "roughly 50 employees",
     "qualifiers": [
-      "approximate"
+      "rough"
     ],
     "speaker": {
       "name": null,
@@ -117,18 +117,18 @@
     },
     "source": {
       "type": "news",
-      "name": "moneywise.com",
+      "name": "MoneyWise.com",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQzFKZVJPeDFHOEtJeVgtZk1JYXg1cnVLWXNNbEhlbzRYbXJ1WklHZnAxbnpOOVRONlhzVjVrYWwyMVBFSGlPckxQamtjWVRuY05Ec0IwbHFyTzFRdkV1c1dNdHlHSHVGS2lZNjhGZGNycEZOcThEU2hCUWFtbG1uSVY2aDlYR0M4ekhCdUxCMW1yLXM5U3c?oc=5",
       "locator": null,
       "published_at": "2026-07-29"
     },
-    "extracted_at": "2026-09-16T10:35:49.404557",
+    "extracted_at": "2026-10-20T10:08:21.911749",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.4462,
+    "base_confidence": 0.525,
     "derivation": null
   },
   {
-    "id": "clm_281f570c95",
+    "id": "clm_9e724a3155",
     "company_id": "ssi",
     "metric": "valuation",
     "value": 32000000000.0,
@@ -141,12 +141,12 @@
     },
     "source": {
       "type": "news",
-      "name": "moneywise.com",
+      "name": "MoneyWise.com",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQzFKZVJPeDFHOEtJeVgtZk1JYXg1cnVLWXNNbEhlbzRYbXJ1WklHZnAxbnpOOVRONlhzVjVrYWwyMVBFSGlPckxQamtjWVRuY05Ec0IwbHFyTzFRdkV1c1dNdHlHSHVGS2lZNjhGZGNycEZOcThEU2hCUWFtbG1uSVY2aDlYR0M4ekhCdUxCMW1yLXM5U3c?oc=5",
       "locator": null,
       "published_at": "2026-07-29"
     },
-    "extracted_at": "2026-09-16T10:35:49.404557",
+    "extracted_at": "2026-10-20T10:08:21.911749",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
     "derivation": null
@@ -199,6 +199,56 @@
     "extracted_at": "2026-08-20T05:29:24.095297",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_00ef841f43",
+    "company_id": "ssi",
+    "metric": "headcount",
+    "value": 50.0,
+    "unit": null,
+    "raw_text": "roughly 50 employees",
+    "qualifiers": [
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "moneywise.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQzFKZVJPeDFHOEtJeVgtZk1JYXg1cnVLWXNNbEhlbzRYbXJ1WklHZnAxbnpOOVRONlhzVjVrYWwyMVBFSGlPckxQamtjWVRuY05Ec0IwbHFyTzFRdkV1c1dNdHlHSHVGS2lZNjhGZGNycEZOcThEU2hCUWFtbG1uSVY2aDlYR0M4ekhCdUxCMW1yLXM5U3c?oc=5",
+      "locator": null,
+      "published_at": "2026-07-29"
+    },
+    "extracted_at": "2026-09-16T10:35:49.404557",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.4462,
+    "derivation": null
+  },
+  {
+    "id": "clm_281f570c95",
+    "company_id": "ssi",
+    "metric": "valuation",
+    "value": 32000000000.0,
+    "unit": null,
+    "raw_text": "$32 billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "moneywise.com",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQzFKZVJPeDFHOEtJeVgtZk1JYXg1cnVLWXNNbEhlbzRYbXJ1WklHZnAxbnpOOVRONlhzVjVrYWwyMVBFSGlPckxQamtjWVRuY05Ec0IwbHFyTzFRdkV1c1dNdHlHSHVGS2lZNjhGZGNycEZOcThEU2hCUWFtbG1uSVY2aDlYR0M4ekhCdUxCMW1yLXM5U3c?oc=5",
+      "locator": null,
+      "published_at": "2026-07-29"
+    },
+    "extracted_at": "2026-09-16T10:35:49.404557",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
     "derivation": null
   },
   {
@@ -560,56 +610,6 @@
     "extracted_at": "2026-08-31T12:11:11.881256",
     "extractor_model": "gemini-3.7-flash",
     "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_d5af4ba0a2",
-    "company_id": "ssi",
-    "metric": "headcount",
-    "value": 50.0,
-    "unit": null,
-    "raw_text": "roughly 50 employees",
-    "qualifiers": [
-      "rough"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "MoneyWise.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQzFKZVJPeDFHOEtJeVgtZk1JYXg1cnVLWXNNbEhlbzRYbXJ1WklHZnAxbnpOOVRONlhzVjVrYWwyMVBFSGlPckxQamtjWVRuY05Ec0IwbHFyTzFRdkV1c1dNdHlHSHVGS2lZNjhGZGNycEZOcThEU2hCUWFtbG1uSVY2aDlYR0M4ekhCdUxCMW1yLXM5U3c?oc=5",
-      "locator": null,
-      "published_at": "2026-07-29"
-    },
-    "extracted_at": "2026-10-20T10:08:21.911749",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_9e724a3155",
-    "company_id": "ssi",
-    "metric": "valuation",
-    "value": 32000000000.0,
-    "unit": null,
-    "raw_text": "$32 billion",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "MoneyWise.com",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQzFKZVJPeDFHOEtJeVgtZk1JYXg1cnVLWXNNbEhlbzRYbXJ1WklHZnAxbnpOOVRONlhzVjVrYWwyMVBFSGlPckxQamtjWVRuY05Ec0IwbHFyTzFRdkV1c1dNdHlHSHVGS2lZNjhGZGNycEZOcThEU2hCUWFtbG1uSVY2aDlYR0M4ekhCdUxCMW1yLXM5U3c?oc=5",
-      "locator": null,
-      "published_at": "2026-07-29"
-    },
-    "extracted_at": "2026-10-20T10:08:21.911749",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
     "derivation": null
   },
   {

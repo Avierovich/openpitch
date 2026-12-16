@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-14
+# OpenPitch Data Quality Report - 2026-12-16
 
 ## Summary
 
-- Profiles generated: 722
-- Watchlist candidates: 1497
+- Profiles generated: 727
+- Watchlist candidates: 1525
 - Top-50 cards: 50
-- Profiles with at least one metric: 706
-- Critical issues: 181
+- Profiles with at least one metric: 711
+- Critical issues: 182
 - Warnings: 22
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 773
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 796
 
 ## Top-50 Companies With No Metrics
 
@@ -65,6 +65,7 @@ None.
 - Atoms
 - Attio
 - AttoTude
+- Aurascape
 - Auterion
 - Autograph
 - Axelera AI
@@ -214,7 +215,7 @@ None.
 - Kargo: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Pika: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 
-Malformed values withheld by the shape rule: latest_round: 362, notable_customers: 29.
+Malformed values withheld by the shape rule: latest_round: 365, notable_customers: 30.
 
 ## Single-Source Core Metrics
 

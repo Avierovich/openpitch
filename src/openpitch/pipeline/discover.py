@@ -275,6 +275,28 @@ def _curated_ids() -> set[str]:
     return {c["id"] for grp in ("companies", "mena") for c in (data.get(grp) or []) if c.get("id")}
 
 
+# Verified name collision. Keep the existing legal-company ID so stored data does not move.
+_MANIFEST_IDENTITIES = {
+    "manifest.law": ("manifest", "Manifest OS", "manifest.law"),
+    "manifestos.com": ("manifest", "Manifest OS", "manifest.law"),
+    "manifest.sh": ("manifest-harbor", "Manifest (Harbor)", "manifest.sh"),
+}
+
+
+def _resolve_manifest(candidate: dict) -> dict:
+    """Use an exact, verified hostname, not a name-only guess, for the two Manifests."""
+    value = (candidate.get("domain") or "").strip()
+    try:
+        host = urllib.parse.urlsplit(value if "://" in value else f"//{value}").hostname or ""
+    except ValueError:
+        return candidate
+    identity = _MANIFEST_IDENTITIES.get(host.removeprefix("www.").rstrip("."))
+    if identity is None:
+        return candidate
+    cid, name, domain = identity
+    return {**candidate, "id": cid, "name": name, "domain": domain}
+
+
 def merge_discovered(found: list[dict]) -> int:
     """Append genuinely-new candidates to config/discovered.yaml. Returns count added.
 
@@ -287,7 +309,8 @@ def merge_discovered(found: list[dict]) -> int:
     have = {c["id"] for c in data["companies"]} | _curated_ids()
     public = _public_company_names()  # one network fetch per run; {} if unavailable
     new = []
-    for c in found:
+    for candidate in found:
+        c = _resolve_manifest(candidate)
         cid = c.get("id", "")
         if not cid or cid in have:
             continue

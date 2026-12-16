@@ -49,6 +49,15 @@ companies:
   - { id: dmatrix,           name: d-Matrix,               category: ai-infra, domain: d-matrix.ai }
   - { id: etched,            name: Etched,                 category: ai-infra, domain: etched.com }
 
+  # Distinct from legal-tech Manifest OS (discovered ID: manifest).
+  # Company: https://www.manifest.sh/ | Investor: https://a16z.com/announcement/investing-in-manifest/
+  - id: manifest-harbor
+    name: Manifest (Harbor)
+    category: data-eval
+    subcategory: evaluation
+    domain: manifest.sh
+    summary: Builds Harbor, a framework for defining and running AI evaluations.
+
   # ── Vector / data / RAG infrastructure ───────────────────────────────
   - { id: pinecone,          name: Pinecone,               category: vector-data, domain: pinecone.io }
   - { id: weaviate,          name: Weaviate,               category: vector-data, domain: weaviate.io }

@@ -9,7 +9,8 @@ from __future__ import annotations
 
 import math
 
-from ..config import load_scoring
+from ..company_identity import canonical_ranking
+from ..config import load_issuer_aliases, load_scoring
 from ..models import Company
 
 
@@ -31,11 +32,11 @@ def select_universe(
     size = size or int(cfg.get("universe_size", 50))
 
     for c in companies:
-        if c.listing is not None:
-            c.in_universe = False
-            c.universe_rank = None
-            c.vc_attention_score = None
-    scored = sorted((c for c in companies if c.listing is None), key=_signal, reverse=True)
+        c.in_universe = False
+        c.universe_rank = None
+        c.vc_attention_score = None
+    issuers = canonical_ranking(companies, load_issuer_aliases())
+    scored = sorted((c for c in issuers if c.listing is None), key=_signal, reverse=True)
     raw = [_signal(c) for c in scored]
     hi = max(raw) if raw else 0.0
     for rank, c in enumerate(scored, start=1):

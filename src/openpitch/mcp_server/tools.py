@@ -8,7 +8,8 @@ from __future__ import annotations
 
 from .. import serving_gate as gate
 from .. import store
-from ..config import load_metrics, metric_keys
+from ..company_identity import canonical_ranking
+from ..config import load_issuer_aliases, load_metrics, metric_keys
 from ..reconcile.confidence import base_confidence, current_confidence
 
 _TODAY = None  # injected for deterministic tests via _today()
@@ -56,7 +57,8 @@ def _headline(company, verdicts: dict | None = None) -> dict:
 
 def list_companies(filter: str | None = None, segment: str = "all",
                    sort_by: str = "universe_rank", limit: int = 50) -> dict:
-    comps = [c for c in store.read_all_companies() if c.listing is None]
+    aliases = load_issuer_aliases()
+    comps = [c for c in canonical_ranking(store.read_all_companies(), aliases) if c.listing is None]
     if segment in ("global", "mena"):
         comps = [c for c in comps if (c.segment or "global") == segment]
     if filter:

@@ -19,6 +19,8 @@ import os
 import re
 from dataclasses import dataclass
 
+from .funding_semantics import funding_mislabel
+
 GATE_VERSION = "1"
 WITHHOLD, CAUTION = "withhold", "caution"
 
@@ -188,6 +190,15 @@ def assess(company, claims=None) -> dict[str, Verdict]:
 
     def held(m) -> bool:
         return m in out and out[m].action == WITHHOLD
+
+    # Hide old mislabeled figures without deleting the historical source claims.
+    for metric in ("total_funding", "round_amount"):
+        if rv := M.get(metric):
+            evidence = [by_id.get(cid) for cid in rv.supporting_claims]
+            if evidence and all(c and funding_mislabel(metric, c.raw_text) for c in evidence):
+                hold(metric, "funding_scope",
+                     "the cited evidence describes a different type of funding figure",
+                     ev=rv.supporting_claims)
 
     # Confidence floor (off by default; see the config for why).
     floor = float(cfg["min_confidence"])

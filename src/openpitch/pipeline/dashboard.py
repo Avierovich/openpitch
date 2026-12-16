@@ -13,7 +13,8 @@ from datetime import date
 
 from .. import serving_gate as gate
 from .. import store
-from ..config import load_metrics, load_scoring, load_watchlist
+from ..company_identity import canonical_ranking, company_host
+from ..config import load_issuer_aliases, load_metrics, load_scoring, load_watchlist
 from ..paths import REPO_ROOT
 from .quality import render_html, write_report
 
@@ -108,9 +109,6 @@ def _band(c: float) -> str:
     return "high" if c >= 0.75 else "medium" if c >= 0.5 else "low"
 
 
-CURRENT_YEAR = date.today().year
-
-
 def _status_html(rv) -> str:
     """Differentiate a fresh 'in talks' mark from the last confirmed figure, so
     recency (the headline) and credibility (the confirmed anchor) both show."""
@@ -181,14 +179,17 @@ def _site_url(website: str | None) -> str:
 
 
 def _year_badge(as_of) -> str:
-    """Show the data point's year; highlight it (amber) when older than the current
-    year — in startup valuations a figure from a prior year is materially stale."""
-    yr = str(as_of)[:4] if as_of else ""
-    if not (yr.isdigit()):
+    """Show source date; age is relative, not a January-to-December switch."""
+    try:
+        observed = date.fromisoformat(str(as_of)[:10])
+    except ValueError:
         return ""
-    cls = "yr old" if int(yr) < CURRENT_YEAR else "yr"
-    title = f"as of {as_of} — older than {CURRENT_YEAR}" if int(yr) < CURRENT_YEAR else f"as of {as_of}"
-    return f'<span class="{cls}" title="{title}">{yr}</span>'
+    age = (date.today() - observed).days
+    stale = age > 90
+    cls = "yr old" if stale else "yr"
+    title = f"as of {observed}" + ("; source date over 90 days old" if stale else "")
+    label = f"{observed:%b} {observed.day}, {observed.year}"
+    return f'<span class="{cls}" title="{title}">{label}</span>'
 
 
 def _gated_html(v, value_html: str) -> str:
@@ -442,20 +443,26 @@ def build() -> str:
     # Serving gate: one verdict map per company, shared by sort, cards, pages and map.
     verdicts = ({c.id: gate.guarded(c, store.read_claims) for c in companies_raw}
                 if gate.enabled() else {})
+    aliases = load_issuer_aliases()
+    issuers = canonical_ranking(companies_raw, aliases)
     companies = sorted(
-        (c for c in companies_raw if c.listing is None),
+        (c for c in issuers if c.listing is None),
         key=lambda c: (-_metric_number(c, "valuation", verdicts.get(c.id)), c.universe_rank or 1e9, c.name),
     )
     universe_size = int(load_scoring().get("universe_size", 50))
-    sourced_ids = {c.id for c in companies}
+    sourced_ids = {c.id for c in companies_raw}
+    seen_hosts = {h for c in issuers if (h := company_host(c.website))}
     display_companies = [(rank, c) for rank, c in enumerate(companies[:universe_size], start=1)]
     next_rank = len(display_companies) + 1
     pending = []
     for meta in load_watchlist():
         if next_rank > universe_size:
             break
-        if meta["id"] in sourced_ids:
+        host = company_host(meta.get("domain"))
+        if meta["id"] in sourced_ids or meta["id"] in aliases or host in seen_hosts:
             continue
+        if host:
+            seen_hosts.add(host)
         pending.append((next_rank, meta))
         next_rank += 1
 

@@ -104,10 +104,10 @@ def test_converted_value_with_stale_currency_label_is_only_cautioned():
 
 
 def test_near_parity_currency_unconverted_vs_already_converted():
-    raw = _cl("c1", "total_funding", 13e6, unit="EUR", raw="raised €13 million")
+    raw = _cl("c1", "total_funding", 13e6, unit="EUR", raw="raised €13 million in total funding")
     assert _rule(g.assess(_co(total_funding=_rv("total_funding", 13e6, claims=[raw])), [raw]), "total_funding") \
         == (g.CAUTION, "currency_unverified")
-    conv = _cl("c2", "total_funding", 14.04e6, unit="EUR", raw="raised €13 million")
+    conv = _cl("c2", "total_funding", 14.04e6, unit="EUR", raw="raised €13 million in total funding")
     assert _rule(g.assess(_co(total_funding=_rv("total_funding", 14.04e6, claims=[conv])), [conv]), "total_funding") \
         == (g.CAUTION, "currency_label_mismatch")
 
@@ -173,7 +173,7 @@ def test_stale_derivation_never_quotes_a_withheld_metric():
     # valuation must not carry a caution that names the withheld 4e9.
     old = _cl("v_old", "valuation", 2e10)
     cur = _cl("v_cur", "valuation", 4e9)
-    tf = _cl("tf", "total_funding", 1.2e10)
+    tf = _cl("tf", "total_funding", 1.2e10, raw="$12 billion total funding")
     ar = _cl("ar", "arr", 1e9)
     d = _cl("d1", "revenue_multiple", 20, inputs=["v_old", "ar"])
     v = g.assess(_co(valuation=_rv("valuation", 4e9, conf=0.3, claims=[cur]),

@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-16
+# OpenPitch Data Quality Report - 2026-12-17
 
 ## Summary
 
 - Profiles generated: 727
-- Watchlist candidates: 1525
+- Watchlist candidates: 1526
 - Top-50 cards: 50
 - Profiles with at least one metric: 711
 - Critical issues: 182
-- Warnings: 22
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 796
+- Warnings: 21
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 797
 
 ## Top-50 Companies With No Metrics
 
@@ -227,7 +227,6 @@ Malformed values withheld by the shape rule: latest_round: 365, notable_customer
 - Devin: headcount
 - Figure AI: headcount
 - Figure AI: headcount
-- Applied Intuition: headcount
 - Scale AI: headcount
 - Mercor: headcount
 - Fireworks AI: arr

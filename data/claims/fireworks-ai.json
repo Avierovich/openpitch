@@ -195,6 +195,57 @@
     "derivation": null
   },
   {
+    "id": "clm_3d859eaa0e",
+    "company_id": "fireworks-ai",
+    "metric": "valuation",
+    "value": 32000000000.0,
+    "unit": "USD",
+    "raw_text": "at near $32B valuation",
+    "qualifiers": [
+      "unconfirmed",
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX2I5TThUOFpsczNqdWtUc1RFa3ZGRFp3RTh3U2Z6UENWaE12YUw2Y0prZzZZbHA2bnpJUE1zaVdjeFNkbVlfV3F6V3pmSi1vdkluVHJrcXpTbjI5eXJ1YlFjUTVfWU9FdkZ6X0ZMcGV6cFhOakJXZDBkVnJ5NFVaa1B0TDBFVS1XajZnc0NmQnNZMWpJVEttNWRTd29pT0pFUjEzNmZVTVlKcjQ?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2026-12-17T12:28:35.293517",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2677,
+    "derivation": null
+  },
+  {
+    "id": "clm_7ffc53f70a",
+    "company_id": "fireworks-ai",
+    "metric": "open_roles",
+    "value": 104.0,
+    "unit": "count",
+    "raw_text": "Showing 104 positions",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "fireworks.ai",
+      "url": "https://fireworks.ai/careers",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-17T12:28:35.293517",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.25,
+    "derivation": null
+  },
+  {
     "id": "clm_688bf0c936",
     "company_id": "fireworks-ai",
     "metric": "valuation",
@@ -386,30 +437,6 @@
       "type": "web",
       "name": "fireworks.ai",
       "url": "https://fireworks.ai",
-      "locator": null,
-      "published_at": null
-    },
-    "extracted_at": "2026-12-05T14:15:59.379048",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.25,
-    "derivation": null
-  },
-  {
-    "id": "clm_7ffc53f70a",
-    "company_id": "fireworks-ai",
-    "metric": "open_roles",
-    "value": 104.0,
-    "unit": "positions",
-    "raw_text": "Showing 104 positions",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "web",
-      "name": "fireworks.ai",
-      "url": "https://fireworks.ai/careers",
       "locator": null,
       "published_at": null
     },

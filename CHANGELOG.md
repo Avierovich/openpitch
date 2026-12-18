@@ -6,6 +6,14 @@ All notable changes to OpenPitch are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.5] - 2026-12-18
+
+### Fixed
+- `uvx openpitch-mcp` works again on a fresh install. The `mcp` dependency was
+  unbounded (`mcp>=1.2`), and mcp 2.x renamed FastMCP, so new installs crashed on
+  startup with a misleading "'mcp' package is required" message. Pinned to `mcp<2`
+  until the server migrates to the 2.x API.
+
 ## [0.1.4] - 2026-11-19
 
 ### Fixed

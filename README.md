@@ -1,6 +1,8 @@
 <div align="center">
 
-# 🪧 OpenPitch
+<img src="docs/brand/openpitch-icon.svg" alt="OpenPitch" width="96" height="96">
+
+# OpenPitch
 
 **The open, real-time intelligence layer for AI startups — that any agent can build on.**
 

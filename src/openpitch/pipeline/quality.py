@@ -280,6 +280,7 @@ def render_html(snapshot: QualitySnapshot) -> str:
 <html>
 <head>
   <meta charset="utf-8">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%20400%20400'%3E%3Crect%20width='400'%20height='400'%20rx='92'%20fill='%230B0D12'/%3E%3Cpath%20d='M120%20206l54%2056%20106-130'%20fill='none'%20stroke='%232F6BFF'%20stroke-width='44'%20stroke-linecap='round'%20stroke-linejoin='round'/%3E%3C/svg%3E">
   <title>OpenPitch Data Quality</title>
   <style>
     body{{margin:0;background:#0f1320;color:#e8ecf5;font:15px/1.5 -apple-system,Segoe UI,Roboto,sans-serif}}

@@ -6,7 +6,9 @@ from __future__ import annotations
 import json
 import re
 from datetime import date, datetime
+from html import unescape
 from pathlib import Path
+from types import SimpleNamespace
 
 import pytest
 import yaml
@@ -378,3 +380,53 @@ def test_dashboard_never_renders_or_sorts_by_a_withheld_figure(data_dir):
     assert f'<span class="v">{dashboard._money(BAD)}' not in page
     assert not _mentions(card, BAD)
     assert "No resolved valuations yet" in dashboard._market_map([c], {"acme": v})
+    feed = dashboard._llms_full_txt(SimpleNamespace(total_profiles=1), [(1, c)], {"acme": v})
+    assert not _mentions(feed, BAD)
+
+
+def test_geo_surfaces_keep_uncertainty_and_count_only_supporting_sources(data_dir):
+    def claim(cid, amount, outlet, day=AS_OF, inputs=None):
+        cl = _cl(cid, "valuation", amount, unit="USD", inputs=inputs)
+        cl.source.name = outlet
+        cl.source.published_at = day
+        return cl
+
+    rumor = claim("rumor", 15e9, "Outlet A")
+    duplicate = claim("duplicate", 15e9, " outlet  A ")
+    second = claim("second", 15e9, "Outlet B")
+    confirmed = claim("confirmed", 4e9, "Issuer", date(2026, 5, 7))
+    conflict = claim("contradiction", 8e9, "Outlet C")
+    derived = claim("derived", 15e9, "Calculated", inputs=["rumor"])
+    support = (rumor, duplicate, second, derived)
+    rv = _rv("valuation", 15e9, claims=support, unit="USD", unconfirmed=True,
+             confirmed_value=4e9, confirmed_as_of=date(2026, 5, 7))
+    arr_claim = _cl("arr", "arr", 95e6, unit="USD")
+    arr = _rv("arr", 95e6, claims=(arr_claim,), unit="USD")
+    arr.as_of = date(2026, 9, 1)
+    c = _co(valuation=rv, arr=arr)
+    store.write_claims(c.id, [*support, confirmed, conflict, arr_claim])
+
+    page = dashboard._company_page(c, 1)
+    title = re.search(r'<meta name="description" content="([^"]*)"', page)
+    lead = re.search(r'<p class="desc">(.*?)</p>', page)
+    json_ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', page)
+    assert title and lead and json_ld
+    faq = json.loads(json_ld[1])["@graph"][0]["mainEntity"]
+    valuation = faq[0]["acceptedAnswer"]["text"]
+    feed = dashboard._llms_full_txt(SimpleNamespace(total_profiles=1), [(1, c)], {})
+
+    qualified = "$15.0B (unconfirmed, in talks; last confirmed: $4.0B as of 2026-05-07)"
+    for surface in (unescape(title[1]), unescape(lead[1]), valuation, feed):
+        assert qualified in surface
+    for surface in (unescape(lead[1]), valuation, feed):
+        assert "as of 2026-11-18, confidence 0.5, 2 supporting public sources" in surface
+        assert "$8.0B" not in surface
+    assert "as of 2026-09-01, confidence 0.5, 1 supporting public source" in faq[1]["acceptedAnswer"]["text"]
+
+
+def test_geo_unconfirmed_value_without_anchor_does_not_invent_one(data_dir):
+    c = _co(valuation=_rv("valuation", 15e9, unit="USD", unconfirmed=True))
+    feed = dashboard._llms_full_txt(SimpleNamespace(total_profiles=1), [(1, c)], {})
+    assert "$15.0B (unconfirmed, in talks)" in feed
+    assert "last confirmed" not in feed
+    assert "supporting public source" not in feed

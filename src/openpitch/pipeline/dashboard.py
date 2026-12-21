@@ -52,6 +52,10 @@ h1{font-size:26px;margin:0 0 4px}.sub{color:var(--mut);margin:0 0 24px}
 .maplabel{color:var(--mut);font-size:13px}
 .maptrack{background:#141929;border:1px solid #232a40;border-radius:6px;height:20px;overflow:hidden}
 .mapbar{background:var(--acc);height:100%;min-width:2px}
+table{border-collapse:collapse;width:100%;margin:16px 0}
+th,td{text-align:left;padding:8px 10px;border-bottom:1px solid #232a40;font-size:14px;vertical-align:top}
+th{color:var(--mut);font-weight:600}td.op{color:#7fd1c1}
+.lead{font-size:16px;line-height:1.55;margin:14px 0}
 """
 
 _JS = """
@@ -306,22 +310,34 @@ def _pending_card(meta: dict, display_rank: int) -> str:
     )
 
 
+_FAQ_Q = {
+    "valuation": "What is {name}'s valuation?",
+    "arr": "What is {name}'s ARR (annual recurring revenue)?",
+    "total_funding": "How much funding has {name} raised?",
+}
+
+
 def _company_page(c, display_rank: int | None = None, verdicts: dict | None = None) -> str:
     rank = display_rank or c.universe_rank
     verdicts = verdicts or {}
+    claims = store.read_claims(c.id)  # read once, group per metric below
+    by_metric: dict[str, list] = {}
+    for cl in claims:
+        if cl.source.type.value != "derived":
+            by_metric.setdefault(cl.metric, []).append(cl)
     blocks = ""
+    facts = []  # (label, value_str, confidence, as_of, n_sources) for served numeric metrics
     for m, rv in c.metrics.items():
         v = verdicts.get(m)
         srcs = ""
-        for cl in store.read_claims(c.id):
-            if cl.metric == m and cl.source.type.value != "derived":
-                # Escape everything crawled/LLM-produced (name, url, raw_text) — this page
-                # ships to public Pages, and a crafted article must not inject markup.
-                sname = escape(cl.source.name)
-                url = cl.source.url or ""
-                link = (f'<a href="{escape(url, quote=True)}">{sname}</a>'
-                        if url.startswith(("http://", "https://")) else sname)
-                srcs += f'<div class="src">↳ {link} · {cl.source.type.value} · {cl.source.published_at or "n.d."} — "{escape(cl.raw_text)}"</div>'
+        for cl in by_metric.get(m, []):
+            # Escape everything crawled/LLM-produced (name, url, raw_text) — this page
+            # ships to public Pages, and a crafted article must not inject markup.
+            sname = escape(cl.source.name)
+            url = cl.source.url or ""
+            link = (f'<a href="{escape(url, quote=True)}">{sname}</a>'
+                    if url.startswith(("http://", "https://")) else sname)
+            srcs += f'<div class="src">↳ {link} · {cl.source.type.value} · {cl.source.published_at or "n.d."} — "{escape(cl.raw_text)}"</div>'
         warn = ' <span class="warn">⚑ public-source discrepancy</span>' if rv.contradiction else ""
         if gate.withheld(verdicts, m):
             # No figure, range or sparkline; the sources stay as the audit trail.
@@ -330,6 +346,8 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
             val = _money(rv.value) if rv.unit == "USD" else (f"{rv.value:,.0f}" if isinstance(rv.value, (int, float)) else rv.value)
             body = _gated_html(v, f'{val}{_status_html(rv)} <span class="conf">[{rv.estimate_type.value} · conf {rv.confidence}]</span>'
                                   f'{_year_badge(rv.as_of)}{_range_bar(rv)}{_sparkline(c.id, m)}')
+            if c.listing is None and isinstance(rv.value, (int, float)) and by_metric.get(m):
+                facts.append((_metric_label(m), str(val), rv.confidence, rv.as_of, len(by_metric.get(m, [])), m))
         blocks += (f'<div class="card"><div class="m"><span class="k">{_metric_label(m)}{warn}</span>'
                    f'<span class="v">{body}</span></div>{srcs}</div>')
     classification = (
@@ -347,10 +365,62 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
         )
         archive = ('<h2>Historical private-company data</h2>'
                    '<p>Valuation figures below are historical private estimates, not market cap.</p>')
-    return _html(f"{escape(c.name)} — OpenPitch", f'<a href="../index.html">← all companies</a><h1>{escape(c.name)}</h1>'
-                 f'<p class="sub">{classification}</p>'
-                 f'{("<p class=" + chr(34) + "desc" + chr(34) + ">" + escape(c.summary) + "</p>") if c.summary else ""}'
-                 f'{archive}<div class="grid">{blocks}</div>{_DISCLAIMER}')
+
+    # Headline metrics first (valuation, ARR, funding), the queries answer engines serve.
+    order = {"valuation": 0, "arr": 1, "total_funding": 2}
+    facts.sort(key=lambda f: order.get(f[5], 9))
+
+    # Declarative lead sentence: GEO engines extract sourced, stated facts more reliably
+    # than they parse tables, so one plain sentence carries the numbers up top.
+    name = escape(c.name)
+    if c.listing:
+        lead = ""
+        meta_desc = f"{c.name}: historical private-company data, not market cap."
+    elif facts:
+        parts = ", ".join(f"{escape(lbl)} {escape(val)} (as of {ao}, confidence {conf}, {n} source{'s' if n != 1 else ''})"
+                           for lbl, val, conf, ao, n, _k in facts)
+        lead = (f'<p class="desc">OpenPitch’s sourced '
+                f'consensus for {name}: {parts}. Every figure is public-source and confidence-scored, refreshed daily.</p>')
+        meta_desc = f"{c.name}: " + "; ".join(f"{lbl} {val}" for lbl, val, *_ in facts[:3]) + \
+                    ". Sourced, confidence-scored AI-startup data on OpenPitch."
+    else:
+        lead = f'<p class="desc">{name}: sources checked, no confident metric yet. OpenPitch tracks it and updates daily.</p>'
+        meta_desc = f"{c.name}: sourced, confidence-scored AI-startup intelligence on OpenPitch."
+
+    # FAQPage + Organization JSON-LD — the structured counterpart of the lead sentence.
+    site = _site_url(c.website)
+    qa = []
+    for lbl, val, conf, ao, n, key in facts:
+        q = _FAQ_Q.get(key, "What is {name}'s " + lbl + "?").format(name=c.name)
+        ans = (f"As of {ao}, OpenPitch’s sourced consensus for {c.name}'s {lbl} is {val} "
+               f"(confidence {conf}, from {n} public source{'s' if n != 1 else ''}). "
+               "Probabilistic public-source data, not audited.")
+        qa.append({"@type": "Question", "name": q,
+                   "acceptedAnswer": {"@type": "Answer", "text": ans}})
+    graph = []
+    if qa:
+        graph.append({"@type": "FAQPage", "mainEntity": qa})
+    org = {"@type": "Organization", "name": c.name}
+    if site:
+        org["url"] = site
+        org["sameAs"] = [site]
+    if c.summary:
+        org["description"] = c.summary
+    graph.append(org)
+    ld = ('<script type="application/ld+json">'
+          + json.dumps({"@context": "https://schema.org", "@graph": graph}).replace("</", "<\\/")
+          + "</script>")
+
+    canonical = f"{_SITE}/company/{c.id}.html"
+    return _html(
+        (f"{c.name} historical company data — OpenPitch" if c.listing else
+         f"{c.name} valuation, ARR & funding — OpenPitch"),
+        f'<a href="../index.html">← all companies</a><h1>{name}</h1>'
+        f'<p class="sub">{classification}</p>'
+        f'{archive if c.listing else lead}'
+        f'<div class="grid">{blocks}</div>{_DISCLAIMER}',
+        head=ld, description=meta_desc, canonical=canonical,
+    )
 
 
 _DISCLAIMER = ('<div class="disc">OpenPitch is public-source, probabilistic intelligence — '
@@ -358,9 +428,25 @@ _DISCLAIMER = ('<div class="disc">OpenPitch is public-source, probabilistic inte
                'Not audited data, not investment advice. See methodology &amp; corrections.</div>')
 
 
-def _html(title: str, body: str, head: str = "") -> str:
+def _html(title: str, body: str, head: str = "", *, description: str = "", canonical: str = "") -> str:
     favicon = "data:image/svg+xml,%3Csvg%20width%3D%22400%22%20height%3D%22400%22%20viewBox%3D%220%200%20400%20400%22%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20role%3D%22img%22%20aria-label%3D%22OpenPitch%20icon%22%3E%3Crect%20width%3D%22400%22%20height%3D%22400%22%20rx%3D%2292%22%20fill%3D%22%2315130F%22%2F%3E%3Cpath%20transform%3D%22translate%2869.13%2C302.08%29%20scale%280.14583%2C-0.14583%29%22%20d%3D%22M729.52001953125%201420Q881.1199340820312%201420%201005.6598815917969%201367.239990234375Q1130.1998291015625%201314.47998046875%201220.3598022460938%201218.4999694824219Q1310.519775390625%201122.5199584960938%201359.259765625%20991.5799560546875Q1407.999755859375%20860.6399536132812%201407.999755859375%20704.719970703125Q1407.999755859375%20541.719970703125%201359.2197570800781%20408.0999755859375Q1310.4397583007812%20274.47998046875%201220.759765625%20178.8599853515625Q1131.0797729492188%2083.239990234375%201007.8797912597656%2031.6199951171875Q884.6798095703125%20-20%20736.3998413085938%20-20Q584.3599243164062%20-20%20459.5999755859375%2032.480010986328125Q334.84002685546875%2084.96002197265625%20244.96005249023438%20181.50003051757812Q155.080078125%20278.0400390625%20106.340087890625%20411.0000305175781Q57.60009765625%20543.9600219726562%2057.60009765625%20705.3599853515625Q57.60009765625%20864.8800048828125%20106.94009399414062%20996.260009765625Q156.28009033203125%201127.6400146484375%20246.52008056640625%201222.2000122070312Q336.76007080078125%201316.760009765625%20459.62005615234375%201368.3800048828125Q582.4800415039062%201420%20729.52001953125%201420ZM1138.16064453125%20502.720703125Q1138.16064453125%20646.440673828125%201113.7406311035156%20778.860595703125Q1089.3206176757812%20911.280517578125%201045.4405822753906%201023.4004211425781Q1001.560546875%201135.5203247070312%20941.7204895019531%201219.0202331542969Q881.8804321289062%201302.5201416015625%20811.2603454589844%201348.7400817871094Q740.6402587890625%201394.9600219726562%20662.64013671875%201394.9600219726562Q562.8798828125%201394.9600219726562%20487.09967041015625%201338.9599304199219Q411.3194580078125%201282.9598388671875%20368.9393310546875%201174.4396667480469Q326.5592041015625%201065.9194946289062%20326.5592041015625%20908.479248046875Q326.5592041015625%20762.519287109375%20350.9192199707031%20628.1993713378906Q375.27923583984375%20493.87945556640625%20419.43927001953125%20380.5795593261719Q463.59930419921875%20267.2796630859375%20523.099365234375%20182.93975830078125Q582.5994262695312%2098.599853515625%20653.9395141601562%2051.819915771484375Q725.2796020507812%205.03997802734375%20803.2797241210938%205.03997802734375Q905.3999633789062%205.03997802734375%20980.7401733398438%2060.2000732421875Q1056.0803833007812%20115.36016845703125%201097.1205139160156%20226.06033325195312Q1138.16064453125%20336.760498046875%201138.16064453125%20502.720703125Z%22%20fill%3D%22%23F6F1E7%22%2F%3E%3Ccircle%20cx%3D%22302.47%22%20cy%3D%22282.08%22%20r%3D%2220%22%20fill%3D%22%232F6BFF%22%2F%3E%3C%2Fsvg%3E"
-    return f"<!doctype html><html><head><meta charset=utf-8><link rel=icon href=\"{favicon}\"><title>{title}</title><style>{_CSS}</style>{head}</head><body><div class=wrap>{body}</div>{_JS}</body></html>"
+    t = escape(title, quote=True)
+    desc = escape(description or ("Free, open, MCP-native intelligence on AI startups: valuations, ARR, "
+                                 "and funding, each figure sourced, dated, and confidence-scored."), quote=True)
+    url = escape(canonical or f"{_SITE}/", quote=True)
+    img = f"{_SITE}/social-preview.png"
+    meta = (
+        '<meta name=viewport content="width=device-width,initial-scale=1">'
+        f'<meta name="description" content="{desc}">'
+        f'<link rel="canonical" href="{url}">'
+        '<meta property="og:type" content="website"><meta property="og:site_name" content="OpenPitch">'
+        f'<meta property="og:title" content="{t}"><meta property="og:description" content="{desc}">'
+        f'<meta property="og:url" content="{url}"><meta property="og:image" content="{img}">'
+        '<meta name="twitter:card" content="summary_large_image">'
+        f'<meta name="twitter:title" content="{t}"><meta name="twitter:description" content="{desc}">'
+        f'<meta name="twitter:image" content="{img}">'
+    )
+    return f"<!doctype html><html lang=en><head><meta charset=utf-8>{meta}<link rel=icon href=\"{favicon}\"><title>{t}</title><style>{_CSS}</style>{head}</head><body><div class=wrap>{body}</div>{_JS}</body></html>"
 
 
 def _agent_card() -> dict:
@@ -466,9 +552,9 @@ def _json_ld(quality) -> str:
     return '<script type="application/ld+json">' + json.dumps(data) + "</script>"
 
 
-def _sitemap(company_ids) -> str:
+def _sitemap(company_ids, extra=()) -> str:
     today = date.today().isoformat()
-    paths = ["", "market.html", "quality.html"] + [f"company/{cid}.html" for cid in company_ids]
+    paths = ["", "market.html", "quality.html"] + list(extra) + [f"company/{cid}.html" for cid in company_ids]
     items = "".join(f"<url><loc>{_SITE}/{p}</loc><lastmod>{today}</lastmod></url>" for p in paths)
     return ('<?xml version="1.0" encoding="UTF-8"?>'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + items + "</urlset>")
@@ -506,11 +592,97 @@ def _market_map(companies, verdicts: dict | None = None) -> str:
                      f'title="median confidence {mc:.2f}"></div></div></div>')
         body = f'<div class="map">{bars}</div>'
     return _html(
-        "OpenPitch — AI market map",
+        "AI startup market map by sector — OpenPitch",
         f'<a href="index.html">← all companies</a><h1>Market map</h1>'
         f'<p class="sub">Total tracked valuation by sector · updated {date.today()}</p>'
         f'{body}<p class="src">Sums only companies with a resolved valuation; each figure is '
-        f'an OpenPitch consensus estimate, not an official market total.</p>{_DISCLAIMER}')
+        f'an OpenPitch consensus estimate, not an official market total.</p>{_DISCLAIMER}',
+        description="Total tracked AI-startup valuation by sector, from OpenPitch's sourced, confidence-scored data.",
+        canonical=f"{_SITE}/market.html")
+
+
+def _llms_full_txt(quality, display_companies, verdicts) -> str:
+    """llms-full.txt — the llms.txt context plus a compact table of current sourced
+    figures, so an answer engine can cite numbers without crawling every page."""
+    lines = []
+    for rank, c in display_companies:
+        vd = verdicts.get(c.id, {})
+        cells = []
+        for m, lbl in (("valuation", "valuation"), ("arr", "ARR"), ("total_funding", "funding")):
+            rv = c.metrics.get(m)
+            if rv and isinstance(rv.value, (int, float)) and not gate.withheld(vd, m):
+                val = _money(rv.value) if rv.unit == "USD" else f"{rv.value:,.0f}"
+                cells.append(f"{lbl} {val} (conf {rv.confidence}, as of {rv.as_of})")
+        if cells:
+            lines.append(f"- #{rank} {c.name} ({c.category or 'ai'}): " + "; ".join(cells))
+    section = "\n## Companies — current sourced figures\n" + "\n".join(lines) + "\n"
+    return _llms_txt(quality) + section
+
+
+_COMPARE = {
+    "pitchbook": {"name": "PitchBook"},
+    "cb-insights": {"name": "CB Insights"},
+    "crunchbase": {"name": "Crunchbase"},
+}
+
+
+def _comparison_pages() -> list[tuple[str, str]]:
+    """HTML comparison pages (OpenPitch vs each incumbent) with FAQ schema. These
+    capture 'free alternative to X' queries that answer engines serve, and the stance
+    stays honest: OpenPitch wins a narrow wedge and loses on breadth and verification."""
+    pages = []
+    for slug, comp in _COMPARE.items():
+        name = comp["name"]
+        rows = [
+            ("Primary use", "See provider for coverage and access", "Public-source AI company research"),
+            ("Price", "Check the provider’s current terms", "Free and open source"),
+            ("Agent access", "Check the provider’s current integrations", "OpenPitch MCP server"),
+            ("Evidence", "Review the provider’s methodology", "Sourced, confidence-scored estimates"),
+        ]
+        trows = "".join(
+            f'<tr><td>{escape(feat)}</td><td>{escape(a)}</td><td class="op">{escape(b)}</td></tr>'
+            for feat, a, b in rows
+        )
+        table = (f'<table><tr><th>Feature</th><th>{escape(name)}</th><th>OpenPitch</th></tr>{trows}</table>')
+        others = " · ".join(
+            f'<a href="openpitch-vs-{s}.html">OpenPitch vs {escape(d["name"])}</a>'
+            for s, d in _COMPARE.items() if s != slug)
+        qa = [
+            (f"Is OpenPitch a free alternative to {name}?",
+             "For focused AI company research, yes. OpenPitch is free and open source, but it does not "
+             "replace full due diligence. Figures are probabilistic estimates, not audited data."),
+            ("How can I query OpenPitch from an AI agent?",
+             "Use the OpenPitch MCP server with a compatible client. No OpenPitch account is required."),
+        ]
+        faq = {"@context": "https://schema.org", "@type": "FAQPage",
+               "mainEntity": [{"@type": "Question", "name": q,
+                               "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in qa]}
+        ld = ('<script type="application/ld+json">' + json.dumps(faq).replace("</", "<\\/") + "</script>")
+        faq_html = "".join(f'<div class="card"><strong>{escape(q)}</strong><p class="desc">{escape(a)}</p></div>'
+                           for q, a in qa)
+        body = (
+            f'<a href="../index.html">← OpenPitch</a><h1>OpenPitch vs {escape(name)}</h1>'
+            f'<p class="lead">OpenPitch is a free, open, MCP-native alternative to {escape(name)} for the AI companies '
+            f'VCs care about. Every valuation, ARR, and funding figure is sourced, dated, and confidence-scored, and '
+            f'you can read it from an AI agent. Use OpenPitch alongside other sources for due diligence.</p>'
+            f'{table}'
+            f'<p class="src">The honest pitch: use OpenPitch for the fast, free, sourced first look, then pull the '
+            f'verified {escape(name)} report before an investment decision.</p>'
+            f'<h2>Try it</h2><p class="desc">No key, no signup:</p>'
+            f'<pre style="background:#141929;border:1px solid #232a40;border-radius:8px;padding:12px;overflow:auto">'
+            f'<code>uvx openpitch-mcp</code></pre>'
+            f'<h2>Common questions</h2><div class="grid">{faq_html}</div>'
+            f'<p class="src">Other comparisons: {others}</p>{_DISCLAIMER}'
+        )
+        html = _html(
+            f"OpenPitch vs {name}: free, open, MCP-native alternative",
+            body, head=ld,
+            description=(f"OpenPitch is a free, open, MCP-native alternative to {name} for sourced, "
+                         "confidence-scored AI-startup valuations, ARR, and funding."),
+            canonical=f"{_SITE}/compare/openpitch-vs-{slug}.html",
+        )
+        pages.append((f"compare/openpitch-vs-{slug}.html", html))
+    return pages
 
 
 def build() -> str:
@@ -585,9 +757,13 @@ def build() -> str:
         f'<div class="toolbar"><label for="sort">Sort</label><select id="sort" data-sort>'
         f'<option value="valuation" selected>Valuation</option><option value="revenue">Revenue (ARR)</option><option value="funding">Total funding</option>'
         f'<option value="coverage">Source coverage</option><option value="category">Category</option><option value="name">Name</option>'
-        f'</select>{filter_html}<a class="maplink" href="market.html">Market map →</a></div>'
+        f'</select>{filter_html}<a class="maplink" href="market.html">Market map →</a>'
+        f'<a class="maplink" href="compare/openpitch-vs-pitchbook.html">Compare →</a></div>'
         f'<div class="grid" data-grid>{cards}</div>',
         head=_json_ld(quality),
+        description=(f"Free, open, sourced AI-startup intelligence: valuations, ARR, and funding for "
+                     f"{quality.total_profiles} companies, each figure confidence-scored and refreshed daily."),
+        canonical=f"{_SITE}/",
     )
     store.atomic_write_text(DIST / "index.html", index)
     store.atomic_write_text(DIST / "market.html", _market_map(companies, verdicts))
@@ -597,9 +773,20 @@ def build() -> str:
         if c.listing is not None:
             store.atomic_write_text(DIST / "company" / f"{c.id}.html",
                                     _company_page(c, verdicts=verdicts.get(c.id)))
+    compare = _comparison_pages()
+    (DIST / "compare").mkdir(parents=True, exist_ok=True)
+    for path, html in compare:
+        store.atomic_write_text(DIST / path, html)
     store.atomic_write_text(DIST / ".well-known" / "agent.json", json.dumps(_agent_card(), indent=2))
     store.atomic_write_text(DIST / "llms.txt", _llms_txt(quality))
+    store.atomic_write_text(DIST / "llms-full.txt", _llms_full_txt(quality, display_companies, verdicts))
     store.atomic_write_text(DIST / "robots.txt", _ROBOTS)
-    store.atomic_write_text(DIST / "sitemap.xml", _sitemap([c.id for _, c in display_companies]))
+    store.atomic_write_text(DIST / "sitemap.xml",
+                            _sitemap([c.id for _, c in display_companies], extra=[p for p, _ in compare]))
     store.atomic_write_text(DIST / "quality.html", render_html(quality))
+    # Copy the social card into dist so og:image resolves on Pages.
+    import shutil
+    brand_img = REPO_ROOT / "docs" / "brand" / "social-preview.png"
+    if brand_img.exists():
+        shutil.copyfile(brand_img, DIST / "social-preview.png")
     return str(DIST)

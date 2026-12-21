@@ -50,7 +50,7 @@ def report(db: Path):
             GROUP BY dimension,label,outcome ORDER BY dimension,SUM(n) DESC,label,outcome
         """)
         return [dict(dimension=d, label=label, outcome=status, count=n)
-                for d, label, status, n in rows if d not in DIMENSIONS or n >= 5]
+                for d, label, status, n in rows if d not in {*DIMENSIONS, "ci_signal"} or n >= 5]
 
 
 def main():

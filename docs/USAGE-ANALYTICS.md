@@ -31,6 +31,34 @@ entry uses the executable from the checkout installed in your environment:
   destination. Never put secrets in this URL. No redirects, retries or offline queue.
   There is no default OpenPitch collection service. Do not enable this for someone else.
 
+### Extended reporting (separate opt-in)
+
+Add `OPENPITCH_USAGE_EXTENDED=1` alongside either mode to enable all three features
+below. The flag alone does nothing. Without it, the original shutdown-only report
+and format stay unchanged. To try it locally, use this server environment:
+
+```json
+{"OPENPITCH_USAGE":"local","OPENPITCH_USAGE_EXTENDED":"1"}
+```
+
+- **Handler time:** counts per tool in four millisecond ranges: `lt10` (<10),
+  `10_99` (10 to <100), `100_999` (100 to <1,000), `ge1000` (1,000 or more).
+  This measures the handler, including failed calls, not end-to-end client latency.
+  No exact time, per-call record or timing by outcome is kept.
+- **CI environment:** `ci_signal` is `detected` if any of `CI`, `GITHUB_ACTIONS`,
+  `GITLAB_CI`, `CIRCLECI`, `BUILDKITE` or `TF_BUILD` is `1` or `true`
+  (case-insensitive), otherwise `not_detected`. No raw flag, provider, build ID,
+  repository or host is sent. This does not override the declared mode. Neither
+  value determines whether a human or bot initiated the work.
+- **Daily batches:** a background worker flushes completed calls every 24 hours
+  while the MCP server runs. On exit only the remaining calls are flushed. Empty
+  intervals send nothing. No external scheduler or process survives server exit.
+
+Separately, `OPENPITCH_USAGE_LOG=1` enables local JSON delivery diagnostics on
+stderr for either enabled mode. Each attempt logs only the event, a local or
+masked HTTPS destination and accepted/failed status. It does not log labels,
+tool inputs, results or exception text. Both extra flags default to off.
+
 To withdraw, remove the mode, URL and optional labels and restart the server.
 Changes to a launcher configuration do not reach an already running process. On normal
 exit the old process can still submit its final batch. Previously aggregated remote
@@ -38,20 +66,32 @@ counts cannot be attributed back to an individual for deletion.
 
 ## What the operator sees
 
-One batch on orderly shutdown of an active process. An idle process sends nothing.
+By default an opted-in active process emits one batch on orderly shutdown.
 Only calls entering the eight registered MCP handlers count. Tool discovery, protocol
 validation failures, downloads and direct Python API calls do not. Abnormal termination,
 a failed delivery or a long-running process can leave the report incomplete. A failed
 call can count as an error. There is no stable identifier or cross-session linkage.
 
-Example without labels:
+Standard report without labels:
 
 ```json
 {"v":1,"calls":{"search":{"ok":3},"get_metric":{"not_found":1,"withheld":1}}}
 ```
 
+Extended report (first active batch):
+
+```json
+{"v":2,"prior":"none","ci_signal":"not_detected","calls":{"search":{"ok":3}},"latency_ms":{"search":{"lt10":2,"10_99":1}}}
+```
+
+Later batches omit all labels, including the CI signal. The field `prior` says only
+whether this process has had no acknowledged batch (`none`), one or more but no
+successful tool call in them (`active`), or at least one successful call in an
+acknowledged batch (`success`). This state is in memory only. Failed batches are
+discarded, not replayed. Lost acknowledgments can cause overcounting.
+
 Allowed outcomes are `ok`, `not_found`, `withheld` and `error` (other statuses or
-exceptions). A count caps at 10,000 per tool/outcome per session. Only the top-level
+exceptions). A count caps at 10,000 per tool/outcome per batch. Only the top-level
 status counts, not the quality of the answer or the number of rows. No prompts,
 arguments, companies, queries, tool output, exception text or local timestamps are sent.
 
@@ -84,7 +124,9 @@ python -m openpitch.mcp_server.usage_cli report --db /var/lib/openpitch/usage.sq
 python -m openpitch.mcp_server.usage_cli purge --db /var/lib/openpitch/usage.sqlite3
 ```
 
-The service binds to loopback on port 8765 and accepts only POST /v1/usage. It
+Upgrade the receiver **before** enabling extended sharing. Both payload versions
+use POST `/v1/usage`; older receivers reject version 2. No automatic downgrade.
+The service binds to loopback on port 8765 and accepts only that POST route. It
 has no network read endpoint. Before sharing an endpoint, put it behind HTTPS,
 disable request/IP/body logging throughout the proxy chain, enforce request rate
 and size limits (2 KiB), and publish the operator, purpose, retention and withdrawal
@@ -92,10 +134,14 @@ instructions. Do not permit query strings. The app disables access logs and does
 trust forwarded IPs. Reports are unauthenticated and can be forged or duplicated.
 Restrict database and backup access. Do not use submission totals as billing records.
 
-Calls are summed by tool and outcome. Active sessions count accepted batches with a
-call; sessions with success count batches containing any ok response. Country, role
-and mode are separate counts of sessions, including an unspecified bucket. The
-local report hides demographic/mode labels below five sessions; this is not a
+Calls are summed by tool and outcome. For extended batches the report also shows
+`latency_ms` by tool with the range in the `outcome` column. Active sessions count
+the first accepted batch per process. Sessions with success count the first
+accepted batch with an `ok` per process. These events can fall on different days
+or in different reporting windows, so their ratio is not a success rate. Country,
+role and mode are separate session counts with an unspecified bucket. CI signal
+counts only extended sessions. The local report hides each of these labels
+below five sessions; this is not a
 guarantee of anonymity or five distinct participants. Never publish sparse totals.
 Day means UTC receipt date. The report covers today plus 29 prior days. Rows expire
 on the next write; schedule the purge command daily on the collector for removal

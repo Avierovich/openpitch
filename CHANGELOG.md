@@ -6,6 +6,13 @@ All notable changes to OpenPitch are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+- A [separate opt-in](docs/USAGE-ANALYTICS.md#extended-reporting-separate-opt-in)
+  for aggregate handler timings, CI detection and daily MCP usage batches.
+  Existing settings retain shutdown-only counts. Upgrade receivers before sending
+  extended reports.
+- Optional local JSON diagnostics with masked collector addresses on stderr.
+
 ## [0.1.6] - 2026-12-21
 
 ### Added

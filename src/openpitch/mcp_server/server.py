@@ -16,7 +16,7 @@ def build_server(session: usage.Session | None = None):
 
     mcp = FastMCP("openpitch")
 
-    # Only explicitly opted-in sessions have counters. No reporting during a tool call.
+    # Only opted-in sessions have counters. No reporting I/O on the tool path.
     def tool(fn):
         handler = session.wrap(fn) if session is not None else fn
         return mcp.tool(annotations=_READONLY)(handler)
@@ -115,6 +115,8 @@ def main() -> None:
             "(or pip install mcp). See README."
         )
     try:
+        if session is not None:
+            session.start()
         server.run()
     finally:
         if session is not None:

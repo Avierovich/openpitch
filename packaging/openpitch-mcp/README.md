@@ -10,4 +10,7 @@ uvx openpitch-mcp
 All functionality lives in the [`openpitch`](https://pypi.org/project/openpitch/) package;
 this wrapper just makes the zero-install command work.
 
+Optional [usage counts](https://github.com/Avierovich/openpitch/blob/main/docs/USAGE-ANALYTICS.md)
+are off by default. Installing this package does not enable reporting.
+
 <!-- mcp-name: io.github.Avierovich/openpitch -->

@@ -32,6 +32,11 @@ Authoritative snapshot — the dated logs below are historical and may be stale.
 
 ## Codex Edits Log
 
+### 2026-12-21 - Optional MCP usage accounting
+
+The usage counters and receiver are off by default. No central service or user tracking
+is configured. See docs/USAGE-ANALYTICS.md and tests/test_mcp_usage.py.
+
 ### 2026-06-13 - Product/strategy documentation expansion
 
 Codex added or enriched the project documentation to reflect that OpenPitch is still in development and should launch only after credible proof assets exist.

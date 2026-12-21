@@ -14,6 +14,11 @@ This document defines the read-only MCP interface for OpenPitch v0.1. The MCP se
 - No-data responses must be explicit.
 - Tool outputs should be stable enough for agents to reason over.
 
+Optional [usage measurement](USAGE-ANALYTICS.md) is disabled by default. It adds
+no MCP tools or parameters and never reports during a call. On graceful exit,
+opted-in processes can store totals locally or send a single aggregate report
+to an explicitly configured HTTPS collector.
+
 Company objects (in `list_companies` / `get_company`) carry the two-level taxonomy:
 `category` (controlled main), `subcategory` (controlled), `specialty` (short tag), and
 `summary` (1–2 sentence business description).

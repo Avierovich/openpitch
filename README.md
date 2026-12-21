@@ -15,7 +15,7 @@
 [![Python](https://img.shields.io/pypi/pyversions/openpitch.svg)](https://pypi.org/project/openpitch/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-> **Status: v0.1.5, functional.** The pipeline, reconciliation engine, MCP server, and
+> **Status: v0.1.6, functional.** The pipeline, reconciliation engine, MCP server, and
 > dashboard all work end-to-end. Coverage and source breadth keep growing via the daily run.
 
 ![Ask your agent — get a sourced, confidence-scored answer](docs/demo/openpitch-demo.gif)
@@ -114,6 +114,7 @@ Ask your agent: *"What's Cognition's ARR, with sources and confidence?"* — it 
 
 ## Docs
 
+- **Optional MCP usage counts**: [consent, local reporting and self-hosting](docs/USAGE-ANALYTICS.md). Off by default; no tracking endpoint is preconfigured.
 - **Trust model** — [methodology](docs/METHODOLOGY.md) · [data policy](docs/DATA-POLICY.md) · [corrections](docs/CORRECTIONS.md)
 - **Interfaces** — [MCP spec](docs/MCP-SPEC.md) · [events spec](docs/EVENTS-SPEC.md)
 - **Architecture** — [full design doc](docs/FRD.md) · more product docs in [`docs/`](docs/)

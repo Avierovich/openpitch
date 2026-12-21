@@ -6,6 +6,8 @@ All notable changes to OpenPitch are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.7] - 2026-12-21
+
 ### Added
 - A [separate opt-in](docs/USAGE-ANALYTICS.md#extended-reporting-separate-opt-in)
   for aggregate handler timings, CI detection and daily MCP usage batches.

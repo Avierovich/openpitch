@@ -317,6 +317,39 @@ _FAQ_Q = {
 }
 
 
+def _summary_value(rv) -> str:
+    """Plain text safe to reuse in HTML metadata, structured answers and llms-full."""
+    val = _money(rv.value) if rv.unit == "USD" else f"{rv.value:,.0f}"
+    if not rv.unconfirmed:
+        return val
+    qualifier = "unconfirmed, in talks"
+    if rv.confirmed_value is not None:
+        anchor = (_money(rv.confirmed_value) if rv.unit == "USD"
+                  else f"{rv.confirmed_value:,.0f}")
+        anchor_date = f" as of {rv.confirmed_as_of}" if rv.confirmed_as_of else ""
+        qualifier += f"; last confirmed: {anchor}{anchor_date}"
+    return f"{val} ({qualifier})"
+
+
+def _summary_evidence(rv, claims) -> str:
+    """Count distinct public sources in the selected cluster, not audit-trail rows."""
+    ids = set(rv.supporting_claims)
+    sources = set()
+    for cl in claims:
+        if (cl.id not in ids or cl.metric != rv.metric or cl.derivation is not None
+                or cl.source.type.value == "derived"):
+            continue
+        # The reconciler also treats the outlet/source name as its identity.
+        identity = " ".join(cl.source.name.split()).casefold() or cl.source.url
+        if identity:
+            sources.add(identity)
+    n = len(sources)
+    evidence = f"as of {rv.as_of}, confidence {rv.confidence}"
+    if n:
+        evidence += f", {n} supporting public source{'s' if n != 1 else ''}"
+    return evidence
+
+
 def _company_page(c, display_rank: int | None = None, verdicts: dict | None = None) -> str:
     rank = display_rank or c.universe_rank
     verdicts = verdicts or {}
@@ -326,7 +359,7 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
         if cl.source.type.value != "derived":
             by_metric.setdefault(cl.metric, []).append(cl)
     blocks = ""
-    facts = []  # (label, value_str, confidence, as_of, n_sources) for served numeric metrics
+    facts = []  # (metric, label, qualified value, evidence) for served numeric metrics
     for m, rv in c.metrics.items():
         v = verdicts.get(m)
         srcs = ""
@@ -347,7 +380,8 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
             body = _gated_html(v, f'{val}{_status_html(rv)} <span class="conf">[{rv.estimate_type.value} · conf {rv.confidence}]</span>'
                                   f'{_year_badge(rv.as_of)}{_range_bar(rv)}{_sparkline(c.id, m)}')
             if c.listing is None and isinstance(rv.value, (int, float)) and by_metric.get(m):
-                facts.append((_metric_label(m), str(val), rv.confidence, rv.as_of, len(by_metric.get(m, [])), m))
+                facts.append((m, _metric_label(m), _summary_value(rv),
+                              _summary_evidence(rv, by_metric[m])))
         blocks += (f'<div class="card"><div class="m"><span class="k">{_metric_label(m)}{warn}</span>'
                    f'<span class="v">{body}</span></div>{srcs}</div>')
     classification = (
@@ -368,7 +402,7 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
 
     # Headline metrics first (valuation, ARR, funding), the queries answer engines serve.
     order = {"valuation": 0, "arr": 1, "total_funding": 2}
-    facts.sort(key=lambda f: order.get(f[5], 9))
+    facts.sort(key=lambda f: order.get(f[0], 9))
 
     # Declarative lead sentence: GEO engines extract sourced, stated facts more reliably
     # than they parse tables, so one plain sentence carries the numbers up top.
@@ -377,11 +411,10 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
         lead = ""
         meta_desc = f"{c.name}: historical private-company data, not market cap."
     elif facts:
-        parts = ", ".join(f"{escape(lbl)} {escape(val)} (as of {ao}, confidence {conf}, {n} source{'s' if n != 1 else ''})"
-                           for lbl, val, conf, ao, n, _k in facts)
-        lead = (f'<p class="desc">OpenPitch’s sourced '
-                f'consensus for {name}: {parts}. Every figure is public-source and confidence-scored, refreshed daily.</p>')
-        meta_desc = f"{c.name}: " + "; ".join(f"{lbl} {val}" for lbl, val, *_ in facts[:3]) + \
+        parts = "; ".join(escape(f"{lbl} {value} ({evidence})")
+                          for _, lbl, value, evidence in facts)
+        lead = f'<p class="desc">OpenPitch’s estimates for {name}: {parts}.</p>'
+        meta_desc = f"{c.name}: " + "; ".join(f"{lbl} {value}" for _, lbl, value, _ in facts[:3]) + \
                     ". Sourced, confidence-scored AI-startup data on OpenPitch."
     else:
         lead = f'<p class="desc">{name}: sources checked, no confident metric yet. OpenPitch tracks it and updates daily.</p>'
@@ -390,10 +423,9 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
     # FAQPage + Organization JSON-LD — the structured counterpart of the lead sentence.
     site = _site_url(c.website)
     qa = []
-    for lbl, val, conf, ao, n, key in facts:
+    for key, lbl, value, evidence in facts:
         q = _FAQ_Q.get(key, "What is {name}'s " + lbl + "?").format(name=c.name)
-        ans = (f"As of {ao}, OpenPitch’s sourced consensus for {c.name}'s {lbl} is {val} "
-               f"(confidence {conf}, from {n} public source{'s' if n != 1 else ''}). "
+        ans = (f"OpenPitch lists {c.name}'s {lbl} at {value} ({evidence}). "
                "Probabilistic public-source data, not audited.")
         qa.append({"@type": "Question", "name": q,
                    "acceptedAnswer": {"@type": "Answer", "text": ans}})
@@ -606,13 +638,15 @@ def _llms_full_txt(quality, display_companies, verdicts) -> str:
     figures, so an answer engine can cite numbers without crawling every page."""
     lines = []
     for rank, c in display_companies:
+        if c.listing is not None:
+            continue  # Historical private figures are not current public-company metrics.
         vd = verdicts.get(c.id, {})
+        claims = store.read_claims(c.id)
         cells = []
         for m, lbl in (("valuation", "valuation"), ("arr", "ARR"), ("total_funding", "funding")):
             rv = c.metrics.get(m)
             if rv and isinstance(rv.value, (int, float)) and not gate.withheld(vd, m):
-                val = _money(rv.value) if rv.unit == "USD" else f"{rv.value:,.0f}"
-                cells.append(f"{lbl} {val} (conf {rv.confidence}, as of {rv.as_of})")
+                cells.append(f"{lbl} {_summary_value(rv)} ({_summary_evidence(rv, claims)})")
         if cells:
             lines.append(f"- #{rank} {c.name} ({c.category or 'ai'}): " + "; ".join(cells))
     section = "\n## Companies — current sourced figures\n" + "\n".join(lines) + "\n"

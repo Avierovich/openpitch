@@ -16,7 +16,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![Listed on mcpservers.org](https://mcpservers.org/badge.svg)](https://mcpservers.org/servers/avierovich/openpitch)
 
-> **Status: v0.1.6, functional.** The pipeline, reconciliation engine, MCP server, and
+> **Status: v0.1.7, functional.** The pipeline, reconciliation engine, MCP server, and
 > dashboard all work end-to-end. Coverage and source breadth keep growing via the daily run.
 
 ![Ask your agent — get a sourced, confidence-scored answer](docs/demo/openpitch-demo.gif)

@@ -6,6 +6,15 @@ All notable changes to OpenPitch are documented here. The format follows
 
 ## [Unreleased]
 
+## [0.1.6] - 2026-12-21
+
+### Added
+- Optional per-tool usage counts for MCP sessions, disabled by default. Local mode
+  stores daily totals only. Sharing requires explicit consent and a specified HTTPS
+  collector. No tool arguments, prompts, company identifiers or results are reported.
+- A self-hosted receiver, local aggregate report and retention command. See
+  [usage analytics](docs/USAGE-ANALYTICS.md) for consent and configuration.
+
 ## [0.1.5] - 2026-12-18
 
 ### Fixed

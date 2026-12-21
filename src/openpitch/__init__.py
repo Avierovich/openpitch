@@ -7,4 +7,4 @@ Package layout:
   mcp_server/        the local read interface for AI coding agents (FRD §8)
 """
 
-__version__ = "0.0.1"
+__version__ = "0.1.6"

@@ -206,7 +206,9 @@ def test_mixed_cumulative_and_round_claims_never_serve_blended_total(tmp_path, m
     assert serving_gate.assess(recomputed, all_claims).get("total_funding") is None
     assert rv.delta is None
     assert not publish_company(recomputed, all_claims, now=datetime.now())
-    history = tools.get_metric("mistral", "total_funding", with_history=True)["history"]
+    metric = tools.get_metric("mistral", "total_funding", with_history=True)
+    assert [source["name"] for source in metric["sources"]] == ["Tracxn"]
+    history = metric["history"]
     assert history[0]["value"] is None and history[0]["status"] == "withheld"
     assert history[-1]["value"] == 3.05e9
     assert store.read_history("mistral", "total_funding")[0]["value"] == 3.025e9

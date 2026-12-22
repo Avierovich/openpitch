@@ -12,7 +12,7 @@ from .. import serving_gate as gate
 from .. import store
 from ..company_identity import canonical_ranking
 from ..config import load_issuer_aliases, load_metrics, metric_keys
-from ..funding_semantics import funding_history_supported
+from ..funding_semantics import funding_history_supported, funding_mislabel
 from ..reconcile.confidence import base_confidence, current_confidence
 
 _TODAY = None  # injected for deterministic tests via _today()
@@ -126,7 +126,8 @@ def get_company(id: str, include_sources: bool = True) -> dict:
 def _sources_for(company_id: str, metric: str) -> list[dict]:
     out = []
     for cl in store.read_claims(company_id):
-        if cl.metric == metric and cl.source.type.value != "derived":
+        if (cl.metric == metric and cl.source.type.value != "derived"
+                and not funding_mislabel(metric, cl.raw_text)):
             out.append({"name": cl.source.name, "type": cl.source.type.value,
                         "url": cl.source.url, "published_at": str(cl.source.published_at) if cl.source.published_at else None})
     return out

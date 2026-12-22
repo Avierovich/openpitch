@@ -5,7 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 
 from ... import store
-from ...funding_semantics import funding_history_supported
+from ...funding_semantics import funding_history_supported, funding_mislabel
 from ...models import Claim, Company, Event, Source
 from .events import detect_events
 
@@ -14,7 +14,8 @@ def _sources_by_metric(claims: list[Claim]) -> dict[str, list[Source]]:
     out: dict[str, list[Source]] = {}
     for c in claims:
         out.setdefault(c.metric, [])
-        if c.source.type.value != "derived" and c.source not in out[c.metric]:
+        if (c.source.type.value != "derived" and c.source not in out[c.metric]
+                and not funding_mislabel(c.metric, c.raw_text)):
             out[c.metric].append(c.source)
     return out
 

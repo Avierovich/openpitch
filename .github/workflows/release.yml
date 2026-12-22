@@ -9,7 +9,15 @@ on:
   workflow_dispatch: {}
 
 jobs:
+  # Run the complete CI matrix on the exact tag/commit used by this release.
+  # Validation must succeed before obtaining PyPI's publishing credential.
+  validate-release:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/ci.yml
+
   build-and-publish:
+    needs: validate-release
     runs-on: ubuntu-latest
     environment: pypi
     permissions:

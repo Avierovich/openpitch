@@ -4,19 +4,87 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Explicit validation of a branch/tag, and exact release-ref validation.
+  workflow_dispatch:
+  workflow_call:
 
 concurrency:
-  group: ci-${{ github.ref }}
-  cancel-in-progress: true
+  group: ci-${{ github.ref }}-${{ github.event_name }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 
 jobs:
+  plan-macos:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    outputs:
+      python-versions: ${{ steps.matrix.outputs.python-versions }}
+    steps:
+      # For PRs use the tested merge commit and its base. Policy/workflow
+      # changes must not take the reduced PR path to approving themselves.
+      - uses: actions/checkout@v4
+        if: github.event_name == 'pull_request'
+        with:
+          fetch-depth: 2
+          persist-credentials: false
+
+      - name: Select macOS coverage
+        id: matrix
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: |
+          set -euo pipefail
+          versions='["3.11","3.12"]'
+          if [[ "$EVENT_NAME" == "pull_request" ]]; then
+            status=0
+            git diff --quiet "$BASE_SHA" "$GITHUB_SHA" -- .github/workflows/ || status=$?
+            case "$status" in
+              0) versions='["3.12"]';;
+              1) ;;  # workflow change: preserve full coverage
+              *) exit "$status";;
+            esac
+          fi
+          echo "python-versions=$versions" >> "$GITHUB_OUTPUT"
+
   test:
+    name: test (${{ matrix.os }}, ${{ matrix.python-version }})
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest]
         python-version: ["3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install
+        run: pip install -e ".[pipeline,dev]"
+
+      - name: Lint (ruff)
+        run: ruff check .
+
+      - name: Test (pytest)
+        run: pytest -q
+
+  test-macos:
+    needs: plan-macos
+    name: test (${{ matrix.os }}, ${{ matrix.python-version }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      # GitHub hosted macOS ARM64 capacity is constrained. Routine PRs get one native
+      # check; workflow-changing PRs, main, explicit validation and releases get both,
+      # requesting at most one macOS runner at a time per CI run.
+      max-parallel: 1
+      matrix:
+        os: [macos-latest]
+        python-version: ${{ fromJSON(needs.plan-macos.outputs.python-versions) }}
     steps:
       - uses: actions/checkout@v4
 

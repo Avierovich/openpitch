@@ -152,3 +152,13 @@ def test_single_round_lifetime_and_secondary_remain_distinct():
     })
     verdict = serving_gate.assess(profile, [claim])["total_funding"]
     assert (verdict.action, verdict.rule) == (serving_gate.WITHHOLD, "funding_scope")
+
+
+def test_historical_deepseek_alias_deduplicates_without_merging_claims():
+    from openpitch.config import load_issuer_aliases
+    today = date.today()
+    canonical = Company(id="deepseek", name="DeepSeek", website="deepseek.com", last_updated=today)
+    alias = Company(id="deepseek-ai", name="Deepseek AI", website="AI research/development", last_updated=today)
+    rows = [canonical, alias]
+    assert canonical_ranking(rows, load_issuer_aliases()) == [canonical]
+    assert rows == [canonical, alias]

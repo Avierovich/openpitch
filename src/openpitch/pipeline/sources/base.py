@@ -11,6 +11,7 @@ skips re-extraction, keeping us inside free-tier limits (BRD §9.1).
 from __future__ import annotations
 
 import hashlib
+import re
 from datetime import date, datetime
 from typing import Protocol, runtime_checkable
 
@@ -51,10 +52,12 @@ class SourceAdapter(Protocol):
 
 
 def mentions(company: Company, *texts: str | None) -> bool:
-    """True if any of the company's names/aliases appears in the given text."""
+    """True if any of the company's names/aliases appears in the given text as a whole
+    word, so "Rain" does not match "training" and an alias "Pi" does not match "capital"."""
     haystack = " ".join(t for t in texts if t).lower()
     names = [company.name, *company.aliases]
-    return any(n.lower() in haystack for n in names if n)
+    return any(re.search(rf"(?<![a-z0-9]){re.escape(n.lower())}(?![a-z0-9])", haystack)
+               for n in names if n)
 
 
 def parse_date(value: str | None) -> date | None:

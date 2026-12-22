@@ -262,3 +262,12 @@ def test_article_parse_feed_filters_mismatch_and_hashes_url_title():
     # hash is url|title — body churn must NOT change it (cache stability)
     items[0].text = "totally different body"
     assert items[0].finalize().content_hash == expected
+
+
+def test_short_names_do_not_match_other_words():
+    from datetime import date
+    from openpitch.models import Company
+    rain = Company(id="rain", name="Rain", aliases=["Pi"], last_updated=date(2026, 1, 1))
+    assert mentions(rain, "Rain raises $50M")
+    assert mentions(rain, "an interview with Pi's team")
+    assert not mentions(rain, "training data and capital allocation")

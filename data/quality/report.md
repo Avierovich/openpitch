@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-17
+# OpenPitch Data Quality Report - 2026-12-22
 
 ## Summary
 
-- Profiles generated: 727
-- Watchlist candidates: 1526
+- Profiles generated: 703
+- Watchlist candidates: 1539
 - Top-50 cards: 50
-- Profiles with at least one metric: 711
-- Critical issues: 182
-- Warnings: 21
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 797
+- Profiles with at least one metric: 689
+- Critical issues: 512
+- Warnings: 24
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 831
 
 ## Top-50 Companies With No Metrics
 
@@ -20,13 +20,19 @@ None.
 
 ## Top-50 Missing ARR / Revenue
 
-- Cognition AI
 - Devoted Health
+- Physical Intelligence
 - Bright Health
+- Checkout.com
+- OpenEvidence
+- Airwallex
 
 ## Curated High-Priority Watchlist Companies Not Profiled (critical)
 
+- d-Matrix
+- Manifest (Harbor)
 - Sana
+- Ambience Healthcare
 
 ## Funded But No Valuation (critical — ingestion gap)
 
@@ -43,7 +49,6 @@ None.
 - Conversica
 - AnyVision
 - Augment Code
-- Augment Code
 - Causaly
 - Hyperscience
 - Bland AI
@@ -56,7 +61,6 @@ None.
 - Aidoc
 - Aisera
 - Altana Technologies
-- Ambience Healthcare
 - Antora Energy
 - Apex Clean Energy
 - Aqemia
@@ -70,7 +74,6 @@ None.
 - Autograph
 - Axelera AI
 - Baichuan AI
-- Baichuan Intelligence
 - Basecamp Research
 - BigHat Biosciences
 - BioMap
@@ -127,7 +130,6 @@ None.
 - HUMAIN
 - Happy Health
 - Harmonic Security
-- Havoc AI
 - HavocAI
 - HealthJoy
 - Healthee
@@ -141,14 +143,15 @@ None.
 - Infinigence AI
 - Instrumental
 - Iron Ox
-- Isomorphic Labs
 - Kabbage
+- Kairos
 - Kallyope
 - Karat Financial
 - KeepTruckin
 - Krea
 - Lean Technologies
 - Mindsay
+- Pickle
 - Pika
 - Pinecone
 - Qdrant
@@ -161,71 +164,397 @@ None.
 
 ## Implausible Figures Withheld From Display (critical — wrong numbers)
 
+- OpenAI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- DeepSeek: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - DeepSeek: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
+- xAI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Databricks: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Enflame Technology: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Enflame Technology: valuation (unit_not_normalized): it equals a source figure stated in "CNY" that was never converted to USD
-- Deepseek AI: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
-- Figure AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
-- Figure AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
+- Cognition (Devin): total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Anduril Industries: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Anysphere (Cursor): total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Isomorphic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Thinking Machines Lab: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Figure AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Project Prometheus: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Moonshot AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Nscale: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Nscale: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
-- Safe Superintelligence: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Reflection AI: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
+- Safe Superintelligence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Crusoe: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Crusoe Energy Systems: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- VAST Data: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Scale AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Devoted Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Reflection AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Mistral AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cerebras Systems: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Mercor: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Mercor: headcount (out_of_bounds): outside the believable range 1 to 2.5e+05
-- Aleph Alpha: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Aleph Alpha: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Fluidstack: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Helsing: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Fireworks AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Sierra: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Harvey: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Helion Energy: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Skild AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Bright Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Lovable: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Celonis: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Hugging Face: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Hugging Face: round_amount (below_floor): below the $100K floor for round_amount; the magnitude was probably lost
-- Shield AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Shield AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Baseten: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Baseten: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
+- Checkout.com: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Poolside: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cyera: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Cyera: arr (unit_not_normalized): it equals a source figure stated in "x" that was never converted to USD
-- OpenEvidence: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Chainalysis: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Flexport: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- OpenEvidence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- ElevenLabs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Airwallex: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Physical Intelligence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- ICEYE: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Saronic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Replit: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Wayve: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Chainalysis: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Agile Robots: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Together AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Flexport: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Biren Technology: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Biren Technology: round_amount (unit_not_normalized): it equals a source figure stated in "HKD" that was never converted to USD
+- Hadrian: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cohere: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - AGIBOT: revenue_growth (out_of_bounds): outside the believable range -100 to 5,000
-- DataRobot: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Island: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- DataRobot: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Nuro: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Flapping Airplanes: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Fivetran: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- SandboxAQ: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Legora: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Higgsfield AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Abridge: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Echodyne: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Apptronik: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- World Labs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Modal: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Chaos Industries: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Decagon: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Skydio: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Babylon: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Bedrock Robotics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- EliseAI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Inflection AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Inflection AI: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
-- Prometheus: valuation (cross_metric): total raised exceeds the valuation; valuation is the less reliable side
-- Figure Technologies: round_amount (cross_metric): total raised is below a single round; round_amount is the less reliable side
-- Ironclad: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Govini: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Reka AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- ClimaCell: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Eliyan: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Arize AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- 1X Technologies: total_funding (cross_metric): total raised exceeds the valuation; total_funding is the less reliable side
-- Cleo: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- AiDash: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Element AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Katerra: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Lambda: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Prometheus: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Emulate: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ayar Labs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Groq: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Hippocratic AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Flux: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Figure Technologies: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ironclad: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aledade: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Arena: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Calendly: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Galbot: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Generalist: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Graphcore: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Waabi: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Claroty: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Angle Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Baichuan: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Armadin: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Instinct: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Liquid AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- atai Life Sciences: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- General Intuition: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- D-Matrix: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Brahma AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Clearco: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- DeepL: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Flatiron Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Kindbody: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Athelas: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- CodeRabbit: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Factory: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Odyssey: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Epirus: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Deepgram: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Intercom: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Assort Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ambience Healthcare: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Emerald AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Augury: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Govini: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Altana: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Reka AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- All Purpose: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Amount: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- ClimaCell: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Corma: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Datology: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Eliyan: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Even Realities: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Glydways: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Humane: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Heidi: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Braintrust: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Alice: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- 1X Technologies: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Efficient Computer: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Eigen: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Engram: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cleo: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- 4Minds: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Writer: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- HeyGen: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AppZen: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Agon: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Daylight: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AiDash: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Axiom: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- NewCore: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Fetch Robotics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Clearbit: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Clipto: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Element AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- amber: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Dify: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Dataloop: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- CrewAI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cymphony: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Iguazio: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Civitai: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Deepchecks: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Bito: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Yellow.ai: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Yellow.ai: arr (unit_not_normalized): the source states it in "million USD" but the scale was never applied
 - Yellow.ai: valuation (unit_not_normalized): the source states it in "million USD" but the scale was never applied
-- Yellow.ai: total_funding (unit_not_normalized): the source states it in "million USD" but the scale was never applied
-- Cape Analytics: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Functionize: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Camus Energy: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Bland AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- Unifonic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- GMI Cloud: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- G42: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- FourKites: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Carbon Robotics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Everstream Analytics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Bombora: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Gladly: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Amelia: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Abacus.AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Dusty Robotics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Conversica: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cape Analytics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Buffer: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AnyVision: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Augment Code: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Causaly: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Functionize: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- ClimateAI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Amplemarket: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Indykite: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Datanyze: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Hyperscience: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Camus Energy: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Bland AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Autone: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Gladia: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - AIVA: arr (below_floor): below the $10K floor for arr; the magnitude was probably lost
+- Foodics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Foodics: arr (below_floor): below the $10K floor for arr; the magnitude was probably lost
+- Comp AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Comp AI: arr (unit_not_normalized): it equals a source figure stated in "multiplier" that was never converted to USD
-- Callosum: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Cellarity: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Chemify: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Cohere Health: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Floodbase: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Forethought: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Iambic Therapeutics: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Infinigence AI: total_funding (unit_not_normalized): it equals a source figure stated in "CNY" that was never converted to USD
-- Kargo: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
-- Pika: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
+- 75F: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AIR: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AIUC: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AbCellera: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ace Waves: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Adaptyv Bio: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aegis: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aera Therapeutics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aerometrex: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AethexAI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aformic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aider: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Airis Labs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aisera: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aligator: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aligned: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AlphaICs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Alta Ares: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Altana Technologies: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Amino: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Amper Music: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Apate.AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Apex Clean Energy: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Arondite: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Arthur AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Artisan: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ascent: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ascertain: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Asymptote Labs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Athena: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Atinary Technologies: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Atira: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Atmo: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Atoms: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- AttoTude: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Augur: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Aurascape: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Avante: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Axelera AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ayasdi: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Baba: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Baichuan AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Baselayer: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- BigHat Biosciences: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Bioptimus: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Bloop: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Blueprint Power: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Bright Machines: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Brilliant Labs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- C16 Biosciences: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- CNTXT AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Callosum: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Carbon Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- CareBridge: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cartesia: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Casap: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Catch: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Causa Prima: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cellarity: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Charm Therapeutics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Chemify: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Chili Piper: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Clari: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Clarify: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- ClearMetal: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Climavision: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Climeworks: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- CodiumAI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cognata: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cognism: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cognitive Space: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cohere Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Colossyan: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Common Room: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Confido Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cornami: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Corti: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cosine: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cradle: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Crediflow AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Curai Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cyclica: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Cygrid: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Dawnguard: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- DeepCode: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- DeepCure: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- DeepMotion: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- DeepScribe: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Deepcell: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Defense Unicorns: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Delphi: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Demandbase: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Dexory: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Dextr AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Doxel: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- EUCLYD: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Earth AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- EarthDaily Analytics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ecopia AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- EnCharge AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Encore AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Enfabrica: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- EnforceShield: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Enko Chem: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Entalpic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Esperanto Technologies: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Euno: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Evari: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- EvolutionaryScale: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Evos: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Extropic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Fazeshift: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Federato: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Fero Labs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Fieldin: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Finpilot: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Fleek: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Floodbase: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Forethought: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Form Energy: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- GHGSat: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Galileo: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Gatik: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- GenHealth.ai: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Genesis Therapeutics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Ginger: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Gridmatic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Grip: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- H Company: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- HUMAIN: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Haiper: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Hangar: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Happy Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- HavocAI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Haystack: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- HealthJoy: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Healx: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Hedra: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- HelmGuard: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- HiddenLayer: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Hour One: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Hume AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Huspy: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- HyLight: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Hysata: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Iambic Therapeutics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Immigify: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Inceptive: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Indico Data: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Infinigence AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Infinitus: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Informed.IQ: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Interline Therapeutics: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Iron Ox: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Jedify: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Jua: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Karat Financial: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Kard: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Kargo: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Kayrros: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Kebotix: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- KeepTruckin: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Lean Technologies: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Mindsay: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Mozn: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- NeuralTrust: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Numi: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Pika: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- RunPod: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Seltz: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Tarabut: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Tenet: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- TensorX: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Udio: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Unconventional AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Weaviate: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Yassir: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- agriculture: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 
-Malformed values withheld by the shape rule: latest_round: 365, notable_customers: 30.
+Malformed values withheld by the shape rule: latest_round: 360, notable_customers: 26.
 
 ## Single-Source Core Metrics
 
 - OpenAI: headcount
 - Databricks: headcount
 - Anysphere (Cursor): headcount
-- Cursor: headcount
-- Cognition AI: headcount
-- Devin: headcount
-- Figure AI: headcount
 - Figure AI: headcount
 - Scale AI: headcount
 - Mercor: headcount
@@ -237,6 +566,10 @@ Malformed values withheld by the shape rule: latest_round: 365, notable_customer
 - Celonis: headcount
 - Hugging Face: headcount
 - Shield AI: total_funding
+- Poolside: arr
+- Cyera: headcount
+- ElevenLabs: headcount
+- Airwallex: total_funding
 
 ## Review Rule
 

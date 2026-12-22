@@ -10,7 +10,7 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 84.3,
-  "universe_rank": 43,
+  "universe_rank": 34,
   "metrics": {
     "valuation": {
       "metric": "valuation",
@@ -22,7 +22,7 @@
       },
       "as_of": "2026-06-08",
       "estimate_type": "consensus",
-      "confidence": 0.96,
+      "confidence": 0.958,
       "supporting_claims": [
         "clm_fa1ca25dfb",
         "clm_1a9e9ccc7a",
@@ -50,13 +50,13 @@
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 464704786.52,
+      "value": 467012700.58,
       "unit": "USD",
       "range": {
         "low": 225000000.0,
-        "high": 465000000.0
+        "high": 500000000.0
       },
-      "as_of": "2026-09-15",
+      "as_of": "2026-12-11",
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
@@ -73,9 +73,9 @@
         "clm_4806770680",
         "clm_f38d0bb7e9",
         "clm_9069891d0b",
-        "clm_a3a8512859",
         "clm_e4101bcffd",
         "clm_2dfbfd2d94",
+        "clm_a3a8512859",
         "clm_98c992635b",
         "clm_d99325df6f",
         "clm_a67458754d",
@@ -84,38 +84,17 @@
         "clm_82ae229d2f",
         "clm_f2569f910b",
         "clm_056a69fdde",
+        "clm_91e28f0c62",
         "clm_30aa307cab",
         "clm_8a0ad3b060"
       ],
       "contradiction": false,
       "delta": {
         "previous": 464704786.52,
-        "change_pct": 0.0,
+        "change_pct": 0.5,
         "since": "2026-09-15"
       },
       "history_ref": "history/helion-energy/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 7.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-06-05",
-      "estimate_type": "reported",
-      "confidence": 0.22,
-      "supporting_claims": [
-        "clm_479810f5f6"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 7.0,
-        "change_pct": 0.0,
-        "since": "2026-06-05"
-      },
-      "history_ref": "history/helion-energy/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -127,7 +106,7 @@
       "range": null,
       "as_of": "2026-06-08",
       "estimate_type": "consensus",
-      "confidence": 0.788,
+      "confidence": 0.785,
       "supporting_claims": [
         "clm_0509cb482b",
         "clm_fd78978f46",
@@ -148,7 +127,29 @@
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": 7.0,
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-06-05",
+      "estimate_type": "reported",
+      "confidence": 0.217,
+      "supporting_claims": [
+        "clm_479810f5f6"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 7.0,
+        "change_pct": 0.0,
+        "since": "2026-06-05"
+      },
+      "history_ref": "history/helion-energy/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-22"
 }

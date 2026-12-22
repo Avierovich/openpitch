@@ -30,8 +30,8 @@
         "clm_7931bb007c",
         "clm_b918879a57",
         "clm_9be37fe282",
-        "clm_fe02fa2e27",
         "clm_efd8d41802",
+        "clm_fe02fa2e27",
         "clm_d22b6a5140",
         "clm_f8bdf4284c",
         "clm_4a8140063b",
@@ -54,6 +54,28 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "valuation": {
+      "metric": "valuation",
+      "value": 185000000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-09-11",
+      "estimate_type": "reported",
+      "confidence": 0.397,
+      "supporting_claims": [
+        "clm_41ee993293"
+      ],
+      "contradiction": true,
+      "delta": {
+        "previous": 185000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-09-11"
+      },
+      "history_ref": "history/enflame-technology/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "total_funding": {
       "metric": "total_funding",
       "value": 900000000.0,
@@ -64,7 +86,7 @@
       },
       "as_of": "2026-09-14",
       "estimate_type": "consensus",
-      "confidence": 0.71,
+      "confidence": 0.707,
       "supporting_claims": [
         "clm_a78d636add",
         "clm_3c30954aef"
@@ -80,31 +102,6 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "valuation": {
-      "metric": "valuation",
-      "value": 185000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 25000000000.0,
-        "high": 185000000000.0
-      },
-      "as_of": "2026-09-11",
-      "estimate_type": "reported",
-      "confidence": 0.402,
-      "supporting_claims": [
-        "clm_41ee993293"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 185000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-09-11"
-      },
-      "history_ref": "history/enflame-technology/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "notable_customers": {
       "metric": "notable_customers",
       "value": 84.0,
@@ -115,7 +112,7 @@
       },
       "as_of": "2026-09-15",
       "estimate_type": "consensus",
-      "confidence": 0.648,
+      "confidence": 0.642,
       "supporting_claims": [
         "clm_a3e9674eb2",
         "clm_782bd461be"
@@ -138,14 +135,14 @@
       "range": null,
       "as_of": "2026-09-15",
       "estimate_type": "reported",
-      "confidence": 0.242,
+      "confidence": 0.232,
       "supporting_claims": [
         "clm_7e2d25c1f9"
       ],
       "contradiction": false,
       "delta": {
         "previous": 84.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2026-09-15"
       },
       "history_ref": "history/enflame-technology/revenue_growth.jsonl",
@@ -154,5 +151,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-17"
+  "last_updated": "2026-12-22"
 }

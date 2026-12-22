@@ -77,27 +77,27 @@
     "derivation": null
   },
   {
-    "id": "clm_8024d3d570",
+    "id": "clm_2d01f47ebc",
     "company_id": "bright-health",
-    "metric": "round_amount",
-    "value": 200000000.0,
-    "unit": "USD",
-    "raw_text": "Bright Health raises another $200 million",
+    "metric": "latest_round",
+    "value": 160000000.0,
+    "unit": null,
+    "raw_text": "Raises $160M in Latest Funding Round",
     "qualifiers": [],
     "speaker": {
       "name": null,
-      "role": "journalist"
+      "role": "unknown"
     },
     "source": {
       "type": "news",
-      "name": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RcDhIR2pvTXJCYzBNTG4ycWNUYmJzSHVfRXMzOV9oUkpoRFdlYnF4a3lnMHBxekdnVzZheHVSZjJKZmlCeE0wUWVwSkZqMmswV3hYMklQZERVeVFoZEs3UzA0ZGZvdFlmVVMtaUFxQU5LajQ?oc=5",
+      "name": "Twin Cities Business",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Xa0JlMk5KbFlsNV9kRmhZNHBmRTdmSW50TDhGTkQyM09LMGpmUmVWUFUyRGtBOFhXNkhZWF96T0h1Z3hCSFdXaEQ4UUtLODZJMmc2R2hWNFlBOUc1M0FyMTNINVhBbEdGYTg4RW0zaURBZTJUblpROQ?oc=5",
       "locator": null,
-      "published_at": "2018-11-29"
+      "published_at": "2017-06-01"
     },
-    "extracted_at": "2026-12-10T21:06:43.108960",
-    "extractor_model": "gemini-3.7-flash",
-    "base_confidence": 0.525,
+    "extracted_at": "2026-08-19T12:30:22.754661",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -122,30 +122,6 @@
     "extracted_at": "2026-08-21T05:50:03.226228",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_2d01f47ebc",
-    "company_id": "bright-health",
-    "metric": "latest_round",
-    "value": 160000000.0,
-    "unit": null,
-    "raw_text": "Raises $160M in Latest Funding Round",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Twin Cities Business",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Xa0JlMk5KbFlsNV9kRmhZNHBmRTdmSW50TDhGTkQyM09LMGpmUmVWUFUyRGtBOFhXNkhZWF96T0h1Z3hCSFdXaEQ4UUtLODZJMmc2R2hWNFlBOUc1M0FyMTNINVhBbEdGYTg4RW0zaURBZTJUblpROQ?oc=5",
-      "locator": null,
-      "published_at": "2017-06-01"
-    },
-    "extracted_at": "2026-08-19T12:30:22.754661",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -194,6 +170,54 @@
     "extracted_at": "2026-08-19T12:30:22.754661",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_0432d0e582",
+    "company_id": "bright-health",
+    "metric": "round_amount",
+    "value": 200000000.0,
+    "unit": "USD",
+    "raw_text": "$200M",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBaaE4ta3hzM1VSbmpseG5HUWJJd3F6dmxSbnZFcDlSSUtTSHloY0lJeXByNEt0anZHWGlXcE9veXVpM0NOd19uLWFDVTVWaFN3TC10bW1xa2FxeG9QWThvZ0RLb1hYQVhJLXlsSlljRFNRMUk?oc=5",
+      "locator": null,
+      "published_at": "2018-12-03"
+    },
+    "extracted_at": "2026-12-22T12:40:16.906943",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_8024d3d570",
+    "company_id": "bright-health",
+    "metric": "round_amount",
+    "value": 200000000.0,
+    "unit": "USD",
+    "raw_text": "Bright Health raises another $200 million",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9RcDhIR2pvTXJCYzBNTG4ycWNUYmJzSHVfRXMzOV9oUkpoRFdlYnF4a3lnMHBxekdnVzZheHVSZjJKZmlCeE0wUWVwSkZqMmswV3hYMklQZERVeVFoZEs3UzA0ZGZvdFlmVVMtaUFxQU5LajQ?oc=5",
+      "locator": null,
+      "published_at": "2018-11-29"
+    },
+    "extracted_at": "2026-12-10T21:06:43.108960",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
     "derivation": null
   },
   {

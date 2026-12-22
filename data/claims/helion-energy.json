@@ -288,30 +288,6 @@
     "derivation": null
   },
   {
-    "id": "clm_a3a8512859",
-    "company_id": "helion-energy",
-    "metric": "round_amount",
-    "value": 465000000.0,
-    "unit": null,
-    "raw_text": "raises $465M",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzRXeXdwWGN2N0ExeGVaWGpxMnJyVkpYcmV4Vjg3ekZwMm9MZmh0TDhnb2R5UERMMkdWdDB4dFdSUjNXbkF4c0hhVGNDakgtVnF4SjNTaHpLQzQ5VE9zcDdSel90Z3lOTE9lQ29ZZFZDUUhMOXJfM2pNSUN6MkZwZDdYa1RPVWpRNWhubGJwVmtqeXZuY2Fqb3U3Wlg?oc=5",
-      "locator": null,
-      "published_at": "2026-06-04"
-    },
-    "extracted_at": "2026-09-30T11:06:00.704755",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_e4101bcffd",
     "company_id": "helion-energy",
     "metric": "round_amount",
@@ -355,6 +331,104 @@
       "published_at": "2026-10-22"
     },
     "extracted_at": "2026-10-23T10:33:17.606078",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_d3dc4cc1ce",
+    "company_id": "helion-energy",
+    "metric": "total_funding",
+    "value": 500000000.0,
+    "unit": null,
+    "raw_text": "Helion Energy Raises $500 Million On The Fusion Power Of Stars",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2ROeHhkMEJNSXZUWXhMUWFSUUlnaV9LRjZzSERmV3dzaXVFbUpYMFJaZmJoYjc5ZlBiRjN1UzZWQkZnVGRQaXc1VUhzUnU3elE4aXRoOU5laWo0dmhsdmFManY2MzRreWdjaXJqQ0V0bU52LW9oeXZyVVpCNHMtUndhN0pXYmRXTjg5ejQ2NEZ2Zm9xaDk1OUhpOHR5WEFuY3BBM0xMQTJjdVNVMjZzQlZLWQ?oc=5",
+      "locator": null,
+      "published_at": "2021-11-09"
+    },
+    "extracted_at": "2026-10-07T11:44:32.066946",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_2dfbfd2d94",
+    "company_id": "helion-energy",
+    "metric": "round_amount",
+    "value": 465000000.0,
+    "unit": null,
+    "raw_text": "Helion’s $465M Raise",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Ventureburn",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tTUp0Ujl2enlzcEhXVEpJRGMtakVXQkVqZ2lHOWhQbWUtZEZNT2JlNG1zOE9LS21BaUp3WElBSkNVWm5ZOWVYb0djLUFwTW9acjdyVDBCQ3RwLUVUY1Y4RllKTE5YUmt4U3ViRVg5TjJuSkc2ZlRnbEdfT0gwZ9IBfkFVX3lxTE1tTUp0Ujl2enlzcEhXVEpJRGMtakVXQkVqZ2lHOWhQbWUtZEZNT2JlNG1zOE9LS21BaUp3WElBSkNVWm5ZOWVYb0djLUFwTW9acjdyVDBCQ3RwLUVUY1Y4RllKTE5YUmt4U3ViRVg5TjJuSkc2ZlRnbEdfT0gwZw?oc=5",
+      "locator": null,
+      "published_at": "2026-06-04"
+    },
+    "extracted_at": "2026-09-24T09:50:31.335914",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_91e28f0c62",
+    "company_id": "helion-energy",
+    "metric": "round_amount",
+    "value": 500000000.0,
+    "unit": "USD",
+    "raw_text": "$500M Series G",
+    "qualifiers": [
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWUhHOFlEcl9YSnF0NUExeXVBVGZIUEZaajMwRFZnMGUtTXZWMWRCWXdJam1DazJzWFNZWWRfeC1JV01UOUJrczFuUnF1V2hYdlRtQjJpazlSZWZKc3o3Wl9FbDQ5Y2N0N0xOVVRIY1N6SGRVS3YwRlphYV9BRXBjc0w4emJsbV82cXdHX0YySVhiZEFhSzJmaHlONllNUVBQ?oc=5",
+      "locator": null,
+      "published_at": "2026-12-11"
+    },
+    "extracted_at": "2026-12-22T12:40:16.906943",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3675,
+    "derivation": null
+  },
+  {
+    "id": "clm_a3a8512859",
+    "company_id": "helion-energy",
+    "metric": "round_amount",
+    "value": 465000000.0,
+    "unit": null,
+    "raw_text": "raises $465M",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPXzRXeXdwWGN2N0ExeGVaWGpxMnJyVkpYcmV4Vjg3ekZwMm9MZmh0TDhnb2R5UERMMkdWdDB4dFdSUjNXbkF4c0hhVGNDakgtVnF4SjNTaHpLQzQ5VE9zcDdSel90Z3lOTE9lQ29ZZFZDUUhMOXJfM2pNSUN6MkZwZDdYa1RPVWpRNWhubGJwVmtqeXZuY2Fqb3U3Wlg?oc=5",
+      "locator": null,
+      "published_at": "2026-06-04"
+    },
+    "extracted_at": "2026-09-30T11:06:00.704755",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
     "derivation": null
@@ -405,30 +479,6 @@
     "extracted_at": "2026-09-28T11:35:42.398874",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_d3dc4cc1ce",
-    "company_id": "helion-energy",
-    "metric": "total_funding",
-    "value": 500000000.0,
-    "unit": null,
-    "raw_text": "Helion Energy Raises $500 Million On The Fusion Power Of Stars",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOb2ROeHhkMEJNSXZUWXhMUWFSUUlnaV9LRjZzSERmV3dzaXVFbUpYMFJaZmJoYjc5ZlBiRjN1UzZWQkZnVGRQaXc1VUhzUnU3elE4aXRoOU5laWo0dmhsdmFManY2MzRreWdjaXJqQ0V0bU52LW9oeXZyVVpCNHMtUndhN0pXYmRXTjg5ejQ2NEZ2Zm9xaDk1OUhpOHR5WEFuY3BBM0xMQTJjdVNVMjZzQlZLWQ?oc=5",
-      "locator": null,
-      "published_at": "2021-11-09"
-    },
-    "extracted_at": "2026-10-07T11:44:32.066946",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -499,30 +549,6 @@
       "published_at": "2026-06-08"
     },
     "extracted_at": "2026-10-29T12:07:33.443424",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_2dfbfd2d94",
-    "company_id": "helion-energy",
-    "metric": "round_amount",
-    "value": 465000000.0,
-    "unit": null,
-    "raw_text": "Helion’s $465M Raise",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Ventureburn",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tTUp0Ujl2enlzcEhXVEpJRGMtakVXQkVqZ2lHOWhQbWUtZEZNT2JlNG1zOE9LS21BaUp3WElBSkNVWm5ZOWVYb0djLUFwTW9acjdyVDBCQ3RwLUVUY1Y4RllKTE5YUmt4U3ViRVg5TjJuSkc2ZlRnbEdfT0gwZ9IBfkFVX3lxTE1tTUp0Ujl2enlzcEhXVEpJRGMtakVXQkVqZ2lHOWhQbWUtZEZNT2JlNG1zOE9LS21BaUp3WElBSkNVWm5ZOWVYb0djLUFwTW9acjdyVDBCQ3RwLUVUY1Y4RllKTE5YUmt4U3ViRVg5TjJuSkc2ZlRnbEdfT0gwZw?oc=5",
-      "locator": null,
-      "published_at": "2026-06-04"
-    },
-    "extracted_at": "2026-09-24T09:50:31.335914",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
     "derivation": null

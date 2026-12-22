@@ -150,6 +150,7 @@ def last_history(company_id: str, metric: str) -> ResolvedValue | None:
     return ResolvedValue(
         metric=metric, value=r["value"], as_of=r["as_of"],
         estimate_type=r["estimate_type"], confidence=r["confidence"],
+        supporting_claims=r.get("supporting_claims") or [],
     )
 
 

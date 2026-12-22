@@ -87,14 +87,16 @@ def build_server(session: usage.Session | None = None):
     @tool
     def get_events(since: str | None = None, type: str | None = None,
                    company_id: str | None = None, min_confidence: float = 0.0,
-                   limit: int = 50) -> dict:
+                   limit: int = 50, follow_aliases: bool = True) -> dict:
         """Filtered event stream (the push layer).
 
         Newest-first, capped at `limit` (default 50). Narrow with `since` (YYYY-MM-DD),
         `type`, `company_id`, or `min_confidence` when `truncated` is true; `total` is the
         pre-cap count. Events about a withheld figure carry no numbers.
+        Reviewed aliases include historical event IDs; follow_aliases=False with
+        an exact ID returns only events recorded under that ID.
         """
-        return tools.get_events(since, type, company_id, min_confidence, limit)
+        return tools.get_events(since, type, company_id, min_confidence, limit, follow_aliases)
 
     @tool
     def search(query: str, limit: int = 25) -> dict:

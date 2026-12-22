@@ -162,3 +162,53 @@ def test_historical_deepseek_alias_deduplicates_without_merging_claims():
     rows = [canonical, alias]
     assert canonical_ranking(rows, load_issuer_aliases()) == [canonical]
     assert rows == [canonical, alias]
+
+
+def test_mixed_cumulative_and_round_claims_never_serve_blended_total(tmp_path, monkeypatch):
+    from openpitch.pipeline.run import _reconcile_company
+
+    monkeypatch.setenv("OPENPITCH_DATA_DIR", str(tmp_path))
+    today = date(2026, 12, 21)
+    cumulative = Claim(id="june", company_id="mistral", metric="total_funding",
+                       value=3.05e9, unit="USD", raw_text="raised a total of $3.05B over 8 rounds",
+                       source=Source(type=SourceType.NEWS, name="Tracxn", published_at=date(2026, 6, 1)),
+                       extracted_at=datetime.now(), extractor_model="fixture", base_confidence=0.5)
+    mislabel = Claim(id="september", company_id="mistral", metric="total_funding",
+                     value=3e9, raw_text="€3 Billion",
+                     source=Source(type=SourceType.NEWS, name="Equitypandit", published_at=date(2026, 9, 8)),
+                     extracted_at=datetime.now(), extractor_model="fixture", base_confidence=0.5)
+    assert not funding_mislabel("total_funding", cumulative.raw_text)
+    assert funding_mislabel("round_amount", cumulative.raw_text)
+    assert funding_mislabel("total_funding", mislabel.raw_text)
+    profile = Company(id="mistral", name="Mistral", last_updated=today, metrics={
+        "total_funding": ResolvedValue(metric="total_funding", unit="USD", value=3.025e9,
+                                      as_of=date(2026, 9, 8), confidence=0.55,
+                                      estimate_type=EstimateType.CONSENSUS,
+                                      supporting_claims=["june", "september"])})
+    verdict = serving_gate.assess(profile, [cumulative, mislabel])["total_funding"]
+    assert verdict.action == serving_gate.WITHHOLD
+    assert verdict.evidence == ("september",)
+    from openpitch import store
+    from openpitch.mcp_server import tools
+    from openpitch.pipeline.publish.publish import publish_company
+
+    store.write_company(profile)
+    store.write_claims(profile.id, [cumulative, mislabel])
+    store.append_history(profile.id, "total_funding", profile.metrics["total_funding"])
+    recomputed, all_claims = _reconcile_company({"id": "mistral", "name": "Mistral"},
+                                               [cumulative, mislabel], now=datetime.now(), as_of=today)
+    rv = recomputed.metrics["total_funding"]
+    assert rv.value == 3.05e9
+    assert rv.as_of == date(2026, 6, 1)
+    assert rv.supporting_claims == ["june"]
+    assert rv.estimate_type == EstimateType.REPORTED
+    assert {c.id for c in all_claims} == {"june", "september"}  # provenance retained
+    assert serving_gate.assess(recomputed, all_claims).get("total_funding") is None
+    assert rv.delta is None
+    assert not publish_company(recomputed, all_claims, now=datetime.now())
+    history = tools.get_metric("mistral", "total_funding", with_history=True)["history"]
+    assert history[0]["value"] is None and history[0]["status"] == "withheld"
+    assert history[-1]["value"] == 3.05e9
+    assert store.read_history("mistral", "total_funding")[0]["value"] == 3.025e9
+    assert {c["id"] for c in tools.get_provenance("mistral", "total_funding")["claims"]} == {
+        "june", "september"}

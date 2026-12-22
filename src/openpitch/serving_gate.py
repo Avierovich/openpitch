@@ -195,10 +195,13 @@ def assess(company, claims=None) -> dict[str, Verdict]:
     for metric in ("total_funding", "round_amount"):
         if rv := M.get(metric):
             evidence = [by_id.get(cid) for cid in rv.supporting_claims]
-            if evidence and all(c and funding_mislabel(metric, c.raw_text) for c in evidence):
+            mismatched = [c.id for c in evidence if c and funding_mislabel(metric, c.raw_text)]
+            if mismatched:
+                # A valid cumulative claim does not make a mixed-scope aggregate valid.
+                # Keep the published number withheld until it is recomputed from clean evidence.
                 hold(metric, "funding_scope",
-                     "the cited evidence describes a different type of funding figure",
-                     ev=rv.supporting_claims)
+                     "some or all cited evidence does not establish this funding scope",
+                     ev=mismatched)
 
     # Confidence floor (off by default; see the config for why).
     floor = float(cfg["min_confidence"])

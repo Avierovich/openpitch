@@ -256,8 +256,13 @@ def backfill(*, llm: LLMProvider, per_sector: int = 12) -> list[dict]:
                   f"(not public, not acquired) companies in: {sector}.")
         try:
             out.extend(_normalize(llm.complete_json(_sys(), prompt, _SCHEMA)))
-        except Exception:  # noqa: BLE001 — a transient 503/quota on one sector must not abort the rest
-            continue
+        except Exception as exc:
+            from .llm import is_provider_unavailable
+            if not is_provider_unavailable(exc):
+                raise
+            # Provider rotation is exhausted. Return accumulated results, rather
+            # than spend the rest of the daily budget retrying every sector.
+            break
     return out
 
 
@@ -303,7 +308,8 @@ def merge_discovered(found: list[dict]) -> int:
         new.append(c)
     if new:
         data["companies"].extend(new)
-        path.write_text(yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
+        from ..store import atomic_write_text
+        atomic_write_text(path, yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
     return len(new)
 
 

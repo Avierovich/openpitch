@@ -51,31 +51,45 @@ jobs:
 
       - name: Discover new AI startups (funding news + ranking lists)
         # Grows the universe automatically so new companies don't need manual adds.
-        # Needs an LLM key; skipped (and the run falls back to seed) when absent.
+        # Needs an LLM key; skipped when absent.
         if: ${{ !inputs.publish_only && env.LLM_API_KEY != '' }}
-        run: openpitch discover
+        # A long auxiliary pass must not consume the entire collection budget.
+        run: |
+          rc=0
+          timeout --kill-after=10s 12m openpitch discover || rc=$?
+          if [ "$rc" -eq 124 ]; then
+            echo "::warning::Discovery exceeded its budget; continuing with saved candidates."
+          elif [ "$rc" -ne 0 ]; then
+            exit "$rc"
+          fi
 
       - name: Classify new companies (taxonomy + summaries)
         # Assigns main/subcategory + business summary to any newly-discovered companies
         # so the dashboard's two-level taxonomy stays populated. Only fills gaps.
         if: ${{ !inputs.publish_only && env.LLM_API_KEY != '' }}
-        run: openpitch classify
+        run: |
+          rc=0
+          timeout --kill-after=10s 8m openpitch classify || rc=$?
+          if [ "$rc" -eq 124 ]; then
+            echo "::warning::Classification exceeded its budget; continuing with current taxonomy."
+          elif [ "$rc" -ne 0 ]; then
+            exit "$rc"
+          fi
 
       - name: Run pipeline (collect → … → publish)
-        if: ${{ !inputs.publish_only }}
+        if: ${{ !inputs.publish_only && env.LLM_API_KEY != '' }}
         # Live run needs LLM_API_KEY for extraction; GROQ_API_KEY and
         # OPENPITCH_SEC_USER_AGENT improve transcription and EDGAR reliability.
-        # Falls back to the committed seed (offline) when no LLM key is configured.
+        # Without a key, preserve the committed dataset; do not reseed a live database.
         # Ingests the full watchlist INCLUDING anything `discover` just added.
         # Deeper item cap => more independent sources per metric => more corroboration.
         # 45m of collecting comfortably beats the ~80m+ point where the runner dies, so
-        # the run ALWAYS reaches publish. A budgeted run takes the STALEST companies
+        # the run has time left to publish. A budgeted run takes the STALEST companies
         # first, so consecutive days rotate through the whole universe instead of
         # redoing the same head; extraction is cached, so repeats are cheap.
         # --transcriptions 1: audio fetch+upload dominated the runtime at 3/company.
         run: >
           openpitch run --max-source-items 25 --transcriptions 1 --max-runtime-minutes 45
-          $([ -z "$LLM_API_KEY" ] && echo --offline)
 
       - name: Build dashboard
         run: openpitch build-dashboard

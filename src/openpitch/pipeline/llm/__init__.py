@@ -147,6 +147,15 @@ def _is_quota(msg: str) -> bool:
     return "429" in msg or "RESOURCE_EXHAUSTED" in msg or "exhausted" in msg.lower()
 
 
+def is_provider_unavailable(exc: Exception) -> bool:
+    """Recoverable provider availability, quota or retirement errors only."""
+    msg = str(exc)
+    code = getattr(exc, "status_code", getattr(exc, "code", None))
+    return (code in (429, 503) or _is_quota(msg) or _is_retired(msg)
+            or msg.startswith(("503 UNAVAILABLE", "Groq error 503:"))
+            or msg == "All configured Gemini models are exhausted or unavailable.")
+
+
 def _is_retired(msg: str) -> bool:
     """True for a model Google has shut down (or a name it doesn't know).
 
@@ -164,7 +173,7 @@ def _is_retired(msg: str) -> bool:
 
 
 class FallbackLLM:
-    """Try providers in order; on quota exhaustion fall through to the next.
+    """Try providers in order; on quota/availability failures fall through.
 
     This is what multiplies free capacity: each Gemini key has its own daily
     quota (and rotates 3 models internally), and Groq's quota is separate again.
@@ -188,7 +197,7 @@ class FallbackLLM:
                 # Spent OR entirely retired => this provider is useless for this
                 # run; fall through to the next one (e.g. Gemini -> Groq) rather
                 # than failing the whole pipeline.
-                if _is_quota(str(exc)) or _is_retired(str(exc)):
+                if is_provider_unavailable(exc):
                     continue
                 raise
         raise last or RuntimeError("No LLM providers configured.")

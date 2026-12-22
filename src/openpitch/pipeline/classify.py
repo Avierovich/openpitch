@@ -84,16 +84,31 @@ def _coerce(rec: dict) -> dict | None:
     return cid, out
 
 
-def classify(companies: list[dict], *, llm: LLMProvider, batch: int = 60) -> dict[str, dict]:
+def classify(companies: list[dict], *, llm: LLMProvider, batch: int = 60,
+             on_batch=None) -> dict[str, dict]:
     """Classify companies (each {id,name,category,domain}) → {id: {category,subcategory,specialty}}."""
     out: dict[str, dict] = {}
     for i in range(0, len(companies), batch):
         chunk = companies[i : i + batch]
-        data = llm.complete_json(_SYS, _user_prompt(chunk), _schema()) or {}
+        try:
+            data = llm.complete_json(_SYS, _user_prompt(chunk), _schema()) or {}
+        except Exception as exc:
+            from .llm import is_provider_unavailable
+            if not is_provider_unavailable(exc):
+                raise
+            # Keep successful batches and retry remaining companies next run.
+            import warnings
+            warnings.warn("Classification provider unavailable; saving completed batches only.",
+                          RuntimeWarning, stacklevel=2)
+            break
+        completed = {}
         for rec in data.get("companies", []):
             coerced = _coerce(rec)
             if coerced:
-                out[coerced[0]] = coerced[1]
+                completed[coerced[0]] = coerced[1]
+        out.update(completed)
+        if on_batch is not None and completed:
+            on_batch(completed)
     return out
 
 
@@ -105,7 +120,8 @@ def write_taxonomy(classified: dict[str, dict]) -> int:
     companies = data.get("companies") or {}
     companies.update(classified)
     data["companies"] = companies
-    path.write_text(yaml.safe_dump(data, sort_keys=True, allow_unicode=True))
+    from ..store import atomic_write_text
+    atomic_write_text(path, yaml.safe_dump(data, sort_keys=True, allow_unicode=True))
     return len(classified)
 
 

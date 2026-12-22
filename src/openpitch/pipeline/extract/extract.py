@@ -9,6 +9,7 @@ from __future__ import annotations
 import hashlib
 from datetime import datetime
 
+from ...funding_semantics import funding_mislabel
 from ...models import Claim, Source, Speaker, SpeakerRole
 from ..llm import LLMProvider
 from ..sources.base import RawItem
@@ -72,6 +73,9 @@ EXTRACTION_SYSTEM = (
     "CRITICAL: revenue metrics (arr, mrr, acv) mean the company's OWN recurring revenue. "
     "GMV, gross merchandise value, TPV, total payment/transaction volume, bookings, AUM, and "
     "deposits are NOT revenue — never map a volume figure to arr/mrr/acv (a $6B GMV is not $6B ARR). "
+    "Keep the latest issuer round amount separate from cumulative funding to date. "
+    "A tender or secondary share sale is not issuer funding unless a separately quantified "
+    "primary raise is explicitly reported. Do not infer cumulative funding from one round. "
     "Capture softening qualifiers (run_rate, rounded, "
     "approximate, forward_looking, unconfirmed) and the speaker's role. "
     "Qualifier rules: a valuation described as 'in talks', 'rumored', 'reportedly raising', "
@@ -186,7 +190,8 @@ def extract_claims(
         metric = rc.get("metric")
         if metric not in metric_keys:
             continue  # never trust the model to invent metric keys
-        if is_volume_mislabel(metric, rc.get("raw_text", "")):
+        raw_text = rc.get("raw_text", "")
+        if is_volume_mislabel(metric, raw_text) or funding_mislabel(metric, raw_text):
             continue  # GMV/TPV/etc. mislabeled as revenue
         speaker = Speaker(name=None, role=_role(rc.get("speaker_role")))
         claim = Claim(
@@ -236,7 +241,8 @@ def extract_claims_batch(
         idx = rc.get("item_index")
         if metric not in metric_keys or not isinstance(idx, int) or not (0 <= idx < len(items)):
             continue
-        if is_volume_mislabel(metric, rc.get("raw_text", "")):
+        raw_text = rc.get("raw_text", "")
+        if is_volume_mislabel(metric, raw_text) or funding_mislabel(metric, raw_text):
             continue  # GMV/TPV/etc. mislabeled as revenue
         it = items[idx]
         source = Source(

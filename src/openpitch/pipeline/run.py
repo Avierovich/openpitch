@@ -262,23 +262,14 @@ def run(
     if companies > 0:
         watchlist = watchlist[:companies]
     if max_runtime_minutes > 0 and not ids.strip():
-        # A budgeted run can't reach the whole watchlist, so order matters twice over.
-        # Fixed order would refresh the same head daily and freeze the tail. But pure
-        # stalest-first is also wrong: never-profiled discoveries (currently the large
-        # majority) would outrank the top-50, starving exactly the companies the public
-        # dashboard shows. So: dashboard companies first (stalest of them leading), then
-        # everything else stalest-first. Freshness where it is visible; the tail still
-        # rotates on the remaining budget.
-        def _priority(meta: dict):
-            c = store.read_company(meta["id"])
-            in_universe = bool(c and c.in_universe)
-            return (0 if in_universe else 1,
-                    str(c.last_updated) if c and c.last_updated else "",
-                    meta["id"])
-        watchlist = sorted(watchlist, key=_priority)
+        from .refresh_queue import refresh_order
+        profiles = {c.id: c for c in store.read_all_companies()}
+        watchlist = refresh_order(watchlist, as_of=as_of, load_company=profiles.get)
     cache = {} if no_cache else extract_cache.load()
     cached_total = 0
     pairs: list[tuple[Company, list[Claim]]] = []
+    processed = 0
+    extract_failures = 0
     # A hosted runner kills a too-long job, and this loop only persists anything in
     # _finalize() at the very end — so an over-budget run used to throw away hours of
     # work and publish NOTHING (the daily job did exactly that for 37 days straight).
@@ -318,14 +309,19 @@ def run(
         cached_total += len(text_items) - len(to_extract)
         new_claims: list[Claim] = []
         # Batch many source items per LLM call (free-tier-quota lever, FRD §7).
+        failed = False
         for chunk in _chunks(to_extract, 15):
             try:
-                new_claims.extend(extract_claims_batch(chunk, company_stub, llm=llm, metric_keys=keys, now=now))
+                extracted = extract_claims_batch(chunk, company_stub, llm=llm, metric_keys=keys, now=now)
+                new_claims.extend(extracted)
+                # Never mark a failed batch as processed with zero claims.
+                extract_cache.record(cache, meta["id"], chunk, extracted)
             except Exception as exc:  # noqa: BLE001
+                failed = True
+                extract_failures += 1
                 typer.echo(f"  ! extract {meta['id']}: {str(exc)[:120]}")
             if extract_sleep > 0:
                 time.sleep(extract_sleep)
-        extract_cache.record(cache, meta["id"], to_extract, new_claims)
         claims = reused + new_claims
         # Merge previously-stored claims so coverage never regresses when a source
         # ages out of its feed window (publish overwrites claims/<id>.json with this
@@ -351,11 +347,37 @@ def run(
                     company, all_claims = _reconcile_company(meta, claims, now=now, as_of=as_of)
             except Exception as exc:  # noqa: BLE001 — gap-fill is best-effort
                 typer.echo(f"  ! gap-fill {meta['id']}: {str(exc)[:120]}")
+        # Reusing historical claims after an empty/failed source pass is not
+        # evidence of freshness. Keep previous processing date for such profiles.
+        previous = store.read_company(meta["id"])
+        if not text_items or failed:
+            if previous:
+                company.last_updated = previous.last_updated
+            elif failed:
+                continue
+            else:
+                # A profile can be reconstructed from already stored claims.
+                # Its provenance date, not today's run, is the freshness ceiling.
+                company.last_updated = max(cl.extracted_at.date() for cl in claims)
+        else:
+            processed += 1
         pairs.append((company, all_claims))
     if not no_cache:
         extract_cache.save(cache)
     n_events = _finalize(pairs, now=now, as_of=as_of)
+    # Separate data collection from rendering/seed/recompute timestamps.
+    # Failed/empty live attempts never upgrade the last verified nonempty pass.
+    status_path = data_dir() / "refresh-status.json"
+    status = json.loads(status_path.read_text()) if status_path.exists() else {}
+    if processed:
+        status["last_nonempty_source_pass"] = {
+            "date": as_of.isoformat(), "profiles_processed": processed}
+    status["last_attempt"] = {"date": as_of.isoformat(), "profiles_processed": processed,
+                              "extraction_failures": extract_failures}
+    store._write_json(status_path, status)
     typer.echo(f"Run complete: {len(pairs)} companies; {n_events} events; {cached_total} items from cache.")
+    if not processed:
+        typer.echo("! No profiles completed a nonempty source pass; data freshness not advanced.")
 
 
 @app.command()
@@ -386,14 +408,21 @@ def discover() -> None:
     from .llm import get_provider
 
     llm = get_provider()
-    found = []
+    total, added = 0, 0
     for label, fn in (("news", run_discover), ("backfill", backfill)):
         try:
-            found += fn(llm=llm)
-        except Exception as exc:  # noqa: BLE001 — partial discovery still merges what it found
-            typer.echo(f"  ! discover/{label}: {str(exc)[:120]}")
-    n = merge_discovered(found)
-    typer.echo(f"Discovered {len(found)} candidates; {n} new added to config/discovered.yaml")
+            found = fn(llm=llm)
+        except Exception as exc:
+            from .llm import is_provider_unavailable
+            if not is_provider_unavailable(exc):
+                raise
+            typer.echo(f"  ! discover/{label}: provider unavailable")
+            continue
+        # Save the news pass before the longer backfill, so a deadline
+        # cannot discard work from a previous completed stage.
+        total += len(found)
+        added += merge_discovered(found)
+    typer.echo(f"Discovered {total} candidates; {added} new added to config/discovered.yaml")
 
 
 @app.command()
@@ -418,8 +447,8 @@ def classify(all: bool = typer.Option(False, "--all", help="Re-classify everyone
     if not companies:
         typer.echo("All companies already classified; nothing to do.")
         return
-    classified = run_classify(companies, llm=get_provider())
-    n = write_taxonomy(classified)
+    classified = run_classify(companies, llm=get_provider(), on_batch=write_taxonomy)
+    n = len(classified)
     load_taxonomy.cache_clear()
     typer.echo(f"Classified {n}/{len(companies)} companies; wrote config/taxonomy.yaml")
 

@@ -13,7 +13,8 @@ from html import escape
 
 from .. import serving_gate as gate
 from .. import store
-from ..config import load_watchlist
+from ..company_identity import canonical_ranking
+from ..config import load_issuer_aliases, load_watchlist
 from ..paths import data_dir
 
 
@@ -91,8 +92,9 @@ def _metric_number(company, metric: str) -> float:
 
 
 def _ranked_companies():
+    issuers = canonical_ranking(store.read_all_companies(), load_issuer_aliases())
     return sorted(
-        (c for c in store.read_all_companies() if c.listing is None),
+        (c for c in issuers if c.listing is None),
         key=lambda c: (-_metric_number(c, "valuation"), -_metric_number(c, "arr"), c.name),
     )
 
@@ -140,7 +142,8 @@ def build_snapshot(top_n: int = 50) -> QualitySnapshot:
     companies = _ranked_companies()
     top = companies[:top_n]
     profiled_ids = {c.id for c in companies}
-    watchlist = load_watchlist()
+    aliases = load_issuer_aliases()
+    watchlist = [c for c in load_watchlist() if c["id"] not in aliases]
 
     top50_missing_valuation = [c.name for c in top if "valuation" not in c.metrics]
     # Only flag missing ARR where ARR is the expected, usually-disclosed headline

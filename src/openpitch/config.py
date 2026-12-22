@@ -87,6 +87,16 @@ def load_watchlist() -> list[dict]:
 
 
 @lru_cache(maxsize=1)
+def load_issuer_aliases() -> dict[str, str]:
+    """Reviewed issuer aliases for non-destructive deduplication in rankings."""
+    path = _config_file("issuer_aliases.yaml")
+    if not path.exists():
+        return {}
+    aliases = (yaml.safe_load(path.read_text()) or {}).get("aliases") or {}
+    return {k: v for k, v in aliases.items() if isinstance(v, str) and k != v}
+
+
+@lru_cache(maxsize=1)
 def load_public_listings() -> dict[str, dict]:
     """Curated graduations; kept separate from the active collection queue."""
     raw = yaml.safe_load(_config_file("watchlist.yaml").read_text())

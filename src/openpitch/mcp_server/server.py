@@ -52,14 +52,16 @@ def build_server(session: usage.Session | None = None):
         return tools.get_metric(company_id, metric, with_history)
 
     @tool
-    def get_provenance(company_id: str, metric: str) -> dict:
+    def get_provenance(company_id: str, metric: str, follow_aliases: bool = True) -> dict:
         """Underlying claims + confidence factors behind a metric.
 
+        Reviewed duplicate IDs resolve to the canonical profile; set follow_aliases=False
+        with an exact historical ID to audit the original claims.
         The audit path: raw claims are returned even for a withheld figure. When
         `gate.action` is 'withhold', do not cite any claim's value as the figure;
         `gate_flag` marks the claims behind it.
         """
-        return tools.get_provenance(company_id, metric)
+        return tools.get_provenance(company_id, metric, follow_aliases)
 
     @tool
     def compare_companies(ids: list[str], metrics: list[str]) -> dict:

@@ -6,6 +6,8 @@ Read-only; makes ZERO LLM calls; never strips provenance; explicit no-data.
 
 from __future__ import annotations
 
+import re
+
 from .. import serving_gate as gate
 from .. import store
 from ..company_identity import canonical_ranking
@@ -55,6 +57,22 @@ def _headline(company, verdicts: dict | None = None) -> dict:
     return out
 
 
+def _issuer_id(asked: str) -> str:
+    """Resolve only explicitly reviewed aliases; do not guess from similar names."""
+    normalized = re.sub(r"[^a-z0-9]+", "-", asked.lower()).strip("-")
+    aliases = load_issuer_aliases()
+    target = aliases.get(normalized)
+    # Never point at an unavailable canonical profile.
+    return target if target and store.read_company(target) else asked
+
+
+def _redirect(response: dict, asked: str, cid: str) -> dict:
+    if asked != cid:
+        response["redirected_from"] = asked
+        response["canonical_company_id"] = cid
+    return response
+
+
 def list_companies(filter: str | None = None, segment: str = "all",
                    sort_by: str = "universe_rank", limit: int = 50) -> dict:
     aliases = load_issuer_aliases()
@@ -63,8 +81,10 @@ def list_companies(filter: str | None = None, segment: str = "all",
         comps = [c for c in comps if (c.segment or "global") == segment]
     if filter:
         f = filter.lower()
+        canonical_filter = _issuer_id(filter)
         comps = [c for c in comps if f in c.name.lower() or f in (c.category or "").lower()
-                 or f in (c.subcategory or "").lower() or f in (c.specialty or "").lower()]
+                 or f in (c.subcategory or "").lower() or f in (c.specialty or "").lower()
+                 or c.id == canonical_filter]
     keyers = {
         "universe_rank": lambda c: (c.universe_rank is None, c.universe_rank or 1e9),
         "name": lambda c: c.name.lower(),
@@ -90,6 +110,7 @@ def list_companies(filter: str | None = None, segment: str = "all",
 
 
 def get_company(id: str, include_sources: bool = True) -> dict:
+    asked, id = id, _issuer_id(id)
     c = store.read_company(id)
     if not c:
         return _not_found(id)
@@ -98,7 +119,7 @@ def get_company(id: str, include_sources: bool = True) -> dict:
         out["company"]["metrics"][m] = gate.apply(out["company"]["metrics"][m], v)
     if include_sources:
         out["sources"] = {m: _sources_for(id, m) for m in c.metrics}
-    return out
+    return _redirect(out, asked, id)
 
 
 def _sources_for(company_id: str, metric: str) -> list[dict]:
@@ -111,6 +132,7 @@ def _sources_for(company_id: str, metric: str) -> list[dict]:
 
 
 def get_metric(company_id: str, metric: str, with_history: bool = False) -> dict:
+    asked, company_id = company_id, _issuer_id(company_id)
     if metric not in metric_keys():
         return {"status": "invalid_metric", "message": f"Metric '{metric}' is not in the registry.",
                 "allowed_metrics": metric_keys()}
@@ -133,10 +155,12 @@ def get_metric(company_id: str, metric: str, with_history: bool = False) -> dict
     if with_history:
         hist = store.read_history(company_id, metric)
         resp["history"] = gate.mask_history(hist) if resp["status"] == "withheld" else hist
-    return resp
+    return _redirect(resp, asked, company_id)
 
 
-def get_provenance(company_id: str, metric: str) -> dict:
+def get_provenance(company_id: str, metric: str, follow_aliases: bool = True) -> dict:
+    asked = company_id
+    company_id = _issuer_id(company_id) if follow_aliases else company_id
     c = store.read_company(company_id)
     if not c or metric not in c.metrics:
         return _not_found(company_id, metric)
@@ -169,12 +193,17 @@ def get_provenance(company_id: str, metric: str) -> dict:
         for co in claims_out:
             if co["id"] in flag:
                 co["gate_flag"] = v.rule
-    return resp
+    return _redirect(resp, asked, company_id)
 
 
 def compare_companies(ids: list[str], metrics: list[str]) -> dict:
     rows = []
-    for cid in ids:
+    seen = set()
+    for asked in ids:
+        cid = _issuer_id(asked)
+        if cid in seen:
+            continue
+        seen.add(cid)
         c = store.read_company(cid)
         if not c:
             rows.append({"company_id": cid, "status": "not_found"})
@@ -192,7 +221,7 @@ def compare_companies(ids: list[str], metrics: list[str]) -> dict:
                 cells[m] = _gate_metric({"value": rv.value, "unit": rv.unit, "confidence": rv.confidence,
                                          "as_of": str(rv.as_of), "estimate_type": rv.estimate_type.value,
                                          "contradiction": rv.contradiction}, v)
-        rows.append({"company_id": cid, "name": c.name, "metrics": cells})
+        rows.append(_redirect({"company_id": cid, "name": c.name, "metrics": cells}, asked, cid))
     return {"status": "ok", "comparison": rows}
 
 
@@ -244,6 +273,7 @@ def get_events(since: str | None = None, type: str | None = None,
     if type:
         evs = [e for e in evs if e.get("type") == type]
     if company_id:
+        company_id = _issuer_id(company_id)
         evs = [e for e in evs if e.get("company_id") == company_id]
     evs = [e for e in evs if (e.get("confidence") or 0) >= min_confidence]
     evs.sort(key=lambda e: str(e.get("detected_at", "")), reverse=True)  # newest first
@@ -281,11 +311,13 @@ def what_moved(since: str | None = None, min_confidence: float = 0.0,
 
 def search(query: str, limit: int = 25) -> dict:
     q = query.lower()
+    canonical = _issuer_id(query)
+    exact_alias = canonical != query
     hits = []
-    for c in store.read_all_companies():
+    for c in canonical_ranking(store.read_all_companies(), load_issuer_aliases()):
         hay = " ".join([c.name, c.category or "", c.subcategory or "", c.specialty or "",
                         c.segment or "", *(c.aliases or []), *c.metrics.keys()]).lower()
-        if any(tok in hay for tok in q.split()):
+        if (c.id == canonical if exact_alias else any(tok in hay for tok in q.split())):
             hits.append({"id": c.id, "name": c.name, "category": c.category,
                          "subcategory": c.subcategory})
     results, total, truncated = _cap(hits, limit)

@@ -463,3 +463,23 @@ def test_budgeted_run_prioritises_dashboard_companies_then_stalest(data_dir, mon
     # dashboard companies lead (stalest of them first), then the unshown tail
     assert order[:2] == ["shown_stale", "shown_fresh"]
     assert set(order[2:]) == {"never_seen", "tail"}
+
+
+def test_reviewed_alias_lookup_and_original_audit(data_dir, monkeypatch):
+    aliases = {"cursor": "anysphere", "harvey-ai": "harvey", "deepseek-ai": "deepseek"}
+    monkeypatch.setattr(tools, "load_issuer_aliases", lambda: aliases)
+    for alias, canonical in aliases.items():
+        for cid, value in [(alias, 100_000_000), (canonical, 200_000_000)]:
+            claim = _claim("arr", value, stype=SourceType.NEWS, sname="Reuters").model_copy(update={"company_id": cid})
+            store.write_claims(cid, [claim])
+            store.write_company(Company(id=cid, name=cid, last_updated=AS_OF, metrics={
+                "arr": ResolvedValue(metric="arr", value=value, unit="USD", as_of=AS_OF,
+                                     estimate_type=EstimateType.REPORTED, confidence=0.9, supporting_claims=[claim.id])}))
+        asked = alias.replace("-", " ").title()
+        assert tools.get_company(asked)["company"]["id"] == canonical
+        assert tools.get_metric(asked, "arr")["company_id"] == canonical
+        assert tools.get_provenance(asked, "arr")["company_id"] == canonical
+        assert tools.get_provenance(alias, "arr", follow_aliases=False)["claims"][0]["value"] == 100_000_000
+        assert [r["id"] for r in tools.search(asked)["results"]] == [canonical]
+        assert len(tools.compare_companies([asked, canonical], ["arr"])["comparison"]) == 1
+    assert tools.get_company("Unrelated")["status"] == "not_found"

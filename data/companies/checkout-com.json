@@ -10,7 +10,7 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 83.4,
-  "universe_rank": 43,
+  "universe_rank": 46,
   "metrics": {
     "valuation": {
       "metric": "valuation",
@@ -19,7 +19,7 @@
       "range": null,
       "as_of": "2025-09-26",
       "estimate_type": "consensus",
-      "confidence": 0.658,
+      "confidence": 0.586,
       "supporting_claims": [
         "clm_74eed648c9",
         "clm_d97a8da844",
@@ -53,7 +53,7 @@
       "range": null,
       "as_of": "2022-01-12",
       "estimate_type": "reported",
-      "confidence": 0.048,
+      "confidence": 0.044,
       "supporting_claims": [
         "clm_f811084f21"
       ],
@@ -64,6 +64,32 @@
         "since": "2022-01-12"
       },
       "history_ref": "history/checkout-com/total_funding.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 1000000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2022-01-12",
+      "estimate_type": "consensus",
+      "confidence": 0.014,
+      "supporting_claims": [
+        "clm_d0bd4c1a0e",
+        "clm_d0bd4c1a0e",
+        "clm_95c62f36de",
+        "clm_23ace66a16",
+        "clm_4767129f40"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1000000000.0,
+        "change_pct": 0.0,
+        "since": "2022-01-12"
+      },
+      "history_ref": "history/checkout-com/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -89,33 +115,7 @@
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2022-01-12",
-      "estimate_type": "consensus",
-      "confidence": 0.017,
-      "supporting_claims": [
-        "clm_d0bd4c1a0e",
-        "clm_d0bd4c1a0e",
-        "clm_95c62f36de",
-        "clm_23ace66a16",
-        "clm_4767129f40"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 0.0,
-        "since": "2022-01-12"
-      },
-      "history_ref": "history/checkout-com/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-10-17"
+  "last_updated": "2026-12-23"
 }

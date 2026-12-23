@@ -9,18 +9,20 @@
   "summary": "OpenEvidence is a company that uses AI to help with evidence analysis and legal research.",
   "segment": "global",
   "in_universe": true,
-  "vc_attention_score": 83.4,
-  "universe_rank": 45,
+  "vc_attention_score": 83.7,
+  "universe_rank": 41,
   "metrics": {
     "round_amount": {
       "metric": "round_amount",
       "value": 250000000.0,
       "unit": "USD",
       "range": null,
-      "as_of": "2026-01-21",
+      "as_of": "2026-09-26",
       "estimate_type": "consensus",
-      "confidence": 0.892,
+      "confidence": 0.91,
       "supporting_claims": [
+        "clm_ff1c890c6f",
+        "clm_ab95a4612b",
         "clm_f5e60a8d3d",
         "clm_02b5520036",
         "clm_f181636643",
@@ -33,7 +35,7 @@
       "contradiction": false,
       "delta": {
         "previous": 250000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-01-21"
       },
       "history_ref": "history/openevidence/round_amount.jsonl",
@@ -43,10 +45,13 @@
     },
     "valuation": {
       "metric": "valuation",
-      "value": 12000000000.0,
+      "value": 13127851461.48,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-07-21",
+      "range": {
+        "low": 1000000000.0,
+        "high": 15000000000.0
+      },
+      "as_of": "2026-09-26",
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
@@ -64,12 +69,17 @@
         "clm_131def4089",
         "clm_a4bc5091ca",
         "clm_8eff67f617",
-        "clm_545750c14f"
+        "clm_545750c14f",
+        "clm_20adff8755",
+        "clm_ff83d88095",
+        "clm_5c209cb1d7",
+        "clm_3f41602835",
+        "clm_2649feb413"
       ],
       "contradiction": false,
       "delta": {
         "previous": 12000000000.0,
-        "change_pct": -0.0,
+        "change_pct": 9.4,
         "since": "2026-07-21"
       },
       "history_ref": "history/openevidence/valuation.jsonl",
@@ -87,7 +97,7 @@
       },
       "as_of": "2026-06-03",
       "estimate_type": "reported",
-      "confidence": 0.452,
+      "confidence": 0.398,
       "supporting_claims": [
         "clm_7b39ced9b3"
       ],
@@ -109,7 +119,7 @@
       "range": null,
       "as_of": "2025-09-05",
       "estimate_type": "reported",
-      "confidence": 0.033,
+      "confidence": 0.018,
       "supporting_claims": [
         "clm_744bfbd2af"
       ],
@@ -125,5 +135,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-09-20"
+  "last_updated": "2026-12-23"
 }

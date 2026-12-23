@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-22
+# OpenPitch Data Quality Report - 2026-12-23
 
 ## Summary
 
-- Profiles generated: 703
-- Watchlist candidates: 1539
+- Profiles generated: 707
+- Watchlist candidates: 1542
 - Top-50 cards: 50
-- Profiles with at least one metric: 689
+- Profiles with at least one metric: 693
 - Critical issues: 512
-- Warnings: 24
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 831
+- Warnings: 25
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 830
 
 ## Top-50 Companies With No Metrics
 
@@ -23,8 +23,8 @@ None.
 - Devoted Health
 - Physical Intelligence
 - Bright Health
-- Checkout.com
 - OpenEvidence
+- Checkout.com
 - Airwallex
 
 ## Curated High-Priority Watchlist Companies Not Profiled (critical)
@@ -176,20 +176,23 @@ None.
 - Anysphere (Cursor): total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Isomorphic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Thinking Machines Lab: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Moonshot AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Figure AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Project Prometheus: total_funding (funding_scope): the cited evidence describes a different type of funding figure
-- Moonshot AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Nscale: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Nscale: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
 - Safe Superintelligence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Crusoe: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Crusoe Energy Systems: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - VAST Data: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Baseten: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Baseten: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
 - Scale AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Devoted Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Reflection AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Mistral AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Cerebras Systems: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- Physical Intelligence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Mercor: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Mercor: headcount (out_of_bounds): outside the believable range 1 to 2.5e+05
 - Aleph Alpha: total_funding (funding_scope): the cited evidence describes a different type of funding figure
@@ -202,20 +205,17 @@ None.
 - Skild AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Bright Health: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Lovable: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- OpenEvidence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Celonis: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Hugging Face: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Hugging Face: round_amount (below_floor): below the $100K floor for round_amount; the magnitude was probably lost
 - Shield AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
-- Baseten: total_funding (funding_scope): the cited evidence describes a different type of funding figure
-- Baseten: revenue_multiple (out_of_bounds): outside the believable range 0.5 to 500
 - Checkout.com: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Poolside: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Cyera: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Cyera: arr (unit_not_normalized): it equals a source figure stated in "x" that was never converted to USD
-- OpenEvidence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
-- ElevenLabs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Airwallex: total_funding (funding_scope): the cited evidence describes a different type of funding figure
-- Physical Intelligence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
+- ElevenLabs: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - ICEYE: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Saronic: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Replit: total_funding (funding_scope): the cited evidence describes a different type of funding figure
@@ -548,7 +548,7 @@ None.
 - Yassir: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - agriculture: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 
-Malformed values withheld by the shape rule: latest_round: 360, notable_customers: 26.
+Malformed values withheld by the shape rule: latest_round: 363, notable_customers: 27.
 
 ## Single-Source Core Metrics
 
@@ -557,6 +557,7 @@ Malformed values withheld by the shape rule: latest_round: 360, notable_customer
 - Anysphere (Cursor): headcount
 - Figure AI: headcount
 - Scale AI: headcount
+- Etched: headcount
 - Mercor: headcount
 - Fireworks AI: arr
 - Fireworks AI: total_funding
@@ -568,8 +569,8 @@ Malformed values withheld by the shape rule: latest_round: 360, notable_customer
 - Shield AI: total_funding
 - Poolside: arr
 - Cyera: headcount
-- ElevenLabs: headcount
 - Airwallex: total_funding
+- ElevenLabs: headcount
 
 ## Review Rule
 

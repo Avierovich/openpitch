@@ -10,7 +10,7 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 83.4,
-  "universe_rank": 44,
+  "universe_rank": 47,
   "metrics": {
     "round_amount": {
       "metric": "round_amount",
@@ -45,7 +45,7 @@
       "contradiction": false,
       "delta": {
         "previous": 600000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-06-11"
       },
       "history_ref": "history/cyera/round_amount.jsonl",
@@ -95,7 +95,7 @@
         "clm_5ba5e9fc54",
         "clm_dbc1125ab7"
       ],
-      "contradiction": false,
+      "contradiction": true,
       "delta": {
         "previous": 12000000000.0,
         "change_pct": 0.0,
@@ -108,28 +108,52 @@
     },
     "latest_round": {
       "metric": "latest_round",
-      "value": 7.0,
+      "value": 1000000000.0,
       "unit": "object",
       "range": {
         "low": 7.0,
-        "high": 600000000.0
+        "high": 1000000000.0
       },
-      "as_of": "2026-09-22",
+      "as_of": "2026-12-21",
       "estimate_type": "consensus",
-      "confidence": 0.735,
+      "confidence": 0.925,
       "supporting_claims": [
-        "clm_f1d7fdef4d",
-        "clm_4d823ad4b9",
-        "clm_e8e197a9b6",
-        "clm_a607853f1c"
+        "clm_138a2c951c",
+        "clm_a00c25cd08",
+        "clm_87bbee4a4d",
+        "clm_4f7378b95a",
+        "clm_19af70addc",
+        "clm_cc9111934c"
       ],
       "contradiction": true,
       "delta": {
         "previous": 7.0,
-        "change_pct": 0.0,
+        "change_pct": 14285714185.7,
         "since": "2026-09-22"
       },
       "history_ref": "history/cyera/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "headcount": {
+      "metric": "headcount",
+      "value": 100.0,
+      "unit": "count",
+      "range": null,
+      "as_of": "2025-05-09",
+      "estimate_type": "reported",
+      "confidence": 0.022,
+      "supporting_claims": [
+        "clm_4ac8eef288"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 550.0,
+        "change_pct": -81.8,
+        "since": "2025-05-09"
+      },
+      "history_ref": "history/cyera/headcount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -141,7 +165,7 @@
       "range": null,
       "as_of": "2026-06-02",
       "estimate_type": "consensus",
-      "confidence": 0.156,
+      "confidence": 0.154,
       "supporting_claims": [
         "clm_d35e24cf73",
         "clm_bbdf879ccd",
@@ -165,7 +189,7 @@
       "range": null,
       "as_of": "2026-06-10",
       "estimate_type": "consensus",
-      "confidence": 0.492,
+      "confidence": 0.491,
       "supporting_claims": [
         "clm_706a506c16",
         "clm_9c8aaebae0"
@@ -177,28 +201,6 @@
         "since": "2026-06-10"
       },
       "history_ref": "history/cyera/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 550.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2025-05-09",
-      "estimate_type": "reported",
-      "confidence": 0.016,
-      "supporting_claims": [
-        "clm_b7295b2927"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 550.0,
-        "change_pct": 0.0,
-        "since": "2025-05-09"
-      },
-      "history_ref": "history/cyera/headcount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -226,5 +228,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-09-24"
+  "last_updated": "2026-12-23"
 }

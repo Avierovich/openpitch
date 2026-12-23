@@ -12,34 +12,43 @@
   "vc_attention_score": 94.3,
   "universe_rank": 2,
   "metrics": {
-    "arr": {
-      "metric": "arr",
-      "value": 1000000000.0,
+    "total_funding": {
+      "metric": "total_funding",
+      "value": 7371991489.4,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-09-27",
+      "range": {
+        "low": 7000000000.0,
+        "high": 15800000000.0
+      },
+      "as_of": "2026-09-24",
       "estimate_type": "consensus",
-      "confidence": 0.927,
+      "confidence": 0.97,
       "supporting_claims": [
-        "clm_ae6a1d4685",
-        "clm_25f449777b",
-        "clm_4296ac81c3",
-        "clm_00afb0bb05",
-        "clm_cfe332c011",
-        "clm_7ccd372d86",
-        "clm_ecae505801",
-        "clm_20e1bf9624",
-        "clm_17b3eeacd1",
-        "clm_092b3de3a6",
-        "clm_b886730c98"
+        "clm_d79ca0d7b5",
+        "clm_a2d67aac2b",
+        "clm_fdd0ff6a90",
+        "clm_695489355c",
+        "clm_f3fdb028b6",
+        "clm_745fbaca19",
+        "clm_b5b4d29c2d",
+        "clm_6340d66fb1",
+        "clm_64e3015da9",
+        "clm_8bb2ac6729",
+        "clm_8bb2ac6729",
+        "clm_f900cce363",
+        "clm_29b95f5000",
+        "clm_11c4537a64",
+        "clm_98973fd778",
+        "clm_f3a3dd444b",
+        "clm_f4360c5dbb"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 1000000000.0,
+        "previous": 7371991489.4,
         "change_pct": 0.0,
-        "since": "2026-09-27"
+        "since": "2026-09-24"
       },
-      "history_ref": "history/deepseek/arr.jsonl",
+      "history_ref": "history/deepseek/total_funding.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -59,15 +68,15 @@
         "clm_3fe29a621a",
         "clm_cdc0841860",
         "clm_89b5424a69",
-        "clm_83ba90352c",
-        "clm_a17e18c87f",
         "clm_36d50b52d6",
         "clm_cb43d86dab",
-        "clm_625369a3c5",
+        "clm_83ba90352c",
         "clm_c8298b4608",
         "clm_d326dd3487",
-        "clm_27c6bec6a2",
         "clm_17e29f57c1",
+        "clm_a17e18c87f",
+        "clm_625369a3c5",
+        "clm_27c6bec6a2",
         "clm_8827079d73",
         "clm_64f100ac29",
         "clm_ffb85db287",
@@ -129,43 +138,34 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 7371991489.4,
+    "arr": {
+      "metric": "arr",
+      "value": 1000000000.0,
       "unit": "USD",
-      "range": {
-        "low": 7000000000.0,
-        "high": 15800000000.0
-      },
-      "as_of": "2026-09-24",
+      "range": null,
+      "as_of": "2026-09-27",
       "estimate_type": "consensus",
-      "confidence": 0.97,
+      "confidence": 0.925,
       "supporting_claims": [
-        "clm_d79ca0d7b5",
-        "clm_a2d67aac2b",
-        "clm_fdd0ff6a90",
-        "clm_695489355c",
-        "clm_f3fdb028b6",
-        "clm_745fbaca19",
-        "clm_b5b4d29c2d",
-        "clm_6340d66fb1",
-        "clm_64e3015da9",
-        "clm_8bb2ac6729",
-        "clm_8bb2ac6729",
-        "clm_f900cce363",
-        "clm_29b95f5000",
-        "clm_11c4537a64",
-        "clm_98973fd778",
-        "clm_f3a3dd444b",
-        "clm_f4360c5dbb"
+        "clm_ae6a1d4685",
+        "clm_25f449777b",
+        "clm_4296ac81c3",
+        "clm_00afb0bb05",
+        "clm_cfe332c011",
+        "clm_7ccd372d86",
+        "clm_ecae505801",
+        "clm_20e1bf9624",
+        "clm_17b3eeacd1",
+        "clm_092b3de3a6",
+        "clm_b886730c98"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 7371991489.4,
-        "change_pct": 0.0,
-        "since": "2026-09-24"
+        "previous": 1000000000.0,
+        "change_pct": -0.0,
+        "since": "2026-09-27"
       },
-      "history_ref": "history/deepseek/total_funding.jsonl",
+      "history_ref": "history/deepseek/arr.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -177,9 +177,9 @@
       "range": null,
       "as_of": "2026-11-25",
       "estimate_type": "reported",
-      "confidence": 0.203,
+      "confidence": 0.201,
       "supporting_claims": [
-        "drv_83cd177a1d"
+        "drv_e35b65a133"
       ],
       "contradiction": false,
       "delta": {
@@ -193,5 +193,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-22"
+  "last_updated": "2026-12-23"
 }

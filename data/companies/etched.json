@@ -8,59 +8,100 @@
   "specialty": "Managed GPU cloud.",
   "summary": "Etched provides a managed cloud platform offering easy access to powerful GPUs for AI development and deployment.",
   "segment": "global",
-  "in_universe": false,
-  "vc_attention_score": 80.2,
-  "universe_rank": 88,
+  "in_universe": true,
+  "vc_attention_score": 85.4,
+  "universe_rank": 27,
   "metrics": {
+    "latest_round": {
+      "metric": "latest_round",
+      "value": 700000000.0,
+      "unit": "object",
+      "range": {
+        "low": 300000000.0,
+        "high": 700000000.0
+      },
+      "as_of": "2026-08-19",
+      "estimate_type": "consensus",
+      "confidence": 0.844,
+      "supporting_claims": [
+        "clm_5435a94595",
+        "clm_ab31110485",
+        "clm_936dd89255",
+        "clm_4f5eb417bf"
+      ],
+      "contradiction": true,
+      "delta": null,
+      "history_ref": "history/etched/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "valuation": {
       "metric": "valuation",
-      "value": 5000000000.0,
+      "value": 21000000000.0,
       "unit": "USD",
       "range": {
         "low": 5000000000.0,
-        "high": 5000000000.0
+        "high": 21000000000.0
       },
-      "as_of": "2026-07-06",
+      "as_of": "2026-08-19",
       "estimate_type": "consensus",
-      "confidence": 0.87,
+      "confidence": 0.902,
       "supporting_claims": [
-        "clm_97cde6e493",
-        "clm_f90ceb443b",
-        "clm_fd72aea332",
-        "clm_f3522fed12"
+        "clm_1919326f1d",
+        "clm_f48f9e840a",
+        "clm_79107daf02",
+        "clm_39e806a60e",
+        "clm_9632b4aaf4"
       ],
-      "contradiction": false,
+      "contradiction": true,
       "delta": {
         "previous": 5000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-01-19"
+        "change_pct": 320.0,
+        "since": "2026-07-06"
       },
       "history_ref": "history/etched/valuation.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "headcount": {
+      "metric": "headcount",
+      "value": 400.0,
+      "unit": "count",
+      "range": null,
+      "as_of": "2026-12-23",
+      "estimate_type": "reported",
+      "confidence": 0.5,
+      "supporting_claims": [
+        "clm_0958a96e7a"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/etched/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "round_amount": {
       "metric": "round_amount",
-      "value": 500000000.0,
+      "value": 700000000.0,
       "unit": "USD",
       "range": {
-        "low": 500000000.0,
-        "high": 500000000.0
+        "low": 300000000.0,
+        "high": 700000000.0
       },
-      "as_of": "2026-01-19",
+      "as_of": "2026-08-18",
       "estimate_type": "consensus",
-      "confidence": 0.748,
+      "confidence": 0.604,
       "supporting_claims": [
-        "clm_6efd7ac3e3",
-        "clm_ee69cd00ea",
-        "clm_7006191398",
-        "clm_225cdef9e3"
+        "clm_5f1a240ac9",
+        "clm_3f52320569"
       ],
       "contradiction": false,
       "delta": {
         "previous": 500000000.0,
-        "change_pct": 0.0,
+        "change_pct": 40.0,
         "since": "2026-01-19"
       },
       "history_ref": "history/etched/round_amount.jsonl",
@@ -69,5 +110,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-07-12"
+  "last_updated": "2026-12-23"
 }

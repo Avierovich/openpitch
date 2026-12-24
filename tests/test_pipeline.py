@@ -307,7 +307,8 @@ def test_valuation_junk_dropped_against_total_funding_floor(data_dir):
     # No round_amount claim, but $252M total raised: a "$5.6M valuation" scrape is
     # junk (2% of capital raised); a genuine down-round at 60% of raised survives.
     claims = [
-        _claim("total_funding", 252e6, stype=SourceType.WEB, sname="GetLatka"),
+        _claim("total_funding", 252e6, stype=SourceType.WEB, sname="GetLatka").model_copy(
+            update={"raw_text": "Total funding $252M"}),
         _claim("valuation", 5.6e6, stype=SourceType.WEB, sname="GetLatka"),
     ]
     company, _ = _reconcile_company({"id": "acme", "name": "Acme"}, claims, now=NOW, as_of=AS_OF)
@@ -483,3 +484,23 @@ def test_reviewed_alias_lookup_and_original_audit(data_dir, monkeypatch):
         assert [r["id"] for r in tools.search(asked)["results"]] == [canonical]
         assert len(tools.compare_companies([asked, canonical], ["arr"])["comparison"]) == 1
     assert tools.get_company("Unrelated")["status"] == "not_found"
+
+
+def test_reviewed_alias_events_preserve_original_history(data_dir, monkeypatch):
+    monkeypatch.setattr(tools, "load_issuer_aliases", lambda: {"devin": "cognition"})
+    for cid in ("devin", "cognition"):
+        store.write_company(Company(id=cid, name=cid, last_updated=AS_OF))
+    events = [
+        {"id": "alias-event", "company_id": "devin", "detected_at": "2026-06-14", "confidence": 0.7},
+        {"id": "main-event", "company_id": "cognition", "detected_at": "2026-06-15", "confidence": 0.8},
+        {"id": "unrelated-event", "company_id": "other", "detected_at": "2026-06-16", "confidence": 0.9},
+    ]
+    monkeypatch.setattr(store, "read_events", lambda since=None: events)
+    for query in ("Devin", "cognition"):
+        r = tools.get_events(company_id=query)
+        assert [e["company_id"] for e in r["events"]] == ["cognition", "devin"]
+        assert r["included_company_ids"] == ["cognition", "devin"]
+    r = tools.get_events(company_id="devin", follow_aliases=False)
+    assert [e["id"] for e in r["events"]] == ["alias-event"]
+    r = tools.get_events(company_id="devin", limit=1)
+    assert r["total"] == 2 and r["truncated"] is True

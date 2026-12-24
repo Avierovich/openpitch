@@ -5,6 +5,7 @@ from __future__ import annotations
 from datetime import datetime
 
 from ... import store
+from ...funding_semantics import funding_history_supported, funding_mislabel
 from ...models import Claim, Company, Event, Source
 from .events import detect_events
 
@@ -13,7 +14,8 @@ def _sources_by_metric(claims: list[Claim]) -> dict[str, list[Source]]:
     out: dict[str, list[Source]] = {}
     for c in claims:
         out.setdefault(c.metric, [])
-        if c.source.type.value != "derived" and c.source not in out[c.metric]:
+        if (c.source.type.value != "derived" and c.source not in out[c.metric]
+                and not funding_mislabel(c.metric, c.raw_text)):
             out[c.metric].append(c.source)
     return out
 
@@ -23,7 +25,9 @@ def publish_company(
 ) -> list[Event]:
     """Persist a company profile + claims + history, and return emitted events."""
     prev = store.read_company(company.id)
-    prev_metrics = prev.metrics if prev else {}
+    by_id = {c.id: c for c in claims}
+    prev_metrics = {metric: rv for metric, rv in prev.metrics.items()
+                    if funding_history_supported(metric, rv.supporting_claims, by_id)} if prev else {}
 
     events = detect_events(
         company.id, company.name, prev_metrics, company.metrics,

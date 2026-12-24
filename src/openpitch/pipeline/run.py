@@ -78,9 +78,14 @@ def _load_seed(now: datetime) -> dict[str, tuple[dict, list[Claim]]]:
 
 def _reconcile_company(meta: dict, claims: list[Claim], *, now: datetime, as_of: date) -> tuple[Company, list[Claim]]:
     defs = load_metrics()
-    all_claims = claims + derive_claims(claims, now=now, as_of=as_of)
+    from ..funding_semantics import funding_history_supported, funding_mislabel
+    usable = [c for c in claims if not funding_mislabel(c.metric, c.raw_text)]
+    derived = derive_claims(usable, now=now, as_of=as_of)
+    # Preserve the original evidence for provenance; reject mis-scoped claims only
+    # from the serving estimate/derived inputs, including historic cached claims.
+    all_claims = claims + derived
     by_metric: dict[str, list[Claim]] = defaultdict(list)
-    for c in all_claims:
+    for c in usable + derived:
         by_metric[c.metric].append(c)
 
     # Plausibility floor for valuation claims. Post-money >= the round raised is an
@@ -100,13 +105,17 @@ def _reconcile_company(meta: dict, claims: list[Claim], *, now: datetime, as_of:
                                   if not (isinstance(c.value, (int, float)) and float(c.value) < floor)]
 
     metrics = {}
+    by_id = {c.id: c for c in all_claims}
     for metric, cl in by_metric.items():
         md = defs.get(metric)
         if not md:
             continue
+        previous = store.last_history(meta["id"], metric)
+        if previous and not funding_history_supported(metric, previous.supporting_claims, by_id):
+            previous = None  # a scope correction is not a market move
         rv = reconcile(
             metric, cl, as_of=as_of, tau=md.tau, tolerance=md.cluster_tolerance,
-            unit=md.unit, previous=store.last_history(meta["id"], metric),
+            unit=md.unit, previous=previous,
             history_ref=f"history/{meta['id']}/{metric}.jsonl",
         )
         if rv:

@@ -6,7 +6,7 @@ import re
 
 _TOTAL = re.compile(
     r"\b(?:total (?:funding|capital|financing|raised)|(?:funding|financing|raised) to date|"
-    r"across (?:multiple|all|its|\d+) rounds|lifetime funding|since (?:inception|founding))\b",
+    r"across (?:multiple|all|its|\d+) rounds|(?:over|through|in) \d+ (?:funding )?rounds|lifetime funding|since (?:inception|founding))\b",
     re.I,
 )
 _ROUND = re.compile(
@@ -37,3 +37,14 @@ def funding_mislabel(metric: str, text: str | None) -> bool:
     if metric == "total_funding":
         return not states_cumulative_funding(text)
     return metric == "round_amount" and bool(_TOTAL.search(text) and not _ROUND.search(text))
+
+
+
+def funding_history_supported(metric: str, ids, claims_by_id: dict) -> bool:
+    """Historical funding values are serveable only with valid retained evidence."""
+    if metric not in {"total_funding", "round_amount"}:
+        return True
+    return bool(ids) and all(
+        cid in claims_by_id and not funding_mislabel(metric, claims_by_id[cid].raw_text)
+        for cid in ids
+    )

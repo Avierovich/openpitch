@@ -1,0 +1,139 @@
+name: MCP Registry
+
+# Publish metadata only: PyPI artifacts must already exist. The release workflow
+# calls this after a successful upload; manual dispatch repairs a missed listing.
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Published release tag (for example v0.1.7)
+        required: true
+        type: string
+  workflow_call:
+    inputs:
+      tag:
+        required: true
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  registry:
+    if: github.repository == 'Avierovich/openpitch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: mcp-registry-${{ inputs.tag }}
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      RELEASE_TAG: ${{ inputs.tag }}
+    steps:
+      - name: Verify published release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$RELEASE_TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "Expected a stable vX.Y.Z release tag"; exit 1; }
+          gh release view "$RELEASE_TAG" --repo "$GITHUB_REPOSITORY" --json tagName,isDraft,isPrerelease |
+            jq -e --arg tag "$RELEASE_TAG" '.tagName == $tag and (.isDraft | not) and (.isPrerelease | not)'
+
+      - uses: actions/checkout@v4
+        with:
+          ref: refs/tags/${{ inputs.tag }}
+          persist-credentials: false
+
+      - name: Verify manifest and released PyPI versions
+        run: |
+          set -euo pipefail
+          python3 - <<'PY'
+          import json
+          import os
+          import tomllib
+          import urllib.request
+          from pathlib import Path
+
+          version = os.environ["RELEASE_TAG"][1:]
+          server = json.loads(Path("server.json").read_text())
+          assert server["name"] == "io.github.Avierovich/openpitch"
+          assert server["repository"]["url"] == "https://github.com/Avierovich/openpitch"
+          assert server["version"] == version
+          assert server["packages"] == [{
+              "registryType": "pypi", "identifier": "openpitch-mcp",
+              "version": version, "transport": {"type": "stdio"},
+          }]
+          for name, path in (
+              ("openpitch", "pyproject.toml"),
+              ("openpitch-mcp", "packaging/openpitch-mcp/pyproject.toml"),
+          ):
+              metadata = tomllib.loads(Path(path).read_text())["project"]
+              assert metadata["name"] == name and metadata["version"] == version
+              with urllib.request.urlopen(f"https://pypi.org/pypi/{name}/{version}/json", timeout=20) as response:
+                  released = json.load(response)
+              assert released["info"]["version"] == version
+              assert any(f["packagetype"] == "bdist_wheel" and not f["yanked"] for f in released["urls"])
+              print(f"Verified {name} {version}")
+          PY
+
+      - name: Check existing registry record
+        id: existing
+        run: |
+          set -euo pipefail
+          version="${RELEASE_TAG#v}"
+          url="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Avierovich%2Fopenpitch/versions/$version"
+          code=$(curl --silent --show-error --retry 2 --max-time 30 --output "$RUNNER_TEMP/registry-record.json" --write-out '%{http_code}' "$url")
+          if [[ "$code" == 404 ]]; then
+            echo "publish=true" >> "$GITHUB_OUTPUT"
+          elif [[ "$code" == 200 ]]; then
+            # A published version is immutable. Only no-op if the existing metadata matches.
+            jq -e --slurpfile manifest server.json '
+              .server as $existing |
+              ._meta["io.modelcontextprotocol.registry/official"].status == "active" and
+              ($manifest[0] | to_entries | all(.value == $existing[.key]))
+            ' "$RUNNER_TEMP/registry-record.json"
+            echo "publish=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "Unexpected registry response: HTTP $code"; exit 1
+          fi
+
+      - name: Download pinned MCP publisher
+        if: steps.existing.outputs.publish == 'true'
+        run: |
+          set -euo pipefail
+          archive="$RUNNER_TEMP/mcp-publisher.tar.gz"
+          curl --fail --silent --show-error --location --retry 2 --max-time 60 \
+            https://github.com/modelcontextprotocol/registry/releases/download/v1.8.41/mcp-publisher_linux_amd64.tar.gz \
+            -o "$archive"
+          echo "19c312e8ca959461cdcd66dd64439a0cbfba0ba0ad546faf9ab2b69d66955821  $archive" | sha256sum --check
+          mkdir -p "$RUNNER_TEMP/mcp-publisher"
+          tar -xzf "$archive" -C "$RUNNER_TEMP/mcp-publisher" mcp-publisher
+
+      - name: Authenticate and publish with GitHub OIDC
+        if: steps.existing.outputs.publish == 'true'
+        run: |
+          set -euo pipefail
+          publisher="$RUNNER_TEMP/mcp-publisher/mcp-publisher"
+          "$publisher" login github-oidc --registry=https://registry.modelcontextprotocol.io
+          "$publisher" publish server.json
+
+      - name: Verify active listing
+        run: |
+          set -euo pipefail
+          version="${RELEASE_TAG#v}"
+          url="https://registry.modelcontextprotocol.io/v0.1/servers/io.github.Avierovich%2Fopenpitch/versions/$version"
+          for attempt in 1 2 3 4 5 6; do
+            if curl --fail --silent --show-error --max-time 20 "$url" |
+              jq -e --arg version "$version" --slurpfile manifest server.json '
+                .server as $existing |
+                ._meta["io.modelcontextprotocol.registry/official"].status == "active" and
+                .server.version == $version and
+                ($manifest[0] | to_entries | all(.value == $existing[.key]))
+              '; then
+              exit 0
+            fi
+            sleep 10
+          done
+          echo "Published version is not yet verified in the official registry"; exit 1

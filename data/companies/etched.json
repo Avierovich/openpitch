@@ -22,7 +22,7 @@
       },
       "as_of": "2026-08-19",
       "estimate_type": "consensus",
-      "confidence": 0.844,
+      "confidence": 0.843,
       "supporting_claims": [
         "clm_5435a94595",
         "clm_ab31110485",
@@ -30,7 +30,11 @@
         "clm_4f5eb417bf"
       ],
       "contradiction": true,
-      "delta": null,
+      "delta": {
+        "previous": 700000000.0,
+        "change_pct": 0.0,
+        "since": "2026-08-19"
+      },
       "history_ref": "history/etched/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -46,7 +50,7 @@
       },
       "as_of": "2026-08-19",
       "estimate_type": "consensus",
-      "confidence": 0.902,
+      "confidence": 0.901,
       "supporting_claims": [
         "clm_1919326f1d",
         "clm_f48f9e840a",
@@ -56,9 +60,9 @@
       ],
       "contradiction": true,
       "delta": {
-        "previous": 5000000000.0,
-        "change_pct": 320.0,
-        "since": "2026-07-06"
+        "previous": 21000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-08-19"
       },
       "history_ref": "history/etched/valuation.jsonl",
       "unconfirmed": false,
@@ -70,14 +74,18 @@
       "value": 400.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-23",
+      "as_of": "2026-12-24",
       "estimate_type": "reported",
       "confidence": 0.5,
       "supporting_claims": [
         "clm_0958a96e7a"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 400.0,
+        "change_pct": 0.0,
+        "since": "2026-12-23"
+      },
       "history_ref": "history/etched/headcount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -93,16 +101,16 @@
       },
       "as_of": "2026-08-18",
       "estimate_type": "consensus",
-      "confidence": 0.604,
+      "confidence": 0.603,
       "supporting_claims": [
         "clm_5f1a240ac9",
         "clm_3f52320569"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 500000000.0,
-        "change_pct": 40.0,
-        "since": "2026-01-19"
+        "previous": 700000000.0,
+        "change_pct": 0.0,
+        "since": "2026-08-18"
       },
       "history_ref": "history/etched/round_amount.jsonl",
       "unconfirmed": false,
@@ -110,5 +118,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-23"
+  "last_updated": "2026-12-24"
 }

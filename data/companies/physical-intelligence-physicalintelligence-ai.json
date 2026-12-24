@@ -3,10 +3,10 @@
   "name": "Physical Intelligence",
   "aliases": [],
   "website": "physicalintelligence.ai",
-  "category": "vertical-app",
-  "subcategory": null,
-  "specialty": null,
-  "summary": null,
+  "category": "robotics",
+  "subcategory": "manipulation",
+  "specialty": "Universal foundation models for robotic control",
+  "summary": "Physical Intelligence develops general-purpose AI foundation models to bring software intelligence into physical robots.",
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 85.3,
@@ -14,7 +14,7 @@
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 20414171831.81,
+      "value": 20327224000.34,
       "unit": "USD",
       "range": {
         "low": 20000000000.0,
@@ -28,6 +28,9 @@
         "clm_bcbd3cd08d",
         "clm_1953bc9775",
         "clm_20ffe44969",
+        "clm_60013d644c",
+        "clm_542b34981c",
+        "clm_afe0c26108",
         "clm_eef50b5c87",
         "clm_e724a32503",
         "clm_c7fc70519e",
@@ -35,8 +38,34 @@
         "clm_3179edfb12"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 20414171831.81,
+        "change_pct": -0.4,
+        "since": "2026-12-20"
+      },
       "history_ref": "history/physical-intelligence-physicalintelligence-ai/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 1500000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-12-17",
+      "estimate_type": "reported",
+      "confidence": 0.515,
+      "supporting_claims": [
+        "clm_56f9dd876b"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1500000000.0,
+        "change_pct": 0.0,
+        "since": "2026-12-17"
+      },
+      "history_ref": "history/physical-intelligence-physicalintelligence-ai/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -51,7 +80,7 @@
       },
       "as_of": "2026-12-20",
       "estimate_type": "consensus",
-      "confidence": 0.814,
+      "confidence": 0.812,
       "supporting_claims": [
         "clm_1cd485e4da",
         "clm_645bf7f6f5",
@@ -59,30 +88,16 @@
         "clm_b75762c63d"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 1500000000.0,
+        "change_pct": 0.0,
+        "since": "2026-12-20"
+      },
       "history_ref": "history/physical-intelligence-physicalintelligence-ai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-12-17",
-      "estimate_type": "reported",
-      "confidence": 0.518,
-      "supporting_claims": [
-        "clm_56f9dd876b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/physical-intelligence-physicalintelligence-ai/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-22"
+  "last_updated": "2026-12-24"
 }

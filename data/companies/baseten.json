@@ -12,6 +12,41 @@
   "vc_attention_score": 86.7,
   "universe_rank": 21,
   "metrics": {
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 3000000000.0,
+      "unit": "USD",
+      "range": {
+        "low": 1500000000.0,
+        "high": 3000000000.0
+      },
+      "as_of": "2026-12-22",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_f9ba405073",
+        "clm_7c8358c311",
+        "clm_6007e80a76",
+        "clm_106e0eb025",
+        "clm_2d967405f2",
+        "clm_2b3fac5d22",
+        "clm_6970fcfe72",
+        "clm_8ef43bacc8",
+        "clm_d6ff533a11",
+        "clm_2b2a2d1ed0",
+        "clm_51ea51914a"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 3000000000.0,
+        "change_pct": -0.0,
+        "since": "2026-12-22"
+      },
+      "history_ref": "history/baseten/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "valuation": {
       "metric": "valuation",
       "value": 29763302186.64,
@@ -28,11 +63,11 @@
         "clm_62ad71ae5b",
         "clm_8d52f724d0",
         "clm_122161e91f",
-        "clm_1cf44047b9",
         "clm_322cb75e04",
+        "clm_1cf44047b9",
         "clm_e9912a7f69",
-        "clm_1dd6983e90",
         "clm_4c924a2efa",
+        "clm_1dd6983e90",
         "clm_6f923b405b",
         "clm_38f99b87fb",
         "clm_53ec43f425",
@@ -42,46 +77,11 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 12391358795.06,
-        "change_pct": 140.2,
-        "since": "2026-06-23"
+        "previous": 29763302186.64,
+        "change_pct": 0.0,
+        "since": "2026-12-22"
       },
       "history_ref": "history/baseten/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 3000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1500000000.0,
-        "high": 3000000000.0
-      },
-      "as_of": "2026-12-22",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_f9ba405073",
-        "clm_6007e80a76",
-        "clm_7c8358c311",
-        "clm_106e0eb025",
-        "clm_2b3fac5d22",
-        "clm_2d967405f2",
-        "clm_6970fcfe72",
-        "clm_8ef43bacc8",
-        "clm_d6ff533a11",
-        "clm_2b2a2d1ed0",
-        "clm_51ea51914a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1500000000.0,
-        "change_pct": 100.0,
-        "since": "2026-06-23"
-      },
-      "history_ref": "history/baseten/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -93,7 +93,7 @@
       "range": null,
       "as_of": "2026-10-05",
       "estimate_type": "consensus",
-      "confidence": 0.211,
+      "confidence": 0.209,
       "supporting_claims": [
         "clm_8e297ef8ed",
         "clm_669f27e3c9"
@@ -101,7 +101,7 @@
       "contradiction": false,
       "delta": {
         "previous": 15800000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-10-05"
       },
       "history_ref": "history/baseten/arr.jsonl",
@@ -119,7 +119,7 @@
       },
       "as_of": "2026-06-23",
       "estimate_type": "consensus",
-      "confidence": 0.784,
+      "confidence": 0.783,
       "supporting_claims": [
         "clm_b3b2cac8f3",
         "clm_8db03a864e",
@@ -130,7 +130,7 @@
       "contradiction": false,
       "delta": {
         "previous": 6.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-06-23"
       },
       "history_ref": "history/baseten/latest_round.jsonl",
@@ -145,7 +145,7 @@
       "range": null,
       "as_of": "2026-05-01",
       "estimate_type": "reported",
-      "confidence": 0.059,
+      "confidence": 0.058,
       "supporting_claims": [
         "clm_adcef28feb"
       ],
@@ -206,5 +206,5 @@
       "confirmed_as_of": null
     }
   },
-  "last_updated": "2026-12-23"
+  "last_updated": "2026-12-24"
 }

@@ -1,14 +1,14 @@
-# OpenPitch Data Quality Report - 2026-12-23
+# OpenPitch Data Quality Report - 2026-12-24
 
 ## Summary
 
 - Profiles generated: 707
-- Watchlist candidates: 1542
+- Watchlist candidates: 1545
 - Top-50 cards: 50
 - Profiles with at least one metric: 693
 - Critical issues: 512
-- Warnings: 25
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 830
+- Warnings: 24
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 833
 
 ## Top-50 Companies With No Metrics
 
@@ -21,7 +21,6 @@ None.
 ## Top-50 Missing ARR / Revenue
 
 - Devoted Health
-- Physical Intelligence
 - Bright Health
 - OpenEvidence
 - Checkout.com

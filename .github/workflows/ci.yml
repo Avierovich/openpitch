@@ -10,12 +10,15 @@ concurrency:
   cancel-in-progress: true
 
 jobs:
+  # macOS checks moved to Codemagic (codemagic.yaml). Before merging a PR,
+  # maintainers must start both macOS Python 3.11 and macOS Python 3.12
+  # on its exact reviewed head and verify their successful GitHub checks.
   test:
     runs-on: ${{ matrix.os }}
     strategy:
       fail-fast: false
       matrix:
-        os: [ubuntu-latest, macos-latest]
+        os: [ubuntu-latest]
         python-version: ["3.11", "3.12"]
     steps:
       - uses: actions/checkout@v4

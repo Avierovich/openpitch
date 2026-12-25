@@ -141,20 +141,24 @@ def test_market_map_aggregates_valuation_by_sector():
     assert "robotics" not in html  # no resolved valuation -> not summed
 
 
-@pytest.mark.parametrize("cloudflare,site,suffix", [
-    (False, "https://avierovich.github.io/openpitch", ".html"),
-    (True, "https://getopenpitch.com", ""),
-])
-def test_canonical_urls_match_host_route_contract(monkeypatch, cloudflare, site, suffix):
+@pytest.mark.parametrize("cloudflare", [False, True])
+def test_canonical_urls_always_point_to_production(monkeypatch, cloudflare):
     monkeypatch.setattr(dashboard, "_CLOUDFLARE", cloudflare)
-    monkeypatch.setattr(dashboard, "_SITE", site)
+    site = "https://getopenpitch.com"
     from types import SimpleNamespace
 
-    assert dashboard._page_url("company/cognition.html") == f"{site}/company/cognition{suffix}"
-    assert f"<loc>{site}/quality{suffix}</loc>" in dashboard._sitemap(["cognition"])
+    assert dashboard._page_url("company/cognition.html") == f"{site}/company/cognition"
+    sitemap = dashboard._sitemap(["cognition"], extra=["compare/openpitch-vs-pitchbook.html"])
+    assert f"<loc>{site}/quality</loc>" in sitemap
+    assert f"<loc>{site}/compare/openpitch-vs-pitchbook</loc>" in sitemap
+    assert "lastmod" not in sitemap
+    assert "avierovich.github.io" not in sitemap
+    assert f"Sitemap: {site}/sitemap.xml" in dashboard._ROBOTS
     monkeypatch.setattr(dashboard, "_freshness_text", lambda: "Source dates vary.")
     llms = dashboard._llms_txt(SimpleNamespace(total_profiles=42))
-    assert f"[Market map]({site}/market{suffix})" in llms
+    assert f"[Market map]({site}/market)" in llms
     assert f"[Agent card (A2A)]({site}/.well-known/agent.json)" in llms
     assert f'canonical" href="{site}/"' in dashboard._html("OpenPitch", "")
     assert f'content="{site}/social-preview.png"' in dashboard._html("OpenPitch", "")
+    assert f'content="{site}/"' in dashboard._html("OpenPitch", "")
+    assert f'"url": "{site}/"' in dashboard._json_ld(SimpleNamespace(total_profiles=42))

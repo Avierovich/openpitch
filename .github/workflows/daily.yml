@@ -134,6 +134,26 @@ jobs:
         with:
           path: dashboard/dist
 
+      - name: Build Cloudflare dashboard
+        id: cloudflare-build
+        continue-on-error: true
+        env:
+          OPENPITCH_CLOUDFLARE_PAGES: "1"
+        run: |
+          rm -rf dashboard/dist
+          openpitch build-dashboard
+
+      - name: Upload Cloudflare artifact
+        if: steps.cloudflare-build.outcome == 'success'
+        continue-on-error: true
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: cloudflare-pages
+          path: dashboard/dist
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 1
+
   deploy-pages:
     needs: refresh
     runs-on: ubuntu-latest
@@ -147,3 +167,41 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+
+  deploy-cloudflare:
+    # Only a trusted main-branch schedule or explicit dispatch can use the token.
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || github.event_name == 'workflow_dispatch')
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - name: Download Cloudflare artifact
+        uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: cloudflare-pages
+          path: site
+
+      - name: Set up Node.js
+        uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version: "24"
+
+      - name: Validate build
+        run: |
+          test -s site/index.html
+          test -s site/.well-known/agent.json
+          test -s site/sitemap.xml
+          test -s site/llms-full.txt
+          test -s site/404.html
+          grep -Fq 'rel="canonical" href="https://getopenpitch.com/"' site/index.html
+
+      - name: Deploy production to Cloudflare Pages
+        env:
+          CLOUDFLARE_ACCOUNT_ID: f9b673581c4942b8ad1f233657e2a617
+          CLOUDFLARE_API_TOKEN: ${{ secrets.OPENPITCH_CLOUDFLARE_API_TOKEN }}
+          WRANGLER_SEND_METRICS: "false"
+        run: |
+          test -n "$CLOUDFLARE_API_TOKEN"
+          npx --yes wrangler@4.177.0 pages deploy site --project-name=openpitch --branch=main

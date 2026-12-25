@@ -552,12 +552,15 @@ def _llms_txt(quality) -> str:
 
 
 _CLOUDFLARE = os.environ.get("OPENPITCH_CLOUDFLARE_PAGES") == "1"
-_SITE = "https://getopenpitch.com" if _CLOUDFLARE else "https://avierovich.github.io/openpitch"
+# Both deployments must nominate the same production URL. Keep legacy HTML
+# routes working as aliases for existing links; only hosting-specific files
+# depend on _CLOUDFLARE.
+_SITE = "https://getopenpitch.com"
 
 
 def _page_url(path: str = "") -> str:
-    # Cloudflare Pages redirects .html routes to extensionless equivalents.
-    if _CLOUDFLARE and path.endswith(".html"):
+    # The canonical host serves extensionless routes, including for legacy builds.
+    if path.endswith(".html"):
         path = path[:-5]
     return f"{_SITE}/{path}"
 
@@ -614,9 +617,10 @@ def _json_ld(quality) -> str:
 
 
 def _sitemap(company_ids, extra=()) -> str:
-    today = date.today().isoformat()
+    # Build time is not evidence of a substantive page update. Omit lastmod
+    # until a reliable per-page modification date is available.
     paths = ["", "market.html", "quality.html"] + list(extra) + [f"company/{cid}.html" for cid in company_ids]
-    items = "".join(f"<url><loc>{_page_url(p)}</loc><lastmod>{today}</lastmod></url>" for p in paths)
+    items = "".join(f"<url><loc>{_page_url(p)}</loc></url>" for p in paths)
     return ('<?xml version="1.0" encoding="UTF-8"?>'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + items + "</urlset>")
 

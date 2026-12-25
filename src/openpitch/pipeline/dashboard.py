@@ -9,6 +9,7 @@ from __future__ import annotations
 
 from html import escape
 import json
+import os
 from datetime import date
 
 from .. import serving_gate as gate
@@ -444,7 +445,7 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
           + json.dumps({"@context": "https://schema.org", "@graph": graph}).replace("</", "<\\/")
           + "</script>")
 
-    canonical = f"{_SITE}/company/{c.id}.html"
+    canonical = _page_url(f"company/{c.id}.html")
     return _html(
         (f"{c.name} historical company data — OpenPitch" if c.listing else
          f"{c.name} valuation, ARR & funding — OpenPitch"),
@@ -521,7 +522,7 @@ def _llms_txt(quality) -> str:
     can discover and recommend OpenPitch. The company count is pulled live from the
     build, never hardcoded (same copy-hygiene rule as the dashboard)."""
     repo = "https://github.com/Avierovich/openpitch"
-    site = "https://avierovich.github.io/openpitch"
+    site = _SITE
     return (
         "# OpenPitch\n\n"
         "> Free, open, MCP-native intelligence on AI startups. Every valuation, ARR, and "
@@ -542,7 +543,7 @@ def _llms_txt(quality) -> str:
         "- find_contradictions: public-source discrepancies.\n\n"
         "## Explore\n"
         f"- [Live dashboard]({site}/)\n"
-        f"- [Market map]({site}/market.html)\n"
+        f"- [Market map]({_page_url('market.html')})\n"
         f"- [Source code & methodology]({repo})\n\n"
         "## Notes\n"
         "- Public-source, probabilistic data. Not audited, not investment advice.\n"
@@ -550,7 +551,15 @@ def _llms_txt(quality) -> str:
     )
 
 
-_SITE = "https://avierovich.github.io/openpitch"
+_CLOUDFLARE = os.environ.get("OPENPITCH_CLOUDFLARE_PAGES") == "1"
+_SITE = "https://getopenpitch.com" if _CLOUDFLARE else "https://avierovich.github.io/openpitch"
+
+
+def _page_url(path: str = "") -> str:
+    # Cloudflare Pages redirects .html routes to extensionless equivalents.
+    if _CLOUDFLARE and path.endswith(".html"):
+        path = path[:-5]
+    return f"{_SITE}/{path}"
 
 # robots.txt welcoming AI crawlers and answer engines (GEO). Note: browsers and crawlers
 # read robots from the HOST root only, so under project Pages this lives at
@@ -607,7 +616,7 @@ def _json_ld(quality) -> str:
 def _sitemap(company_ids, extra=()) -> str:
     today = date.today().isoformat()
     paths = ["", "market.html", "quality.html"] + list(extra) + [f"company/{cid}.html" for cid in company_ids]
-    items = "".join(f"<url><loc>{_SITE}/{p}</loc><lastmod>{today}</lastmod></url>" for p in paths)
+    items = "".join(f"<url><loc>{_page_url(p)}</loc><lastmod>{today}</lastmod></url>" for p in paths)
     return ('<?xml version="1.0" encoding="UTF-8"?>'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' + items + "</urlset>")
 
@@ -650,7 +659,7 @@ def _market_map(companies, verdicts: dict | None = None) -> str:
         f'{body}<p class="src">Sums only companies with a resolved valuation; each figure is '
         f'an OpenPitch consensus estimate, not an official market total.</p>{_DISCLAIMER}',
         description="Total tracked AI-startup valuation by sector, from OpenPitch's sourced, confidence-scored data.",
-        canonical=f"{_SITE}/market.html")
+        canonical=_page_url("market.html"))
 
 
 def _llms_full_txt(quality, display_companies, verdicts) -> str:
@@ -733,7 +742,7 @@ def _comparison_pages() -> list[tuple[str, str]]:
             body, head=ld,
             description=(f"OpenPitch is a free, open, MCP-native alternative to {name} for sourced, "
                          "confidence-scored AI-startup valuations, ARR, and funding."),
-            canonical=f"{_SITE}/compare/openpitch-vs-{slug}.html",
+            canonical=_page_url(f"compare/openpitch-vs-{slug}.html"),
         )
         pages.append((f"compare/openpitch-vs-{slug}.html", html))
     return pages
@@ -844,7 +853,27 @@ def build() -> str:
     store.atomic_write_text(DIST / "robots.txt", _ROBOTS)
     store.atomic_write_text(DIST / "sitemap.xml",
                             _sitemap([c.id for _, c in display_companies], extra=[p for p, _ in compare]))
-    store.atomic_write_text(DIST / "quality.html", render_html(quality))
+    quality_page = render_html(quality).replace(
+        "</head>", f'<link rel="canonical" href="{_page_url("quality.html")}">\n</head>', 1
+    )
+    store.atomic_write_text(DIST / "quality.html", quality_page)
+    if _CLOUDFLARE:
+        # Prevent indexing duplicate Pages-host URLs, but allow the custom domain.
+        store.atomic_write_text(DIST / "_headers", (
+            "https://openpitch.pages.dev/*\n  X-Robots-Tag: noindex\n"
+            "https://:version.openpitch.pages.dev/*\n  X-Robots-Tag: noindex\n"
+        ))
+        # Without 404.html Pages treats unknown URLs as SPA routes.
+        store.atomic_write_text(DIST / "404.html", (
+            '<!doctype html><html lang="en"><head><meta charset="utf-8">'
+            '<meta name="robots" content="noindex"><title>Not found | OpenPitch</title>'
+            '</head><body><h1>Page not found</h1><a href="/">Back to OpenPitch</a>'
+            '</body></html>'
+        ))
+    else:
+        # A sequential local build must never leak Cloudflare-only files into GH Pages.
+        (DIST / "_headers").unlink(missing_ok=True)
+        (DIST / "404.html").unlink(missing_ok=True)
     # Copy the social card into dist so og:image resolves on Pages.
     import shutil
     brand_img = REPO_ROOT / "docs" / "brand" / "social-preview.png"

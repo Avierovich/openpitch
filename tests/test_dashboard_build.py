@@ -139,3 +139,22 @@ def test_market_map_aggregates_valuation_by_sector():
     assert "ai-infra · $200.0B · 1 cos" in html
     assert html.index("foundation-model") < html.index("ai-infra")
     assert "robotics" not in html  # no resolved valuation -> not summed
+
+
+@pytest.mark.parametrize("cloudflare,site,suffix", [
+    (False, "https://avierovich.github.io/openpitch", ".html"),
+    (True, "https://getopenpitch.com", ""),
+])
+def test_canonical_urls_match_host_route_contract(monkeypatch, cloudflare, site, suffix):
+    monkeypatch.setattr(dashboard, "_CLOUDFLARE", cloudflare)
+    monkeypatch.setattr(dashboard, "_SITE", site)
+    from types import SimpleNamespace
+
+    assert dashboard._page_url("company/cognition.html") == f"{site}/company/cognition{suffix}"
+    assert f"<loc>{site}/quality{suffix}</loc>" in dashboard._sitemap(["cognition"])
+    monkeypatch.setattr(dashboard, "_freshness_text", lambda: "Source dates vary.")
+    llms = dashboard._llms_txt(SimpleNamespace(total_profiles=42))
+    assert f"[Market map]({site}/market{suffix})" in llms
+    assert f"[Agent card (A2A)]({site}/.well-known/agent.json)" in llms
+    assert f'canonical" href="{site}/"' in dashboard._html("OpenPitch", "")
+    assert f'content="{site}/social-preview.png"' in dashboard._html("OpenPitch", "")

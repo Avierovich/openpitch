@@ -21,7 +21,7 @@
 
 ![Ask your agent — get a sourced, confidence-scored answer](docs/demo/openpitch-demo.gif)
 
-[**Browse the live dashboard →**](https://avierovich.github.io/openpitch/)
+[**Browse the live dashboard →**](https://getopenpitch.com/)
 
 </div>
 
@@ -48,7 +48,7 @@ Ask your coding agent, get an answer with receipts:
   ↳ $950M round closed May 2026 — led by Tiger Global and GV
 ```
 
-*(A real answer from the committed data — check it against the [live dashboard](https://avierovich.github.io/openpitch/).)*
+*(A real answer from the committed data — check it against the [live dashboard](https://getopenpitch.com/).)*
 
 Every number carries **its source, a confidence score, and a tracked history** of how it changed.
 
@@ -107,11 +107,11 @@ Then point your agent at the local server:
 Ask your agent: *"What's Cognition's ARR, with sources and confidence?"* — it calls `get_metric`/`get_provenance` and answers from committed data (and will flag the public-source discrepancy).
 
 ### Or just browse the data
-- 🌐 **Live dashboard** — [avierovich.github.io/openpitch](https://avierovich.github.io/openpitch/) (sourced company cards with live-source processing status) — or build locally: `openpitch build-dashboard`
+- 🌐 **Live dashboard** — [getopenpitch.com](https://getopenpitch.com/) (sourced company cards with live-source processing status) — or build locally: `openpitch build-dashboard`
 - 📁 **Raw data** — [`data/companies/`](data/companies/) — plain JSON, diffable, yours to use
 - 🤝 **A2A Agent Card** — generated at `dashboard/dist/.well-known/agent.json`
 
-> **Data status:** CI attempts collection daily; the dashboard shows the last nonempty source pass (not the page-build date). Figures are **probabilistic, public-source intelligence** — every number carries its source, confidence score, and date, and open quality items are [tracked in public](https://avierovich.github.io/openpitch/quality.html). See the [methodology](docs/METHODOLOGY.md) and the [correction workflow](docs/CORRECTIONS.md).
+> **Data status:** CI attempts collection daily; the dashboard shows the last nonempty source pass (not the page-build date). Figures are **probabilistic, public-source intelligence** — every number carries its source, confidence score, and date, and open quality items are [tracked in public](https://getopenpitch.com/quality). See the [methodology](docs/METHODOLOGY.md) and the [correction workflow](docs/CORRECTIONS.md).
 
 ## Docs
 

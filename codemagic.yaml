@@ -1,0 +1,36 @@
+# macOS compatibility tests only. Publishing and all secrets stay on GitHub Actions.
+workflows:
+  macos-python-311:
+    name: macOS Python 3.11
+    instance_type: mac_mini_m2
+    max_build_duration: 15
+    scripts:
+      - name: Install and test (CPython 3.11, Apple Silicon)
+        script: |
+          set -euo pipefail
+          python3 -m venv "$HOME/openpitch-bootstrap"
+          "$HOME/openpitch-bootstrap/bin/python" -m pip install uv==0.11.24
+          "$HOME/openpitch-bootstrap/bin/uv" venv --python 3.11 --seed "$HOME/openpitch-ci"
+          PY="$HOME/openpitch-ci/bin/python"
+          "$PY" -c 'import platform, sys; print(platform.platform(), platform.machine(), sys.version); assert sys.platform == "darwin" and platform.machine() == "arm64" and sys.version_info[:2] == (3, 11)'
+          git rev-parse HEAD
+          "$PY" -m pip install -e ".[pipeline,dev]"
+          "$HOME/openpitch-ci/bin/ruff" check .
+          "$PY" -m pytest -q
+  macos-python-312:
+    name: macOS Python 3.12
+    instance_type: mac_mini_m2
+    max_build_duration: 15
+    scripts:
+      - name: Install and test (CPython 3.12, Apple Silicon)
+        script: |
+          set -euo pipefail
+          python3 -m venv "$HOME/openpitch-bootstrap"
+          "$HOME/openpitch-bootstrap/bin/python" -m pip install uv==0.11.24
+          "$HOME/openpitch-bootstrap/bin/uv" venv --python 3.12 --seed "$HOME/openpitch-ci"
+          PY="$HOME/openpitch-ci/bin/python"
+          "$PY" -c 'import platform, sys; print(platform.platform(), platform.machine(), sys.version); assert sys.platform == "darwin" and platform.machine() == "arm64" and sys.version_info[:2] == (3, 12)'
+          git rev-parse HEAD
+          "$PY" -m pip install -e ".[pipeline,dev]"
+          "$HOME/openpitch-ci/bin/ruff" check .
+          "$PY" -m pytest -q

@@ -15,7 +15,7 @@ from datetime import date
 from .. import serving_gate as gate
 from ..claim_validation import rejection_reason
 from .. import store
-from ..company_identity import source_domain, canonical_alias_map, canonical_ranking, company_host
+from ..company_identity import source_domain, canonical_alias_map, company_host
 from ..config import load_issuer_aliases, load_metrics, load_scoring, load_watchlist
 from ..paths import REPO_ROOT, data_dir
 from .quality import render_html, write_report
@@ -815,8 +815,8 @@ def build() -> str:
     verdicts = ({c.id: gate.guarded(c, store.read_claims) for c in companies_raw}
                 if gate.enabled() else {})
     aliases = load_issuer_aliases()
-    redirects = canonical_alias_map(companies_raw, aliases)
-    issuers = canonical_ranking(companies_raw, aliases)
+    redirects = canonical_alias_map(companies_raw, aliases, store.read_index_aliases())
+    issuers = [c for c in companies_raw if c.id not in redirects]
     companies = sorted(
         (c for c in issuers if c.listing is None),
         key=lambda c: (-_metric_number(c, "valuation", verdicts.get(c.id)), c.universe_rank or 1e9, c.name),

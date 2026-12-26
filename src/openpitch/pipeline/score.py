@@ -25,7 +25,8 @@ def _signal(company: Company) -> float:
 
 
 def select_universe(
-    companies: list[Company], *, size: int | None = None, prev_ids: list[str] | None = None
+    companies: list[Company], *, size: int | None = None, prev_ids: list[str] | None = None,
+    previous_aliases: dict[str, str] | None = None,
 ) -> dict:
     """Score, rank, and tag companies; return a universe summary with churn."""
     cfg = load_scoring()
@@ -35,7 +36,7 @@ def select_universe(
         c.in_universe = False
         c.universe_rank = None
         c.vc_attention_score = None
-    issuers = canonical_ranking(companies, load_issuer_aliases())
+    issuers = canonical_ranking(companies, load_issuer_aliases(), previous_aliases)
     scored = sorted((c for c in issuers if c.listing is None), key=_signal, reverse=True)
     raw = [_signal(c) for c in scored]
     hi = max(raw) if raw else 0.0

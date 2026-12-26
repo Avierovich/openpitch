@@ -136,3 +136,74 @@ def test_dashboard_alias_page_is_not_a_second_sitemap_entry(tmp_path, monkeypatc
         tmp_path / "dist" / "quality.html"
     ).read_text()
     assert store.read_company("alias").id == "alias"
+
+
+def test_persisted_canonical_preference_survives_repair_and_metric_changes(tmp_path, monkeypatch):
+    from openpitch.models import EstimateType, ResolvedValue
+    monkeypatch.setenv("OPENPITCH_DATA_DIR", str(tmp_path / "data"))
+    monkeypatch.setenv("OPENPITCH_CONFIG_DIR", str(tmp_path / "config"))
+    monkeypatch.setattr(dashboard, "DIST", tmp_path / "dist")
+    monkeypatch.setattr(dashboard, "load_watchlist", list)
+    monkeypatch.setattr(quality, "load_watchlist", list)
+    a = co("issuer", "Issuer", "issuer.com")
+    b = co("issuer-stale", "Issuer", "issuer.com")
+    def metric(name, value):
+        return ResolvedValue(metric=name, value=value, unit="USD", as_of=date.today(),
+                             estimate_type=EstimateType.REPORTED, confidence=.5)
+    # Originally a had more fields, and the successful published index selected it.
+    store.write_index([a.id, b.id], {b.id: a.id})
+    a.metrics["valuation"] = metric("valuation", 100)
+    b.metrics["valuation"] = metric("valuation", 1000)
+    b.metrics["arr"] = metric("arr", 20)
+    assert canonical_alias_map([a, b], {}) == {a.id: b.id}
+    for c in [a, b]:
+        store.write_company(c)
+    previous = store.read_index_aliases()
+    assert canonical_alias_map([a, b], {}, previous) == {b.id: a.id}
+    assert score.select_universe([a, b], previous_aliases=previous)["selected"] == [a.id]
+    assert [c["id"] for c in tools.list_companies()["companies"]] == [a.id]
+    assert tools.get_company(b.id, include_sources=False)["company"]["id"] == a.id
+    assert quality.build_snapshot().total_profiles == 1
+    assert {c.id for c in quality._ranked_companies()} == {a.id}
+    dashboard.build()
+    assert 'rel="canonical" href="https://getopenpitch.com/company/issuer"' in (
+        tmp_path / "dist" / "company" / "issuer-stale.html").read_text()
+
+
+def test_persisted_map_cannot_merge_distinct_issuers_or_override_review():
+    a = co("aaa", "Issuer One", "one.com")
+    b = co("bbbb", "Issuer One", "one.com")
+    c = co("ccc", "Issuer One", "other.com")
+    rows = [a, b, c]
+    assert canonical_alias_map(rows, {}, {a.id: c.id}) == {b.id: a.id}
+    assert canonical_alias_map(rows, {}, {a.id: b.id, b.id: c.id}) == {b.id: a.id}
+    assert canonical_alias_map(rows, {}, {a.id: b.id, b.id: a.id}) == {b.id: a.id}
+    assert canonical_alias_map(rows, {}, {a.id: "missing"}) == {b.id: a.id}
+    assert canonical_alias_map(rows, {}, {a.id: []}) == {b.id: a.id}
+    assert canonical_alias_map(rows, {b.id: a.id}, {a.id: b.id}) == {b.id: a.id}
+    assert canonical_alias_map(rows, {}, {a.id: b.id}) == {a.id: b.id}
+
+
+def test_invalid_index_and_remote_point_lookup_are_bounded(tmp_path, monkeypatch):
+    monkeypatch.setenv("OPENPITCH_DATA_DIR", str(tmp_path / "data"))
+    (tmp_path / "data").mkdir()
+    index = tmp_path / "data" / "index.json"
+    index.write_text('{"issuer_aliases": []}')
+    assert store.read_index_aliases() == {}
+    index.write_text('{"issuer_aliases": {"aaa": "../private"}}')
+    assert store.read_index_aliases() == {}
+    rows = {"aaa": co("aaa", "Issuer", "issuer.com"),
+            "bbbb": co("bbbb", "Issuer", "issuer.com"),
+            "ccc": co("ccc", "Other", "other.com")}
+    fetched = []
+    def read(cid):
+        fetched.append(cid)
+        return rows.get(cid)
+    monkeypatch.setattr(store, "read_company", read)
+    monkeypatch.setattr(store, "read_all_companies", lambda: (_ for _ in ()).throw(AssertionError("bulk read")))
+    index.write_text('{"issuer_aliases": {"bbbb": "aaa", "ccc": "aaa"}}')
+    assert store.issuer_redirects(asked="bbbb", reviewed={}) == {"bbbb": "aaa"}
+    assert fetched == ["aaa", "bbbb"]
+    assert store.issuer_redirects(asked="ccc", reviewed={}) == {}
+    index.write_text('{"issuer_aliases": {"aaa": "bbbb", "bbbb": "aaa"}}')
+    assert store.issuer_redirects(asked="aaa", reviewed={}) == {}

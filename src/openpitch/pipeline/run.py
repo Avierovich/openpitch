@@ -226,9 +226,10 @@ def _finalize(pairs: list[tuple[Company, list[Claim]]], *, now: datetime, as_of:
     everyone = list(all_by_id.values())
 
     prev = store.read_universe() or {}
-    universe = select_universe(everyone, prev_ids=prev.get("selected"))  # mutates rank/score
+    previous_aliases = store.read_index_aliases()
+    universe = select_universe(everyone, prev_ids=prev.get("selected"), previous_aliases=previous_aliases)  # mutates rank/score
     store.write_universe(universe)
-    store.write_index(list(all_by_id.keys()), canonical_alias_map(everyone, load_issuer_aliases()))
+    store.write_index(list(all_by_id.keys()), canonical_alias_map(everyone, load_issuer_aliases(), previous_aliases))
 
     # Persist refreshed rank/score for companies NOT in this run (run companies
     # are written by publish_company below, which also emits events).
@@ -315,7 +316,7 @@ def run(
     llm = get_provider()
     keys = metric_keys()
     watchlist = load_watchlist()
-    redirects = {**store.read_index_aliases(), **load_issuer_aliases()}
+    redirects = store.issuer_redirects()
     available = {meta["id"] for meta in watchlist}
     # Skip historical aliases for ALL run modes, including explicit --ids; if a
     # reviewed target isn't in the watchlist, do not silently drop the only record.

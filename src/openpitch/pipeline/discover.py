@@ -372,8 +372,8 @@ def merge_discovered(found: list[dict]) -> int:
     public = _public_company_names()
     # Prefer reviewed mappings to raw historical rows. The generated index captures
     # same-domain groups selected in the last successful publish.
-    from ..store import read_index_aliases
-    aliases = {**read_index_aliases(), **load_issuer_aliases()}
+    from ..store import issuer_redirects
+    aliases = {**issuer_redirects(reviewed=load_issuer_aliases()), **load_issuer_aliases()}
     for host, cid in load_issuer_domains().items():
         if cid in have:
             by_host[host] = cid

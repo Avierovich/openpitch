@@ -95,7 +95,7 @@ def _metric_number(company, metric: str) -> float:
 
 
 def _ranked_companies():
-    issuers = canonical_ranking(store.read_all_companies(), load_issuer_aliases())
+    issuers = canonical_ranking(store.read_all_companies(), load_issuer_aliases(), store.read_index_aliases())
     return sorted(
         (c for c in issuers if c.listing is None),
         key=lambda c: (-_metric_number(c, "valuation"), -_metric_number(c, "arr"), c.name),
@@ -144,12 +144,13 @@ def _under_corroborated(company_id: str, metric: str) -> bool:
 def build_snapshot(top_n: int = 50) -> QualitySnapshot:
     raw = store.read_all_companies()
     aliases = load_issuer_aliases()
-    redirects = canonical_alias_map(raw, aliases)
+    previous = store.read_index_aliases()
+    redirects = canonical_alias_map(raw, aliases, previous)
     companies = sorted(
         (c for c in raw if c.id not in redirects and c.listing is None),
         key=lambda c: (-_metric_number(c, "valuation"), -_metric_number(c, "arr"), c.name),
     )
-    review = ambiguous_names(raw, aliases)
+    review = ambiguous_names(raw, aliases, previous)
     review += [f"{c.name}: malformed/non-dedicated issuer website quarantined from collection and links."
                for c in companies if c.website and source_domain(c.website) is None]
     lifecycle = config_dir() / "lifecycle_review.yaml"

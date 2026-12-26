@@ -13,6 +13,7 @@ from pathlib import Path
 import shutil
 
 from .. import serving_gate as gate
+from .. import store
 from ..company_identity import canonical_ranking
 from ..config import load_issuer_aliases
 from ..funding_ledger import build_ledger
@@ -62,7 +63,7 @@ def rehearse(destination: Path, pilot: Path | None = None) -> dict:
     shutil.copytree(src, destination)
     aliases = load_issuer_aliases()
     all_profiles = [Company.model_validate_json(p.read_text()) for p in sorted((src / "companies").glob("*.json"))]
-    issuers = [c for c in canonical_ranking(all_profiles, aliases) if not c.listing]
+    issuers = [c for c in canonical_ranking(all_profiles, aliases, store.read_index_aliases()) if not c.listing]
     additions = {}
     pilot_date = None
     if pilot:

@@ -9,7 +9,7 @@ import yaml
 
 from ..company_identity import resolve_alias
 from ..config import load_issuer_aliases
-from ..store import read_index_aliases
+from ..store import issuer_redirects
 from ..paths import config_dir
 
 
@@ -18,7 +18,7 @@ def refresh_order(watchlist: list[dict], *, as_of: date, load_company) -> list[d
     doc = (yaml.safe_load(path.read_text()) or {}) if path.exists() else {}
     hints = doc.get("refresh_hints") or {}
     cutoff = (as_of - timedelta(days=14)).isoformat()
-    aliases = {**read_index_aliases(), **load_issuer_aliases()}
+    aliases = {**issuer_redirects(reviewed=load_issuer_aliases()), **load_issuer_aliases()}
     news, leaders, backlog = [], [], []
     available = {row["id"] for row in watchlist}
     # Reuse any recent signal already tied to a retired alias.

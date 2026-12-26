@@ -3,7 +3,7 @@ import json
 import os
 import subprocess
 import sys
-from datetime import date
+from datetime import UTC, date, datetime, timedelta
 from pathlib import Path
 
 import pytest
@@ -78,16 +78,92 @@ def test_zero_is_legitimate_when_explicit(monkeypatch, credentials):
 
 
 def test_github_uses_daily_not_rolling(monkeypatch, credentials):
+    calls = []
+
     def mock(url, token):
+        calls.append(url)
         assert url.endswith("/traffic/views?per=day")
         assert token == "fixture_token"
         return {"count": 987, "uniques": 99, "views": [
             {"timestamp": "2026-12-24T00:00:00Z", "count": 10, "uniques": 3},
-            {"timestamp": "2026-12-25T00:00:00Z", "count": 1, "uniques": 1}]}
+            {"timestamp": "2026-12-23T00:00:00Z", "count": 1, "uniques": 1}]}
+
     monkeypatch.setattr(s, "fetch", mock)
-    assert s.github_daily(DAY, "views") == {"count": 10, "uniques": 3}
-    with pytest.raises(s.Unavailable, match="no_data"):
-        s.github_daily(date(2026, 12, 22), "views")
+    rows = s.github_traffic_rows(date(2026, 12, 25), date(2026, 12, 26), "views")
+    assert len(calls) == 1
+    assert [(row["date"], row["status"], row["metrics"]) for row in rows] == [
+        ("2026-12-23", "ok", {"count": 1, "uniques": 1}),
+        ("2026-12-24", "ok", {"count": 10, "uniques": 3}),
+        ("2026-12-25", "unavailable", {"count": None, "uniques": None}),
+    ]
+    assert rows[-1]["reason"] == "no_data"
+
+
+def test_github_bounds_non_utc_duplicate_and_invalid_metrics(monkeypatch, credentials):
+    def row(ts, count=3, uniques=2):
+        return {"timestamp": ts, "count": count, "uniques": uniques}
+    monkeypatch.setattr(s, "fetch", lambda *args: {"views": [
+        row("2026-12-09T00:00:00Z"),  # exceeds maximum age
+        row("2026-12-11T00:00:00Z"),  # oldest in lagged 14-day provider window
+        row("2026-12-25T00:00:00+04:00"),  # does not provide the requested UTC date
+        row("2026-12-24T00:00:00Z"),  # latest explicit completed provider day
+        row("2026-12-10T00:00:00Z"),  # too old relative to latest
+        row("2026-12-12T00:00:00Z", 0, 0),
+        row("2026-12-13T00:00:00+04:00"),
+        row("2026-12-14T01:00:00Z"),
+        row("2026-12-15T00:00:00Z"), row("2026-12-15T00:00:00Z"),
+        row("2026-12-16T00:00:00Z", 1, 2),
+        row("2026-12-17T00:00:00Z", False, 0),
+        row("2026-12-26T00:00:00Z"),  # partial current day
+        row("2026-12-27T00:00:00Z"), row("2026-12-99T00:00:00Z"), {},
+    ]})
+    rows = {r["date"]: r for r in s.github_traffic_rows(
+        date(2026, 12, 25), date(2026, 12, 26), "views")}
+    assert set(rows) == {"2026-12-11", "2026-12-12", "2026-12-15", "2026-12-16",
+                         "2026-12-17", "2026-12-24", "2026-12-25"}
+    assert rows["2026-12-12"]["metrics"] == {"count": 0, "uniques": 0}
+    assert rows["2026-12-15"]["reason"] == "duplicate_date"
+    assert rows["2026-12-16"]["reason"] == rows["2026-12-17"]["reason"] == "invalid_metric"
+    assert rows["2026-12-25"]["reason"] == "no_data"
+
+
+def test_github_provider_window_caps_excessive_rows(monkeypatch, credentials):
+    today = date(2026, 12, 26)
+    all_rows = [{"timestamp": s.start_end(today - timedelta(days=i))[0],
+                 "count": 2, "uniques": 1} for i in range(1, 18)]
+    monkeypatch.setattr(s, "fetch", lambda *args: {"clones": all_rows})
+    rows = s.github_traffic_rows(today - timedelta(days=1), today, "clones")
+    assert len(rows) == 14
+    assert rows[0]["date"] == "2026-12-12"
+    assert rows[-1]["date"] == "2026-12-25"
+
+
+def test_github_late_arrival_and_rerun_failure_preserve_success(tmp_path, monkeypatch, credentials):
+    path = tmp_path / "github.jsonl"
+    today = date(2026, 12, 26)
+    target = today - timedelta(days=1)
+    responses = iter([
+        {"clones": [{"timestamp": "2026-12-24T00:00:00Z", "count": 5, "uniques": 4}]},
+        {"clones": [{"timestamp": "2026-12-24T00:00:00Z", "count": 5, "uniques": 4},
+                    {"timestamp": "2026-12-25T00:00:00Z", "count": 8, "uniques": 6}]},
+        {"clones": [{"timestamp": "2026-12-24T00:00:00Z", "count": 5, "uniques": 4},
+                    {"timestamp": "2026-12-25T00:00:00Z", "count": 8, "uniques": 6}]},
+    ])
+    monkeypatch.setattr(s, "fetch", lambda *args: next(responses))
+    for _ in range(3):
+        for row in s.github_traffic_rows(target, today, "clones"):
+            s.upsert(path, row)
+    original = path.read_text()
+    assert len(original.splitlines()) == 2
+    assert json.loads(original.splitlines()[-1])["metrics"] == {"count": 8, "uniques": 6}
+
+    def failure(*_):
+        raise s.Unavailable("http_403")
+
+    monkeypatch.setattr(s, "fetch", failure)
+    for row in s.github_traffic_rows(target, today, "clones"):
+        s.upsert(path, row)
+    assert path.read_text() == original
 
 
 def test_idempotency(tmp_path):
@@ -114,6 +190,9 @@ def test_cli_without_credentials(tmp_path):
 
 
 def test_full_run_mocked(tmp_path, monkeypatch, credentials):
+    run_day = datetime.now(UTC).date() - timedelta(days=2)
+    github_requests = []
+
     def mock(url, token=None, payload=None):
         if payload:
             if "rumPageload" in payload["query"]:
@@ -126,12 +205,14 @@ def test_full_run_mocked(tmp_path, monkeypatch, credentials):
         if url == s.PYPI_URL:
             assert token is None
             return {"package": "openpitch-mcp", "type": "overall_downloads", "data": [{
-                "date": DAY.isoformat(), "category": "without_mirrors", "downloads": 50}]}
+                "date": run_day.isoformat(), "category": "without_mirrors", "downloads": 50}]}
+        github_requests.append(url)
         kind = url.split("/")[-1].split("?")[0]
-        return {kind: [{"timestamp": f"{DAY}T00:00:00Z", "count": 12, "uniques": 8}]}
+        return {kind: [{"timestamp": f"{run_day}T00:00:00Z", "count": 12, "uniques": 8}]}
     monkeypatch.setattr(s, "fetch", mock)
     for _ in range(2):
-        assert s.main(["--day", DAY.isoformat(), "--output", str(tmp_path)]) == 0
+        assert s.main(["--day", run_day.isoformat(), "--output", str(tmp_path)]) == 0
+    assert len(github_requests) == 4  # two per run, independent of row count
     rows = [json.loads(line) for p in tmp_path.glob("*.jsonl")
             for line in p.read_text().splitlines()]
     assert len(rows) == 6 and all(row["status"] == "ok" for row in rows)

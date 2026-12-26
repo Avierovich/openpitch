@@ -39,6 +39,25 @@ but a failed rerun never replaces earlier successful data. No fabricated backfil
 is created; the operator can rerun an older UTC day while still within provider
 retention. GitHub metadata has `observed_at`, not a fabricated daily window.
 
+GitHub can publish the latest complete day late (the traffic panel and API may
+temporarily stop at the day before yesterday). Each run fetches views and clones
+once each and imports only explicitly dated UTC-midnight observations within a
+14-day provider window anchored to the latest completed date it returns. To
+allow up to two days of reporting lag, the earliest permitted date is 16 days
+before today's UTC date; the partial current day is always excluded. For example,
+on December 26, a provider series ending December 24 may retain December 11–24,
+rather than discarding December 11 solely because the wall clock advanced.
+An oversized response cannot widen the 14-day provider window or 16-day age cap. If the requested day is absent, it is
+recorded as unavailable, not zero. Other absent days create no new records.
+When a later API response includes yesterday's missing date, the successful
+observation replaces the earlier unavailable entry. Invalid or duplicate dated
+rows are unavailable and do not replace prior success; out-of-window,
+non-UTC-midnight and malformed timestamps are ignored. The API's rolling
+totals and rolling unique counts are never imported as daily values. Historical
+daily uniques cannot be summed to obtain 14-day unique users. `--day` selects
+the other providers' day and the GitHub day to flag if absent, but GitHub always
+imports the bounded rolling series. A delayed provider date outside these bounds cannot be recovered by this collector.
+
 ## One-time free setup
 
 Create dedicated read-only credentials; never use the production Pages deploy

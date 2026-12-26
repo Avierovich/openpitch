@@ -151,6 +151,22 @@ def issuer_redirects(*, asked: str | None = None, reviewed: dict[str, str] | Non
         profiles = [c for cid in sorted(targets) if re.fullmatch(r"[a-z0-9][a-z0-9_-]*", cid)
                     and (c := read_company(cid))]
     redirects = canonical_alias_map(profiles, reviewed, previous)
+    # A flat manifest can legitimately encode a transitive group: an intermediate
+    # same-host member links a domainless exact-name alias to its representative.
+    # If two endpoints alone cannot prove identity, validate only the bounded
+    # manifest sibling group. Never trust the manifest as evidence of equivalence.
+    if asked is not None and not (data_dir() / "companies").exists():
+        claimed = previous.get(asked)
+        if claimed and asked not in redirects:
+            siblings = sorted(cid for cid, target in previous.items()
+                              if target == claimed and cid != asked)
+            if len(siblings) <= 8:
+                fetched = {c.id for c in profiles}
+                profiles += [c for cid in siblings if cid not in fetched
+                             and (c := read_company(cid))]
+                checked = canonical_alias_map(profiles, reviewed, previous)
+                if checked.get(asked) == claimed:
+                    redirects = {asked: claimed}
     available = {c.id for c in profiles}
     for cid in reviewed:
         target = resolve_alias(cid, reviewed)

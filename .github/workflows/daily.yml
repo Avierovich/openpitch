@@ -19,6 +19,14 @@ on:
         description: Exact main commit SHA approved for quality repair
         type: string
         required: false
+      lifecycle_reindex:
+        description: Reindex reviewed lifecycle and ranking metadata without live collection
+        type: boolean
+        default: false
+      lifecycle_reindex_base:
+        description: Exact main commit SHA approved for lifecycle reindex
+        type: string
+        required: false
 
 # Prevent overlapping runs.
 concurrency:
@@ -44,6 +52,7 @@ jobs:
     # whole workflow file at parse time).
     env:
       # Free-tier key, no billing attached → cannot be charged (FRD §8.6 / BRD §9.1)
+      OPENPITCH_LOCAL_ONLY: "1"  # full checkout; never fetch missing local data from a different main snapshot
       LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
       GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
       OPENPITCH_SEC_USER_AGENT: ${{ secrets.OPENPITCH_SEC_USER_AGENT }}
@@ -62,7 +71,17 @@ jobs:
           QUALITY_REPAIR: ${{ inputs.quality_repair }}
           PUBLISH_ONLY: ${{ inputs.publish_only }}
           EXPECTED_BASE: ${{ inputs.quality_repair_base }}
+          LIFECYCLE_REINDEX: ${{ inputs.lifecycle_reindex }}
+          LIFECYCLE_BASE: ${{ inputs.lifecycle_reindex_base }}
         run: |
+          if [ "$LIFECYCLE_REINDEX" = "true" ]; then
+            test "$QUALITY_REPAIR" != "true"
+            test "$PUBLISH_ONLY" != "true"
+            test "$GITHUB_EVENT_NAME" = "workflow_dispatch"
+            test "$GITHUB_REF" = "refs/heads/main"
+            test -n "$LIFECYCLE_BASE"
+            test "$(git rev-parse HEAD)" = "$LIFECYCLE_BASE"
+          fi
           if [ "$QUALITY_REPAIR" = "true" ]; then
             test "$PUBLISH_ONLY" != "true"
             test "$GITHUB_EVENT_NAME" = "workflow_dispatch"
@@ -83,10 +102,18 @@ jobs:
         run: |
           openpitch quality-repair --expected-base "$EXPECTED_BASE" --pilot docs/quality-pilot/official-source-sample.json
 
+      - name: Stage reviewed lifecycle ranking
+        if: ${{ inputs.lifecycle_reindex }}
+        env:
+          LLM_API_KEY: ""
+          GROQ_API_KEY: ""
+          OPENPITCH_SEC_USER_AGENT: ""
+        run: python -m openpitch.lifecycle_reindex --apply
+
       - name: Discover new AI startups (funding news + ranking lists)
         # Grows the universe automatically so new companies don't need manual adds.
         # Needs an LLM key; skipped when absent.
-        if: ${{ !inputs.publish_only && !inputs.quality_repair && env.LLM_API_KEY != '' }}
+        if: ${{ !inputs.publish_only && !inputs.quality_repair && !inputs.lifecycle_reindex && env.LLM_API_KEY != '' }}
         # A long auxiliary pass must not consume the entire collection budget.
         run: |
           rc=0
@@ -100,7 +127,7 @@ jobs:
       - name: Classify new companies (taxonomy + summaries)
         # Assigns main/subcategory + business summary to any newly-discovered companies
         # so the dashboard's two-level taxonomy stays populated. Only fills gaps.
-        if: ${{ !inputs.publish_only && !inputs.quality_repair && env.LLM_API_KEY != '' }}
+        if: ${{ !inputs.publish_only && !inputs.quality_repair && !inputs.lifecycle_reindex && env.LLM_API_KEY != '' }}
         run: |
           rc=0
           timeout --kill-after=10s 8m openpitch classify || rc=$?
@@ -111,7 +138,7 @@ jobs:
           fi
 
       - name: Run pipeline (collect → … → publish)
-        if: ${{ !inputs.publish_only && !inputs.quality_repair && env.LLM_API_KEY != '' }}
+        if: ${{ !inputs.publish_only && !inputs.quality_repair && !inputs.lifecycle_reindex && env.LLM_API_KEY != '' }}
         # Live run needs LLM_API_KEY for extraction; GROQ_API_KEY and
         # OPENPITCH_SEC_USER_AGENT improve transcription and EDGAR reliability.
         # Without a key, preserve the committed dataset; do not reseed a live database.
@@ -123,13 +150,14 @@ jobs:
         # redoing the same head; extraction is cached, so repeats are cheap.
         # --transcriptions 1: audio fetch+upload dominated the runtime at 3/company.
         run: >
-          openpitch run --max-source-items 25 --transcriptions 1 --max-runtime-minutes 45
+          timeout --kill-after=30s 60m openpitch run --max-source-items 25 --transcriptions 1 --max-runtime-minutes 45
 
       - name: Build dashboard
         env:
           QUALITY_REPAIR: ${{ inputs.quality_repair }}
+          LIFECYCLE_REINDEX: ${{ inputs.lifecycle_reindex }}
         run: |
-          if [ "$QUALITY_REPAIR" = "true" ]; then
+          if [ "$QUALITY_REPAIR" = "true" ] || [ "$LIFECYCLE_REINDEX" = "true" ]; then
             export OPENPITCH_REMOTE=http://127.0.0.1:1
             export OPENPITCH_CACHE="$RUNNER_TEMP/openpitch-quality-cache"
             unset LLM_API_KEY GROQ_API_KEY OPENPITCH_SEC_USER_AGENT
@@ -137,7 +165,7 @@ jobs:
           openpitch build-dashboard
 
       - name: Commit refreshed data
-        if: ${{ !inputs.publish_only && !inputs.quality_repair }}
+        if: ${{ !inputs.publish_only && !inputs.quality_repair && !inputs.lifecycle_reindex }}
         run: |
           git config user.name  "openpitch-bot"
           git config user.email "bot@users.noreply.github.com"
@@ -152,12 +180,13 @@ jobs:
 
       - name: Build Cloudflare dashboard
         id: cloudflare-build
-        continue-on-error: ${{ !inputs.quality_repair }}
+        continue-on-error: ${{ !inputs.quality_repair && !inputs.lifecycle_reindex }}
         env:
           OPENPITCH_CLOUDFLARE_PAGES: "1"
           QUALITY_REPAIR: ${{ inputs.quality_repair }}
+          LIFECYCLE_REINDEX: ${{ inputs.lifecycle_reindex }}
         run: |
-          if [ "$QUALITY_REPAIR" = "true" ]; then
+          if [ "$QUALITY_REPAIR" = "true" ] || [ "$LIFECYCLE_REINDEX" = "true" ]; then
             export OPENPITCH_REMOTE=http://127.0.0.1:1
             export OPENPITCH_CACHE="$RUNNER_TEMP/openpitch-quality-cache"
             unset LLM_API_KEY GROQ_API_KEY OPENPITCH_SEC_USER_AGENT
@@ -167,7 +196,7 @@ jobs:
 
       - name: Upload Cloudflare artifact
         if: steps.cloudflare-build.outcome == 'success'
-        continue-on-error: ${{ !inputs.quality_repair }}
+        continue-on-error: ${{ !inputs.quality_repair && !inputs.lifecycle_reindex }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: cloudflare-pages
@@ -194,6 +223,25 @@ jobs:
           fi
           git diff --exit-code -- data/history data/events data/digest
           git diff --cached --quiet || git commit -m "data: approved receipt-preserving quality repair"
+          git push origin HEAD:main
+
+      - name: Commit approved lifecycle metadata (after both builds succeed)
+        if: ${{ inputs.lifecycle_reindex }}
+        env:
+          EXPECTED_BASE: ${{ inputs.lifecycle_reindex_base }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$EXPECTED_BASE"
+          git fetch origin refs/heads/main:refs/remotes/origin/main
+          test "$(git rev-parse origin/main)" = "$EXPECTED_BASE"
+          git config user.name "openpitch-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -- data/companies data/index.json data/universe.json data/quality/report.md
+          if git diff --cached --name-only | grep -Ev '^data/(companies/[^/]+\.json$|index\.json$|universe\.json$|quality/report\.md$)'; then
+            echo "::error::Unexpected staged lifecycle path"
+            exit 1
+          fi
+          git diff --exit-code -- data/claims data/history data/events data/digest data/cache data/funding-ledger data/refresh-status.json config
+          git diff --cached --quiet || git commit -m "data: reviewed issuer lifecycle ranking"
           git push origin HEAD:main
 
   deploy-pages:

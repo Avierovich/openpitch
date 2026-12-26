@@ -1,8 +1,78 @@
-# Identity/lifecycle assertions require human review before changing rank or canonical IDs.
+# Reviewed issuer lifecycle receipts. Not valuations or identity merges.
+# Exclusion requires a closed whole-issuer event (or an explicit review hold).
 companies:
+  xai:
+    event_type: whole_issuer_acquisition
+    state: closed
+    effective_date: 2026-02-02
+    parent: SpaceX
+    domains: [x.ai]
+    finding: Became wholly owned by SpaceX; no independent private valuation.
+    sources: ["https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"]
+  anysphere:
+    event_type: whole_issuer_acquisition
+    state: closed
+    effective_date: 2026-08-14
+    parent: SpaceX
+    domains: [cursor.com]
+    finding: Became wholly owned by SpaceX; transaction consideration is not a standalone private valuation.
+    sources: ["https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"]
+  enflame-technology:
+    event_type: listing
+    state: closed
+    effective_date: 2026-09-11
+    exchange: Shanghai STAR Market
+    ticker: "688801"
+    domains: [enflame.ai]
+    finding: Listed issuer; IPO proceeds and offer valuation are not a private financing.
+    sources: ["https://www.sse.com.cn/star/market/stocklist/info/company/index.shtml?COMPANY_CODE=688801"]
+  cerebras:
+    event_type: listing
+    state: closed
+    exchange: Nasdaq
+    ticker: CBRS
+    domains: [cerebras.ai]
+    finding: SEC report confirms publicly listed common stock; exact trading start not independently verified in this receipt.
+    sources: ["https://www.sec.gov/Archives/edgar/data/2021728/000162828026073494/R1.htm"]
+  aleph-alpha:
+    event_type: whole_issuer_combination
+    state: closed
+    effective_date: 2026-12-23
+    parent: Cohere
+    domains: [aleph-alpha.com]
+    finding: Combination completed under Cohere name; reported combined transaction valuation is not a standalone Aleph Alpha valuation.
+    sources: ["https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"]
   bright-health:
-    status: review_required
-    finding: "Former Bright Health Group renamed NeueHealth in January 2024, then acquired by an NEA affiliate in October 2025. Old private valuation requires lifecycle review; acquisition EV is not a current equity valuation."
+    event_type: whole_issuer_acquisition
+    state: closed
+    effective_date: 2025-10-02
+    finding: Former Bright Health Group renamed NeueHealth January 2024; acquired by an affiliate of NEA October 2025. Legacy valuation and acquisition EV are not current equity value.
+    domains: [brighthealthgroup.com, neuehealth.com]
+    parent: NEA affiliate
     sources:
       - "https://www.sec.gov/Archives/edgar/data/1671284/000167128424000013/bhg-20240118.htm"
-      - "https://www.sec.gov/Archives/edgar/data/1671284/000110465925095898/tm2527826d2_ex99-1.htm"
+      - "https://www.sec.gov/Archives/edgar/data/1671284/000110465925095898/tm2527826d2_8k.htm"
+  chime:
+    event_type: listing
+    state: closed
+    exchange: Nasdaq
+    ticker: CHYM
+    domains: [chime.com]
+    finding: SEC report confirms Nasdaq listing.
+    sources: ["https://www.sec.gov/Archives/edgar/data/1795586/000179558626000056/R1.htm"]
+  instacart:
+    event_type: listing
+    state: closed
+    exchange: Nasdaq
+    ticker: CART
+    domains: [instacart.com]
+    finding: SEC report confirms Nasdaq listing (Maplebear Inc.).
+    sources: ["https://www.sec.gov/Archives/edgar/data/1579091/000157909126000055/R1.htm"]
+  hugging-face:
+    event_type: whole_issuer_acquisition
+    state: announced
+    announcement_date: 2026-09-03
+    withhold_metrics: [valuation]
+    parent: Nvidia
+    finding: Acquisition agreement announced; closing not verified. Deal consideration is not a private valuation.
+    sources: ["https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/"]

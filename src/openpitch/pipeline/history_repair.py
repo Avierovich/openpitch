@@ -11,7 +11,7 @@ import hashlib
 import json
 
 from ..claim_validation import rejection_reason
-from ..models import Claim
+from ..models import Claim, ResolvedValue
 from ..paths import data_dir
 
 
@@ -112,6 +112,38 @@ def served_history(company_id: str, metric: str) -> list[dict]:
         return [{**r, "value": None, "status": "withheld",
                  "history_review": {"reasons": ["evidence_unavailable"]}} for r in rows]
 
+
+
+def eligible_history_baseline(company_id: str, metric: str, claims: list[Claim]) -> ResolvedValue | None:
+    """Latest receipt-backed numeric history, never a quarantined comparison.
+
+    Raw history remains intact for audit and append deduplication.  Use the
+    exact same evidence review as public charts; failed or missing evidence
+    cannot become the previous value in a newly reconciled profile.
+    """
+    from math import isfinite
+
+    from .. import store
+
+    try:
+        rows = store.read_history(company_id, metric)
+        # Usually the most recent row is valid. Check in append order without
+        # hashing/reviewing every old snapshot unnecessarily.
+        for row in reversed(rows):
+            value = row.get("value")
+            if isinstance(value, bool) or not isinstance(value, (int, float)) or not isfinite(value):
+                continue
+            if history_review(company_id, metric, [row], claims):
+                continue
+            return ResolvedValue(
+                metric=metric, value=value, as_of=row["as_of"],
+                estimate_type=row["estimate_type"], confidence=row["confidence"],
+                supporting_claims=row["supporting_claims"],
+            )
+    except (KeyError, ValueError, TypeError, OSError, AttributeError):
+        # Malformed history or missing receipt data cannot produce a delta.
+        return None
+    return None
 
 def event_history_issue(event: dict, history: list[dict]) -> str | None:
     """Only present event values that have eligible historical snapshots.

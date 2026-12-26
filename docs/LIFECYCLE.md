@@ -26,8 +26,9 @@ rank metadata alone cannot retrofit their filtering semantics.
 The quality report scans dated local source receipts for possible completed
 lifecycle events using conservative issuer-name and event-phrase matching. These
 are review leads, not proof of closure; they cannot discover a deal that is absent
-from stored receipts or has ambiguous wording. Review each original source and
-add a registry row only once verified. Do not silently turn rumours, plans or
+from stored receipts or has ambiguous wording. Later dated, unreviewed receipts can also flag a
+possible closing for an announced or other non-exit record. Review each original source and
+add or update a registry row only once verified. Do not silently turn rumours, plans or
 asset transfers into company exits. No paid calls or new source fetches are needed
 for this scan; existing SEC discovery guard remains independent.
 

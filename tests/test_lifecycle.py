@@ -153,3 +153,33 @@ def test_reindex_archives_rank_only_and_is_idempotent(tmp_path, monkeypatch):
     universe = (tmp_path / "universe.json").read_bytes()
     assert reindex(apply=True)["changed_rank_metadata"] == 0
     assert (tmp_path / "universe.json").read_bytes() == universe
+
+def test_pending_deal_later_closing_receipt_is_review_only(tmp_path, monkeypatch):
+    from types import SimpleNamespace as NS
+    from openpitch.pipeline import quality
+
+    company = co("hugging-face")
+    company.name = "Hugging Face"
+    def claim(cid, when, title, url):
+        return NS(id=cid, raw_text="", source=NS(name=title, published_at=when, url=url))
+
+    receipts = [
+        claim("older", date(2026, 8, 1), "Hugging Face was acquired by Example", "https://example.com/old"),
+        claim("pending", date(2026, 12, 1), "Hugging Face agreed to be acquired", "https://example.com/pending"),
+        claim("later", date(2026, 12, 2), "Hugging Face became a wholly owned subsidiary", "https://example.com/closed"),
+    ]
+    assert eligible(company) and info(company)["state"] == "announced"
+    assert [x["claim_id"] for x in review_signals(company, receipts)] == ["later"]
+    monkeypatch.setenv("OPENPITCH_DATA_DIR", str(tmp_path))
+    monkeypatch.setattr(quality, "load_watchlist", list)
+    monkeypatch.setattr(store, "read_claims", lambda _: receipts)
+    # For quality snapshot, supply real typed claims only when assessing metrics;
+    # clear fixture metrics to ensure no artificial financial claims are involved.
+    company.metrics = {}
+    store.write_company(company)
+    store.write_index([company.id])
+    output = quality.build_snapshot()
+    assert any("lifecycle announced" in line for line in output.identity_review)
+    assert any("possible completed lifecycle event" in line and "claim later" in line
+               for line in output.identity_review)
+    assert eligible(company) and info(company)["state"] == "announced"

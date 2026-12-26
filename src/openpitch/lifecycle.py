@@ -98,8 +98,14 @@ def review_signals(company: Company, claims) -> list[dict]:
     """
     import re
 
-    if info(company):
+    record = info(company)
+    if excluded(record):
         return []
+    # Announcements and non-exit events remain eligible. Continue watching for
+    # later receipts; skip already reviewed sources and pre-event evidence.
+    reviewed_sources = set((record or {}).get("sources", []))
+    reviewed_date = max((record or {}).get("announcement_date", ""),
+                        (record or {}).get("effective_date", ""))
     names = [company.name, *company.aliases]
     # Do not use tiny, collision-prone names automatically.
     names = [re.escape(n) for n in names if len(n) >= 4 and n.strip()]
@@ -121,7 +127,9 @@ def review_signals(company: Company, claims) -> list[dict]:
     signals = []
     for claim in claims:
         source = claim.source
-        if not source.url or source.url in seen or not source.published_at:
+        if (not source.url or source.url in seen or source.url in reviewed_sources
+                or not source.published_at
+                or (reviewed_date and source.published_at.isoformat() <= reviewed_date)):
             continue
         phrase = f"{source.name} {claim.raw_text}"
         if not pattern.search(phrase) and not (

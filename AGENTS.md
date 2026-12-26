@@ -11,9 +11,15 @@ Read it before editing, especially when Codex and Claude Code are both active.
 - No runtime code changes were made by Codex during the competitive-research/doc pass.
 - OpenPitch's trust model remains: public sources, provenance, confidence, auditability, and conservative ToS posture.
 
-## Current State (2026-06-26)
+## Current state and handover
 
-Authoritative snapshot — the dated logs below are historical and may be stale.
+Read the newest dated entry at the end of this file first. The December 26
+refresh/lifecycle maintenance is the current handoff for those areas; verify
+remote main, the exact PR head and deployment status before operating the data.
+See `docs/LIFECYCLE.md` and the updated `run-openpitch` skill. The June snapshot
+below is historical, not an authoritative description of the current release.
+
+## Historical snapshot (2026-06-26)
 
 - **v0.1.0, functional end-to-end.** 64 tests passing; `ruff check .` clean.
 - **Two-level taxonomy:** controlled main category + subcategory + free-text specialty +

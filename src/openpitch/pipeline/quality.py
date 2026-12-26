@@ -155,9 +155,11 @@ def build_snapshot(top_n: int = 50) -> QualitySnapshot:
     review += [f"{c.name}: malformed/non-dedicated issuer website quarantined from collection and links."
                for c in companies if c.website and source_domain(c.website) is None]
     for c in raw:
-        if c.id not in redirects and (record := lifecycle_info(c)):
+        if c.id in redirects:
+            continue
+        if record := lifecycle_info(c):
             review.append(f"{c.name}: lifecycle {record['state']} — {record['finding']}")
-        elif c.id not in redirects:
+        if eligible(c):
             for signal in review_signals(c, store.read_claims(c.id)):
                 review.append(f"{c.name}: possible completed lifecycle event, verify issuer and closing "
                               f"({signal['source_date']}, claim {signal['claim_id']}, {signal['source_url']})")

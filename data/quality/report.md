@@ -6,9 +6,9 @@
 - Historical alias profiles excluded from totals: 40
 - Watchlist candidates: 1513
 - Top-50 cards: 50
-- Profiles with at least one metric: 578
-- Critical issues: 101
-- Warnings: 86
+- Profiles with at least one metric: 574
+- Critical issues: 98
+- Warnings: 84
 - Discovery backlog (auto-discovered, awaiting first pipeline run): 807
 
 ## Top-50 Companies With No Metrics
@@ -59,7 +59,6 @@ None.
 - Attio
 - Auterion
 - Autograph
-- Baichuan Intelligence
 - Basecamp Research
 - BigHat Biosciences
 - BioMap
@@ -102,7 +101,7 @@ None.
 - Go.AI
 - Happy Health
 - Harmonic Security
-- Havoc AI
+- HavocAI
 - HealthJoy
 - Healthee
 - HiddenLayer
@@ -132,13 +131,11 @@ None.
 
 ## Implausible Figures Withheld From Display (critical — wrong numbers)
 
-- Figure AI: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 - Mistral AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Nscale: arr (cross_metric): revenue exceeds 2x the valuation; arr is the less reliable side
 - Augment Code: valuation (cross_metric): revenue exceeds 2x the valuation; valuation is the less reliable side
-- Baichuan Intelligence: total_funding (funding_scope): the cited evidence describes a different type of funding figure
 
-Malformed values withheld by the shape rule: latest_round: 2, notable_customers: 1.
+Malformed values withheld by the shape rule: none.
 
 ## Unresolved Company Identity Matches (review, not merged)
 
@@ -156,7 +153,6 @@ Malformed values withheld by the shape rule: latest_round: 2, notable_customers:
 - Clementia Pharmaceuticals: malformed/non-dedicated issuer website quarantined from collection and links.
 - Augury: malformed/non-dedicated issuer website quarantined from collection and links.
 - Govini: malformed/non-dedicated issuer website quarantined from collection and links.
-- Altana AI: malformed/non-dedicated issuer website quarantined from collection and links.
 - Enveda Biosciences: malformed/non-dedicated issuer website quarantined from collection and links.
 - Forterra: malformed/non-dedicated issuer website quarantined from collection and links.
 - Glydways: malformed/non-dedicated issuer website quarantined from collection and links.
@@ -213,7 +209,6 @@ Malformed values withheld by the shape rule: latest_round: 2, notable_customers:
 - OpenAI: headcount
 - Databricks: headcount
 - Anysphere (Cursor): headcount
-- Figure AI: headcount
 - Scale AI: headcount
 - Fireworks AI: arr
 - Fireworks AI: headcount

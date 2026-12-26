@@ -15,6 +15,9 @@ import json
 from ..models import Claim
 from ..paths import data_dir
 
+# Invalidate old payloads, including empty extractions, without deleting raw receipts.
+EXTRACTION_VERSION = "v4-legacy-readable-claims"
+
 
 def _path():
     return data_dir() / "cache" / "seen.json"
@@ -31,7 +34,7 @@ def save(cache: dict) -> None:
 
 
 def _key(company_id: str, content_hash: str) -> str:
-    return f"{company_id}:{content_hash}"
+    return f"{EXTRACTION_VERSION}:{company_id}:{content_hash}"
 
 
 def split(text_items, company_id: str, cache: dict):

@@ -245,7 +245,8 @@ def test_gap_fill_adds_valuation_and_records_cache(data_dir, monkeypatch):
     extra = _gap_fill(meta, stub, funding, metric="valuation", llm=llm,
                       keys=["valuation", "total_funding"], cache=cache, now=NOW)
     assert len(extra) == 1 and extra[0].metric == "valuation" and extra[0].value == 15.8e9
-    assert f"sierra:{cand.content_hash}" in cache  # recorded for future runs
+    from openpitch.pipeline.extract_cache import _key
+    assert _key("sierra", cand.content_hash) in cache  # recorded for future runs
 
 
 def test_gap_fill_reuses_cache_without_fetch(data_dir, monkeypatch):
@@ -261,7 +262,8 @@ def test_gap_fill_reuses_cache_without_fetch(data_dir, monkeypatch):
     meta, stub, funding, cand = _gap_fill_setup(monkeypatch, bodies)
     cached_claim = _claim("valuation", 15.8e9, stype=SourceType.NEWS, sname="TechCrunch")
     cached_claim.source.url = "https://tc.com/a"
-    cache = {f"sierra:{cand.content_hash}": [cached_claim.model_dump(mode="json")]}
+    from openpitch.pipeline.extract_cache import _key
+    cache = {_key("sierra", cand.content_hash): [cached_claim.model_dump(mode="json")]}
     extra = _gap_fill(meta, stub, funding, metric="valuation",
                       llm=MockLLM({"claims": []}),
                       keys=["valuation"], cache=cache, now=NOW)

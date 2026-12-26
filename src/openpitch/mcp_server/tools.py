@@ -10,7 +10,8 @@ import re
 
 from .. import serving_gate as gate
 from .. import store
-from ..company_identity import canonical_ranking, resolve_alias
+from ..company_identity import canonical_ranking, resolve_alias, source_domain
+from ..claim_validation import rejection_reason
 from ..config import load_issuer_aliases, load_metrics, metric_keys
 from ..reconcile.confidence import base_confidence, current_confidence
 
@@ -115,6 +116,9 @@ def get_company(id: str, include_sources: bool = True) -> dict:
     if not c:
         return _not_found(id)
     out = {"status": "ok", "company": c.model_dump(mode="json")}
+    if c.website and not source_domain(c.website):
+        out["company"]["website"] = None
+        out["company"]["website_status"] = "quarantined_malformed_domain"
     for m, v in _verdicts(c).items():
         out["company"]["metrics"][m] = gate.apply(out["company"]["metrics"][m], v)
     if include_sources:
@@ -126,8 +130,10 @@ def _sources_for(company_id: str, metric: str) -> list[dict]:
     out = []
     for cl in store.read_claims(company_id):
         if cl.metric == metric and cl.source.type.value != "derived":
-            out.append({"name": cl.source.name, "type": cl.source.type.value,
-                        "url": cl.source.url, "published_at": str(cl.source.published_at) if cl.source.published_at else None})
+            if rejection_reason(cl) is None:
+                out.append({"name": cl.source.name, "type": cl.source.type.value,
+                            "url": cl.source.url,
+                            "published_at": str(cl.source.published_at) if cl.source.published_at else None})
     return out
 
 
@@ -141,6 +147,13 @@ def get_metric(company_id: str, metric: str, with_history: bool = False) -> dict
         return _not_found(company_id, metric)
     rv = c.metrics.get(metric)
     if not rv:
+        if c.quarantined_claims.get(metric):
+            return _redirect({
+                "status": "withheld", "company_id": company_id,
+                "metric": {"metric": metric, "value": None, "status": "withheld"},
+                "message": "Source claims were quarantined; no usable figure has been verified.",
+                "next": f"get_provenance('{company_id}', '{metric}')",
+            }, asked, company_id)
         return _not_found(company_id, metric)
     v = _verdicts(c).get(metric)
     resp = {"status": "ok", "company_id": company_id,
@@ -153,7 +166,8 @@ def get_metric(company_id: str, metric: str, with_history: bool = False) -> dict
                            f"as fact. Reason: {v.reason}")
         resp["next"] = f"get_provenance('{company_id}', '{metric}')"
     if with_history:
-        hist = store.read_history(company_id, metric)
+        from ..pipeline.history_repair import served_history
+        hist = served_history(company_id, metric)
         resp["history"] = gate.mask_history(hist) if resp["status"] == "withheld" else hist
     return _redirect(resp, asked, company_id)
 
@@ -162,7 +176,7 @@ def get_provenance(company_id: str, metric: str, follow_aliases: bool = True) ->
     asked = company_id
     company_id = _issuer_id(company_id) if follow_aliases else company_id
     c = store.read_company(company_id)
-    if not c or metric not in c.metrics:
+    if not c:
         return _not_found(company_id, metric)
     defs = load_metrics()
     tau = defs[metric].tau if metric in defs else 180
@@ -170,6 +184,7 @@ def get_provenance(company_id: str, metric: str, follow_aliases: bool = True) ->
     for cl in store.read_claims(company_id):
         if cl.metric != metric:
             continue
+        reject = rejection_reason(cl)
         claims_out.append({
             "id": cl.id, "value": cl.value, "unit": cl.unit, "raw_text": cl.raw_text,
             "qualifiers": cl.qualifiers, "speaker": {"role": cl.speaker.role.value},
@@ -177,9 +192,13 @@ def get_provenance(company_id: str, metric: str, follow_aliases: bool = True) ->
             "base_confidence": round(base_confidence(cl), 4),
             "current_confidence": round(current_confidence(cl, as_of=_today(), tau=tau), 4),
             "derivation": cl.derivation.model_dump(mode="json") if cl.derivation else None,
+            **({"validation": {"status": "quarantined", "reason": reject}} if reject else {}),
         })
+    if metric not in c.metrics and not claims_out:
+        return _not_found(company_id, metric)
     resp = {"status": "ok", "company_id": company_id, "metric": metric,
-            "claims": claims_out, "contradiction": c.metrics[metric].contradiction,
+            "claims": claims_out, "resolved": metric in c.metrics,
+            "contradiction": c.metrics[metric].contradiction if metric in c.metrics else False,
             "methodology_url": "docs/METHODOLOGY.md"}
     # The audit path stays complete: raw claims are returned even for a withheld figure,
     # with the verdict (including its numeric detail) attached. A withhold that names no
@@ -242,6 +261,8 @@ def _gate_events(evs: list[dict]) -> list[dict]:
     if not gate.enabled():
         return evs
     cache: dict[str, dict] = {}
+    histories: dict[tuple, list] = {}
+    from ..pipeline.history_repair import event_history_issue, served_history
     out = []
     for e in evs:
         cid, metric = e.get("company_id"), (e.get("payload") or {}).get("metric")
@@ -252,6 +273,12 @@ def _gate_events(evs: list[dict]) -> list[dict]:
                 except Exception:  # noqa: BLE001 — an unreadable company leaves its events as-is
                     cache[cid] = {}
             v = gate.withheld(cache[cid], metric)
+            if not v:
+                key = (cid, metric)
+                if key not in histories:
+                    histories[key] = served_history(cid, metric)
+                if issue := event_history_issue(e, histories[key]):
+                    v = gate.Verdict(gate.WITHHOLD, issue, "historical source support unavailable or rejected")
             if v:
                 e = gate.mask_event(e, v)
         out.append(e)

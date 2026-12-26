@@ -6,7 +6,9 @@ import re
 
 _TOTAL = re.compile(
     r"\b(?:total (?:funding|capital|financing|raised)|(?:funding|financing|raised) to date|"
-    r"across (?:multiple|all|its|\d+) rounds|lifetime funding|since (?:inception|founding))\b",
+    r"across (?:multiple|all|its|\d+) rounds|lifetime funding|since (?:inception|founding)|"
+    r"brings? (?:its |the company's )?(?:total |cumulative )?(?:amount raised|funding|capital raised) to|"
+    r"raised (?:a )?total of|cumulative (?:funding|capital|financing|funds raised))\b",
     re.I,
 )
 _ROUND = re.compile(
@@ -24,7 +26,7 @@ _PRIMARY = re.compile(r"\b(?:primary (?:funding|capital|investment)|new shares)\
 
 def states_cumulative_funding(text: str | None) -> bool:
     """A bare 'raised X' headline does not establish the company's lifetime total."""
-    return bool(_TOTAL.search(text or ""))
+    return bool(_TOTAL.search((text or "").replace("_", " ")))
 
 
 def funding_mislabel(metric: str, text: str | None) -> bool:

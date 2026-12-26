@@ -14,13 +14,15 @@ from __future__ import annotations
 import hashlib
 import json
 import time
-from collections import defaultdict
+from collections import Counter, defaultdict
 from datetime import date, datetime
+from pathlib import Path
 
 import typer
 
 from .. import store
 from ..company_identity import canonical_alias_map, resolve_alias
+from ..claim_validation import rejection_reason
 from ..config import load_issuer_aliases, load_metrics, load_public_listings, metric_keys
 from ..models import Claim, Company, PublicListing, Source, SourceType, Speaker, SpeakerRole
 from ..paths import data_dir
@@ -77,11 +79,21 @@ def _load_seed(now: datetime) -> dict[str, tuple[dict, list[Claim]]]:
 # ── shared assembly ──────────────────────────────────────────────────────────
 
 
-def _reconcile_company(meta: dict, claims: list[Claim], *, now: datetime, as_of: date) -> tuple[Company, list[Claim]]:
+def _reconcile_company(meta: dict, claims: list[Claim], *, now: datetime, as_of: date, read_previous: bool = True) -> tuple[Company, list[Claim]]:
     defs = load_metrics()
-    all_claims = claims + derive_claims(claims, now=now, as_of=as_of)
+    # Preserve original source receipts, including rejected historical claims.
+    # Revalidate at every run, including cached and previously committed receipts.
+    active = []
+    rejected = Counter()
+    for c in claims:
+        if rejection_reason(c) is None:
+            active.append(c)
+        else:
+            rejected[c.metric] += 1
+    derived = derive_claims(active, now=now, as_of=as_of)
+    all_claims = claims + derived
     by_metric: dict[str, list[Claim]] = defaultdict(list)
-    for c in all_claims:
+    for c in active + [c for c in derived if rejection_reason(c) is None]:
         by_metric[c.metric].append(c)
 
     # Plausibility floor for valuation claims. Post-money >= the round raised is an
@@ -107,7 +119,7 @@ def _reconcile_company(meta: dict, claims: list[Claim], *, now: datetime, as_of:
             continue
         rv = reconcile(
             metric, cl, as_of=as_of, tau=md.tau, tolerance=md.cluster_tolerance,
-            unit=md.unit, previous=store.last_history(meta["id"], metric),
+            unit=md.unit, previous=store.last_history(meta["id"], metric) if read_previous else None,
             history_ref=f"history/{meta['id']}/{metric}.jsonl",
         )
         if rv:
@@ -119,13 +131,13 @@ def _reconcile_company(meta: dict, claims: list[Claim], *, now: datetime, as_of:
         summary=meta.get("summary"),
         segment=meta.get("segment"), website=meta.get("domain"),
         aliases=meta.get("aliases", []),
-        in_universe=True, metrics=metrics, last_updated=as_of,
+        in_universe=True, metrics=metrics, quarantined_claims=dict(rejected), last_updated=as_of,
     )
     return company, all_claims
 
 
 def _gap_fill(meta: dict, company_stub: Company, claims: list[Claim], *, metric: str,
-              llm, keys: list[str], cache: dict, now: datetime) -> list[Claim]:
+              llm, keys: list[str], cache: dict, now: datetime, diagnostics: dict | None = None) -> list[Claim]:
     """Targeted article-body hunt for one missing headline metric (see sources/article.py).
 
     Cache-checked BEFORE fetching bodies, so repeat runs skip both the article GETs and
@@ -134,16 +146,61 @@ def _gap_fill(meta: dict, company_stub: Company, claims: list[Claim], *, metric:
     from . import extract_cache
     from .extract import extract_claims_batch
     from .sources import article
+    from .recovery_pilot import OFFICIAL_TERMS
+    if metric in OFFICIAL_TERMS:
+        from .official_recovery import recover
+        from ..company_identity import source_domain
+        from ..config import load_issuer_domains
+        # Newly discovered syntactically valid domains are not yet verified
+        # issuer identities. Curated watchlist or explicitly reviewed mapping only.
+        domain = source_domain(company_stub.website)
+        if meta.get("discovered") and load_issuer_domains().get(domain) != company_stub.id:
+            return []
+        have = {c.id for c in claims}
+        return [c for c in recover(company_stub, metric, as_of=now.date(), known_claims=claims, stats=diagnostics) if c.id not in have]
 
-    terms = {"valuation": article.VALUATION_TERMS}[metric]
+    terms = {"valuation": article.VALUATION_TERMS, "arr": article.ARR_TERMS,
+             "total_funding": article.TOTAL_FUNDING_TERMS,
+             "latest_round": article.ROUND_TERMS, "round_amount": article.ROUND_TERMS}[metric]
     cands = article.fetch_candidates(company_stub, terms=terms)
     reused, to_fetch = extract_cache.split(cands, meta["id"], cache)
     filled = article.fetch_bodies(to_fetch)
     new = (extract_claims_batch(filled, company_stub, llm=llm, metric_keys=keys,
-                                now=now, per_item_chars=article.BODY_CAP) if filled else [])
+                                now=now, per_item_chars=article.BODY_CAP, include_rejected=True) if filled else [])
     extract_cache.record(cache, meta["id"], filled, new)
     have = {c.id for c in claims}
     return [c for c in reused + new if c.id not in have]
+
+
+def _gap_target(company: Company, claims: list[Claim], *, as_of: date, gap_state: dict | None = None) -> str | None:
+    """One search per eligible company; withheld values count as missing."""
+    from .. import serving_gate as gate
+    from .quality import ARR_EXPECTED_CATEGORIES
+    from .gap_queue import eligible as gap_eligible
+
+    verdicts = gate.assess(company, claims)
+    usable = {m for m in company.metrics if not (m in verdicts and verdicts[m].action == gate.WITHHOLD)}
+    if ("valuation" not in usable and usable & {"total_funding", "round_amount"}
+            and gap_eligible(gap_state or {}, company.id, "valuation", as_of)):
+        return "valuation"
+    # No indiscriminate enrichment of the discovery backlog. Rotate among
+    # gaps so an undisclosed cumulative total cannot starve other metrics.
+    if "valuation" not in usable:
+        return None
+    from ..company_identity import source_domain
+    from .claim_audit import FAMILIES
+    if source_domain(company.website):
+        families = {f for f, members in FAMILIES.items() if usable & members}
+        missing_independent = [metric for family, metric in (
+            ("people", "headcount"), ("traction", "subscribers"), ("operating_economics", "revenue_growth"))
+            if family not in families and gap_eligible(gap_state or {}, company.id, metric, as_of)]
+        if len(families) < 3 and missing_independent:
+            return missing_independent[as_of.toordinal() % len(missing_independent)]
+    eligible = ["total_funding", "round_amount", "latest_round"]
+    if company.category in ARR_EXPECTED_CATEGORIES:
+        eligible.append("arr")
+    missing = [m for m in eligible if m not in usable and gap_eligible(gap_state or {}, company.id, m, as_of)]
+    return missing[as_of.toordinal() % len(missing)] if missing else None
 
 
 def _finalize(pairs: list[tuple[Company, list[Claim]]], *, now: datetime, as_of: date) -> int:
@@ -219,7 +276,8 @@ def run(
     extract_sleep: float = typer.Option(0.0, help="Seconds to sleep after each extraction batch."),
     no_cache: bool = typer.Option(False, "--no-cache", help="Re-extract every item, ignoring the extraction cache."),
     gap_fill: bool = typer.Option(True, "--gap-fill/--no-gap-fill",
-                                  help="Second-pass article hunt when funding is known but valuation is missing."),
+                                  help="Bounded second-pass article hunt for missing or withheld headline metrics."),
+    max_gap_fills: int = typer.Option(12, min=0, help="Maximum targeted searches per run."),
     max_runtime_minutes: int = typer.Option(
         0, help="Stop collecting after N minutes and publish what finished (0 = no limit)."),
 ) -> None:
@@ -229,7 +287,7 @@ def run(
     now = datetime.now()
     as_of = now.date()
     from ..config import load_watchlist
-    from . import extract_cache
+    from . import extract_cache, gap_queue
     from .extract import extract_claims_batch
     from .llm import get_provider
     from .sources import ADAPTERS
@@ -281,6 +339,8 @@ def run(
     pairs: list[tuple[Company, list[Claim]]] = []
     processed = 0
     extract_failures = 0
+    gap_attempts = 0
+    gap_state = gap_queue.load() if gap_fill else {}
     # A hosted runner kills a too-long job, and this loop only persists anything in
     # _finalize() at the very end — so an over-budget run used to throw away hours of
     # work and publish NOTHING (the daily job did exactly that for 37 days straight).
@@ -323,7 +383,8 @@ def run(
         failed = False
         for chunk in _chunks(to_extract, 15):
             try:
-                extracted = extract_claims_batch(chunk, company_stub, llm=llm, metric_keys=keys, now=now)
+                extracted = extract_claims_batch(chunk, company_stub, llm=llm, metric_keys=keys, now=now,
+                                                  include_rejected=True)
                 new_claims.extend(extracted)
                 # Never mark a failed batch as processed with zero claims.
                 extract_cache.record(cache, meta["id"], chunk, extracted)
@@ -344,20 +405,31 @@ def run(
         if not claims:
             continue
         company, all_claims = _reconcile_company(meta, claims, now=now, as_of=as_of)
-        # Gap-fill: funding known but valuation missing => the headlines didn't carry
-        # it (the Sierra failure). Hunt a few article BODIES via a targeted query and
-        # re-reconcile. Trigger is evidence-based so it covers every company, current
-        # and future, with no per-name config. Best-effort: failure never kills the run.
-        if (gap_fill and "valuation" not in company.metrics
-                and ("total_funding" in company.metrics or "round_amount" in company.metrics)):
+        if gap_fill and gap_attempts < max_gap_fills and (not deadline or time.monotonic() < deadline):
+            target = None
             try:
-                extra = _gap_fill(meta, company_stub, claims, metric="valuation",
-                                  llm=llm, keys=keys, cache=cache, now=now)
-                if extra:
-                    claims += extra
-                    company, all_claims = _reconcile_company(meta, claims, now=now, as_of=as_of)
+                target = _gap_target(company, all_claims, as_of=as_of, gap_state=gap_state)
+                if target:
+                    gap_attempts += 1
+                    diagnostics = {}
+                    extra = _gap_fill(meta, company_stub, claims, metric=target,
+                                      llm=llm, keys=keys, cache=cache, now=now, diagnostics=diagnostics)
+                    if extra:
+                        claims += extra
+                        company, all_claims = _reconcile_company(meta, claims, now=now, as_of=as_of)
+                    from .. import serving_gate as gate
+                    usable = target in company.metrics and not gate.withheld(gate.assess(company, all_claims), target)
+                    gap_queue.record(gap_state, company.id, target, as_of,
+                                     "verified" if usable else "no_verified_evidence", diagnostics=diagnostics)
+                    gap_queue.save(gap_state)
             except Exception as exc:  # noqa: BLE001 — gap-fill is best-effort
-                typer.echo(f"  ! gap-fill {meta['id']}: {str(exc)[:120]}")
+                if target:
+                    gap_queue.record(gap_state, company.id, target, as_of, "attempt_failed")
+                    try:
+                        gap_queue.save(gap_state)
+                    except OSError:
+                        pass
+                typer.echo(f"  ! gap-fill {meta['id']}/{target}: {str(exc)[:120]}")
         # Reusing historical claims after an empty/failed source pass is not
         # evidence of freshness. Keep previous processing date for such profiles.
         previous = store.read_company(meta["id"])
@@ -409,6 +481,48 @@ def recompute() -> None:
         pairs.append(_reconcile_company(meta, claims, now=now, as_of=as_of))
     n = _finalize(pairs, now=now, as_of=as_of)
     typer.echo(f"Recomputed {len(pairs)} companies from committed claims; {n} events.")
+
+
+@app.command()
+def audit_claims(output: Path | None = typer.Option(None, "--projection-dir",
+                                       help="Optional new directory outside source data.")) -> None:
+    """Local-only read-only preview of a claim repair; never advances freshness or emits events."""
+    from .claim_audit import audit
+
+    typer.echo(json.dumps(audit(output), indent=2, sort_keys=True))
+
+
+@app.command()
+def evaluate_recovery(manifest: Path) -> None:
+    """Evaluate reviewed source evidence in memory; no writes or network."""
+    from .recovery_pilot import evaluate
+
+    typer.echo(json.dumps(evaluate(manifest), indent=2, sort_keys=True))
+
+
+@app.command()
+def audit_history(output: Path | None = typer.Option(None, "--overlay-dir")) -> None:
+    """Inventory suspect historical receipts, with optional separate mask overlay."""
+    from .history_repair import inventory
+
+    typer.echo(json.dumps(inventory(output), indent=2, sort_keys=True))
+
+
+@app.command()
+def rehearse_migration(destination: Path, pilot: Path | None = typer.Option(None, "--pilot")) -> None:
+    """Reconcile a new copy of data from local receipts; preserve original archive."""
+    from .migration_rehearsal import rehearse
+
+    typer.echo(json.dumps(rehearse(destination, pilot), indent=2, sort_keys=True))
+
+
+@app.command()
+def quality_repair(expected_base: str = typer.Option(..., "--expected-base"),
+                   pilot: Path = typer.Option(..., "--pilot")) -> None:
+    """Validate and stage approved copy-only migration at exact checkout base."""
+    from .quality_release import apply
+
+    typer.echo(json.dumps(apply(expected_base, pilot), indent=2, sort_keys=True))
 
 
 @app.command()

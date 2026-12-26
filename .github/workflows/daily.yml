@@ -11,6 +11,14 @@ on:
         description: Rebuild Pages from committed data without collecting sources
         type: boolean
         default: false
+      quality_repair:
+        description: Controlled reviewed data repair (no live collection); mutually exclusive with publish_only
+        type: boolean
+        default: false
+      quality_repair_base:
+        description: Exact main commit SHA approved for quality repair
+        type: string
+        required: false
 
 # Prevent overlapping runs.
 concurrency:
@@ -49,10 +57,36 @@ jobs:
       - name: Install
         run: pip install -e ".[pipeline]"
 
+      - name: Validate dispatch mode
+        env:
+          QUALITY_REPAIR: ${{ inputs.quality_repair }}
+          PUBLISH_ONLY: ${{ inputs.publish_only }}
+          EXPECTED_BASE: ${{ inputs.quality_repair_base }}
+        run: |
+          if [ "$QUALITY_REPAIR" = "true" ]; then
+            test "$PUBLISH_ONLY" != "true"
+            test "$GITHUB_EVENT_NAME" = "workflow_dispatch"
+            test "$GITHUB_REF" = "refs/heads/main"
+            test -n "$EXPECTED_BASE"
+            test "$(git rev-parse HEAD)" = "$EXPECTED_BASE"
+          fi
+
+      - name: Stage reviewed quality repair
+        if: ${{ inputs.quality_repair }}
+        env:
+          EXPECTED_BASE: ${{ inputs.quality_repair_base }}
+          LLM_API_KEY: ""
+          GROQ_API_KEY: ""
+          OPENPITCH_SEC_USER_AGENT: ""
+          OPENPITCH_REMOTE: http://127.0.0.1:1
+          OPENPITCH_CACHE: ${{ runner.temp }}/openpitch-quality-cache
+        run: |
+          openpitch quality-repair --expected-base "$EXPECTED_BASE" --pilot docs/quality-pilot/official-source-sample.json
+
       - name: Discover new AI startups (funding news + ranking lists)
         # Grows the universe automatically so new companies don't need manual adds.
         # Needs an LLM key; skipped when absent.
-        if: ${{ !inputs.publish_only && env.LLM_API_KEY != '' }}
+        if: ${{ !inputs.publish_only && !inputs.quality_repair && env.LLM_API_KEY != '' }}
         # A long auxiliary pass must not consume the entire collection budget.
         run: |
           rc=0
@@ -66,7 +100,7 @@ jobs:
       - name: Classify new companies (taxonomy + summaries)
         # Assigns main/subcategory + business summary to any newly-discovered companies
         # so the dashboard's two-level taxonomy stays populated. Only fills gaps.
-        if: ${{ !inputs.publish_only && env.LLM_API_KEY != '' }}
+        if: ${{ !inputs.publish_only && !inputs.quality_repair && env.LLM_API_KEY != '' }}
         run: |
           rc=0
           timeout --kill-after=10s 8m openpitch classify || rc=$?
@@ -77,7 +111,7 @@ jobs:
           fi
 
       - name: Run pipeline (collect → … → publish)
-        if: ${{ !inputs.publish_only && env.LLM_API_KEY != '' }}
+        if: ${{ !inputs.publish_only && !inputs.quality_repair && env.LLM_API_KEY != '' }}
         # Live run needs LLM_API_KEY for extraction; GROQ_API_KEY and
         # OPENPITCH_SEC_USER_AGENT improve transcription and EDGAR reliability.
         # Without a key, preserve the committed dataset; do not reseed a live database.
@@ -92,10 +126,18 @@ jobs:
           openpitch run --max-source-items 25 --transcriptions 1 --max-runtime-minutes 45
 
       - name: Build dashboard
-        run: openpitch build-dashboard
+        env:
+          QUALITY_REPAIR: ${{ inputs.quality_repair }}
+        run: |
+          if [ "$QUALITY_REPAIR" = "true" ]; then
+            export OPENPITCH_REMOTE=http://127.0.0.1:1
+            export OPENPITCH_CACHE="$RUNNER_TEMP/openpitch-quality-cache"
+            unset LLM_API_KEY GROQ_API_KEY OPENPITCH_SEC_USER_AGENT
+          fi
+          openpitch build-dashboard
 
       - name: Commit refreshed data
-        if: ${{ !inputs.publish_only }}
+        if: ${{ !inputs.publish_only && !inputs.quality_repair }}
         run: |
           git config user.name  "openpitch-bot"
           git config user.email "bot@users.noreply.github.com"
@@ -110,16 +152,22 @@ jobs:
 
       - name: Build Cloudflare dashboard
         id: cloudflare-build
-        continue-on-error: true
+        continue-on-error: ${{ !inputs.quality_repair }}
         env:
           OPENPITCH_CLOUDFLARE_PAGES: "1"
+          QUALITY_REPAIR: ${{ inputs.quality_repair }}
         run: |
+          if [ "$QUALITY_REPAIR" = "true" ]; then
+            export OPENPITCH_REMOTE=http://127.0.0.1:1
+            export OPENPITCH_CACHE="$RUNNER_TEMP/openpitch-quality-cache"
+            unset LLM_API_KEY GROQ_API_KEY OPENPITCH_SEC_USER_AGENT
+          fi
           rm -rf dashboard/dist
           openpitch build-dashboard
 
       - name: Upload Cloudflare artifact
         if: steps.cloudflare-build.outcome == 'success'
-        continue-on-error: true
+        continue-on-error: ${{ !inputs.quality_repair }}
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
         with:
           name: cloudflare-pages
@@ -127,6 +175,26 @@ jobs:
           include-hidden-files: true
           if-no-files-found: error
           retention-days: 1
+
+      - name: Commit approved quality repair (after both builds succeed)
+        if: ${{ inputs.quality_repair }}
+        env:
+          EXPECTED_BASE: ${{ inputs.quality_repair_base }}
+        run: |
+          test "$(git rev-parse HEAD)" = "$EXPECTED_BASE"
+          git fetch origin refs/heads/main:refs/remotes/origin/main
+          test "$(git rev-parse origin/main)" = "$EXPECTED_BASE"
+          git config user.name "openpitch-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -- data/companies data/claims data/funding-ledger data/index.json data/universe.json data/quality/report.md data/quality/migration-rehearsal.json
+          # No other changes (history, events, digest, cache, config, workflow).
+          if git diff --cached --name-only | grep -Ev '^data/(companies/[^/]+\.json$|claims/[^/]+\.json$|funding-ledger/[^/]+\.json$|index\.json$|universe\.json$|quality/(report\.md|migration-rehearsal\.json)$)'; then
+            echo "::error::Unexpected staged path"
+            exit 1
+          fi
+          git diff --exit-code -- data/history data/events data/digest
+          git diff --cached --quiet || git commit -m "data: approved receipt-preserving quality repair"
+          git push origin HEAD:main
 
   deploy-pages:
     needs: refresh

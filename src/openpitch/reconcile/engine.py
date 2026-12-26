@@ -103,6 +103,9 @@ def reconcile(
     Returns None if there are no usable numeric claims.
     """
     reliabilities = reliabilities or {}
+    if unit in {"object", "list"}:
+        return _reconcile_structured(metric, claims, as_of=as_of, tau=tau, unit=unit,
+                                     reliabilities=reliabilities, history_ref=history_ref)
     numeric = _numeric(claims)
     # Revenue metrics: drop forward-looking TARGETS ("$1B ARR by 2027") — they are
     # projections, not the current figure, and must never headline (the Replit trap).
@@ -212,4 +215,58 @@ def reconcile(
         unconfirmed=headline_unconfirmed,
         confirmed_value=confirmed_value,
         confirmed_as_of=confirmed_as_of,
+    )
+
+
+def _reconcile_structured(metric: str, claims: list[Claim], *, as_of: date, tau: float,
+                          unit: str, reliabilities: dict[str, float],
+                          history_ref: str | None) -> ResolvedValue | None:
+    """Resolve an explicit stage or customer-name snapshot, never average objects.
+
+    A separate numeric round_amount is maintained; a names list is a dated public
+    observation, not a complete or asserted-current customer rollup.
+    """
+    from ..claim_validation import rejection_reason
+
+    valid = [c for c in claims if rejection_reason(c) is None]
+    if not valid:
+        return None
+
+    def conf(c):
+        return current_confidence(c, as_of=as_of, tau=tau,
+                                  reliability=reliabilities.get(c.source.name))
+
+    def value(c):
+        if unit == "object":
+            stage = c.value.get("stage") if isinstance(c.value, dict) else c.value
+            return stage.strip()
+        return {"names": list(dict.fromkeys(n.strip() for n in c.value["names"]))}
+
+    # Latest round stage is a sequential observation. Select by actual source date
+    # first, then confidence. A customer list is also a dated snapshot; no union of
+    # stale or disjoint lists that would imply an undated current customer roster.
+    winner = max(valid, key=lambda c: (c.source.published_at or date.min, conf(c), c.id))
+    v = value(winner)
+    if isinstance(v, str):
+        same = lambda c: value(c).casefold() == v.casefold()  # noqa: E731
+    else:
+        same = lambda c: {n.casefold() for n in value(c)["names"]} == {n.casefold() for n in v["names"]}  # noqa: E731
+    # Do not count repeated observations from the same publisher as independent.
+    by_source = {}
+    for c in valid:
+        if same(c) and _is_unconfirmed(c) == _is_unconfirmed(winner):
+            source = c.source.name.casefold()
+            prior = by_source.get(source)
+            if prior is None or conf(c) > conf(prior):
+                by_source[source] = c
+    support = list(by_source.values())
+    if winner.id not in {c.id for c in support}:
+        support = [winner, *[c for c in support
+                            if c.source.name.casefold() != winner.source.name.casefold()]]
+    return ResolvedValue(
+        metric=metric, value=v, unit=unit, as_of=winner.source.published_at or as_of,
+        estimate_type=EstimateType.CONSENSUS if len(support) > 1 else EstimateType.REPORTED,
+        confidence=round(corroborate([conf(c) for c in support]), 3),
+        supporting_claims=[c.id for c in support], history_ref=history_ref,
+        unconfirmed=_is_unconfirmed(winner),
     )

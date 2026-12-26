@@ -13,6 +13,7 @@ import re
 
 from .base import RawItem
 from ...models import Company, SourceType
+from ...company_identity import source_domain
 
 CAREERS_PATHS = ("/careers", "/jobs", "/about", "/company")
 # Script/style BODIES must go before tag-stripping, or their JS/CSS text survives
@@ -23,7 +24,10 @@ _WS_RE = re.compile(r"\s+")
 
 
 def careers_candidates(domain: str) -> list[str]:
-    base = f"https://{domain.rstrip('/')}"
+    domain = source_domain(domain)
+    if not domain:
+        return []
+    base = f"https://{domain}"
     return [base, *[f"{base}{p}" for p in CAREERS_PATHS]]
 
 
@@ -38,9 +42,9 @@ def extract_text(html: str, *, limit: int = 4000) -> str:
 def fetch(company: Company, *, client=None) -> list[RawItem]:
     import httpx
 
-    if not company.website:
+    domain = source_domain(company.website)
+    if not domain:
         return []
-    domain = company.website.replace("https://", "").replace("http://", "").strip("/")
     owns_client = client is None
     client = client or httpx.Client(timeout=6.0, follow_redirects=True)
     items: list[RawItem] = []

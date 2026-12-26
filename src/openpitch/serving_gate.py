@@ -174,6 +174,7 @@ def assess(company, claims=None) -> dict[str, Verdict]:
         return {}
     cfg = _cfg()
     from .config import load_metrics
+    from .models import named_customers
     reg = {k: d.unit for k, d in load_metrics().items()}
     by_id = {c.id: c for c in (claims or [])}
     M = company.metrics
@@ -217,7 +218,7 @@ def assess(company, claims=None) -> dict[str, Verdict]:
             if u == "object" and not isinstance(v, (dict, str)):
                 hold(m, "shape", f"{m} should describe a round but holds a bare number",
                      f"value {_fmt(v)}")
-            elif u == "list" and not isinstance(v, list):
+            elif u == "list" and named_customers(v) is None:
                 hold(m, "shape", f"{m} should be a list of names but holds a single value",
                      f"value {_fmt(v)}")
             elif u in ("USD", "x", "count", "pct") and not _num(v):
@@ -375,21 +376,23 @@ def assess(company, claims=None) -> dict[str, Verdict]:
 
 
 def guarded(company, load_claims=None) -> dict[str, Verdict]:
-    """assess() for serving call sites: never raises. An unreadable claims file degrades
-    to the value-only rules; any other failure serves the company ungated, as before the
-    gate existed, rather than failing the tool or the build."""
+    """Fail closed rather than silently serve unvalidated numeric/typed claims."""
     if company is None or not enabled():
         return {}
+
+    def fail_closed(rule, reason):
+        return {metric: Verdict(WITHHOLD, rule, reason) for metric in company.metrics}
+
     claims = None
     if load_claims is not None:
         try:
             claims = load_claims(company.id)
-        except Exception:  # noqa: BLE001 — one bad file must not fail the whole response
-            claims = None
+        except Exception:  # noqa: BLE001
+            return fail_closed("evidence_unavailable", "source evidence could not be read")
     try:
         return assess(company, claims)
     except Exception:  # noqa: BLE001
-        return {}
+        return fail_closed("validation_unavailable", "the quality check could not complete")
 
 
 # ── Serving helpers: one definition of "withheld", shared by MCP and dashboard ──

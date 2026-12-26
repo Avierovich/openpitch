@@ -391,7 +391,8 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
                     if url.startswith(("http://", "https://")) else sname)
             reason = rejection_reason(cl)
             label = f' <strong>Quarantined ({escape(reason)})</strong>' if reason else ""
-            srcs += f'<div class="src">↳ {link} · {cl.source.type.value} · {cl.source.published_at or "n.d."}{label} — "{escape(cl.raw_text)}"</div>'
+            quote = "" if reason or gate.withheld(verdicts, m) else f' — "{escape(cl.raw_text)}"'
+            srcs += f'<div class="src">↳ {link} · {cl.source.type.value} · {cl.source.published_at or "n.d."}{label}{quote}</div>'
         warn = ' <span class="warn">⚑ public-source discrepancy</span>' if rv.contradiction else ""
         if gate.withheld(verdicts, m):
             # No figure, range or sparkline; the sources stay as the audit trail.
@@ -418,7 +419,7 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
             link = (f'<a href="{escape(url, quote=True)}">{name}</a>'
                     if url.startswith(("http://", "https://")) else name)
             srcs += (f'<div class="src">↳ {link} · Quarantined ({escape(reason)})'
-                     f' — "{escape(cl.raw_text)}"</div>')
+                     ' — source receipt retained in audit only</div>')
         blocks += (f'<div class="card"><div class="m"><span class="k">{_metric_label(m)}</span>'
                    f'<span class="v wh">No verified figure</span></div>{srcs}</div>')
     classification = (

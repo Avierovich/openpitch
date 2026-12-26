@@ -135,3 +135,54 @@ artifacts, not verified feeds. Before deploy, review all generated public output
 with a copied local dataset, verify no public links to raw historical numeric
 artifacts, and independently verify receipt-complete event attribution (numeric
 snapshot matching is conservative but not a proof of the specific event).
+
+## Full copied-data rehearsal and bounded automatic route
+
+```sh
+openpitch rehearse-migration /tmp/openpitch-new-copy --pilot docs/quality-pilot/official-source-sample.json
+```
+
+Actual replay on the committed corpus, not live collection: 703 canonical private
+issuers processed, zero missing-receipt-file failures, 7 added receipt objects
+(6 reviewed source receipts and 1 derivation), no appended history rows or events.
+All original source hashes matched; copied history/events/digests matched their
+original bytes. Old claims remain a prefix of each copied claim file with
+original identifiers, invalid evidence and prior derived receipts intact.
+Repaired profile processing dates are preserved, funding sidecars rebuilt and
+copy-only ranks recomputed without fictional universe entries/exits.
+
+| Metric | Before | Repair | Reviewed receipt replay |
+|---|---:|---:|---:|
+| All profiles ≥3 independent families | 112 | 103 | 106 |
+| All usable fields | 1,147 | 1,107 | 1,112 |
+| All withheld fields | 766 | 3 | 3 |
+| Fixed gate-ranked top50 ≥3 independent families | 36 | 33 | 36 |
+| Fixed gate-ranked top50 usable fields | 188 | 181 | 186 |
+| Fixed gate-ranked top50 withheld fields | 95 | 2 | 2 |
+
+This full rehearsal uses the fixed **gate-vetted** top50 (not the raw valuation
+ranking used in the earlier diagnostic). It shows the pilot can recover lost
+coverage without lowering standards, but still does not exceed original
+independent-family completeness or reach 45/50. Replayed dynamic top50 was
+36/50 with 186 usable fields. Building from the copy generated 65 company HTML
+pages with no raw history/events/digest/claims files in public output. Of the
+latest 50 MCP events, 24 were withheld by history/current evidence safeguards.
+Three replayed new metric queries (Checkout headcount, Airwallex revenue growth,
+Devoted members) returned ok. Rejected source quotes are now omitted from public
+HTML; the original flagged audit receipt remains available in the provenance tool.
+
+Automated route: the existing bounded gap-order scheduler prioritizes missing
+independent people, traction and operating-economics families when a dedicated
+issuer domain exists. Its deterministic official-source branch uses the shared
+query planner for headcount, members and revenue growth, one issuer-scoped RSS
+query and at most three HTTPS same-issuer fetches. Redirects fail closed; found
+quotes must bind an exact amount, metric, same-sentence issuer subject and
+source date visible in the body. Upcoming/approximate/subgroup data are rejected.
+Newly auto-discovered domains are not treated as official until independently
+reviewed; no added LLM calls. The live route has a hermetic mocked source test,
+including forged host, redirected source and other-entity subject rejection.
+The six real reviewed pilot receipts were replayed through the separate
+reviewed-evidence evaluator; they are not represented as live hits of the
+automatic grammar. Coverage/yield of the automated branch must be measured
+with actual budget-limited source feeds before release, and more nuanced
+sentence/date/scope formats will require incremental tested expansion.

@@ -24,15 +24,18 @@ from .claim_audit import FAMILIES
 from ..company_identity import source_domain as issuer_host
 
 
+OFFICIAL_TERMS = {
+    "headcount": '"employees" OR "staff" OR "team"',
+    "revenue_growth": '"revenue growth" OR "annualized revenue" OR "annualised revenue"',
+    "subscribers": '"members" OR "customers" OR "users"',
+}
+
+
 def plan_queries(name: str, website: str | None) -> list[str]:
     host = issuer_host(website)
     if not host:
         return [f'"{name}" official website investor company announcement']
-    return [
-        f'site:{host} "{name}" ("employees" OR "staff" OR "team")',
-        f'site:{host} "{name}" ("revenue growth" OR "ARR" OR "annual recurring revenue")',
-        f'site:{host} "{name}" ("members" OR "customers" OR "users")',
-    ]
+    return [f'site:{host} "{name}" ({terms})' for terms in OFFICIAL_TERMS.values()]
 
 
 def candidate_claim(company: Company, host: str, row: dict, as_of: date) -> Claim:

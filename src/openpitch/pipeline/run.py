@@ -146,6 +146,18 @@ def _gap_fill(meta: dict, company_stub: Company, claims: list[Claim], *, metric:
     from . import extract_cache
     from .extract import extract_claims_batch
     from .sources import article
+    from .recovery_pilot import OFFICIAL_TERMS
+    if metric in OFFICIAL_TERMS:
+        from .official_recovery import recover
+        from ..company_identity import source_domain
+        from ..config import load_issuer_domains
+        # Newly discovered syntactically valid domains are not yet verified
+        # issuer identities. Curated watchlist or explicitly reviewed mapping only.
+        domain = source_domain(company_stub.website)
+        if meta.get("discovered") and load_issuer_domains().get(domain) != company_stub.id:
+            return []
+        have = {c.id for c in claims}
+        return [c for c in recover(company_stub, metric, as_of=now.date()) if c.id not in have]
 
     terms = {"valuation": article.VALUATION_TERMS, "arr": article.ARR_TERMS,
              "total_funding": article.TOTAL_FUNDING_TERMS,
@@ -175,6 +187,15 @@ def _gap_target(company: Company, claims: list[Claim], *, as_of: date, gap_state
     # gaps so an undisclosed cumulative total cannot starve other metrics.
     if "valuation" not in usable:
         return None
+    from ..company_identity import source_domain
+    from .claim_audit import FAMILIES
+    if source_domain(company.website):
+        families = {f for f, members in FAMILIES.items() if usable & members}
+        missing_independent = [metric for family, metric in (
+            ("people", "headcount"), ("traction", "subscribers"), ("operating_economics", "revenue_growth"))
+            if family not in families and gap_eligible(gap_state or {}, company.id, metric, as_of)]
+        if len(families) < 3 and missing_independent:
+            return missing_independent[as_of.toordinal() % len(missing_independent)]
     eligible = ["total_funding", "round_amount", "latest_round"]
     if company.category in ARR_EXPECTED_CATEGORIES:
         eligible.append("arr")
@@ -484,6 +505,14 @@ def audit_history(output: Path | None = typer.Option(None, "--overlay-dir")) -> 
     from .history_repair import inventory
 
     typer.echo(json.dumps(inventory(output), indent=2, sort_keys=True))
+
+
+@app.command()
+def rehearse_migration(destination: Path, pilot: Path | None = typer.Option(None, "--pilot")) -> None:
+    """Reconcile a new copy of data from local receipts; preserve original archive."""
+    from .migration_rehearsal import rehearse
+
+    typer.echo(json.dumps(rehearse(destination, pilot), indent=2, sort_keys=True))
 
 
 @app.command()

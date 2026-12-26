@@ -43,6 +43,27 @@ def company_host(value: str | None) -> str | None:
     return host
 
 
+def source_domain(value: str | None) -> str | None:
+    """Strict crawl boundary; retain malformed input in original profile for review.
+
+    Identity normalization is deliberately more permissive for historical aliases;
+    never use those guessed host fragments as active network destinations.
+    """
+    if not value or len(value) > 253 or value != value.strip() or re.search(r"\s|[`@]", value):
+        return None
+    try:
+        parsed = urlsplit(value if "://" in value else "https://" + value)
+        host = parsed.hostname or ""
+        if (parsed.scheme not in {"https", "http"} or parsed.username or parsed.password
+                or parsed.port is not None or parsed.query or parsed.fragment or parsed.path not in {"", "/"}
+                or not re.fullmatch(r"(?:[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?\.)+[a-z]{2,63}", host)
+                or len(host.split(".")) > 6):
+            return None
+    except ValueError:
+        return None
+    return company_host(host)
+
+
 def name_key(value: str | None) -> str:
     """Only fold punctuation/case, not meaningful words like AI or Technologies."""
     return re.sub(r"[^a-z0-9]+", "", (value or "").lower())

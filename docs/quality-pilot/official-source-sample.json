@@ -1,0 +1,68 @@
+{
+  "as_of": "2026-12-26",
+  "scope": "11 fixed baseline top50 issuers with fewer than three independent usable families after repair; exclude defense issuers from this sample; no publication",
+  "companies": [
+    {
+      "id": "devoted-health", "issuer_domain": "devoted.com",
+      "candidates": [
+        {"metric":"subscribers","value":538000,"unit":"members","published_at":"2026-10-01","url":"https://www.devoted.com/resources/new-funding-growth-oct-2026/","quote":"538,000 members as of September 2026","period":"2026-09","scope":"insurance membership, not app subscribers","decision":"eligible"},
+        {"metric":"round_amount","value":555000000,"unit":"USD","published_at":"2026-10-01","url":"https://www.devoted.com/resources/new-funding-growth-oct-2026/","quote":"closed on $555 million of Series G primary funding","scope":"primary portion only","decision":"eligible"}
+      ]
+    },
+    {
+      "id":"checkout-com","issuer_domain":"checkout.com",
+      "candidates":[
+        {"metric":"headcount","value":2300,"unit":"employees","published_at":"2026-09-29","url":"https://www.checkout.com/newsroom/checkout-com-reaches-750m-in-annualised-net-revenue-for-2026-and-increases-profitability","quote":"2,300 employees worldwide","scope":"global company headcount","decision":"eligible"},
+        {"metric":"revenue_growth","value":28,"unit":"pct","published_at":"2026-09-29","url":"https://www.checkout.com/newsroom/checkout-com-reaches-750m-in-annualised-net-revenue-for-2026-and-increases-profitability","quote":"$750m in annualised net revenue, growing 28% year-over-year on a trailing 12-month basis","period":"trailing 12 months","scope":"net revenue year-over-year, not payment volume","decision":"eligible"}
+      ],
+      "notes":"Existing website metadata malformed. Annualized net revenue is not assumed subscription ARR."
+    },
+    {
+      "id":"airwallex","issuer_domain":"airwallex.com",
+      "candidates":[
+        {"metric":"headcount","value":2300,"unit":"employees","published_at":"2026-12-17","url":"https://www.airwallex.com/global/newsroom/airwallex-chooses-manchester-for-first-uk-regional-hub","quote":"2,300 staff across 27 offices worldwide","scope":"global staff","decision":"eligible"},
+        {"metric":"revenue_growth","value":74,"unit":"pct","published_at":"2026-06-25","url":"https://www.airwallex.com/global/newsroom/airwallex-secures-320-million-in-series-h-funding-valuation-hits-11-billion","quote":"$1.3 billion in annualized revenue, up 74% year-over-year","period":"2026-03","scope":"annualized revenue growth not transaction volume","decision":"eligible"},
+        {"metric":"subscribers","value":675000,"unit":"businesses","published_at":"2026-12-17","url":"https://www.airwallex.com/global/newsroom/airwallex-chooses-manchester-for-first-uk-regional-hub","quote":"more than 675,000 businesses worldwide, either directly or through our platform customers","scope":"lower bound indirect and direct end businesses, not contracted customers","decision":"defer"}
+      ]
+    },
+    {
+      "id":"figure","issuer_domain":"figure.ai",
+      "candidates":[
+        {"metric":"notable_customers","value":["Catalyst Brands"],"published_at":"2026-05-26","url":"https://www.figure.ai/news/figure-signs-agreement-with-catalyst-brands","quote":"a commercial agreement with Catalyst Brands to deploy Figure humanoids into their distribution and logistics network","scope":"signed commercial agreement, actual paid deliveries not disclosed","decision":"defer"}
+      ],
+      "notes":"Contract/deployment status needs separate traction type; BMW pilot is not proof of paid recurring customer."
+    },
+    {
+      "id":"project-prometheus","issuer_domain":null,"candidates":[],
+      "notes":"No independently verified issuer site; founder transcript https://pressroom.versantmedia.com/cnbc/press-releases/cnbc-exclusive-transcript-prometheus-co-founders-and-co-ceos-jeff-bezos-and-vik does not disclose exact total headcount/traction/operating economics in reviewed extract. No data forced."
+    },
+    {
+      "id":"reflection-ai","issuer_domain":"reflection.ai","candidates":[],
+      "notes":"Issuer https://reflection.ai/news/onelondon-and-reflection-partnership discloses over 150 AI researchers (subgroup, not total headcount) and target of 1000 future jobs. Pilot partnership is not a realized client."
+    },
+    {
+      "id":"etched","issuer_domain":"etched.com","candidates":[],
+      "notes":"Issuer https://www.etched.com/progress/frontier-inference-clusters discloses over 400 engineers (subgroup), $800M across four undisclosed financings (not unambiguously lifetime funding), and contracts not realized revenue. No exact total employees or ARR."
+    },
+    {
+      "id":"physical-intelligence","issuer_domain":"physicalintelligence.company","candidates":[],
+      "notes":"Issuer domain plus investor profile https://www.luxcapital.com/companies/physical-intelligence reviewed; no exact eligible headcount, traction or operating metric in bounded results."
+    },
+    {
+      "id":"helion-energy","issuer_domain":"helionenergy.com","candidates":[
+        {"metric":"notable_customers","value":["Microsoft"],"published_at":"2023-08-28","url":"https://www.helionenergy.com/blog/announcing-helion-fusion-ppa-with-microsoft-constellation","quote":"Microsoft has agreed to purchase electricity from Helion’s first fusion power plant, scheduled for deployment in 2028.","scope":"historical contracted purchase, future delivery","decision":"defer"}
+      ],
+      "notes":"No current exact workforce figure from first-party publication in bounded search; issuer site links third-party 800+ news item, not exact headcount."
+    },
+    {
+      "id":"bright-health","issuer_domain":null,"candidates":[],
+      "notes":"Entity lifecycle review required: SEC https://www.sec.gov/Archives/edgar/data/1671284/000167128424000013/bhg-20240118.htm confirms renamed NeueHealth; SEC https://www.sec.gov/Archives/edgar/data/1671284/000110465925095898/tm2527826d2_ex99-1.htm confirms acquired Oct 2 2025 at approximately $1.496B EV, not equity valuation."
+    },
+    {
+      "id":"openevidence","issuer_domain":"openevidence.com","candidates":[
+        {"metric":"notable_customers","value":["Cedars-Sinai"],"published_at":"2026-05-20","url":"https://www.cedars-sinai.org/newsroom/cedars-sinai-enhances-clinical-decision-making-with-openevidence/","quote":"The deployment of OpenEvidence reflects Cedars-Sinai’s broader strategy","scope":"verified end-user institution, payment status unknown","decision":"defer"}
+      ],
+      "notes":"Issuer 2025 PR https://www.prnewswire.com/news-releases/openevidence-achieves-1-billion-valuation-in-sequoia-led-round-and-announces-content-partnership-with-the-new-england-journal-of-medicine-302380960.html reports surpassed 100k verified users; historical lower bound, not current exact user count. Partner deployment is verifiable but cannot automatically label paying customer."
+    }
+  ]
+}

@@ -13,7 +13,7 @@ from html import escape
 
 from .. import serving_gate as gate
 from .. import store
-from ..company_identity import ambiguous_names, canonical_alias_map, canonical_ranking
+from ..company_identity import ambiguous_names, canonical_alias_map, canonical_ranking, source_domain
 from ..config import load_issuer_aliases, load_watchlist
 from ..paths import config_dir, data_dir
 
@@ -150,6 +150,15 @@ def build_snapshot(top_n: int = 50) -> QualitySnapshot:
         key=lambda c: (-_metric_number(c, "valuation"), -_metric_number(c, "arr"), c.name),
     )
     review = ambiguous_names(raw, aliases)
+    review += [f"{c.name}: malformed/non-dedicated issuer website quarantined from collection and links."
+               for c in companies if c.website and source_domain(c.website) is None]
+    lifecycle = config_dir() / "lifecycle_review.yaml"
+    if lifecycle.exists():
+        import yaml
+        rows = (yaml.safe_load(lifecycle.read_text()) or {}).get("companies", {})
+        for c in companies:
+            if c.id in rows:
+                review.append(f"{c.name}: lifecycle review required — {rows[c.id]['finding']}")
     discovered = config_dir() / "discovered.yaml"
     if discovered.exists():
         import yaml

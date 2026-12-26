@@ -19,6 +19,7 @@ from .base import RawItem, parse_date
 from .company_site import extract_text
 from .news import entity_mismatch, rank_items
 from ...models import Company, SourceType
+from ...company_identity import source_domain
 
 BING_NEWS_RSS = "https://www.bing.com/news/search"
 ARR_TERMS = 'ARR OR "annual recurring revenue"'
@@ -81,10 +82,7 @@ def parse_feed(parsed, company: Company) -> list[RawItem]:
 
 def official_first(items: list[RawItem], company: Company) -> list[RawItem]:
     """Prioritize issuer-domain results already in the search, without extra requests."""
-    domain = urllib.parse.urlparse(
-        company.website if "://" in (company.website or "") else f"https://{company.website or ''}"
-    ).hostname
-    domain = (domain or "").removeprefix("www.")
+    domain = source_domain(company.website)
 
     def official(item):
         host = (urllib.parse.urlparse(item.url or "").hostname or "").removeprefix("www.")

@@ -1,0 +1,8 @@
+# Identity/lifecycle assertions require human review before changing rank or canonical IDs.
+companies:
+  bright-health:
+    status: review_required
+    finding: "Former Bright Health Group renamed NeueHealth in January 2024, then acquired by an NEA affiliate in October 2025. Old private valuation requires lifecycle review; acquisition EV is not a current equity valuation."
+    sources:
+      - "https://www.sec.gov/Archives/edgar/data/1671284/000167128424000013/bhg-20240118.htm"
+      - "https://www.sec.gov/Archives/edgar/data/1671284/000110465925095898/tm2527826d2_ex99-1.htm"

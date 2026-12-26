@@ -15,7 +15,7 @@ from datetime import date
 from .. import serving_gate as gate
 from ..claim_validation import rejection_reason
 from .. import store
-from ..company_identity import canonical_alias_map, canonical_ranking, company_host
+from ..company_identity import source_domain, canonical_alias_map, canonical_ranking, company_host
 from ..config import load_issuer_aliases, load_metrics, load_scoring, load_watchlist
 from ..paths import REPO_ROOT, data_dir
 from .quality import render_html, write_report
@@ -156,8 +156,9 @@ def _sparkline(company_id: str, metric: str) -> str:
     """Value-over-time polyline from committed history — makes freshness / the
     git-as-audit-log claim visible. Empty unless ≥2 tracked points."""
     # One point per distinct date (history can repeat a value); newest wins per day.
+    from .history_repair import served_history
     by_day = {str(r.get("as_of", "")): r.get("value")
-              for r in store.read_history(company_id, metric)
+              for r in served_history(company_id, metric)
               if isinstance(r.get("value"), (int, float)) and r.get("as_of")}
     pts = sorted(by_day.items())
     vals = [v for _, v in pts]
@@ -178,10 +179,8 @@ def _sparkline(company_id: str, metric: str) -> str:
 
 def _site_url(website: str | None) -> str:
     """Normalize a stored domain (e.g. 'openai.com') to a full URL, or '' if none."""
-    w = (website or "").strip()
-    if not w:
-        return ""
-    return w if w.startswith(("http://", "https://")) else f"https://{w}"
+    host = source_domain(website)
+    return f"https://{host}" if host else ""
 
 
 def _year_badge(as_of) -> str:

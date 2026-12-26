@@ -471,6 +471,22 @@ def audit_claims(output: Path | None = typer.Option(None, "--projection-dir",
 
 
 @app.command()
+def evaluate_recovery(manifest: Path) -> None:
+    """Evaluate reviewed source evidence in memory; no writes or network."""
+    from .recovery_pilot import evaluate
+
+    typer.echo(json.dumps(evaluate(manifest), indent=2, sort_keys=True))
+
+
+@app.command()
+def audit_history(output: Path | None = typer.Option(None, "--overlay-dir")) -> None:
+    """Inventory suspect historical receipts, with optional separate mask overlay."""
+    from .history_repair import inventory
+
+    typer.echo(json.dumps(inventory(output), indent=2, sort_keys=True))
+
+
+@app.command()
 def discover() -> None:
     """Find AI startups (funding news + per-sector knowledge backfill) and add new ones to
     config/discovered.yaml (needs LLM key)."""

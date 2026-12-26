@@ -111,15 +111,16 @@ def test_range_bar_only_with_a_real_spread():
 
 
 def test_sparkline_needs_real_movement(monkeypatch):
+    from openpitch.pipeline import history_repair
     # ≥2 distinct-date points that actually move -> a polyline
-    monkeypatch.setattr(dashboard.store, "read_history", lambda cid, m: [
+    monkeypatch.setattr(history_repair, "served_history", lambda cid, m: [
         {"as_of": "2026-03-01", "value": 11e9}, {"as_of": "2026-05-01", "value": 3e9}])
     assert 'class="spark"' in dashboard._sparkline("pi", "valuation")
     # a flat series (or one point) is not a trajectory -> nothing (no "broken" flat line)
-    monkeypatch.setattr(dashboard.store, "read_history", lambda cid, m: [
+    monkeypatch.setattr(history_repair, "served_history", lambda cid, m: [
         {"as_of": "2026-03-01", "value": 5e9}, {"as_of": "2026-05-01", "value": 5e9}])
     assert dashboard._sparkline("x", "valuation") == ""
-    monkeypatch.setattr(dashboard.store, "read_history", lambda cid, m: [
+    monkeypatch.setattr(history_repair, "served_history", lambda cid, m: [
         {"as_of": "2026-05-01", "value": 5e9}])
     assert dashboard._sparkline("x", "valuation") == ""
 

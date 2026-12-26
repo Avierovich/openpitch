@@ -1,0 +1,137 @@
+# Official-source recovery pilot — 26 Dec 2026
+
+**Offline evaluation only:** no production writes, paid provider calls, user API
+keys, event generation or new freshness claims. The 11-issuer sample was chosen
+from the fixed pre-repair top 50 where the repair projection had fewer than three
+independent metric families, excluding defense issuers. This is a bounded
+feasibility check, not random sampling or a coverage estimate for all companies.
+
+## Reproduce
+
+```sh
+openpitch evaluate-recovery docs/quality-pilot/official-source-sample.json
+openpitch audit-history --overlay-dir /tmp/openpitch-history-review-new
+```
+
+The first command replays reviewed source receipts against existing local claims
+in memory using the actual reconciliation engine and serving gate. The evidence
+manifest stores exact short quotes, official source URLs, publication/observation
+period, scope, and candidate decision. Direct source excerpts were checked
+during the pilot; the CLI validates amount/scope/date/domain but does not fetch
+or authenticate pages anew. It deliberately cannot write or publish data.
+The second command inspects existing history rows and receipt dependencies.
+An optional new outside-data directory receives masks keyed by the full content
+hash of the historical row. Original rows and claims remain untouched.
+
+## Results
+
+| Sample group | Before repair/pilot | After pilot |
+|---|---:|---:|
+| Reviewed issuers | 11 | 11 |
+| Profiles with >=3 independent verified families (relative to repair baseline) | 0 | 3 |
+| New usable metric fields | 0 | 5 |
+| Additional accepted financing receipt | 0 | 1 |
+| Under-covered sample issuers remaining | 11 | 8 |
+
+All six proposed exact issuer receipts were accepted and selected as supporting
+claims by the reconciliation and gate at the same evaluation date. The three
+improved issuers:
+
+- Devoted: 538,000 members at Sept 2026, not app subscriptions; additional primary
+  Series G amount $555M, separate from mixed $1.18B transaction.
+- Checkout.com: 2,300 worldwide employees and 28% annualized net-revenue growth
+  (trailing 12 months). Do not equate annualized net revenue with subscription ARR.
+- Airwallex: 2,300 global staff in December and 74% YoY annualized revenue growth
+  as of March 2026. Do not count indirect end businesses as paid customers.
+
+If applied to the same fixed top 50, this narrowly tested recovery would move the
+earlier projected 34/50 towards 37/50 with three families; it is not a release
+result or the 45/50 target. Full snapshot evaluation at a consistent as-of date
+must precede any production migration.
+
+Deferred: contracted future electricity supply (Helion), signed commercial
+deployment (Figure), verified end-user institution (OpenEvidence), indirect
+business reach (Airwallex), research/engineering subgroup sizes (Reflection and
+Etched), forecasts, stale observations, no official precise metric
+(Physical Intelligence/Prometheus), and entity lifecycle review (Bright Health).
+These are evidenced signals but cannot be mislabeled as exact current paid
+customers, total employees or ARR. Add typed lower bounds, observation-period
+metadata, distinct user/customer/deployment status and financing scope before
+using them. The official-source pilot proves that adding valid data is possible,
+not that every desired private metric is available.
+
+## Acquisition architecture
+
+1. Validate issuer domain strings strictly before issuing host-scoped requests;
+   no blindly interpolated LLM strings. The pilot found two malformed website
+   fields, one missing domain, and an acquired issuer still in the top 50.
+2. Run bounded official issuer queries produced by `plan_queries()`; only after
+   an identity-verified issuer and investor relationship should other official
+   announcements or regulator filings join the source set. Save discovery query,
+   publisher, checked date, exact evidence and failure outcome. Distinguish
+   query returns no public evidence from no search performed or ambiguous data.
+3. Extract structured normalized scope and period. Verify candidate amount
+   against its specific text (multiple numbers require adjacency to the metric).
+   Preserve lower bounds (>, >=), currency, customer/user type, and forecast/
+   contracted/deployed distinction. Never equate GMV/backlog with revenue.
+4. Use per-family gaps and existing budget/cooldown scheduler; cap candidate
+   downloads, cache immutable source receipts, reserve capacity for authoritative
+   sources and prioritize leaders with few families. The pilot query planner
+   is pure and does not schedule live searches or access a paid search API.
+5. Independently evaluate precision/recall and coverage. Keep 45/50 >=3 families
+   as an objective, not a fabrication quota. Unrecoverable values remain missing.
+
+## Historical review
+
+Actual local inventory: 16,610 historical rows; 7,771 (46.8%) across 596 company
+records flagged for review of supporting evidence. Reasons include 2,403
+unevidenced round-stage rows, 2,036 improperly scoped funding rows, 1,272 missing
+receipt flags, 1,139 missing round context flags, 606 ambiguous funding amount
+bindings, 250 currency/units flags, and other issues. Counts overlap because
+an observation can have multiple supporting receipts. These are conservative
+review flags, **not** a declaration that every affected row is false.
+
+SHA-256 manifests across all existing claims/history/events were unchanged before
+and after the overlay run.
+
+Safe migration sequence:
+- Preserve historical JSONL and exact receipt IDs; store append-only correction
+  metadata keyed by immutable content-addressed history IDs, distinguishing
+  missing receipt, rejected receipt and dependent derived claim. No backdated
+  events or substituted historical numbers. A reviewed replacement must carry a
+  new receipt ID and explicit supersedes link, with evidence and review date.
+- Before switching production, apply the overlay to historical outputs and
+  charts, suppress suspect old event/digest headline numbers when supporting
+  snapshots cannot be verified, and ensure audit tools can still expose
+  appropriately flagged original quotes. Do not simply rely on a current
+  accepted figure to certify all historical points.
+- Test every public surface for no leakage (MCP history/events, HTML sparklines,
+  digests, JSON-LD, machine-readable feeds), alias lifecycle and fresh data
+  rollback. The supplied history masking helper is pure and tested but is
+  **not yet wired into live history, events or public charts**. Do not publish
+  repaired snapshots until reviewed migration/corrections and serving review pass.
+
+## Subsequent isolated serving/domain checkpoint
+
+Strict issuer crawl-domain validation now rejects unsafe/malformed/shared strings
+without guessing a corrected URL; company-site collection skips them, official-first
+article ranking excludes them, web cards omit bad links and MCP returns an explicit
+quarantined website status. Original stored website text is preserved for audit.
+This detects 63 malformed/non-dedicated website fields out of 703 canonical private
+profiles; 28 more are missing. Of 1,553 watchlist records, 160 contain rejected
+domains. Review candidates in batches against official issuer evidence, not by
+blindly editing the corrupt strings. A reviewed SEC lifecycle flag for Bright Health
+is included, without automatically renaming/merging or treating acquisition EV as
+current equity.
+
+Public history and chart views now invoke a conservative receipt validator at read
+time; missing or invalid support produces a withheld historical point while raw
+storage stays unchanged. MCP event/digest presentation masks numeric deltas unless
+both historical values have eligible snapshots; no implied falsehood from missing
+evidence. Normal publication also suppresses changes caused merely by correcting a
+previous rejected claim or reusing old source evidence. Existing immutable historical
+digest files in the source repository are not rewritten: they remain raw archival
+artifacts, not verified feeds. Before deploy, review all generated public outputs
+with a copied local dataset, verify no public links to raw historical numeric
+artifacts, and independently verify receipt-complete event attribution (numeric
+snapshot matching is conservative but not a proof of the specific event).

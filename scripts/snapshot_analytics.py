@@ -183,21 +183,65 @@ def github_repo():
     return f"{GH_URL}/repos/Avierovich/openpitch"
 
 
-def github_daily(day, kind):
-    token = os.environ.get("OPENPITCH_TRAFFIC_TOKEN") or os.environ.get("GH_TOKEN")
-    if not token:
-        raise Unavailable("missing_configuration")
-    response = fetch(f"{github_repo()}/traffic/{kind}?per=day", token)
-    rows = response.get(kind)
-    if not isinstance(rows, list):
-        raise Unavailable("invalid_response")
-    matches = [r for r in rows if isinstance(r, dict)
-               and r.get("timestamp") == start_end(day)[0]]
-    if not matches:
-        raise Unavailable("no_data")
-    if len(matches) != 1:
-        raise Unavailable("invalid_response")
-    return {"count": number(matches[0], "count"), "uniques": number(matches[0], "uniques")}
+def github_traffic_rows(day, today, kind):
+    """One request, import a bounded 14-day provider window allowing reporting lag."""
+    source = f"github_repo_{kind}"
+    keys = ("count", "uniques")
+    earliest = today - timedelta(days=16)  # 14 reported days plus up to two days of lag
+
+    def unavailable(reason):
+        raise Unavailable(reason)
+
+    try:
+        token = os.environ.get("OPENPITCH_TRAFFIC_TOKEN") or os.environ.get("GH_TOKEN")
+        if not token:
+            raise Unavailable("missing_configuration")
+        response = fetch(f"{github_repo()}/traffic/{kind}?per=day", token)
+        rows = response.get(kind)
+        if not isinstance(rows, list):
+            raise Unavailable("invalid_response")
+    except Unavailable as exc:
+        # Never turn a failed provider request into 14 unavailable days.
+        reason = str(exc)
+        return [snapshot(day, source, keys, lambda: unavailable(reason))]
+
+    dated = {}
+    for row in rows:
+        timestamp = row.get("timestamp") if isinstance(row, dict) else None
+        if not isinstance(timestamp, str) or not re.fullmatch(
+            r"[0-9]{4}-[0-9]{2}-[0-9]{2}T00:00:00Z", timestamp
+        ):
+            # Do not coerce malformed, non-UTC or partial-day timestamps.
+            continue
+        try:
+            recorded = date.fromisoformat(timestamp[:10])
+        except ValueError:
+            continue
+        if earliest <= recorded < today:
+            dated.setdefault(recorded, []).append(row)
+
+    # Anchor the provider's 14-day window to its newest explicit complete
+    # date rather than today's clock. Guard against oversized/old responses:
+    # retain at most 14 calendar dates and never go back more than 16 days.
+    if dated:
+        earliest = max(earliest, max(dated) - timedelta(days=13))
+        dated = {recorded: rows for recorded, rows in dated.items() if recorded >= earliest}
+
+    def metrics(recorded):
+        matching = dated.get(recorded, [])
+        if not matching:
+            raise Unavailable("no_data" if earliest <= recorded < today else "outside_retention")
+        if len(matching) != 1:
+            raise Unavailable("duplicate_date")
+        result = {key: number(matching[0], key) for key in keys}
+        if result["uniques"] > result["count"]:
+            raise Unavailable("invalid_metric")
+        return result
+
+    # Only report an absent date for the originally requested day. Other missing
+    # historical dates remain gaps until GitHub explicitly returns a dated row.
+    return [snapshot(recorded, source, keys, lambda: metrics(recorded))
+            for recorded in sorted(set(dated) | {day})]
 
 
 def pypi_daily(day):
@@ -259,10 +303,6 @@ def main(argv=None):
          lambda: edge(args.day, True), True),
         ("cloudflare_web.jsonl", "cloudflare_browser_beacons", ("page_views", "visits"),
          lambda: web(args.day), True),
-        ("github.jsonl", "github_repo_views", ("count", "uniques"),
-         lambda: github_daily(args.day, "views"), False),
-        ("github.jsonl", "github_repo_clones", ("count", "uniques"),
-         lambda: github_daily(args.day, "clones"), False),
     ]
     if not args.skip_pypi:
         entries.append(("pypi.jsonl", "pypi_package_downloads",
@@ -271,6 +311,14 @@ def main(argv=None):
         row = snapshot(args.day, source, keys, reader, estimate=estimate)
         upsert(args.output / filename, row)
         print(f"{source}: {row['status']}" + (f" ({row['reason']})" if "reason" in row else ""))
+    for kind in ("views", "clones"):
+        rows = github_traffic_rows(args.day, today, kind)
+        for row in rows:
+            upsert(args.output / "github.jsonl", row)
+        ok = sum(row["status"] == "ok" for row in rows)
+        target = next(row for row in rows if row["date"] == args.day.isoformat())
+        print(f"github_repo_{kind}: {ok} dated observations; requested day: {target['status']}"
+              + (f" ({target['reason']})" if "reason" in target else ""))
     # Repo metadata is a point-in-time observation, not yesterday's traffic.
     if args.day == today - timedelta(days=1):
         row = snapshot(today, "github_repo_metadata", ("stars", "forks", "watchers"),

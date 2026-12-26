@@ -2,13 +2,13 @@
 
 ## Summary
 
-- Profiles generated (canonical private issuers): 703
+- Profiles generated (canonical private issuers): 695
 - Historical alias profiles excluded from totals: 40
-- Watchlist candidates: 1513
+- Watchlist candidates: 1505
 - Top-50 cards: 50
-- Profiles with at least one metric: 574
-- Critical issues: 98
-- Warnings: 84
+- Profiles with at least one metric: 566
+- Critical issues: 99
+- Warnings: 100
 - Discovery backlog (auto-discovered, awaiting first pipeline run): 807
 
 ## Top-50 Companies With No Metrics
@@ -22,11 +22,11 @@ None.
 ## Top-50 Missing ARR / Revenue
 
 - Devoted Health
-- Bright Health
 - OpenEvidence
 - Checkout.com
 - Cyera
 - Airwallex
+- Chainalysis
 
 ## Curated High-Priority Watchlist Companies Not Profiled (critical)
 
@@ -37,6 +37,7 @@ None.
 
 - Unifonic
 - GMI Cloud
+- Hugging Face
 - G42
 - Cera
 - Insilico Medicine
@@ -139,10 +140,7 @@ Malformed values withheld by the shape rule: none.
 
 ## Unresolved Company Identity Matches (review, not merged)
 
-- Enflame Technology: malformed/non-dedicated issuer website quarantined from collection and links.
-- Bright Health: malformed/non-dedicated issuer website quarantined from collection and links.
 - Castelion: malformed/non-dedicated issuer website quarantined from collection and links.
-- Hugging Face: malformed/non-dedicated issuer website quarantined from collection and links.
 - Checkout.com: malformed/non-dedicated issuer website quarantined from collection and links.
 - Clay: malformed/non-dedicated issuer website quarantined from collection and links.
 - Higgsfield AI: malformed/non-dedicated issuer website quarantined from collection and links.
@@ -163,6 +161,7 @@ Malformed values withheld by the shape rule: none.
 - Gradium: malformed/non-dedicated issuer website quarantined from collection and links.
 - 11x: malformed/non-dedicated issuer website quarantined from collection and links.
 - GitHub Copilot: malformed/non-dedicated issuer website quarantined from collection and links.
+- Hugging Face: malformed/non-dedicated issuer website quarantined from collection and links.
 - FourKites: malformed/non-dedicated issuer website quarantined from collection and links.
 - GitHub: malformed/non-dedicated issuer website quarantined from collection and links.
 - Copy.ai: malformed/non-dedicated issuer website quarantined from collection and links.
@@ -202,13 +201,28 @@ Malformed values withheld by the shape rule: none.
 - Interline Therapeutics: malformed/non-dedicated issuer website quarantined from collection and links.
 - Kasisto: malformed/non-dedicated issuer website quarantined from collection and links.
 - Keyplay: malformed/non-dedicated issuer website quarantined from collection and links.
-- Bright Health: lifecycle review required — Former Bright Health Group renamed NeueHealth in January 2024, then acquired by an NEA affiliate in October 2025. Old private valuation requires lifecycle review; acquisition EV is not a current equity valuation.
+- Aleph Alpha: lifecycle closed — Combination completed under Cohere name; reported combined transaction valuation is not a standalone Aleph Alpha valuation.
+- Anthropic: lifecycle closed — Listed issuer; historical private-company data only.
+- Anysphere (Cursor): lifecycle closed — Became wholly owned by SpaceX; transaction consideration is not a standalone private valuation.
+- Atmo: possible completed lifecycle event, verify issuer and closing (2026-06-16, claim clm_b624df0d64, https://news.google.com/rss/articles/CBMiswFBVV95cUxOSU9JbGVoS21ETEJvT09fRkxTMElhel9EN3lwVGYyRGRkWEVHTmRiZDhvV040LVRPMC1lZmVvNW5HYkdJdDVrNTdDWEl1azQ1cFFqVzJxVnBYOFNvUVd0emxmRFhHdHhZdnZ2VXo2Z0lRWFltS3ZYWlh4QjVJUGlTb0N3MEhGSWVsQ3pMeDlGMVBXSGxZcUxlZGFhMC02ZkVIUHktbmtjR3VhWklhYTdMMFFpTQ?oc=5)
+- Blue River Technology: possible completed lifecycle event, verify issuer and closing (2017-09-06, claim clm_2f695bfe32, https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDM2T0NRc1prYm1Pd0l5eno4eS1vMUtEOThnUl93cGtJeFFpVFNrQ1MtQ0EwSlB3QmpuTF9yUHE1cXlib2lOUUQzZFV3SU9NNVRmcDhWblNTZFlvV2lzUUlBMkNzOGRKbF9TWXJlT1RJdUdDLWZaemZwQ1U2WlFfazFGNzFsVXBLQlVBUXdvXzlnTGpjMnNGX0YtQXRHSVRHZFBSWnA1QnNBRlNBV1pmUUpmMnVid2FY?oc=5)
+- Bright Health: lifecycle closed — Former Bright Health Group renamed NeueHealth January 2024; acquired by an affiliate of NEA October 2025. Legacy valuation and acquisition EV are not current equity value.
+- Cerebras Systems: lifecycle closed — SEC report confirms publicly listed common stock; exact trading start not independently verified in this receipt.
+- Chime: lifecycle closed — SEC report confirms Nasdaq listing.
+- Cognism: possible completed lifecycle event, verify issuer and closing (2020-05-13, claim clm_ff057d3b84, https://news.google.com/rss/articles/CBMirgFBVV95cUxNNVFReGdYN2t3UUZGM1ZVdC1NVThpWmEtM3UwdHUwWkk3dEU5b21jN3o2aHpvZjBVLVpKWjVONmhJSzVPQ0RGN3hlUkI3UzY4a2oyR1M2X1VsS2VwcXVLTnNnOU10Y3JaVHo0UXRvVnl1VmlKTzR3TXJDUThvRWJuX1l5V0tac0U4SG9OSXY3RWhhLWxsWjVIZUlGTG1GcXlkMjM3aGxnTmk0UjQ2QVE?oc=5)
+- Cognite: possible completed lifecycle event, verify issuer and closing (2026-07-01, claim clm_33e1abba97, https://news.google.com/rss/articles/CBMiygFBVV95cUxOQzFqbEFULS1RQ3JoTGNMNnpuYVN0UGF3c0ZreGMybTVadHR4NmdybEhwRjJCMVlFYW9RcWcwZklqa2hUdUpoM0d6OERtSVhYVEtTa0RZdkMzZ1E1OUJqbFI4WWhDZkVfVzlZLURqNGJGRFFQdFZJTllwNER2YmxMTGJmUTFiS2p4LWM2cFZFTTF2dXZuYWREY1hqRmZXLUxYc3U3QTVXMkthQWtiVDhHLV9nbkpNYUw0UDVYdG9ZeWlRQnFmSTJyOEZB?oc=5)
+- Dronesense: possible completed lifecycle event, verify issuer and closing (2025-07-31, claim clm_36cf72cfc0, https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMl9qWk85SUhabFNlVk1PaXI4dWYwRFZCQ2g1SjhCYkpzTVlralBGZTZMUzBmTVdKQ18xZjZKSkJraHNWQllSc0J6NGtDWVhGeVo2N3BLNlV5Mm9rUl9tUk4tVHJqamNJbDBTaW1YV3p4dWUteXFkaVZ6dU96ZlR4RjhKMEMzODYzR2RNMG5FSVdQOG1rRGVxcWN6RnFiLXhYLUtXMC0xanhwMkN2Qy1NZVVMRlNfVnBwbnFn?oc=5)
+- Enflame Technology: lifecycle closed — Listed issuer; IPO proceeds and offer valuation are not a private financing.
+- Fetch Robotics: possible completed lifecycle event, verify issuer and closing (2021-07-01, claim clm_5c8df64159, https://news.google.com/rss/articles/CBMijwFBVV95cUxQNVpLeHh1SmV4YTNIdC1XNS11eUk0bUQ1RWRyMjZkZVZCejhKVDJjLWQ5NDlsd3VnYmVmM0pkUkEySkRKeU9uOGc1V2VPd1ZvMXI4R0p3NHVsNExVSUpyUTdPY013c04xVmtLRWZlOXNzTzNGZzZ6b0ppMG1OVDZPUGhFV0hOQUhFLWNTN1Zzdw?oc=5)
+- Hugging Face: lifecycle announced — Acquisition agreement announced; closing not verified. Deal consideration is not a private valuation.
+- Instacart: lifecycle closed — SEC report confirms Nasdaq listing (Maplebear Inc.).
+- Mindsay: possible completed lifecycle event, verify issuer and closing (2022-04-18, claim clm_fce646a197, https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1VxV0hudUk4VHRvaFhUQzRiQnFZUnlxS0lKWGdkaENaRDdqUzYzZWloVmNCcThZUEdtMGNTLW9BNFFOQlJZT1dmT1ZlbTNGWFN1UEk3SlZWMFd0NmNDbXdiWTdfVEJrWURVWldSMnEtczB4YUlBN3ljY2ljRGtWanJJUU9Sd0t2UDFWLWlCUnptOGJiNUQ5RGVLNDFHcWFUZmJibVJSaUlXS3Fv?oc=5)
+- xAI: lifecycle closed — Became wholly owned by SpaceX; no independent private valuation.
 
 ## Single-Source Core Metrics
 
 - OpenAI: headcount
 - Databricks: headcount
-- Anysphere (Cursor): headcount
 - Scale AI: headcount
 - Fireworks AI: arr
 - Fireworks AI: headcount
@@ -220,6 +234,9 @@ Malformed values withheld by the shape rule: none.
 - Cyera: headcount
 - Airwallex: headcount
 - ElevenLabs: headcount
+- Replit: total_funding
+- Agile Robots: headcount
+- Together AI: arr
 
 ## Review Rule
 

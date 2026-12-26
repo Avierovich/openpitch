@@ -80,16 +80,19 @@ def resolve_alias(cid: str, aliases: dict[str, str]) -> str:
     return cid
 
 
-def canonical_alias_map(companies, aliases: dict[str, str]) -> dict[str, str]:
+def canonical_alias_map(companies, aliases: dict[str, str],
+                        previous: dict[str, str] | None = None) -> dict[str, str]:
     """Group profiles by reviewed identity and exact dedicated host.
 
     A distinctive identical full name may attach a record with no usable hostname
     to exactly one already-known hostname. Two different valid domains are never
     merged by name alone. Reviewed aliases override erroneous historical hosts.
+    A prior index can choose a representative only within a newly proven group;
+    it never supplies identity evidence or unions two groups.
     """
     by_id = {c.id: c for c in companies}
     reviewed = {cid: resolve_alias(cid, aliases) for cid in by_id}
-    preferred = set(aliases.values())
+    preferred = {target for cid, target in reviewed.items() if target != cid and target in by_id}
     parent = {cid: cid for cid in by_id}
 
     def root(cid):
@@ -127,27 +130,47 @@ def canonical_alias_map(companies, aliases: dict[str, str]) -> dict[str, str]:
     groups = defaultdict(list)
     for c in by_id.values():
         groups[root(c.id)].append(c)
+    previous = previous if isinstance(previous, dict) else {}
     result = {}
     for group in groups.values():
+        members = {c.id for c in group}
+        # Ignore malformed/cyclic paths, missing records and cross-issuer hops.
+        # Conflicting prior representatives have no preference.
+        prior_targets = set()
+        for cid in members:
+            seen = set()
+            target = cid
+            while target in previous:
+                if target in seen:
+                    break
+                seen.add(target)
+                next_id = previous[target]
+                if not isinstance(next_id, str) or next_id not in members:
+                    break
+                target = next_id
+            else:
+                if seen and target != cid:
+                    prior_targets.add(target)
+        stable = next(iter(prior_targets)) if len(prior_targets) == 1 else None
         keep = min(group, key=lambda c: (
-            c.listing is None, c.id not in preferred, c.id in aliases,
+            c.listing is None, c.id not in preferred, c.id in aliases, c.id != stable,
             company_host(c.website) is None, -len(c.metrics), len(c.id), c.id,
         ))
         result.update({c.id: keep.id for c in group if c.id != keep.id})
     return result
 
 
-def canonical_ranking(companies, aliases: dict[str, str]):
+def canonical_ranking(companies, aliases: dict[str, str], previous: dict[str, str] | None = None):
     """Return one representative per resolved issuer without deleting any evidence."""
     companies = list(companies)
-    redirects = canonical_alias_map(companies, aliases)
+    redirects = canonical_alias_map(companies, aliases, previous)
     return [c for c in companies if c.id not in redirects]
 
 
-def ambiguous_names(companies, aliases: dict[str, str]) -> list[str]:
+def ambiguous_names(companies, aliases: dict[str, str], previous: dict[str, str] | None = None) -> list[str]:
     """Report unresolved identical names on different valid domains for review."""
     names = defaultdict(list)
-    for c in canonical_ranking(companies, aliases):
+    for c in canonical_ranking(companies, aliases, previous):
         if company_host(c.website) and len(key := name_key(c.name)) >= 5:
             names[key].append(c)
     return sorted(

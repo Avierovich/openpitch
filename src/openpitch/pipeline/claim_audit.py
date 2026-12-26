@@ -7,6 +7,7 @@ import hashlib
 
 from .. import serving_gate as gate
 from ..claim_validation import rejection_reason
+from .. import store
 from ..company_identity import canonical_ranking
 from ..config import load_issuer_aliases
 from ..models import Claim, Company
@@ -40,7 +41,7 @@ def audit(output: Path | None = None) -> dict:
 
     companies = [Company.model_validate_json(p.read_text())
                  for p in sorted((data_dir() / "companies").glob("*.json"))]
-    issuers = [c for c in canonical_ranking(companies, load_issuer_aliases()) if not c.listing]
+    issuers = [c for c in canonical_ranking(companies, load_issuer_aliases(), store.read_index_aliases()) if not c.listing]
     top = sorted(issuers, key=lambda c: (
         -float(c.metrics["valuation"].value) if "valuation" in c.metrics and
         isinstance(c.metrics["valuation"].value, (float, int)) else 0, c.id))[:50]

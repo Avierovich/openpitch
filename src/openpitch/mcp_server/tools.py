@@ -61,7 +61,7 @@ def _headline(company, verdicts: dict | None = None) -> dict:
 def _issuer_id(asked: str) -> str:
     """Resolve reviewed and automatically generated canonical aliases; never guess names."""
     normalized = re.sub(r"[^a-z0-9]+", "-", asked.lower()).strip("-")
-    aliases = {**store.read_index_aliases(), **load_issuer_aliases()}
+    aliases = store.issuer_redirects(asked=normalized, reviewed=load_issuer_aliases())
     target = resolve_alias(normalized, aliases)
     # Never point at an unavailable canonical profile.
     return target if target != normalized and store.read_company(target) else asked
@@ -77,7 +77,7 @@ def _redirect(response: dict, asked: str, cid: str) -> dict:
 def list_companies(filter: str | None = None, segment: str = "all",
                    sort_by: str = "universe_rank", limit: int = 50) -> dict:
     aliases = load_issuer_aliases()
-    comps = [c for c in canonical_ranking(store.read_all_companies(), aliases) if c.listing is None]
+    comps = [c for c in canonical_ranking(store.read_all_companies(), aliases, store.read_index_aliases()) if c.listing is None]
     if segment in ("global", "mena"):
         comps = [c for c in comps if (c.segment or "global") == segment]
     if filter:
@@ -341,7 +341,7 @@ def search(query: str, limit: int = 25) -> dict:
     canonical = _issuer_id(query)
     exact_alias = canonical != query
     hits = []
-    for c in canonical_ranking(store.read_all_companies(), load_issuer_aliases()):
+    for c in canonical_ranking(store.read_all_companies(), load_issuer_aliases(), store.read_index_aliases()):
         hay = " ".join([c.name, c.category or "", c.subcategory or "", c.specialty or "",
                         c.segment or "", *(c.aliases or []), *c.metrics.keys()]).lower()
         if (c.id == canonical if exact_alias else any(tok in hay for tok in q.split())):

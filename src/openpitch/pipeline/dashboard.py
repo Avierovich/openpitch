@@ -13,6 +13,7 @@ import os
 from datetime import date
 
 from .. import serving_gate as gate
+from ..claim_validation import rejection_reason
 from .. import store
 from ..company_identity import canonical_alias_map, canonical_ranking, company_host
 from ..config import load_issuer_aliases, load_metrics, load_scoring, load_watchlist
@@ -237,8 +238,8 @@ def _metric_number(c, metric: str, verdicts: dict | None = None) -> float:
     return float(rv.value) if rv and isinstance(rv.value, (int, float)) else 0.0
 
 
-def _coverage(c) -> int:
-    return len(c.metrics)
+def _coverage(c, verdicts=None) -> int:
+    return sum(not gate.withheld(verdicts or {}, metric) for metric in c.metrics)
 
 
 def _card_attrs(*, rank: int, name: str, category: str | None, subcategory: str | None = None,
@@ -257,6 +258,18 @@ def _taxon_label(category: str | None, subcategory: str | None) -> str:
     return f'{main} · <span class="sub">{escape(subcategory)}</span>' if subcategory else main
 
 
+def _display_value(rv) -> str:
+    if rv.unit == "USD":
+        return _money(rv.value)
+    if isinstance(rv.value, (int, float)):
+        return f"{rv.value:,.0f}"
+    if isinstance(rv.value, list):
+        return escape(", ".join(str(n) for n in rv.value))
+    if isinstance(rv.value, dict):
+        return escape(str(rv.value.get("stage", rv.value)))
+    return escape(str(rv.value))
+
+
 def _company_card(c, display_rank: int | None = None, verdicts: dict | None = None) -> str:
     rank = display_rank or c.universe_rank
     verdicts = verdicts or {}
@@ -267,17 +280,22 @@ def _company_card(c, display_rank: int | None = None, verdicts: dict | None = No
         if gate.withheld(verdicts, m):
             body = _gated_html(v, "")
         else:
-            val = _money(rv.value) if rv.unit == "USD" else f"{rv.value:,.0f}" if isinstance(rv.value, (int, float)) else rv.value
+            val = _display_value(rv)
             body = _gated_html(v, f'{val}{_status_html(rv)} <span class="conf">[{rv.estimate_type.value} · {_band(rv.confidence)}]</span>'
                                   f'{_year_badge(rv.as_of)}{_range_bar(rv)}')
         rows += f'<div class="m"><span class="k">{_metric_label(m)}{warn}</span><span class="v">{body}</span></div>'
+    for m in ("valuation", "arr", "total_funding", "round_amount", "notable_customers"):
+        if m not in c.metrics and c.quarantined_claims.get(m):
+            rows += (f'<div class="m"><span class="k">{_metric_label(m)}</span>'
+                     '<span class="v wh" title="Rejected source evidence is retained for audit">'
+                     'No verified figure</span></div>')
     if not rows:
-        rows = '<div class="m"><span class="k">Coverage status</span><span class="v">source checked; no metric claims yet</span></div>'
+        rows = '<div class="m"><span class="k">Coverage status</span><span class="v">No verified metric yet</span></div>'
     attrs = _card_attrs(
         rank=rank or 9999, name=c.name, category=c.category, subcategory=c.subcategory,
         valuation=_metric_number(c, "valuation", verdicts),
         funding=_metric_number(c, "total_funding", verdicts),
-        revenue=_metric_number(c, "arr", verdicts), coverage=_coverage(c),
+        revenue=_metric_number(c, "arr", verdicts), coverage=_coverage(c, verdicts),
     )
     name = escape(c.name)
     site = _site_url(c.website)
@@ -372,13 +390,15 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
             url = cl.source.url or ""
             link = (f'<a href="{escape(url, quote=True)}">{sname}</a>'
                     if url.startswith(("http://", "https://")) else sname)
-            srcs += f'<div class="src">↳ {link} · {cl.source.type.value} · {cl.source.published_at or "n.d."} — "{escape(cl.raw_text)}"</div>'
+            reason = rejection_reason(cl)
+            label = f' <strong>Quarantined ({escape(reason)})</strong>' if reason else ""
+            srcs += f'<div class="src">↳ {link} · {cl.source.type.value} · {cl.source.published_at or "n.d."}{label} — "{escape(cl.raw_text)}"</div>'
         warn = ' <span class="warn">⚑ public-source discrepancy</span>' if rv.contradiction else ""
         if gate.withheld(verdicts, m):
             # No figure, range or sparkline; the sources stay as the audit trail.
             body = _gated_html(v, "") + f' <span class="conf">{escape(v.reason)}</span>'
         else:
-            val = _money(rv.value) if rv.unit == "USD" else (f"{rv.value:,.0f}" if isinstance(rv.value, (int, float)) else rv.value)
+            val = _display_value(rv)
             body = _gated_html(v, f'{val}{_status_html(rv)} <span class="conf">[{rv.estimate_type.value} · conf {rv.confidence}]</span>'
                                   f'{_year_badge(rv.as_of)}{_range_bar(rv)}{_sparkline(c.id, m)}')
             if c.listing is None and isinstance(rv.value, (int, float)) and by_metric.get(m):
@@ -386,6 +406,22 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
                               _summary_evidence(rv, by_metric[m])))
         blocks += (f'<div class="card"><div class="m"><span class="k">{_metric_label(m)}{warn}</span>'
                    f'<span class="v">{body}</span></div>{srcs}</div>')
+    for m in sorted(c.quarantined_claims):
+        if m in c.metrics:
+            continue
+        srcs = ""
+        for cl in by_metric.get(m, []):
+            reason = rejection_reason(cl)
+            if not reason:
+                continue
+            url = cl.source.url or ""
+            name = escape(cl.source.name)
+            link = (f'<a href="{escape(url, quote=True)}">{name}</a>'
+                    if url.startswith(("http://", "https://")) else name)
+            srcs += (f'<div class="src">↳ {link} · Quarantined ({escape(reason)})'
+                     f' — "{escape(cl.raw_text)}"</div>')
+        blocks += (f'<div class="card"><div class="m"><span class="k">{_metric_label(m)}</span>'
+                   f'<span class="v wh">No verified figure</span></div>{srcs}</div>')
     classification = (
         f'{_tier(rank)} · {_taxon_label(c.category, c.subcategory)}'
         f'{(" · " + escape(c.specialty)) if c.specialty else ""}'

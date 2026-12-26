@@ -5,6 +5,8 @@ from __future__ import annotations
 from datetime import datetime
 
 from ... import store
+from ...funding_ledger import build_ledger
+from ...paths import data_dir
 from ...models import Claim, Company, Event, Source
 from .events import detect_events
 
@@ -32,6 +34,8 @@ def publish_company(
 
     store.write_claims(company.id, claims)
     store.write_company(company)
+    ledger = build_ledger(company.id, claims)
+    store._write_json(data_dir() / "funding-ledger" / f"{company.id}.json", ledger.model_dump(mode="json"))
 
     # Append history only when a metric's value changed since the last snapshot.
     for metric, rv in company.metrics.items():

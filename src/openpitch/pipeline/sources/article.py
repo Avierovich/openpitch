@@ -21,6 +21,9 @@ from .news import entity_mismatch, rank_items
 from ...models import Company, SourceType
 
 BING_NEWS_RSS = "https://www.bing.com/news/search"
+ARR_TERMS = 'ARR OR "annual recurring revenue"'
+TOTAL_FUNDING_TERMS = '"total funding" OR "raised to date" OR "total capital raised"'
+ROUND_TERMS = '"financing round" OR "funding round" OR "Series"'
 VALUATION_TERMS = 'valuation OR "valued at" OR "post-money"'
 # Descriptive bot-compat UA (DATA-POLICY): names the bot; bare library UAs get blocked.
 HEADERS = {"User-Agent": "Mozilla/5.0 (compatible; OpenPitch/0.1)"}
@@ -76,6 +79,20 @@ def parse_feed(parsed, company: Company) -> list[RawItem]:
     return items
 
 
+def official_first(items: list[RawItem], company: Company) -> list[RawItem]:
+    """Prioritize issuer-domain results already in the search, without extra requests."""
+    domain = urllib.parse.urlparse(
+        company.website if "://" in (company.website or "") else f"https://{company.website or ''}"
+    ).hostname
+    domain = (domain or "").removeprefix("www.")
+
+    def official(item):
+        host = (urllib.parse.urlparse(item.url or "").hostname or "").removeprefix("www.")
+        return bool(domain and (host == domain or host.endswith("." + domain)))
+
+    return sorted(items, key=lambda item: not official(item))
+
+
 def fetch_candidates(company: Company, *, client=None, limit: int = 6,
                      terms: str = VALUATION_TERMS) -> list[RawItem]:
     """One Bing RSS GET -> ranked candidate articles (no bodies yet)."""
@@ -88,7 +105,8 @@ def fetch_candidates(company: Company, *, client=None, limit: int = 6,
         resp = client.get(build_query_url(company.name, terms), headers=HEADERS)
         resp.raise_for_status()
         cands = parse_feed(feedparser.parse(resp.content), company)
-        return rank_items(cands, company)[:limit]
+        ranked = rank_items(cands, company)
+        return official_first(ranked, company)[:limit]
     finally:
         if owns:
             client.close()

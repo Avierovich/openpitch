@@ -9,7 +9,7 @@ from __future__ import annotations
 import hashlib
 from datetime import datetime
 
-from ...funding_semantics import funding_mislabel
+from ...claim_validation import rejection_reason
 from ...models import Claim, Source, Speaker, SpeakerRole
 from ..llm import LLMProvider
 from ..sources.base import RawItem
@@ -23,10 +23,12 @@ EXTRACTION_SCHEMA = {
             "type": "array",
             "items": {
                 "type": "object",
-                "required": ["metric", "value", "raw_text"],
+                "required": ["metric", "raw_text"],
                 "properties": {
                     "metric": {"type": "string"},
                     "value": {"type": "number"},
+                    "round_stage": {"type": "string"},
+                    "customer_names": {"type": "array", "items": {"type": "string"}},
                     "unit": {"type": "string"},
                     "qualifiers": {"type": "array", "items": {"type": "string"}},
                     "speaker_role": {"type": "string"},
@@ -47,11 +49,13 @@ BATCH_EXTRACTION_SCHEMA = {
             "type": "array",
             "items": {
                 "type": "object",
-                "required": ["item_index", "metric", "value", "raw_text"],
+                "required": ["item_index", "metric", "raw_text"],
                 "properties": {
                     "item_index": {"type": "integer"},
                     "metric": {"type": "string"},
                     "value": {"type": "number"},
+                    "round_stage": {"type": "string"},
+                    "customer_names": {"type": "array", "items": {"type": "string"}},
                     "unit": {"type": "string"},
                     "qualifiers": {"type": "array", "items": {"type": "string"}},
                     "speaker_role": {"type": "string"},
@@ -70,6 +74,12 @@ EXTRACTION_SYSTEM = (
     "money in absolute USD (e.g. '$100M' -> 100000000), counts as integers, percentages as "
     "plain numbers (e.g. '40%' -> 40). Map each to one of the allowed metric keys; if a "
     "mention doesn't fit a key, omit it. "
+    "Use numeric value ONLY for numeric metrics. For latest_round return round_stage only "
+    "(e.g. Series B), and only when the financing stage is explicitly named in the quote. "
+    "Record its money separately under round_amount. For notable_customers use customer_names "
+    "(list of explicitly named customers, not a number or inferred logos). Never use numeric value "
+    "for these two metrics. A numeric figure sourced in non-USD units must carry its actual unit; "
+    "do not guess currency conversions. "
     "CRITICAL: revenue metrics (arr, mrr, acv) mean the company's OWN recurring revenue. "
     "GMV, gross merchandise value, TPV, total payment/transaction volume, bookings, AUM, and "
     "deposits are NOT revenue — never map a volume figure to arr/mrr/acv (a $6B GMV is not $6B ARR). "
@@ -159,6 +169,19 @@ def _role(value: str | None) -> SpeakerRole:
         return SpeakerRole.UNKNOWN
 
 
+def _typed_value(rc: dict):
+    """Flat provider-friendly schema; metric-specific shape enforced after extraction."""
+    metric = rc.get("metric")
+    if metric == "latest_round" and rc.get("round_stage") is not None:
+        return rc["round_stage"]
+    if metric == "notable_customers" and rc.get("customer_names") is not None:
+        return rc["customer_names"]
+    value = rc.get("value")
+    # Keep bad data as an auditable null candidate rather than allow Pydantic
+    # to coerce a boolean or crash the entire extraction batch.
+    return None if isinstance(value, bool) else value
+
+
 def _claim_id(company_id: str, metric: str, value, source_name: str, published) -> str:
     basis = f"{company_id}|{metric}|{value}|{source_name}|{published}".encode()
     return "clm_" + hashlib.sha256(basis).hexdigest()[:10]
@@ -171,6 +194,7 @@ def extract_claims(
     llm: LLMProvider,
     metric_keys: list[str],
     now: datetime | None = None,
+    include_rejected: bool = False,
 ) -> list[Claim]:
     """Extract Claims from one RawItem. Unknown metric keys are dropped."""
     now = now or datetime.now()
@@ -190,15 +214,13 @@ def extract_claims(
         metric = rc.get("metric")
         if metric not in metric_keys:
             continue  # never trust the model to invent metric keys
-        raw_text = rc.get("raw_text", "")
-        if is_volume_mislabel(metric, raw_text) or funding_mislabel(metric, raw_text):
-            continue  # GMV/TPV/etc. mislabeled as revenue
         speaker = Speaker(name=None, role=_role(rc.get("speaker_role")))
+        value = _typed_value(rc)
         claim = Claim(
-            id=_claim_id(company.id, metric, rc.get("value"), source.name, source.published_at),
+            id=_claim_id(company.id, metric, value, source.name, source.published_at),
             company_id=company.id,
             metric=metric,
-            value=rc.get("value"),
+            value=value,
             unit=rc.get("unit"),
             raw_text=rc.get("raw_text", ""),
             qualifiers=rc.get("qualifiers", []) or [],
@@ -209,7 +231,8 @@ def extract_claims(
             base_confidence=0.0,  # set below
         )
         claim.base_confidence = round(base_confidence(claim), 4)
-        claims.append(claim)
+        if include_rejected or rejection_reason(claim) is None:
+            claims.append(claim)
     return claims
 
 
@@ -221,6 +244,7 @@ def extract_claims_batch(
     metric_keys: list[str],
     now: datetime | None = None,
     per_item_chars: int = 1500,
+    include_rejected: bool = False,
 ) -> list[Claim]:
     """Extract Claims from MANY RawItems in a single LLM call (quota-efficient).
 
@@ -241,21 +265,20 @@ def extract_claims_batch(
         idx = rc.get("item_index")
         if metric not in metric_keys or not isinstance(idx, int) or not (0 <= idx < len(items)):
             continue
-        raw_text = rc.get("raw_text", "")
-        if is_volume_mislabel(metric, raw_text) or funding_mislabel(metric, raw_text):
-            continue  # GMV/TPV/etc. mislabeled as revenue
         it = items[idx]
         source = Source(
             type=it.source_type, name=it.source_name, url=it.url,
             locator=it.locator, published_at=it.published_at,
         )
+        value = _typed_value(rc)
         claim = Claim(
-            id=_claim_id(company.id, metric, rc.get("value"), source.name, source.published_at),
-            company_id=company.id, metric=metric, value=rc.get("value"), unit=rc.get("unit"),
+            id=_claim_id(company.id, metric, value, source.name, source.published_at),
+            company_id=company.id, metric=metric, value=value, unit=rc.get("unit"),
             raw_text=rc.get("raw_text", ""), qualifiers=rc.get("qualifiers", []) or [],
             speaker=Speaker(role=_role(rc.get("speaker_role"))), source=source,
             extracted_at=now, extractor_model=llm.model, base_confidence=0.0,
         )
         claim.base_confidence = round(base_confidence(claim), 4)
-        claims.append(claim)
+        if include_rejected or rejection_reason(claim) is None:
+            claims.append(claim)
     return claims

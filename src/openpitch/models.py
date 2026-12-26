@@ -90,7 +90,7 @@ class Claim(BaseModel):
     id: str
     company_id: str
     metric: str
-    value: float | str | dict | None = None
+    value: float | str | dict | list[str] | None = None
     unit: str | None = None
     raw_text: str
     qualifiers: list[str] = Field(default_factory=list)   # run_rate, rounded, ...
@@ -118,7 +118,7 @@ class Delta(BaseModel):
 
 class ResolvedValue(BaseModel):
     metric: str
-    value: float | str | dict | None = None
+    value: float | str | dict | list[str] | None = None
     unit: str | None = None
     range: Range | None = None
     as_of: date
@@ -162,6 +162,7 @@ class Company(BaseModel):
     vc_attention_score: float | None = None
     universe_rank: int | None = None
     metrics: dict[str, ResolvedValue] = Field(default_factory=dict)
+    quarantined_claims: dict[str, int] = Field(default_factory=dict)  # counts, never rejected figures
     last_updated: date
 
 

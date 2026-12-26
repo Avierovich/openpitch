@@ -375,21 +375,23 @@ def assess(company, claims=None) -> dict[str, Verdict]:
 
 
 def guarded(company, load_claims=None) -> dict[str, Verdict]:
-    """assess() for serving call sites: never raises. An unreadable claims file degrades
-    to the value-only rules; any other failure serves the company ungated, as before the
-    gate existed, rather than failing the tool or the build."""
+    """Fail closed rather than silently serve unvalidated numeric/typed claims."""
     if company is None or not enabled():
         return {}
+
+    def fail_closed(rule, reason):
+        return {metric: Verdict(WITHHOLD, rule, reason) for metric in company.metrics}
+
     claims = None
     if load_claims is not None:
         try:
             claims = load_claims(company.id)
-        except Exception:  # noqa: BLE001 — one bad file must not fail the whole response
-            claims = None
+        except Exception:  # noqa: BLE001
+            return fail_closed("evidence_unavailable", "source evidence could not be read")
     try:
         return assess(company, claims)
     except Exception:  # noqa: BLE001
-        return {}
+        return fail_closed("validation_unavailable", "the quality check could not complete")
 
 
 # ── Serving helpers: one definition of "withheld", shared by MCP and dashboard ──

@@ -20,7 +20,8 @@ from datetime import date, datetime
 import typer
 
 from .. import store
-from ..config import load_metrics, load_public_listings, metric_keys
+from ..company_identity import canonical_alias_map, resolve_alias
+from ..config import load_issuer_aliases, load_metrics, load_public_listings, metric_keys
 from ..models import Claim, Company, PublicListing, Source, SourceType, Speaker, SpeakerRole
 from ..paths import data_dir
 from ..reconcile.confidence import base_confidence
@@ -170,7 +171,7 @@ def _finalize(pairs: list[tuple[Company, list[Claim]]], *, now: datetime, as_of:
     prev = store.read_universe() or {}
     universe = select_universe(everyone, prev_ids=prev.get("selected"))  # mutates rank/score
     store.write_universe(universe)
-    store.write_index(list(all_by_id.keys()))  # manifest for no-clone consumers
+    store.write_index(list(all_by_id.keys()), canonical_alias_map(everyone, load_issuer_aliases()))
 
     # Persist refreshed rank/score for companies NOT in this run (run companies
     # are written by publish_company below, which also emits events).
@@ -256,8 +257,18 @@ def run(
     llm = get_provider()
     keys = metric_keys()
     watchlist = load_watchlist()
+    redirects = {**store.read_index_aliases(), **load_issuer_aliases()}
+    available = {meta["id"] for meta in watchlist}
+    # Skip historical aliases for ALL run modes, including explicit --ids; if a
+    # reviewed target isn't in the watchlist, do not silently drop the only record.
+    watchlist = [meta for meta in watchlist
+                 if resolve_alias(meta["id"], redirects) == meta["id"]
+                 or resolve_alias(meta["id"], redirects) not in available]
     if ids.strip():
-        wanted = {cid.strip() for cid in ids.split(",") if cid.strip()}
+        wanted = set()
+        for cid in (x.strip() for x in ids.split(",") if x.strip()):
+            canonical = resolve_alias(cid, redirects)
+            wanted.add(canonical if canonical in available else cid)
         watchlist = [meta for meta in watchlist if meta["id"] in wanted]
     if companies > 0:
         watchlist = watchlist[:companies]

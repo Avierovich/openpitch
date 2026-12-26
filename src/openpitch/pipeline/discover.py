@@ -16,8 +16,8 @@ from itertools import zip_longest
 
 import yaml
 
-from ..company_identity import company_host
-from ..config import load_issuer_aliases
+from ..company_identity import company_host, name_key, resolve_alias
+from ..config import load_issuer_aliases, load_issuer_domains
 from ..paths import config_dir
 from .sources.base import parse_date
 from .llm import LLMProvider
@@ -370,7 +370,20 @@ def merge_discovered(found: list[dict]) -> int:
     cutoff = (date.today() - timedelta(days=14)).isoformat()
     active_hints = {cid: h for cid, h in hints.items() if h["date"] >= cutoff}
     public = _public_company_names()
-    aliases = load_issuer_aliases()
+    # Prefer reviewed mappings to raw historical rows. The generated index captures
+    # same-domain groups selected in the last successful publish.
+    from ..store import read_index_aliases
+    aliases = {**read_index_aliases(), **load_issuer_aliases()}
+    for host, cid in load_issuer_domains().items():
+        if cid in have:
+            by_host[host] = cid
+    by_name = {}
+    for row in existing:
+        key = name_key(row.get("name"))
+        if len(key) >= 5:
+            by_name.setdefault(key, []).append(row)
+    review = dict(data.get("identity_review") or {})
+    initial_review = dict(review)
     new = []
     for candidate in found:
         c = dict(_resolve_manifest(candidate))
@@ -381,8 +394,27 @@ def merge_discovered(found: list[dict]) -> int:
             continue
         if (nm := _norm_name(c.get("name", ""))) and nm in public:
             continue
+        if not host and cid in have:
+            # A repeated id with no usable domain carries no new issuer identity.
+            continue
         if host in by_host:
+            review.pop(f"{cid}:{host}", None)
             cid = by_host[host]
+        elif len(key := name_key(c.get("name"))) >= 5 and key in by_name and (
+            not host or any(
+                not company_host(row.get("domain"))
+                or company_host(row.get("domain")).split(".")[0] == host.split(".")[0]
+                for row in by_name[key]
+            )
+        ):
+            # Same distinctive name with missing or variant domain: defer uncertain
+            # identity, rather than mint a second company or attach a foreign headline.
+            # Two genuinely different valid domains with different brand labels remain
+            # distinct (e.g. the two Manifests).
+            review_key = f"{cid}:{host or 'no-domain'}"
+            review[review_key] = {"name": c.get("name"), "domain": host,
+                                  "candidates": sorted({row["id"] for row in by_name[key]})}
+            continue
         elif cid in have:
             previous = company_host(have[cid].get("domain"))
             # Do not overwrite an established identity or merge two different domains.
@@ -398,7 +430,7 @@ def merge_discovered(found: list[dict]) -> int:
             continue
         if not host and "-" not in cid and len(cid) <= 4:
             continue
-        target = aliases.get(cid, cid)
+        target = resolve_alias(cid, aliases)
         if (hint and hint["date"] >= cutoff
                 and hint["date"] > active_hints.get(target, {}).get("date", "")):
             active_hints[target] = hint
@@ -407,17 +439,23 @@ def merge_discovered(found: list[dict]) -> int:
         if cid in have:
             continue
         c["id"] = cid
+        c["domain"] = host
         if host:
-            c["domain"] = host
             by_host[host] = cid
         have[cid] = c
+        if len(key := name_key(c.get("name"))) >= 5:
+            by_name.setdefault(key, []).append(c)
         new.append(c)
-    if new or active_hints != hints:
+    if new or active_hints != hints or review != initial_review:
         data["companies"].extend(new)
         if active_hints:
             data["refresh_hints"] = active_hints
         else:
             data.pop("refresh_hints", None)
+        if review:
+            data["identity_review"] = review
+        else:
+            data.pop("identity_review", None)
         from ..store import atomic_write_text
         atomic_write_text(path, yaml.safe_dump(data, sort_keys=False, allow_unicode=True))
     return len(new)

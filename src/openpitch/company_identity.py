@@ -1,25 +1,33 @@
-"""Conservative identity keys for discovery and non-destructive ranking."""
+"""Conservative issuer identity shared by discovery, refresh, ranking and serving.
+
+Raw profiles and source claims remain immutable audit records. The canonical map is
+an identity index, not a merger of financial claims. Different valid domains under
+the same name are ambiguous unless a reviewed alias proves they are one issuer.
+"""
 
 from __future__ import annotations
 
 import re
+from collections import defaultdict
 from urllib.parse import urlsplit
 
-_SHARED = {"github.com", "github.io", "linkedin.com", "notion.site", "substack.com",
-           "medium.com", "x.com", "twitter.com", "crunchbase.com", "pages.dev",
-           "vercel.app", "netlify.app", "wordpress.com", "webflow.io", "sites.google.com",
-           "google.com", "producthunt.com", "ycombinator.com"}
+_SHARED = {"github.com", "github.io", "gitlab.com", "gitlab.io", "linkedin.com",
+           "notion.site", "substack.com", "medium.com", "x.com", "twitter.com",
+           "crunchbase.com", "pages.dev", "vercel.app", "netlify.app", "wordpress.com",
+           "webflow.io", "sites.google.com", "google.com", "producthunt.com",
+           "ycombinator.com", "huggingface.co", "hf.space", "herokuapp.com",
+           "replit.app", "lovable.app", "myshopify.com", "wixsite.com", "linktr.ee"}
 _HOST = re.compile(r"(?:[a-z0-9](?:[a-z0-9-]*[a-z0-9])?\.)+[a-z]{2,24}")
+_DELIMITER = re.compile(r"[\s,|\x22\x27\u2018\u2019\u201c\u201d]", re.UNICODE)
 
 
 def company_host(value: str | None) -> str | None:
-    """An exact company hostname, not a guessed correction of junk metadata."""
+    """Extract a valid exact hostname from bounded metadata, never guess a junk TLD."""
     if not value:
         return None
-    tokens = value.strip().strip(",").split(maxsplit=1)
-    if not tokens:
+    value = _DELIMITER.split(value.strip(), maxsplit=1)[0]
+    if not value:
         return None
-    value = tokens[0]
     try:
         host = urlsplit(value if "://" in value or value.startswith("//") else "//" + value).hostname
     except ValueError:
@@ -29,29 +37,100 @@ def company_host(value: str | None) -> str | None:
     host = host.removeprefix("www.").rstrip(".")
     if not _HOST.fullmatch(host) or any(host == s or host.endswith("." + s) for s in _SHARED):
         return None
+    parts = host.split(".")
+    if len(set(parts)) == 1 or parts[-1] == parts[-2]:
+        return None
     return host
 
 
-def canonical_ranking(companies, aliases: dict[str, str]):
-    """Return one record per issuer without editing or merging any stored claims."""
-    groups: dict[str, list] = {}
-    preferred = set(aliases.values())
+def name_key(value: str | None) -> str:
+    """Only fold punctuation/case, not meaningful words like AI or Technologies."""
+    return re.sub(r"[^a-z0-9]+", "", (value or "").lower())
+
+
+def resolve_alias(cid: str, aliases: dict[str, str]) -> str:
+    seen = set()
+    original = cid
+    while cid in aliases:
+        if cid in seen:
+            return original                  # fail closed on malformed cyclic maps
+        seen.add(cid)
+        cid = aliases[cid]
+    return cid
+
+
+def canonical_alias_map(companies, aliases: dict[str, str]) -> dict[str, str]:
+    """Group profiles by reviewed identity and exact dedicated host.
+
+    A distinctive identical full name may attach a record with no usable hostname
+    to exactly one already-known hostname. Two different valid domains are never
+    merged by name alone. Reviewed aliases override erroneous historical hosts.
+    """
     by_id = {c.id: c for c in companies}
-    host_to_id = {}
-    for c in companies:
-        host = company_host(c.website)
-        if host and c.id not in aliases:
-            old = host_to_id.get(host)
-            if old is None or (c.id not in preferred, c.id) < (old not in preferred, old):
-                host_to_id[host] = c.id
-    for c in companies:
-        cid = aliases.get(c.id, c.id)
-        canonical = by_id.get(cid, c)
-        # A reviewed alias overrides its own (often stale/garbled) website.
-        host = company_host(canonical.website) if cid in by_id else None
-        key = host_to_id.get(host, cid) if host else cid
-        groups.setdefault(key, []).append(c)
-    return [min(group, key=lambda c: (
-        c.listing is None, c.id not in preferred, c.id in aliases,
-        -len(c.metrics), c.id,
-    )) for group in groups.values()]
+    reviewed = {cid: resolve_alias(cid, aliases) for cid in by_id}
+    preferred = set(aliases.values())
+    parent = {cid: cid for cid in by_id}
+
+    def root(cid):
+        while parent[cid] != cid:
+            parent[cid] = parent[parent[cid]]
+            cid = parent[cid]
+        return cid
+
+    def union(a, b):
+        parent[root(a)] = root(b)
+
+    hosts = defaultdict(list)
+    names = defaultdict(list)
+    for c in by_id.values():
+        target = reviewed[c.id]
+        if target in by_id and target != c.id:
+            union(c.id, target)
+            continue
+        if host := company_host(c.website):
+            hosts[host].append(c.id)
+        if len(key := name_key(c.name)) >= 5:
+            names[key].append(c.id)
+    for ids in hosts.values():
+        for cid in ids[1:]:
+            union(ids[0], cid)
+    for ids in names.values():
+        anchors = {company_host(by_id[cid].website): cid for cid in ids
+                   if company_host(by_id[cid].website)}
+        if len(anchors) == 1:
+            anchor = next(iter(anchors.values()))
+            for cid in ids:
+                if not company_host(by_id[cid].website):
+                    union(cid, anchor)
+
+    groups = defaultdict(list)
+    for c in by_id.values():
+        groups[root(c.id)].append(c)
+    result = {}
+    for group in groups.values():
+        keep = min(group, key=lambda c: (
+            c.listing is None, c.id not in preferred, c.id in aliases,
+            company_host(c.website) is None, -len(c.metrics), len(c.id), c.id,
+        ))
+        result.update({c.id: keep.id for c in group if c.id != keep.id})
+    return result
+
+
+def canonical_ranking(companies, aliases: dict[str, str]):
+    """Return one representative per resolved issuer without deleting any evidence."""
+    companies = list(companies)
+    redirects = canonical_alias_map(companies, aliases)
+    return [c for c in companies if c.id not in redirects]
+
+
+def ambiguous_names(companies, aliases: dict[str, str]) -> list[str]:
+    """Report unresolved identical names on different valid domains for review."""
+    names = defaultdict(list)
+    for c in canonical_ranking(companies, aliases):
+        if company_host(c.website) and len(key := name_key(c.name)) >= 5:
+            names[key].append(c)
+    return sorted(
+        f"{group[0].name}: " + ", ".join(sorted(c.id for c in group))
+        for group in names.values()
+        if len({company_host(c.website) for c in group}) > 1
+    )

@@ -14,7 +14,7 @@ from datetime import date
 
 from .. import serving_gate as gate
 from .. import store
-from ..company_identity import canonical_ranking, company_host
+from ..company_identity import canonical_alias_map, canonical_ranking, company_host
 from ..config import load_issuer_aliases, load_metrics, load_scoring, load_watchlist
 from ..paths import REPO_ROOT, data_dir
 from .quality import render_html, write_report
@@ -778,6 +778,7 @@ def build() -> str:
     verdicts = ({c.id: gate.guarded(c, store.read_claims) for c in companies_raw}
                 if gate.enabled() else {})
     aliases = load_issuer_aliases()
+    redirects = canonical_alias_map(companies_raw, aliases)
     issuers = canonical_ranking(companies_raw, aliases)
     companies = sorted(
         (c for c in issuers if c.listing is None),
@@ -793,7 +794,7 @@ def build() -> str:
         if next_rank > universe_size:
             break
         host = company_host(meta.get("domain"))
-        if meta["id"] in sourced_ids or meta["id"] in aliases or host in seen_hosts:
+        if meta["id"] in sourced_ids or meta["id"] in aliases or meta["id"] in redirects or host in seen_hosts:
             continue
         if host:
             seen_hosts.add(host)
@@ -843,10 +844,26 @@ def build() -> str:
     store.atomic_write_text(DIST / "market.html", _market_map(companies, verdicts))
     for rank, c in display_companies:
         store.atomic_write_text(DIST / "company" / f"{c.id}.html", _company_page(c, rank, verdicts.get(c.id)))
-    for c in companies_raw:
+    for c in issuers:
         if c.listing is not None:
             store.atomic_write_text(DIST / "company" / f"{c.id}.html",
                                     _company_page(c, verdicts=verdicts.get(c.id)))
+    # Preserve previously shared URLs for retired aliases, but never index two copies.
+    # The raw historical pages and claims are not deleted from the data store.
+    published = {c.id for _, c in display_companies} | {
+        c.id for c in issuers if c.listing is not None
+    }
+    for alias, cid in redirects.items():
+        if cid in published:
+            target = escape(_page_url(f"company/{cid}.html"), quote=True)
+            store.atomic_write_text(DIST / "company" / f"{alias}.html", (
+                '<!doctype html><html lang="en"><head><meta charset="utf-8">'
+                '<meta name="robots" content="noindex">'
+                f'<link rel="canonical" href="{target}">'
+                f'<meta http-equiv="refresh" content="0;url={target}">'
+                '<title>Moved | OpenPitch</title></head>'
+                f'<body>Company profile consolidated: <a href="{target}">canonical profile</a></body></html>'
+            ))
     compare = _comparison_pages()
     (DIST / "compare").mkdir(parents=True, exist_ok=True)
     for path, html in compare:

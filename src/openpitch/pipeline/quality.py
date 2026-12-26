@@ -13,9 +13,9 @@ from html import escape
 
 from .. import serving_gate as gate
 from .. import store
-from ..company_identity import canonical_ranking
+from ..company_identity import ambiguous_names, canonical_alias_map, canonical_ranking
 from ..config import load_issuer_aliases, load_watchlist
-from ..paths import data_dir
+from ..paths import config_dir, data_dir
 
 
 CORE_METRICS = ("valuation", "arr", "total_funding", "round_amount", "headcount")
@@ -71,6 +71,8 @@ class QualitySnapshot:
     gate_withheld: list[str] = field(default_factory=list)
     gate_shape_withheld: dict[str, int] = field(default_factory=dict)
     gate_ran: bool = False         # off: no gate section, so no false "0 withheld"
+    duplicate_aliases: int = 0
+    identity_review: list[str] = field(default_factory=list)
 
     @property
     def critical_count(self) -> int:
@@ -83,6 +85,7 @@ class QualitySnapshot:
             len(self.top50_missing_valuation)
             + len(self.top50_missing_arr)
             + len(self.single_source_metrics)
+            + len(self.identity_review)
         )
 
 
@@ -139,11 +142,24 @@ def _under_corroborated(company_id: str, metric: str) -> bool:
 
 
 def build_snapshot(top_n: int = 50) -> QualitySnapshot:
-    companies = _ranked_companies()
+    raw = store.read_all_companies()
+    aliases = load_issuer_aliases()
+    redirects = canonical_alias_map(raw, aliases)
+    companies = sorted(
+        (c for c in raw if c.id not in redirects and c.listing is None),
+        key=lambda c: (-_metric_number(c, "valuation"), -_metric_number(c, "arr"), c.name),
+    )
+    review = ambiguous_names(raw, aliases)
+    discovered = config_dir() / "discovered.yaml"
+    if discovered.exists():
+        import yaml
+        pending = (yaml.safe_load(discovered.read_text()) or {}).get("identity_review", {})
+        for key, row in sorted(pending.items()):
+            review.append(f"Deferred discovery: {key} — candidates {', '.join(row['candidates'])}")
     top = companies[:top_n]
     profiled_ids = {c.id for c in companies}
-    aliases = load_issuer_aliases()
-    watchlist = [c for c in load_watchlist() if c["id"] not in aliases]
+    watchlist = [c for c in load_watchlist() if c["id"] not in aliases
+                 and c["id"] not in redirects]
 
     top50_missing_valuation = [c.name for c in top if "valuation" not in c.metrics]
     # Only flag missing ARR where ARR is the expected, usually-disclosed headline
@@ -201,6 +217,8 @@ def build_snapshot(top_n: int = 50) -> QualitySnapshot:
         gate_withheld=gate_withheld,
         gate_shape_withheld=gate_shape_withheld,
         gate_ran=gate_ran,
+        duplicate_aliases=len(redirects),
+        identity_review=review,
         generated_at=date.today(),
         total_profiles=len(companies),
         watchlist_size=len(watchlist),
@@ -237,7 +255,8 @@ def render_markdown(snapshot: QualitySnapshot) -> str:
         "",
         "## Summary",
         "",
-        f"- Profiles generated: {snapshot.total_profiles}",
+        f"- Profiles generated (canonical private issuers): {snapshot.total_profiles}",
+        f"- Historical alias profiles excluded from totals: {snapshot.duplicate_aliases}",
         f"- Watchlist candidates: {snapshot.watchlist_size}",
         f"- Top-50 cards: {snapshot.top50_size}",
         f"- Profiles with at least one metric: {snapshot.profiles_with_metrics}",
@@ -256,6 +275,7 @@ def render_markdown(snapshot: QualitySnapshot) -> str:
         lines += _section("Implausible Figures Withheld From Display (critical — wrong numbers)",
                           snapshot.gate_withheld)
         lines += [f"Malformed values withheld by the shape rule: {_shape_summary(snapshot)}.", ""]
+    lines += _section("Unresolved Company Identity Matches (review, not merged)", snapshot.identity_review)
     lines += _section("Single-Source Core Metrics", snapshot.single_source_metrics)
     lines += [
         "## Review Rule",
@@ -311,6 +331,8 @@ def render_html(snapshot: QualitySnapshot) -> str:
   <h2>Top-50 Missing ARR / Revenue</h2>{list_html(snapshot.top50_missing_arr)}
   <h2>Curated High-Priority Watchlist Companies Not Profiled</h2>{list_html(snapshot.unprofiled_high_priority)}
   <h2>Funded But No Valuation (critical)</h2>{list_html(snapshot.funded_no_valuation)}{gate_html}
+  <p class="sub">Historical alias profiles excluded from totals: {snapshot.duplicate_aliases}</p>
+  <h2>Unresolved Company Identity Matches (review, not merged)</h2>{list_html(snapshot.identity_review)}
   <h2>Single-Source Core Metrics</h2>{list_html(snapshot.single_source_metrics)}
 </div></body></html>"""
 

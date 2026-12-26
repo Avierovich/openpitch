@@ -97,6 +97,16 @@ def load_issuer_aliases() -> dict[str, str]:
 
 
 @lru_cache(maxsize=1)
+def load_issuer_domains() -> dict[str, str]:
+    """Reviewed alternate hostnames, independent of the spelling of an issuer's name."""
+    path = _config_file("issuer_aliases.yaml")
+    if not path.exists():
+        return {}
+    domains = (yaml.safe_load(path.read_text()) or {}).get("domains") or {}
+    return {k: v for k, v in domains.items() if isinstance(v, str)}
+
+
+@lru_cache(maxsize=1)
 def load_public_listings() -> dict[str, dict]:
     """Curated graduations; kept separate from the active collection queue."""
     raw = yaml.safe_load(_config_file("watchlist.yaml").read_text())

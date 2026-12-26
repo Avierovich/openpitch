@@ -92,9 +92,19 @@ def read_company(company_id: str) -> Company | None:
     return Company.model_validate(raw) if raw else None
 
 
-def write_index(company_ids: list[str]) -> None:
-    """Manifest of company ids — lets remote (no-clone) consumers enumerate companies."""
-    _write_json(data_dir() / "index.json", {"companies": sorted(company_ids)})
+def write_index(company_ids: list[str], aliases: dict[str, str] | None = None) -> None:
+    """Manifest of raw audit ids plus canonical redirects for remote MCP consumers."""
+    manifest = {"companies": sorted(company_ids)}
+    if aliases is not None:
+        manifest["issuer_aliases"] = dict(sorted(aliases.items()))
+    _write_json(data_dir() / "index.json", manifest)
+
+
+def read_index_aliases() -> dict[str, str]:
+    """Cheap alias lookup, without fetching every company in a no-clone client."""
+    idx = _read_json(_data_file("index.json")) or {}
+    aliases = idx.get("issuer_aliases", {})
+    return {a: b for a, b in aliases.items() if isinstance(b, str) and a != b}
 
 
 def list_company_ids() -> list[str]:

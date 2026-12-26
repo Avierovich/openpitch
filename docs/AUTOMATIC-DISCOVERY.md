@@ -28,3 +28,38 @@ treat a news headline or a model estimate as a verified funding amount.
 The fixtures exercise discovery, identity collisions, queue fairness, ranking and
 funding semantics without consuming provider credits. Real feed coverage and end-to-end
 freshness still need validation on a production-equivalent run before shipping.
+
+## Canonical issuer identity (2026-12-26)
+
+The canonical index is generated deterministically on every successful pipeline publish
+and written to `data/index.json` under `issuer_aliases`. The original raw company
+IDs, source claims, history and events are retained for audit, not deleted or rewritten.
+MCP lookups follow aliases using that manifest; get_provenance with follow_aliases=false
+continues to return the original record. Public ranking, totals, quality, search and
+the market map serve one representative per resolved issuer.
+
+- Exact dedicated website hostname is the primary automatic match. Case, www,
+  URL paths and bounded punctuation in extracted metadata are normalized. Shared
+  hosting platforms are never company identities.
+- Distinctive exact names with a missing usable hostname can join exactly one
+  existing dedicated domain; different valid domains are not merged by name alone.
+- Reviewed rebrands/alternate hostnames are listed with sources in issuer_aliases.yaml;
+  known domains route fresh discovery signals to the canonical company. This repairs
+  Physical Intelligence, Crusoe Energy Systems and Hippocratic AI.
+- A repeat candidate with a missing/variant hostname is deferred into
+  discovered.yaml identity_review rather than admitted as a new company. Ambiguous
+  same-name/different-domain existing profiles are visible in the quality report,
+  not silently merged. Clearly different brand domains may correspond to distinct
+  legal companies; the Manifest regression remains intact.
+- Refresh runs skip resolved aliases, remap new funding hints, and regenerate the
+  canonical manifest automatically even when companies enter via discovery.
+- The public dashboard excludes alias cards and totals. If the canonical profile
+  is published, aliases get noindex canonical redirect pages (not in the sitemap).
+  Do not combine or sum competing claim values: archive evidence is preserved and
+  audited; alias classification is not confirmation of financial figures.
+- No LLM, external enrichment, paid service, or scheduled network verification is
+  required for these identity rules. Review ambiguous identities before asserting a
+  merge; never infer certainty from superficial similarity.
+
+The current top 50 is a dashboard view, not the coverage limit. Broader publishing
+is a separate product change which must reuse this identity index.

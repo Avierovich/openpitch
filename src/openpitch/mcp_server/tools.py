@@ -10,7 +10,7 @@ import re
 
 from .. import serving_gate as gate
 from .. import store
-from ..company_identity import canonical_ranking
+from ..company_identity import canonical_ranking, resolve_alias
 from ..config import load_issuer_aliases, load_metrics, metric_keys
 from ..reconcile.confidence import base_confidence, current_confidence
 
@@ -58,12 +58,12 @@ def _headline(company, verdicts: dict | None = None) -> dict:
 
 
 def _issuer_id(asked: str) -> str:
-    """Resolve only explicitly reviewed aliases; do not guess from similar names."""
+    """Resolve reviewed and automatically generated canonical aliases; never guess names."""
     normalized = re.sub(r"[^a-z0-9]+", "-", asked.lower()).strip("-")
-    aliases = load_issuer_aliases()
-    target = aliases.get(normalized)
+    aliases = {**store.read_index_aliases(), **load_issuer_aliases()}
+    target = resolve_alias(normalized, aliases)
     # Never point at an unavailable canonical profile.
-    return target if target and store.read_company(target) else asked
+    return target if target != normalized and store.read_company(target) else asked
 
 
 def _redirect(response: dict, asked: str, cid: str) -> dict:

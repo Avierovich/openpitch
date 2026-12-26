@@ -12,3 +12,23 @@ aliases:
   devin: cognition
   # Both records contain the same Reuters report on DeepSeek's $74B valuation.
   deepseek-ai: deepseek
+  # Physical Intelligence's own site and Sequoia's portfolio identify the same robotics
+  # company. Both stored records share reports of the Dec 2026 financing.
+  # https://www.pi.website/ | https://sequoiacap.com/companies/physical-intelligence
+  physical-intelligence-physicalintelligence-ai: physical-intelligence
+  # Official media kit: Crusoe Technologies LLC, formerly Crusoe Energy Systems.
+  # https://www.crusoe.ai/resources/media-kit
+  crusoe-energy-systems: crusoe
+  # Hippocratic.ai redirects to the official Hippocratic AI website.
+  # https://hippocraticai.com/
+  hippocratic-ai: hippocratic
+
+# Reviewed historical/alternate domains. Route new candidates to an existing issuer.
+domains:
+  physicalintelligence.company: physical-intelligence
+  physicalintelligence.ai: physical-intelligence
+  pi.website: physical-intelligence
+  crusoeenergy.com: crusoe
+  crusoe.ai: crusoe
+  hippocratic.ai: hippocratic
+  hippocraticai.com: hippocratic

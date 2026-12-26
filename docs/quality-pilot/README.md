@@ -186,3 +186,51 @@ reviewed-evidence evaluator; they are not represented as live hits of the
 automatic grammar. Coverage/yield of the automated branch must be measured
 with actual budget-limited source feeds before release, and more nuanced
 sentence/date/scope formats will require incremental tested expansion.
+
+## Live issuer-sitemap discovery pilot (read-only)
+
+The previous bounded Bing RSS tests returned no issuer candidates for Devoted,
+Checkout and Airwallex. Replacing the official operating-metric discovery branch
+with issuer-owned sitemap/feeds avoids relying on a third-party news index.
+The adapter checks robots.txt, prioritizes known relevant issuer source receipts,
+follows at most three same-host declared index/feed files, and fetches at most
+three official article bodies. It does not follow redirects, has per-request
+timeouts, a 45-second batch deadline, bounded byte sizes, refuses DTD/entity
+expansion, and fails closed on robots errors/rate directives and wildcard
+disallows. No LLM calls. Sitemap modification dates order discovery only;
+publication metadata/visible date are verified before extracting a claim.
+Conflicting original press dateline and CMS publication metadata are deferred
+rather than silently assigned an incorrect observation date. Gap state can retain
+source discovery counts/selected URLs and rejection reasons.
+
+Actual bounded read-only final pilot, Dec 26 2026:
+
+| Issuer/metric | Issuer candidates | Bodies checked | Dated bodies | Accepted claims | HTTP requests |
+|---|---:|---:|---:|---:|---:|
+| Devoted / membership | 69 | 3 | 2 | 1 | 6 |
+| Checkout.com / global workforce | 994 | 3 | 2 | 0 | 7 |
+| Airwallex / global workforce | 678 | 3 | 2 | 0 | 7 |
+
+Devoted's October 1 issuer release (https://www.devoted.com/resources/new-funding-growth-oct-2026/)
+yielded 538,000 reported members as of September 2026, exactly matching the
+previously reviewed receipt ID. The candidate now emerges automatically from
+sitemap discovery, generic explicit issuer-shorthand binding and metric-specific
+grammar, not a stored per-company number. No duplicate is added when that
+receipt already exists.
+
+Checkout's relevant source was found automatically
+(https://www.checkout.com/newsroom/checkout-com-reaches-750m-in-annualised-net-revenue-for-2026-and-increases-profitability),
+but original September press dateline conflicts with the later machine-readable
+November publication metadata; its 2,300 employees were not accepted as
+automatically date-verified. Other selected topics did not yield exact issuer
+headcount. Airwallex's root → global → blog sitemap required three index levels;
+candidates and bodies were retrieved but strict date/subject/metric binding
+returned no eligible headcount. Candidate generation is no longer the principal
+bottleneck for these pages; publication-vs-event date semantics and indexing
+relevance remain important.
+
+The earlier intermediate run recovered the Checkout number with the wrong
+metadata date; it is **not counted** in final yield. Final verified live yield is
+1 of 3 issuers, one new candidate receipt (already seen in the reviewed pilot),
+versus zero in the earlier RSS-only test. No production writes, user keys,
+paid API calls, or deployment. The 45/50 completeness target remains unmet.

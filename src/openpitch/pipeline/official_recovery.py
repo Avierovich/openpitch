@@ -34,16 +34,23 @@ def _date_in_body(text: str, day: date) -> bool:
 def extract_official(company: Company, item: RawItem, metric: str, *, as_of: date) -> list[Claim]:
     host = source_domain(company.website)
     if (not article.issuer_url(item.url, host) or item.company_id != company.id
-            or not item.published_at or not _date_in_body(item.text, item.published_at)
+            or not item.published_at or not (_date_in_body(item.text, item.published_at)
+                                            or item.locator == "visible text / publisher publication metadata")
             or not mentions(company, item.title)):
         return []
     out = []
     for match in _PATTERNS[metric].finditer(item.text):
         # Near the number, require the issuer as subject in the same sentence.
         # First-person/ambiguous reporting is deferred, not presumed corporate.
-        context = item.text[max(0, match.start() - 150):match.start()]
+        context = item.text[max(0, match.start() - 500):match.start()]
         prefix = re.split(r"[.!?]\s+", context)[-1]
-        names = "|".join(re.escape(name) for name in [company.name, *company.aliases] if name)
+        issuer_names = [company.name, *company.aliases]
+        # Accept issuer shorthand only when explicitly defined alongside the exact
+        # legal/brand name on this same official announcement. No inferred alias.
+        short = re.search(rf"{re.escape(company.name)}\s*\(([A-Za-z][A-Za-z0-9 .&-]{{2,39}})\)", item.text, re.I)
+        if short and len(short.group(1).strip()) >= 4:
+            issuer_names.append(short.group(1).strip())
+        names = "|".join(re.escape(name) for name in issuer_names if name)
         # A company name merely appearing in an article is insufficient. Bind
         # it grammatically as the metric subject, refusing subsidiary, customer
         # and partner attributions. Allow the documented headcount clause where
@@ -55,7 +62,19 @@ def extract_official(company: Company, item: RawItem, metric: str, *, as_of: dat
         after = item.text[match.end():match.end() + 80]
         subject_after = (metric == "headcount" and re.search(r"\bHeadquartered in [^,.;]{1,50} with\s*$", prefix, re.I)
                          and re.match(rf",\s*(?:{names})(?![\w])", after, re.I))
-        if not (subject_before or subject_after) or _RISKY.search(prefix):
+        preceding = re.split(r"[.!?]\s+", context)
+        prior = preceding[-2].strip() if len(preceding) >= 2 else ""
+        # Pronoun subjects only inherit a preceding sentence that begins with
+        # the issuer's exact name. A comma-separated attribute must attach to
+        # that issuer, not an unnamed partner or customer.
+        pronoun_subject = (metric == "headcount" and re.match(
+            rf"(?:{names})(?![\w])", prior, re.I)
+            and re.fullmatch(r"It (?:currently |now )?(?:has|holds|operates) [^.;]{1,90}, with\s*", prefix, re.I)
+            and not re.search(r"\b(?:partner|customer|subsidiary|acquisition|through)\b", prior + " " + prefix, re.I))
+        # Reject approximate/future wording that applies to the matched count,
+        # not an unrelated metric earlier in a verified issuer-only clause.
+        risk = _RISKY.search(prefix[-35:] if pronoun_subject else prefix)
+        if not (subject_before or subject_after or pronoun_subject) or risk:
             continue
         value = int(match.group("n").replace(",", ""))
         # No plus/deferred values or numbers from mixed-scope source.
@@ -72,16 +91,18 @@ def extract_official(company: Company, item: RawItem, metric: str, *, as_of: dat
     return out
 
 
-def recover(company: Company, metric: str, *, as_of: date, client=None) -> list[Claim]:
-    """Exactly one RSS query and at most three same-issuer article requests."""
+def recover(company: Company, metric: str, *, as_of: date, client=None,
+            known_claims: list[Claim] = (), stats: dict | None = None) -> list[Claim]:
+    """One robots file, three sitemap/feed indexes and at most three issuer pages."""
+    from .sources.issuer_newsroom import collect
     domain = source_domain(company.website)
     if not domain or metric not in OFFICIAL_TERMS:
         return []
-    candidates = article.fetch_candidates(company, terms=OFFICIAL_TERMS[metric],
-                                          issuer_only=True, client=client, limit=3)
-    bodies = article.fetch_bodies(candidates, client=client, limit=3, issuer=domain)
+    stats = stats if stats is not None else {}
+    bodies = collect(company, metric, as_of=as_of, known_claims=known_claims, client=client, stats=stats)
     found = {}
     for item in bodies:
         for claim in extract_official(company, item, metric, as_of=as_of):
             found[claim.id] = claim
+    stats["claims"] = len(found)
     return list(found.values())

@@ -137,7 +137,7 @@ def _reconcile_company(meta: dict, claims: list[Claim], *, now: datetime, as_of:
 
 
 def _gap_fill(meta: dict, company_stub: Company, claims: list[Claim], *, metric: str,
-              llm, keys: list[str], cache: dict, now: datetime) -> list[Claim]:
+              llm, keys: list[str], cache: dict, now: datetime, diagnostics: dict | None = None) -> list[Claim]:
     """Targeted article-body hunt for one missing headline metric (see sources/article.py).
 
     Cache-checked BEFORE fetching bodies, so repeat runs skip both the article GETs and
@@ -157,7 +157,7 @@ def _gap_fill(meta: dict, company_stub: Company, claims: list[Claim], *, metric:
         if meta.get("discovered") and load_issuer_domains().get(domain) != company_stub.id:
             return []
         have = {c.id for c in claims}
-        return [c for c in recover(company_stub, metric, as_of=now.date()) if c.id not in have]
+        return [c for c in recover(company_stub, metric, as_of=now.date(), known_claims=claims, stats=diagnostics) if c.id not in have]
 
     terms = {"valuation": article.VALUATION_TERMS, "arr": article.ARR_TERMS,
              "total_funding": article.TOTAL_FUNDING_TERMS,
@@ -411,15 +411,16 @@ def run(
                 target = _gap_target(company, all_claims, as_of=as_of, gap_state=gap_state)
                 if target:
                     gap_attempts += 1
+                    diagnostics = {}
                     extra = _gap_fill(meta, company_stub, claims, metric=target,
-                                      llm=llm, keys=keys, cache=cache, now=now)
+                                      llm=llm, keys=keys, cache=cache, now=now, diagnostics=diagnostics)
                     if extra:
                         claims += extra
                         company, all_claims = _reconcile_company(meta, claims, now=now, as_of=as_of)
                     from .. import serving_gate as gate
                     usable = target in company.metrics and not gate.withheld(gate.assess(company, all_claims), target)
                     gap_queue.record(gap_state, company.id, target, as_of,
-                                     "verified" if usable else "no_verified_evidence")
+                                     "verified" if usable else "no_verified_evidence", diagnostics=diagnostics)
                     gap_queue.save(gap_state)
             except Exception as exc:  # noqa: BLE001 — gap-fill is best-effort
                 if target:

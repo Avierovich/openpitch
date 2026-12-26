@@ -16,7 +16,8 @@ def eligible(state: dict, company_id: str, metric: str, as_of: date) -> bool:
     return row.get("next_check", "") <= as_of.isoformat()
 
 
-def record(state: dict, company_id: str, metric: str, as_of: date, outcome: str) -> None:
+def record(state: dict, company_id: str, metric: str, as_of: date, outcome: str,
+           diagnostics: dict | None = None) -> None:
     key = f"{company_id}:{metric}"
     old = state.get(key, {})
     failures = 0 if outcome == "verified" else int(old.get("consecutive_misses", 0)) + 1
@@ -24,6 +25,8 @@ def record(state: dict, company_id: str, metric: str, as_of: date, outcome: str)
     state[key] = {"last_checked": as_of.isoformat(), "outcome": outcome,
                   "consecutive_misses": failures,
                   "next_check": (as_of + timedelta(days=delay)).isoformat()}
+    if diagnostics:
+        state[key]["diagnostics"] = diagnostics
 
 
 def save(state: dict) -> None:

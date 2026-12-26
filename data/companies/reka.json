@@ -1,25 +1,98 @@
 {
-  "id": "reka",
-  "name": "Reka AI",
   "aliases": [],
-  "website": "reka.ai",
   "category": "foundation-model",
-  "subcategory": "multimodal",
-  "specialty": "Multimodal AI models.",
-  "summary": "Reka AI is building advanced AI models capable of understanding and generating multiple types of data, such as text, images, and audio.",
-  "segment": "global",
+  "id": "reka",
   "in_universe": false,
-  "vc_attention_score": 74.5,
-  "universe_rank": 238,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": null,
+    "arr": {
       "as_of": "2025-11-28",
+      "confidence": 0.057,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/reka/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_0d9de881c8"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 10900000.0
+    },
+    "headcount": {
+      "as_of": "2026-07-12",
+      "confidence": 0.225,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/reka/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_c85078e2cf"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 50.0
+    },
+    "revenue_multiple": {
+      "as_of": "2025-11-28",
+      "confidence": 0.028,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/reka/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_0f555973f0"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 91.74
+    },
+    "round_amount": {
+      "as_of": "2025-07-28",
+      "confidence": 0.677,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/reka/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_f2ad439d88",
+        "clm_41ade5dbe0",
+        "clm_6cae908b3e",
+        "clm_5b231fca3e",
+        "clm_23cc7ee889",
+        "clm_717cfab265"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 110000000.0
+    },
+    "valuation": {
+      "as_of": "2025-11-28",
       "confidence": 0.84,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/reka/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_cbaf08acaf",
         "clm_37051fd093",
@@ -31,138 +104,22 @@
         "clm_5a79988700",
         "clm_2f9ffa23bd"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 0.0,
-        "since": "2025-11-28"
-      },
-      "history_ref": "history/reka/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 110000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-07-28",
-      "estimate_type": "consensus",
-      "confidence": 0.822,
-      "supporting_claims": [
-        "clm_806095f144",
-        "clm_f2ad439d88",
-        "clm_38c62e5375",
-        "clm_41ade5dbe0",
-        "clm_6cae908b3e",
-        "clm_5b231fca3e",
-        "clm_72dc1fa01d",
-        "clm_23cc7ee889",
-        "clm_717cfab265"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 110000000.0,
-        "change_pct": -0.0,
-        "since": "2025-07-28"
-      },
-      "history_ref": "history/reka/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 58000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 58000000.0,
-        "high": 110000000.0
-      },
-      "as_of": "2026-06-30",
-      "estimate_type": "reported",
-      "confidence": 0.516,
-      "supporting_claims": [
-        "clm_ceac269ba0"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 58000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-30"
-      },
-      "history_ref": "history/reka/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 50.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-07-12",
-      "estimate_type": "reported",
-      "confidence": 0.225,
-      "supporting_claims": [
-        "clm_c85078e2cf"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 50.0,
-        "change_pct": 0.0,
-        "since": "2026-07-06"
-      },
-      "history_ref": "history/reka/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 10900000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.057,
-      "supporting_claims": [
-        "clm_0d9de881c8"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10900000.0,
-        "change_pct": 0.0,
-        "since": "2025-11-28"
-      },
-      "history_ref": "history/reka/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 91.74,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.028,
-      "supporting_claims": [
-        "drv_0f555973f0"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 91.74,
-        "change_pct": 0.0,
-        "since": "2025-11-28"
-      },
-      "history_ref": "history/reka/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1000000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Reka AI",
+  "quarantined_claims": {
+    "arr": 1,
+    "round_amount": 3,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "Multimodal AI models.",
+  "subcategory": "multimodal",
+  "summary": "Reka AI is building advanced AI models capable of understanding and generating multiple types of data, such as text, images, and audio.",
+  "universe_rank": 238,
+  "vc_attention_score": 74.5,
+  "website": "reka.ai"
 }

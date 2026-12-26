@@ -1,81 +1,42 @@
 {
-  "id": "emerald-ai",
-  "name": "Emerald AI",
   "aliases": [],
-  "website": "emerald.ai",
   "category": "ai-infra",
-  "subcategory": "mlops",
-  "specialty": "AI infrastructure and workload optimization",
-  "summary": "Emerald AI provides infrastructure solutions to optimize performance and resource efficiency for AI workloads.",
-  "segment": "global",
+  "id": "emerald-ai",
   "in_universe": false,
-  "vc_attention_score": 74.6,
-  "universe_rank": 211,
+  "last_updated": "2026-09-12",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": {
-        "low": 1.0,
-        "high": 1.0
-      },
+    "round_amount": {
       "as_of": "2026-08-26",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_0c32456bcc",
-        "clm_4ab476f288",
-        "clm_c3c2adc868",
-        "clm_5ae884bd0c",
-        "clm_b6fe8a0f4c",
-        "clm_bec4d1c869"
-      ],
+      "confidence": 0.501,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/emerald-ai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
+      "estimate_type": "reported",
+      "history_ref": "history/emerald-ai/round_amount.jsonl",
       "metric": "round_amount",
-      "value": 150000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 150000000.0,
-        "high": 150000000.0
-      },
-      "as_of": "2026-08-26",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
+      "range": null,
       "supporting_claims": [
-        "clm_b2644817f8",
-        "clm_ac865a75c2",
-        "clm_ba0df0b93a",
-        "clm_66627cbf8c",
-        "clm_006de53d96",
-        "clm_fbd079f0a8",
         "clm_e2140664f8"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/emerald-ai/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 150000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1043339925.74,
-      "unit": "USD",
-      "range": {
-        "low": 1000000000.0,
-        "high": 1050000000.0
-      },
       "as_of": "2026-08-27",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/emerald-ai/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1050000000.0,
+        "low": 1000000000.0
+      },
       "supporting_claims": [
         "clm_4b0ad14073",
         "clm_9c87b29138",
@@ -90,35 +51,22 @@
         "clm_5d7743b9cc",
         "clm_ee57dbe177"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/emerald-ai/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 150000000.0,
       "unit": "USD",
-      "range": {
-        "low": 150000000.0,
-        "high": 150000000.0
-      },
-      "as_of": "2026-09-10",
-      "estimate_type": "consensus",
-      "confidence": 0.768,
-      "supporting_claims": [
-        "clm_0dd7aefe11",
-        "clm_249df64bde"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/emerald-ai/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1043339925.74
     }
   },
-  "last_updated": "2026-09-12"
+  "name": "Emerald AI",
+  "quarantined_claims": {
+    "latest_round": 6,
+    "round_amount": 6,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI infrastructure and workload optimization",
+  "subcategory": "mlops",
+  "summary": "Emerald AI provides infrastructure solutions to optimize performance and resource efficiency for AI workloads.",
+  "universe_rank": 211,
+  "vc_attention_score": 74.6,
+  "website": "emerald.ai"
 }

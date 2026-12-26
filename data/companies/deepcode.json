@@ -1,53 +1,38 @@
 {
-  "id": "deepcode",
-  "name": "DeepCode",
   "aliases": [],
-  "website": "deepcode.ai",
   "category": "coding-agent",
-  "subcategory": "code-review",
-  "specialty": "AI-powered code analysis and bug detection",
-  "summary": "DeepCode offered AI-driven static code analysis to find bugs and security vulnerabilities in software.",
-  "segment": "global",
+  "id": "deepcode",
   "in_universe": false,
-  "vc_attention_score": 54.6,
-  "universe_rank": 619,
+  "last_updated": "2026-10-15",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 4000000.0,
-      "unit": "USD",
-      "range": null,
+    "round_amount": {
       "as_of": "2019-08-06",
-      "estimate_type": "reported",
-      "confidence": 0.01,
-      "supporting_claims": [
-        "clm_298d0355a0"
-      ],
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/deepcode/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 4000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2019-08-06",
       "estimate_type": "reported",
-      "confidence": 0.0,
+      "history_ref": "history/deepcode/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_2b68595bb9"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepcode/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 4000000.0
     }
   },
-  "last_updated": "2026-10-15"
+  "name": "DeepCode",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI-powered code analysis and bug detection",
+  "subcategory": "code-review",
+  "summary": "DeepCode offered AI-driven static code analysis to find bugs and security vulnerabilities in software.",
+  "universe_rank": 619,
+  "vc_attention_score": 54.6,
+  "website": "deepcode.ai"
 }

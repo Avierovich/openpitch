@@ -1,57 +1,38 @@
 {
-  "id": "hazen-ai",
-  "name": "Hazen.ai",
   "aliases": [],
-  "website": "hazen.ai",
   "category": "vertical-app",
-  "subcategory": null,
-  "specialty": null,
-  "summary": null,
-  "segment": "global",
+  "id": "hazen-ai",
   "in_universe": false,
-  "vc_attention_score": 57.1,
-  "universe_rank": 592,
+  "last_updated": "2026-12-22",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 8000000.0,
-      "unit": "object",
-      "range": {
-        "low": 8000000.0,
-        "high": 8000000.0
-      },
-      "as_of": "2026-12-22",
-      "estimate_type": "consensus",
-      "confidence": 0.769,
-      "supporting_claims": [
-        "clm_73694b15f1",
-        "clm_9d175ed624"
-      ],
+    "round_amount": {
+      "as_of": "2026-12-14",
+      "confidence": 0.514,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/hazen-ai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 8000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-12-14",
       "estimate_type": "reported",
-      "confidence": 0.514,
+      "history_ref": "history/hazen-ai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_a00095af3c"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/hazen-ai/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 8000000.0
     }
   },
-  "last_updated": "2026-12-22"
+  "name": "Hazen.ai",
+  "quarantined_claims": {
+    "latest_round": 2
+  },
+  "segment": "global",
+  "specialty": null,
+  "subcategory": null,
+  "summary": null,
+  "universe_rank": 592,
+  "vc_attention_score": 57.1,
+  "website": "hazen.ai"
 }

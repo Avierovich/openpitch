@@ -1,28 +1,24 @@
 {
-  "id": "anew-labs",
-  "name": "Anew Labs",
   "aliases": [],
-  "website": "anewlabs.com",
   "category": "science",
-  "subcategory": "drug-discovery",
-  "specialty": "AI-driven scientific research and discovery",
-  "summary": "Anew Labs utilizes artificial intelligence and machine learning models to accelerate scientific research and molecular discovery.",
-  "segment": "global",
+  "id": "anew-labs",
   "in_universe": false,
-  "vc_attention_score": 75.9,
-  "universe_rank": 186,
+  "last_updated": "2026-09-19",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 290000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 290000000.0,
-        "high": 290000000.0
-      },
       "as_of": "2026-09-18",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/anew-labs/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 290000000.0,
+        "low": 290000000.0
+      },
       "supporting_claims": [
         "clm_4073da8f28",
         "clm_61eef372ab",
@@ -31,7 +27,6 @@
         "clm_0879f9e307",
         "clm_b12814eb6e",
         "clm_30b359e6c7",
-        "clm_67354046ef",
         "clm_15ac8b30be",
         "clm_0793896ada",
         "clm_de9b0ff832",
@@ -39,24 +34,24 @@
         "clm_a26531f3d8",
         "clm_de9b0ff832"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/anew-labs/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 290000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1500000000.0,
-        "high": 1500000000.0
-      },
       "as_of": "2026-09-18",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/anew-labs/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1500000000.0,
+        "low": 1500000000.0
+      },
       "supporting_claims": [
         "clm_e36983036c",
         "clm_8881b35e83",
@@ -67,13 +62,20 @@
         "clm_d37f5417ef",
         "clm_cff956900d"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/anew-labs/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1500000000.0
     }
   },
-  "last_updated": "2026-09-19"
+  "name": "Anew Labs",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "AI-driven scientific research and discovery",
+  "subcategory": "drug-discovery",
+  "summary": "Anew Labs utilizes artificial intelligence and machine learning models to accelerate scientific research and molecular discovery.",
+  "universe_rank": 186,
+  "vc_attention_score": 75.9,
+  "website": "anewlabs.com"
 }

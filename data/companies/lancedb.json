@@ -1,106 +1,75 @@
 {
-  "id": "lancedb",
-  "name": "LanceDB",
   "aliases": [],
-  "website": "lancedb.com",
   "category": "ai-infra",
-  "subcategory": "vector-db",
-  "specialty": "Open-source vector database.",
-  "summary": "LanceDB is an open-source vector database for building AI applications, focusing on efficient storage and search of embeddings.",
-  "segment": "global",
+  "id": "lancedb",
   "in_universe": false,
-  "vc_attention_score": 61.9,
-  "universe_rank": 499,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 30000000.0,
-      "unit": "USD",
+    "arr": {
+      "as_of": "2025-04-10",
+      "confidence": 0.008,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/lancedb/arr.jsonl",
+      "metric": "arr",
       "range": null,
+      "supporting_claims": [
+        "clm_bfc1d3c205"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 2300000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2025-04-10",
+      "confidence": 0.003,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/lancedb/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_34070d666d"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 2.96
+    },
+    "round_amount": {
       "as_of": "2025-06-24",
-      "estimate_type": "consensus",
       "confidence": 0.245,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/lancedb/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_4506404a3e",
         "clm_5aaa1360ae"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 30000000.0,
-        "change_pct": 0.0,
-        "since": "2025-06-24"
-      },
-      "history_ref": "history/lancedb/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "notable_customers": {
-      "metric": "notable_customers",
-      "value": 1.0,
-      "unit": "list",
-      "range": null,
-      "as_of": "2024-05-15",
-      "estimate_type": "reported",
-      "confidence": 0.043,
-      "supporting_claims": [
-        "clm_87c7153484"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1.0,
-        "change_pct": 0.0,
-        "since": "2024-05-15"
-      },
-      "history_ref": "history/lancedb/notable_customers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 2300000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-04-10",
-      "estimate_type": "reported",
-      "confidence": 0.008,
-      "supporting_claims": [
-        "clm_bfc1d3c205"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2300000.0,
-        "change_pct": 0.0,
-        "since": "2025-04-10"
-      },
-      "history_ref": "history/lancedb/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 2.96,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-04-10",
-      "estimate_type": "reported",
-      "confidence": 0.003,
-      "supporting_claims": [
-        "drv_34070d666d"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2.96,
-        "change_pct": 0.0,
-        "since": "2025-04-10"
-      },
-      "history_ref": "history/lancedb/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 30000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "LanceDB",
+  "quarantined_claims": {
+    "notable_customers": 2
+  },
+  "segment": "global",
+  "specialty": "Open-source vector database.",
+  "subcategory": "vector-db",
+  "summary": "LanceDB is an open-source vector database for building AI applications, focusing on efficient storage and search of embeddings.",
+  "universe_rank": 499,
+  "vc_attention_score": 61.9,
+  "website": "lancedb.com"
 }

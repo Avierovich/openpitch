@@ -1,0 +1,62 @@
+{
+  "company_id": "civitai",
+  "lower_bound_receipts": [
+    "clm_068ab30474"
+  ],
+  "lower_bound_usd": 5100000.0,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": null,
+      "company_id": "civitai",
+      "event_date": null,
+      "id": "fin_337da29f5608cf84",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_2138977e28",
+          "quote": "Civitai Raises $5.1M",
+          "source": {
+            "locator": null,
+            "name": "Voicebot.ai",
+            "published_at": "2023-11-27",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZm1VUE5NY0c4bTdLX1l6dFRxQnZ2dnpXeVVsRzBmLVNUMmlUMXlkeHhCYXZGWF9pTFhtWlBJVTdRSzgxajVmQjlwWHdjcWRTQ2hxQVRTTlVMbGswUDFjVDE2MnluWU5hcUl1eTM1aEUzOW5sUWxCa2hFUUZZVEFtZ0tBV3Y3MFRmOVBkS25qSkVKZw?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2023-11-27",
+      "reported_last": "2023-11-27",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    },
+    {
+      "amount_usd": 5100000.0,
+      "company_id": "civitai",
+      "event_date": null,
+      "id": "fin_ffd23ba7cba20f6d",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": 5100000.0,
+          "claim_id": "clm_068ab30474",
+          "quote": "raised a $5.1 million round in June",
+          "source": {
+            "locator": null,
+            "name": "techcrunch.com",
+            "published_at": "2023-11-14",
+            "type": "news",
+            "url": "https://techcrunch.com/2023/11/14/andreessen-horowitz-backs-civitai-a-generative-ai-content-marketplace-with-millions-of-users/"
+          }
+        }
+      ],
+      "reported_first": "2023-11-14",
+      "reported_last": "2023-11-14",
+      "scope": "primary",
+      "stage": null,
+      "status": "reported_closed"
+    }
+  ]
+}

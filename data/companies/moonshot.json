@@ -1,51 +1,89 @@
 {
-  "id": "moonshot",
-  "name": "Moonshot AI",
   "aliases": [],
-  "website": "moonshot.cn",
   "category": "foundation-model",
-  "subcategory": "llm",
-  "specialty": "AI language model",
-  "summary": "Moonshot is a company that uses AI to develop large language models for various applications.",
-  "segment": "global",
+  "id": "moonshot",
   "in_universe": true,
-  "vc_attention_score": 88.5,
-  "universe_rank": 11,
+  "last_updated": "2026-12-23",
   "metrics": {
     "arr": {
-      "metric": "arr",
-      "value": 300000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-09-02",
-      "estimate_type": "consensus",
       "confidence": 0.284,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/moonshot/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_9dc2fce8f7",
         "clm_a61484dfed"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 200000000.0,
-        "change_pct": 50.0,
-        "since": "2026-05-07"
-      },
-      "history_ref": "history/moonshot/arr.jsonl",
       "unconfirmed": false,
+      "unit": "USD",
+      "value": 300000000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-05-07",
+      "confidence": 0.037,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/moonshot/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_ea7a958eac"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 100.0
+    },
+    "round_amount": {
+      "as_of": "2026-07-30",
+      "confidence": 0.947,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/moonshot/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 3500000000.0,
+        "low": 3500000000.0
+      },
+      "supporting_claims": [
+        "clm_0cc06da7e3",
+        "clm_401c0e9aad",
+        "clm_e6dd35f5b7",
+        "clm_8ef762c213",
+        "clm_2a2422b64a",
+        "clm_8130414f6c",
+        "clm_8642677aca",
+        "clm_632c55a3c1"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 3500000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 49816893333.36,
-      "unit": "USD",
-      "range": {
-        "low": 3500000000.0,
-        "high": 50000000000.0
-      },
       "as_of": "2026-11-16",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/moonshot/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 50000000000.0,
+        "low": 3500000000.0
+      },
       "supporting_claims": [
         "clm_b93abaed45",
         "clm_881c63da7c",
@@ -90,133 +128,23 @@
         "clm_debe537c59",
         "clm_17bb1a2c45"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 33122728077.78,
-        "change_pct": 50.4,
-        "since": "2026-09-29"
-      },
-      "history_ref": "history/moonshot/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3500000000.0,
-      "unit": "object",
-      "range": {
-        "low": 3500000000.0,
-        "high": 3500000000.0
-      },
-      "as_of": "2026-08-07",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_b3a424eb0c",
-        "clm_bf422c51b3",
-        "clm_62bf4d7a68",
-        "clm_0424231d23",
-        "clm_183f1296b5",
-        "clm_044d1b18b8",
-        "clm_eb75d07580",
-        "clm_fb260a2919",
-        "clm_ae728f29c3"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3500000000.0,
-        "change_pct": -0.0,
-        "since": "2026-08-07"
-      },
-      "history_ref": "history/moonshot/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 3500000000.0,
       "unit": "USD",
-      "range": {
-        "low": 2000000000.0,
-        "high": 3500000000.0
-      },
-      "as_of": "2026-07-29",
-      "estimate_type": "consensus",
-      "confidence": 0.939,
-      "supporting_claims": [
-        "clm_da056e95ee",
-        "clm_182894d9c5",
-        "clm_b74a9756f0",
-        "clm_52f6bab356",
-        "clm_e33f8bc73a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-07-29"
-      },
-      "history_ref": "history/moonshot/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 3500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 3500000000.0,
-        "high": 3500000000.0
-      },
-      "as_of": "2026-07-30",
-      "estimate_type": "consensus",
-      "confidence": 0.947,
-      "supporting_claims": [
-        "clm_0cc06da7e3",
-        "clm_401c0e9aad",
-        "clm_e6dd35f5b7",
-        "clm_8ef762c213",
-        "clm_2a2422b64a",
-        "clm_8130414f6c",
-        "clm_8642677aca",
-        "clm_632c55a3c1"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-07-30"
-      },
-      "history_ref": "history/moonshot/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 100.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-05-07",
-      "estimate_type": "reported",
-      "confidence": 0.037,
-      "supporting_claims": [
-        "drv_ea7a958eac"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 175.0,
-        "change_pct": -42.9,
-        "since": "2026-07-30"
-      },
-      "history_ref": "history/moonshot/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 49816893333.36
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Moonshot AI",
+  "quarantined_claims": {
+    "arr": 5,
+    "latest_round": 11,
+    "total_funding": 12,
+    "valuation": 1
+  },
+  "segment": "global",
+  "specialty": "AI language model",
+  "subcategory": "llm",
+  "summary": "Moonshot is a company that uses AI to develop large language models for various applications.",
+  "universe_rank": 11,
+  "vc_attention_score": 88.5,
+  "website": "moonshot.cn"
 }

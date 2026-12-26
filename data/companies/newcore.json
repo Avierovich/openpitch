@@ -1,67 +1,38 @@
 {
-  "id": "newcore",
-  "name": "NewCore",
   "aliases": [],
-  "website": "newcore.ai",
   "category": "ai-agents",
-  "subcategory": "general",
-  "specialty": "AI agents",
-  "summary": "NewCore creates AI-powered agents for various applications, including customer service and automation.",
-  "segment": "global",
+  "id": "newcore",
   "in_universe": false,
-  "vc_attention_score": 70.1,
-  "universe_rank": 290,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 66000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 66000000.0,
-        "high": 66000000.0
-      },
-      "as_of": "2026-06-20",
-      "estimate_type": "consensus",
-      "confidence": 0.91,
-      "supporting_claims": [
-        "clm_2d1ce2a799",
-        "clm_a0c3a92f56",
-        "clm_b80f53ee11",
-        "clm_d418ba1287"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 66000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-20"
-      },
-      "history_ref": "history/newcore/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
-      "metric": "valuation",
-      "value": 300000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-06-15",
-      "estimate_type": "reported",
       "confidence": 0.488,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/newcore/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_717b963516"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 300000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-15"
-      },
-      "history_ref": "history/newcore/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 300000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "NewCore",
+  "quarantined_claims": {
+    "total_funding": 4
+  },
+  "segment": "global",
+  "specialty": "AI agents",
+  "subcategory": "general",
+  "summary": "NewCore creates AI-powered agents for various applications, including customer service and automation.",
+  "universe_rank": 290,
+  "vc_attention_score": 70.1,
+  "website": "newcore.ai"
 }

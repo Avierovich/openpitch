@@ -1,71 +1,75 @@
 {
-  "id": "albedo",
-  "name": "Albedo",
   "aliases": [],
-  "website": "albedo.com",
   "category": "science",
-  "subcategory": "geospatial",
-  "specialty": "High-resolution satellite imagery for Earth observation",
-  "summary": "Albedo develops advanced imaging technology for satellites, offering ultra-high-resolution imagery for detailed Earth observation.",
-  "segment": "global",
+  "id": "albedo",
   "in_universe": false,
-  "vc_attention_score": 67.6,
-  "universe_rank": 328,
+  "last_updated": "2026-08-19",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 97000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-01-23",
-      "estimate_type": "reported",
-      "confidence": 0.145,
-      "supporting_claims": [
-        "clm_3bcf6a5970"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/albedo/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 150000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-04-23",
-      "estimate_type": "reported",
-      "confidence": 0.14,
-      "supporting_claims": [
-        "clm_1cfbf90f6a"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/albedo/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-04-23",
-      "estimate_type": "reported",
       "confidence": 0.098,
+      "confirmed_as_of": "2024-01-23",
+      "confirmed_value": 48000000.0,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/albedo/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_bf0e1f8bbb"
       ],
+      "unconfirmed": true,
+      "unit": "USD",
+      "value": 100000000.0
+    },
+    "total_funding": {
+      "as_of": "2024-01-23",
+      "confidence": 0.145,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/albedo/round_amount.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": 35000000.0,
-      "confirmed_as_of": "2024-01-23"
+      "estimate_type": "reported",
+      "history_ref": "history/albedo/total_funding.jsonl",
+      "metric": "total_funding",
+      "range": null,
+      "supporting_claims": [
+        "clm_3bcf6a5970"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 97000000.0
+    },
+    "valuation": {
+      "as_of": "2025-04-23",
+      "confidence": 0.14,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/albedo/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_1cfbf90f6a"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 150000000.0
     }
   },
-  "last_updated": "2026-08-19"
+  "name": "Albedo",
+  "quarantined_claims": {
+    "round_amount": 1,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "High-resolution satellite imagery for Earth observation",
+  "subcategory": "geospatial",
+  "summary": "Albedo develops advanced imaging technology for satellites, offering ultra-high-resolution imagery for detailed Earth observation.",
+  "universe_rank": 328,
+  "vc_attention_score": 67.6,
+  "website": "albedo.com"
 }

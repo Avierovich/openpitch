@@ -1,53 +1,38 @@
 {
-  "id": "bombora",
-  "name": "Bombora",
   "aliases": [],
-  "website": "bombora.com",
   "category": "enterprise-ai",
-  "subcategory": "sales-cx",
-  "specialty": "B2B intent data for sales and marketing",
-  "summary": "Bombora provides B2B intent data, revealing what companies are actively researching specific topics, empowering sales and marketing teams. It helps businesses identify in-market buyers and personalize outreach efforts.",
-  "segment": "global",
+  "id": "bombora",
   "in_universe": false,
-  "vc_attention_score": 60.4,
-  "universe_rank": 530,
+  "last_updated": "2026-08-19",
   "metrics": {
     "arr": {
-      "metric": "arr",
-      "value": 56000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-08-10",
-      "estimate_type": "reported",
       "confidence": 0.438,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/bombora/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_4c3dededa3"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/bombora/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 20000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-08-10",
-      "estimate_type": "reported",
-      "confidence": 0.467,
-      "supporting_claims": [
-        "clm_c9c5f75b28"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/bombora/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 56000000.0
     }
   },
-  "last_updated": "2026-08-19"
+  "name": "Bombora",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "B2B intent data for sales and marketing",
+  "subcategory": "sales-cx",
+  "summary": "Bombora provides B2B intent data, revealing what companies are actively researching specific topics, empowering sales and marketing teams. It helps businesses identify in-market buyers and personalize outreach efforts.",
+  "universe_rank": 530,
+  "vc_attention_score": 60.4,
+  "website": "bombora.com"
 }

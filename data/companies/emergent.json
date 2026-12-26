@@ -1,28 +1,46 @@
 {
-  "id": "emergent",
-  "name": "Emergent",
   "aliases": [],
-  "website": "emergent.ai",
   "category": "ai-agents",
-  "subcategory": "general",
-  "specialty": "Autonomous multi-agent orchestration and deployment",
-  "summary": "Emergent builds autonomous AI agent frameworks designed to automate multi-step business workflows.",
-  "segment": "global",
+  "id": "emergent",
   "in_universe": false,
-  "vc_attention_score": 75.9,
-  "universe_rank": 189,
+  "last_updated": "2026-09-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1500000000.0,
-        "high": 1500000000.0
-      },
+    "round_amount": {
       "as_of": "2026-07-24",
+      "confidence": 0.542,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/emergent/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 130000000.0,
+        "low": 130000000.0
+      },
+      "supporting_claims": [
+        "clm_1a4f55dfd9",
+        "clm_2b56f08b85"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 130000000.0
+    },
+    "valuation": {
+      "as_of": "2026-07-24",
       "confidence": 0.902,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/emergent/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1500000000.0,
+        "low": 1500000000.0
+      },
       "supporting_claims": [
         "clm_57583323ee",
         "clm_f5be2b5442",
@@ -31,59 +49,20 @@
         "clm_c43c84602d",
         "clm_ae1d220f6c"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/emergent/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": {
-        "low": 3.0,
-        "high": 3.0
-      },
-      "as_of": "2026-07-24",
-      "estimate_type": "consensus",
-      "confidence": 0.788,
-      "supporting_claims": [
-        "clm_28920f4303",
-        "clm_6e6f1ae25e",
-        "clm_ea705a7992",
-        "clm_b44a368110"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/emergent/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 130000000.0,
       "unit": "USD",
-      "range": {
-        "low": 130000000.0,
-        "high": 130000000.0
-      },
-      "as_of": "2026-07-24",
-      "estimate_type": "consensus",
-      "confidence": 0.542,
-      "supporting_claims": [
-        "clm_1a4f55dfd9",
-        "clm_2b56f08b85"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/emergent/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1500000000.0
     }
   },
-  "last_updated": "2026-09-12"
+  "name": "Emergent",
+  "quarantined_claims": {
+    "latest_round": 4
+  },
+  "segment": "global",
+  "specialty": "Autonomous multi-agent orchestration and deployment",
+  "subcategory": "general",
+  "summary": "Emergent builds autonomous AI agent frameworks designed to automate multi-step business workflows.",
+  "universe_rank": 189,
+  "vc_attention_score": 75.9,
+  "website": "emergent.ai"
 }

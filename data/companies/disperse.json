@@ -1,37 +1,39 @@
 {
-  "id": "disperse",
-  "name": "Disperse",
   "aliases": [],
-  "website": "disperse.io",
   "category": "vertical-app",
-  "subcategory": "construction",
-  "specialty": "AI visual progress tracking for construction projects",
-  "summary": "Disperse uses computer vision and AI to track construction site progress visually, helping project managers stay on schedule and budget.",
-  "segment": "global",
+  "id": "disperse",
   "in_universe": false,
-  "vc_attention_score": 59.5,
-  "universe_rank": 557,
+  "last_updated": "2026-09-18",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 15665754.68,
-      "unit": "USD",
-      "range": null,
       "as_of": "2022-09-28",
+      "confidence": 0.02,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.029,
+      "history_ref": "history/disperse/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
-        "clm_f1be766610",
         "clm_55a03237d6",
         "clm_df2f50f302"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/disperse/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 16000000.0
     }
   },
-  "last_updated": "2026-09-18"
+  "name": "Disperse",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "AI visual progress tracking for construction projects",
+  "subcategory": "construction",
+  "summary": "Disperse uses computer vision and AI to track construction site progress visually, helping project managers stay on schedule and budget.",
+  "universe_rank": 557,
+  "vc_attention_score": 59.5,
+  "website": "disperse.io"
 }

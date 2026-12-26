@@ -1,76 +1,61 @@
 {
-  "id": "aurora-solar",
-  "name": "Aurora Solar",
   "aliases": [],
-  "website": "aurorasolar.com",
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "Solar design and sales software",
-  "summary": "Aurora Solar provides a cloud-based platform for solar professionals to design, engineer, and sell photovoltaic systems efficiently.",
-  "segment": "global",
+  "id": "aurora-solar",
   "in_universe": false,
-  "vc_attention_score": 79.4,
-  "universe_rank": 103,
+  "last_updated": "2026-09-27",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 4000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-09-10",
-      "estimate_type": "consensus",
-      "confidence": 0.308,
-      "supporting_claims": [
-        "clm_6930c3159e",
-        "clm_a670989d26"
-      ],
+    "round_amount": {
+      "as_of": "2021-08-12",
+      "confidence": 0.008,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/aurora-solar/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 250000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2021-08-12",
       "estimate_type": "consensus",
-      "confidence": 0.008,
+      "history_ref": "history/aurora-solar/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_b1a5ced8a5",
         "clm_ce8db5be60",
         "clm_18242fce07",
         "clm_f6834bbf24"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/aurora-solar/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 250000000.0
     },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2021-08-12",
-      "estimate_type": "consensus",
-      "confidence": 0.004,
-      "supporting_claims": [
-        "clm_59490678b2",
-        "clm_e9c1cd8619"
-      ],
+    "valuation": {
+      "as_of": "2026-09-10",
+      "confidence": 0.308,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/aurora-solar/latest_round.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/aurora-solar/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_6930c3159e",
+        "clm_a670989d26"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 4000000000.0
     }
   },
-  "last_updated": "2026-09-27"
+  "name": "Aurora Solar",
+  "quarantined_claims": {
+    "arr": 1,
+    "latest_round": 2
+  },
+  "segment": "global",
+  "specialty": "Solar design and sales software",
+  "subcategory": "other",
+  "summary": "Aurora Solar provides a cloud-based platform for solar professionals to design, engineer, and sell photovoltaic systems efficiently.",
+  "universe_rank": 103,
+  "vc_attention_score": 79.4,
+  "website": "aurorasolar.com"
 }

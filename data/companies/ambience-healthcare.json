@@ -1,131 +1,98 @@
 {
-  "id": "ambience-healthcare",
-  "name": "Ambience Healthcare",
   "aliases": [],
-  "website": "ambiencehealthcare.com",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "AI medical scribe for clinical documentation",
-  "summary": "Ambience Healthcare builds an operating system for clinical documentation, leveraging AI medical scribes to generate notes, visit summaries, and billing codes.",
-  "segment": "global",
+  "id": "ambience-healthcare",
   "in_universe": false,
-  "vc_attention_score": 74.7,
-  "universe_rank": 210,
+  "last_updated": "2026-09-01",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 1058828636.82,
-      "unit": "USD",
-      "range": null,
+    "arr": {
       "as_of": "2025-11-28",
+      "confidence": 0.052,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/ambience-healthcare/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_5e535468c1"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 64100000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2025-11-28",
+      "confidence": 0.025,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/ambience-healthcare/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_243963abd6"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 19.5
+    },
+    "round_amount": {
+      "as_of": "2025-07-29",
+      "confidence": 0.44,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/ambience-healthcare/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_6ae941f8d0",
+        "clm_3462347d2a",
+        "clm_e2fba9490c"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 243000000.0
+    },
+    "valuation": {
+      "as_of": "2025-11-28",
       "confidence": 0.565,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/ambience-healthcare/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_64af27b881",
         "clm_f8b58c877e",
         "clm_04c41bd48f",
         "clm_848cd00a93"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/ambience-healthcare/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 243000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-07-29",
-      "estimate_type": "consensus",
-      "confidence": 0.44,
-      "supporting_claims": [
-        "clm_6ae941f8d0",
-        "clm_3462347d2a",
-        "clm_e2fba9490c"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/ambience-healthcare/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-07-29",
-      "estimate_type": "consensus",
-      "confidence": 0.321,
-      "supporting_claims": [
-        "clm_d796e628e3",
-        "clm_f75246387f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/ambience-healthcare/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 243000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-07-30",
-      "estimate_type": "reported",
-      "confidence": 0.304,
-      "supporting_claims": [
-        "clm_1524c97620"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/ambience-healthcare/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 64100000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.052,
-      "supporting_claims": [
-        "clm_5e535468c1"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/ambience-healthcare/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 19.5,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.025,
-      "supporting_claims": [
-        "drv_243963abd6"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/ambience-healthcare/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1058828636.82
     }
   },
-  "last_updated": "2026-09-01"
+  "name": "Ambience Healthcare",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI medical scribe for clinical documentation",
+  "subcategory": "healthcare",
+  "summary": "Ambience Healthcare builds an operating system for clinical documentation, leveraging AI medical scribes to generate notes, visit summaries, and billing codes.",
+  "universe_rank": 210,
+  "vc_attention_score": 74.7,
+  "website": "ambiencehealthcare.com"
 }

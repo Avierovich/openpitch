@@ -1,87 +1,78 @@
 {
-  "id": "chime",
-  "name": "Chime",
   "aliases": [],
-  "website": "chime.com",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "Mobile banking",
-  "summary": "Chime offers a mobile banking platform that provides fee-free checking and savings accounts, as well as access to credit and other financial services.",
-  "segment": "global",
+  "id": "chime",
   "in_universe": false,
-  "vc_attention_score": 82.9,
-  "universe_rank": 52,
+  "last_updated": "2026-10-16",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 10376944456.51,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-09-17",
+    "revenue_growth": {
+      "as_of": "2026-02-14",
+      "confidence": 0.114,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/chime/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_72f77ecfb8",
+        "clm_2011102552"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 29.0
+    },
+    "round_amount": {
+      "as_of": "2025-06-12",
+      "confidence": 0.098,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/chime/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_8a0f993092"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 864000000.0
+    },
+    "valuation": {
+      "as_of": "2026-09-17",
       "confidence": 0.464,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/chime/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_ac53f59eb1",
         "clm_aa06aaa6ce",
         "clm_8a750fc1f0",
         "clm_f8406624e1"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 18400000000.0,
-        "change_pct": -43.6,
-        "since": "2025-06-12"
-      },
-      "history_ref": "history/chime/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 29.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-02-14",
-      "estimate_type": "consensus",
-      "confidence": 0.114,
-      "supporting_claims": [
-        "clm_72f77ecfb8",
-        "clm_2011102552"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 29.0,
-        "change_pct": -0.0,
-        "since": "2026-02-14"
-      },
-      "history_ref": "history/chime/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 590000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-09-09",
-      "estimate_type": "reported",
-      "confidence": 0.339,
-      "supporting_claims": [
-        "clm_62d3dd505e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 590000000.0,
-        "change_pct": 0.0,
-        "since": "2026-09-09"
-      },
-      "history_ref": "history/chime/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 10376944456.51
     }
   },
-  "last_updated": "2026-10-16"
+  "name": "Chime",
+  "quarantined_claims": {
+    "round_amount": 3
+  },
+  "segment": "global",
+  "specialty": "Mobile banking",
+  "subcategory": "finance",
+  "summary": "Chime offers a mobile banking platform that provides fee-free checking and savings accounts, as well as access to credit and other financial services.",
+  "universe_rank": 52,
+  "vc_attention_score": 82.9,
+  "website": "chime.com"
 }

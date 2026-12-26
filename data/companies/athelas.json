@@ -1,55 +1,39 @@
 {
-  "id": "athelas",
-  "name": "Athelas",
   "aliases": [],
-  "website": "athelas.com",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "AI healthcare automation and remote patient monitoring",
-  "summary": "Athelas builds AI tools that automate revenue cycle management, clinical documentation, and remote patient monitoring for healthcare providers.",
-  "segment": "global",
+  "id": "athelas",
   "in_universe": false,
-  "vc_attention_score": 75.9,
-  "universe_rank": 187,
+  "last_updated": "2026-09-26",
   "metrics": {
     "valuation": {
-      "metric": "valuation",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2022-02-02",
-      "estimate_type": "consensus",
       "confidence": 0.007,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/athelas/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_be4607b46a",
         "clm_30431cbd7e"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/athelas/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 132000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2022-02-01",
-      "estimate_type": "consensus",
-      "confidence": 0.072,
-      "supporting_claims": [
-        "clm_e91b3367c4",
-        "clm_88b278069b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/athelas/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1500000000.0
     }
   },
-  "last_updated": "2026-09-26"
+  "name": "Athelas",
+  "quarantined_claims": {
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI healthcare automation and remote patient monitoring",
+  "subcategory": "healthcare",
+  "summary": "Athelas builds AI tools that automate revenue cycle management, clinical documentation, and remote patient monitoring for healthcare providers.",
+  "universe_rank": 187,
+  "vc_attention_score": 75.9,
+  "website": "athelas.com"
 }

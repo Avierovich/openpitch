@@ -1,64 +1,51 @@
 {
-  "id": "project-prometheus",
-  "name": "Project Prometheus",
   "aliases": [],
-  "website": "",
   "category": "foundation-model",
-  "subcategory": "llm",
-  "specialty": "AI language model",
-  "summary": "Project Prometheus is a company that uses AI to develop large language models for various applications.",
-  "segment": "global",
+  "id": "project-prometheus",
   "in_universe": true,
-  "vc_attention_score": 87.6,
-  "universe_rank": 13,
+  "last_updated": "2026-12-23",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 10000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 10000000000.0,
-        "high": 12000000000.0
-      },
-      "as_of": "2026-05-18",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_baac1e6419",
-        "clm_13d3e80da7",
-        "clm_ba74299caf",
-        "clm_63177445ff",
-        "clm_6a81474b64",
-        "clm_af499f59e7",
-        "clm_ace6101b80",
-        "clm_07099ff829",
-        "clm_ec9486d32c",
-        "clm_dbf86b40b1",
-        "clm_8d6009e913",
-        "clm_bca7f1eed2"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-05-18"
-      },
-      "history_ref": "history/project-prometheus/total_funding.jsonl",
-      "unconfirmed": false,
+    "round_amount": {
+      "as_of": "2026-04-22",
+      "confidence": 0.776,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/project-prometheus/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_de986f3d2f",
+        "clm_78598bb8bb",
+        "clm_ff78d08741",
+        "clm_5c4ecd6783",
+        "clm_3ad01abbbb",
+        "clm_9ba3a44ab9",
+        "clm_d16d4957eb",
+        "clm_02244a5d41",
+        "clm_27eaa3016a",
+        "clm_714de21e2e"
+      ],
+      "unconfirmed": true,
+      "unit": "USD",
+      "value": 10000000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 38829885980.53,
-      "unit": "USD",
-      "range": {
-        "low": 41000000000.0,
-        "high": 41000000000.0
-      },
       "as_of": "2026-08-18",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/project-prometheus/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 41000000000.0,
+        "low": 41000000000.0
+      },
       "supporting_claims": [
         "clm_6c7333dd3f",
         "clm_d9f2dbebdb",
@@ -99,74 +86,22 @@
         "clm_1d5b3e28b1",
         "clm_b0c5083d30"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 38865017863.26,
-        "change_pct": -0.1,
-        "since": "2026-08-18"
-      },
-      "history_ref": "history/project-prometheus/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 10000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-04-24",
-      "estimate_type": "consensus",
-      "confidence": 0.878,
-      "supporting_claims": [
-        "clm_de986f3d2f",
-        "clm_78598bb8bb",
-        "clm_ff78d08741",
-        "clm_5c4ecd6783",
-        "clm_3ad01abbbb",
-        "clm_eccf53003d",
-        "clm_dd02e8d9e1",
-        "clm_9ba3a44ab9",
-        "clm_d16d4957eb",
-        "clm_02244a5d41",
-        "clm_7de07e1912",
-        "clm_27eaa3016a",
-        "clm_714de21e2e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-24"
-      },
-      "history_ref": "history/project-prometheus/round_amount.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 10000000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-04-24",
-      "estimate_type": "consensus",
-      "confidence": 0.465,
-      "supporting_claims": [
-        "clm_405b686728",
-        "clm_e4783d4a69"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-24"
-      },
-      "history_ref": "history/project-prometheus/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 38829885980.53
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Project Prometheus",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "round_amount": 3,
+    "total_funding": 19
+  },
+  "segment": "global",
+  "specialty": "AI language model",
+  "subcategory": "llm",
+  "summary": "Project Prometheus is a company that uses AI to develop large language models for various applications.",
+  "universe_rank": 13,
+  "vc_attention_score": 87.6,
+  "website": ""
 }

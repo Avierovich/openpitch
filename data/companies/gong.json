@@ -1,71 +1,72 @@
 {
-  "id": "gong",
-  "name": "Gong",
   "aliases": [],
-  "website": "gong.ioᎵ, it's a",
   "category": "enterprise-ai",
-  "subcategory": "sales-cx",
-  "specialty": "Revenue intelligence platform for sales teams",
-  "summary": "Gong provides a revenue intelligence platform that uses AI to analyze customer interactions across various channels. It gives sales teams insights to improve win rates, forecast accurately, and coach reps effectively.",
-  "segment": "global",
+  "id": "gong",
   "in_universe": false,
-  "vc_attention_score": 79.9,
-  "universe_rank": 97,
+  "last_updated": "2026-09-16",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 4500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-17",
-      "estimate_type": "reported",
-      "confidence": 0.137,
-      "supporting_claims": [
-        "clm_4923ded245"
-      ],
+    "arr": {
+      "as_of": "2025-03-05",
+      "confidence": 0.005,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/gong/valuation.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 300000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-03-05",
       "estimate_type": "reported",
-      "confidence": 0.005,
+      "history_ref": "history/gong/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_9f57def5c3"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/gong/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 300000000.0
     },
     "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 15.0,
-      "unit": "x",
-      "range": null,
       "as_of": "2025-11-17",
-      "estimate_type": "reported",
       "confidence": 0.012,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/gong/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
       "supporting_claims": [
         "drv_fb4a75b3f2"
       ],
+      "unconfirmed": true,
+      "unit": "x",
+      "value": 15.0
+    },
+    "valuation": {
+      "as_of": "2025-11-17",
+      "confidence": 0.137,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/gong/revenue_multiple.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/gong/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_4923ded245"
+      ],
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 4500000000.0
     }
   },
-  "last_updated": "2026-09-16"
+  "name": "Gong",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Revenue intelligence platform for sales teams",
+  "subcategory": "sales-cx",
+  "summary": "Gong provides a revenue intelligence platform that uses AI to analyze customer interactions across various channels. It gives sales teams insights to improve win rates, forecast accurately, and coach reps effectively.",
+  "universe_rank": 97,
+  "vc_attention_score": 79.9,
+  "website": "gong.io\u13b5, it's a"
 }

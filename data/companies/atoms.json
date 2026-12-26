@@ -1,81 +1,56 @@
 {
-  "id": "atoms",
-  "name": "Atoms",
   "aliases": [],
-  "website": "atoms.ai",
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "AI workspace and task automation",
-  "summary": "Atoms provides AI-driven automation and software tools for streamlined organizational workflows.",
-  "segment": "global",
+  "id": "atoms",
   "in_universe": false,
-  "vc_attention_score": 76.4,
-  "universe_rank": 179,
+  "last_updated": "2026-09-13",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1700000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1200000000.0,
-        "high": 1700000000.0
-      },
-      "as_of": "2026-07-30",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_c87eef62f9",
-        "clm_4227c3efbc",
-        "clm_82d9681ddb",
-        "clm_2b5c848e28",
-        "clm_ae55a7b6e7",
-        "clm_f7aae61d2f",
-        "clm_d598a7d783",
-        "clm_4a7b54c52d"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/atoms/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1700000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-07-23",
-      "estimate_type": "reported",
-      "confidence": 0.325,
-      "supporting_claims": [
-        "clm_6dd5c5486d"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/atoms/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "headcount": {
-      "metric": "headcount",
-      "value": 1000.0,
-      "unit": "count",
-      "range": null,
       "as_of": "2026-03-13",
-      "estimate_type": "reported",
       "confidence": 0.206,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/atoms/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
       "supporting_claims": [
         "clm_4292278216"
       ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 1000.0
+    },
+    "round_amount": {
+      "as_of": "2026-07-23",
+      "confidence": 0.325,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/atoms/headcount.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/atoms/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_6dd5c5486d"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1700000000.0
     }
   },
-  "last_updated": "2026-09-13"
+  "name": "Atoms",
+  "quarantined_claims": {
+    "total_funding": 9
+  },
+  "segment": "global",
+  "specialty": "AI workspace and task automation",
+  "subcategory": "other",
+  "summary": "Atoms provides AI-driven automation and software tools for streamlined organizational workflows.",
+  "universe_rank": 179,
+  "vc_attention_score": 76.4,
+  "website": "atoms.ai"
 }

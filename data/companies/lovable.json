@@ -1,28 +1,98 @@
 {
-  "id": "lovable",
-  "name": "Lovable",
   "aliases": [],
-  "website": "lovable.ai",
   "category": "coding-agent",
-  "subcategory": "code-generation",
-  "specialty": "AI coding",
-  "summary": "Lovable provides AI-powered coding tools, including code generation and review capabilities.",
-  "segment": "global",
+  "id": "lovable",
   "in_universe": true,
-  "vc_attention_score": 83.7,
-  "universe_rank": 40,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 400000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 400000000.0,
-        "high": 400000000.0
-      },
-      "as_of": "2026-08-18",
+    "arr": {
+      "as_of": "2026-08-12",
+      "confidence": 0.347,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/lovable/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_a57c1bd117",
+        "clm_6d7179c122",
+        "clm_d507a6647e"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 500000000.0
+    },
+    "headcount": {
+      "as_of": "2026-06-13",
+      "confidence": 0.179,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/lovable/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_5d2e19603f"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 200.0
+    },
+    "latest_round": {
+      "as_of": "2025-12-18",
+      "confidence": 0.217,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/lovable/latest_round.jsonl",
+      "metric": "latest_round",
+      "range": null,
+      "supporting_claims": [
+        "clm_36f18e261a"
+      ],
+      "unconfirmed": false,
+      "unit": "object",
+      "value": "Series B"
+    },
+    "revenue_multiple": {
+      "as_of": "2026-08-12",
+      "confidence": 0.083,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/lovable/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_3e4daf20c1"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 26.6
+    },
+    "round_amount": {
+      "as_of": "2026-08-18",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/lovable/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 400000000.0,
+        "low": 400000000.0
+      },
       "supporting_claims": [
         "clm_f375930e8b",
         "clm_c5e1a27430",
@@ -35,51 +105,42 @@
         "clm_7070b304b4",
         "clm_46e9c24f4e",
         "clm_b82f2b5892",
-        "clm_61a998e28e",
         "clm_f1a5617fa7",
         "clm_0e492b2bc3",
         "clm_76b4c4d25e",
-        "clm_90c94a8ec0",
-        "clm_8dec5dae3b",
         "clm_504e034726",
         "clm_20063a5cde",
         "clm_4e46a6db0c",
         "clm_ca788d5a1c",
         "clm_2879aaafbf",
         "clm_a712aa56b0",
-        "clm_685c1ae701",
         "clm_4bc2ac8c81",
         "clm_54a394b4f9",
         "clm_20213046c6",
         "clm_00bc6bd6ca",
         "clm_9ecaee04d2",
-        "clm_edc6d14232",
         "clm_99792263c3",
         "clm_1061da8ee1",
         "clm_34d5088b5e"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 400000000.0,
-        "change_pct": -0.0,
-        "since": "2026-08-12"
-      },
-      "history_ref": "history/lovable/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 400000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 13222383304.56,
-      "unit": "USD",
-      "range": {
-        "low": 12000000000.0,
-        "high": 13300000000.0
-      },
       "as_of": "2026-08-18",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/lovable/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 13300000000.0,
+        "low": 12000000000.0
+      },
       "supporting_claims": [
         "clm_bee4e74405",
         "clm_573af71bf5",
@@ -139,160 +200,23 @@
         "clm_fad555d3ae",
         "clm_bf4125f4a4"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 13222383304.56,
-        "change_pct": -0.0,
-        "since": "2026-08-18"
-      },
-      "history_ref": "history/lovable/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 400000000.0,
       "unit": "USD",
-      "range": {
-        "low": 400000000.0,
-        "high": 400000000.0
-      },
-      "as_of": "2026-08-18",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_239b276a33",
-        "clm_f8f6a06719",
-        "clm_70ba37f022",
-        "clm_a43fbb3c39",
-        "clm_b063360724",
-        "clm_a58eb1de89",
-        "clm_552e57325e",
-        "clm_eb6f0eafc4",
-        "clm_244dededf7",
-        "clm_115e42677a",
-        "clm_46428bc48a",
-        "clm_2f2c805d4e",
-        "clm_7e8dfba44f",
-        "clm_13b3281ef4",
-        "clm_d8bed84e1e",
-        "clm_fd8303b6c5"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 400000000.0,
-        "change_pct": -0.0,
-        "since": "2026-08-18"
-      },
-      "history_ref": "history/lovable/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": {
-        "low": 3.0,
-        "high": 400000000.0
-      },
-      "as_of": "2026-08-13",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_2f26a17f73",
-        "clm_da65c514e2",
-        "clm_e6b0119d11",
-        "clm_be100fe2d2",
-        "clm_cb11f113bd",
-        "clm_5b0b51b69e",
-        "clm_b0b2d35fcf",
-        "clm_f8823723be",
-        "clm_938f5de4f5",
-        "clm_b1d39d62f3",
-        "clm_3934de6384"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 3.0,
-        "change_pct": 0.0,
-        "since": "2026-08-13"
-      },
-      "history_ref": "history/lovable/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-08-12",
-      "estimate_type": "consensus",
-      "confidence": 0.347,
-      "supporting_claims": [
-        "clm_a57c1bd117",
-        "clm_6d7179c122",
-        "clm_d507a6647e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": -0.0,
-        "since": "2026-08-12"
-      },
-      "history_ref": "history/lovable/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 200.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-06-13",
-      "estimate_type": "reported",
-      "confidence": 0.179,
-      "supporting_claims": [
-        "clm_5d2e19603f"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 200.0,
-        "change_pct": 0.0,
-        "since": "2026-06-13"
-      },
-      "history_ref": "history/lovable/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 26.6,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-08-12",
-      "estimate_type": "reported",
-      "confidence": 0.083,
-      "supporting_claims": [
-        "drv_3e4daf20c1"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 26.6,
-        "change_pct": 0.0,
-        "since": "2026-08-12"
-      },
-      "history_ref": "history/lovable/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 13222383304.56
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Lovable",
+  "quarantined_claims": {
+    "arr": 3,
+    "latest_round": 18,
+    "round_amount": 6,
+    "total_funding": 16
+  },
+  "segment": "global",
+  "specialty": "AI coding",
+  "subcategory": "code-generation",
+  "summary": "Lovable provides AI-powered coding tools, including code generation and review capabilities.",
+  "universe_rank": 40,
+  "vc_attention_score": 83.7,
+  "website": "lovable.ai"
 }

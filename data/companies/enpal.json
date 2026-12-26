@@ -1,131 +1,97 @@
 {
-  "id": "enpal",
-  "name": "Enpal",
   "aliases": [],
-  "website": "enpal.de",
   "category": "science",
-  "subcategory": "climate-energy",
-  "specialty": "Smart solar and green energy management",
-  "summary": "Enpal provides residential solar energy systems and smart management software to transition homes to clean energy.",
-  "segment": "global",
+  "id": "enpal",
   "in_universe": false,
-  "vc_attention_score": 77.6,
-  "universe_rank": 153,
+  "last_updated": "2026-09-24",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 2400000000.0,
-      "unit": "USD",
-      "range": null,
+    "arr": {
       "as_of": "2025-07-21",
-      "estimate_type": "consensus",
+      "confidence": 0.01,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/enpal/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_968dd17070"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 893000000.0
+    },
+    "headcount": {
+      "as_of": "2026-09-24",
+      "confidence": 0.438,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/enpal/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_50635c478f",
+        "clm_50635c478f"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 3000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2025-07-21",
+      "confidence": 0.004,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/enpal/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_c966c260d1"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 2.69
+    },
+    "valuation": {
+      "as_of": "2025-07-21",
       "confidence": 0.13,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/enpal/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_8ed2e3f806",
         "clm_d8bb094b80",
         "clm_a82b1ff783"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/enpal/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 3000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-09-24",
-      "estimate_type": "reported",
-      "confidence": 0.438,
-      "supporting_claims": [
-        "clm_50635c478f",
-        "clm_50635c478f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/enpal/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 226064216.15,
       "unit": "USD",
-      "range": null,
-      "as_of": "2023-01-20",
-      "estimate_type": "consensus",
-      "confidence": 0.028,
-      "supporting_claims": [
-        "clm_296364a539",
-        "clm_28a679e81a",
-        "clm_6b26397d6f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/enpal/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 893704282.1,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-07-21",
-      "estimate_type": "consensus",
-      "confidence": 0.011,
-      "supporting_claims": [
-        "clm_968dd17070",
-        "clm_2a67025c1a"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/enpal/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 367000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-07-30",
-      "estimate_type": "reported",
-      "confidence": 0.322,
-      "supporting_claims": [
-        "clm_0d7becfc35"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/enpal/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 2.69,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-07-21",
-      "estimate_type": "reported",
-      "confidence": 0.004,
-      "supporting_claims": [
-        "drv_c966c260d1"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/enpal/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 2400000000.0
     }
   },
-  "last_updated": "2026-09-24"
+  "name": "Enpal",
+  "quarantined_claims": {
+    "arr": 1,
+    "latest_round": 2,
+    "round_amount": 5
+  },
+  "segment": "global",
+  "specialty": "Smart solar and green energy management",
+  "subcategory": "climate-energy",
+  "summary": "Enpal provides residential solar energy systems and smart management software to transition homes to clean energy.",
+  "universe_rank": 153,
+  "vc_attention_score": 77.6,
+  "website": "enpal.de"
 }

@@ -1,132 +1,80 @@
 {
-  "id": "decagon",
-  "name": "Decagon",
   "aliases": [],
-  "website": "decagon.ai",
   "category": "ai-agents",
-  "subcategory": "general",
-  "specialty": "AI agents for business processes.",
-  "summary": "Decagon creates AI agents focused on automating complex business processes and workflows for enterprises.",
-  "segment": "global",
+  "id": "decagon",
   "in_universe": false,
-  "vc_attention_score": 79.9,
-  "universe_rank": 96,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 4500000000.0,
+    "arr": {
+      "as_of": "2025-09-19",
+      "confidence": 0.051,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/decagon/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_8a2441dff9"
+      ],
+      "unconfirmed": false,
       "unit": "USD",
-      "range": {
-        "low": 4500000000.0,
-        "high": 4500000000.0
-      },
+      "value": 50000000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2025-09-19",
+      "confidence": 0.028,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/decagon/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_c77657c866"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 30.0
+    },
+    "valuation": {
       "as_of": "2026-03-04",
-      "estimate_type": "consensus",
       "confidence": 0.72,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/decagon/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 4500000000.0,
+        "low": 4500000000.0
+      },
       "supporting_claims": [
         "clm_7ee315f185",
         "clm_bb611f5905",
         "clm_2811915f37"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-03-04"
-      },
-      "history_ref": "history/decagon/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 250000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-01-29",
-      "estimate_type": "reported",
-      "confidence": 0.335,
-      "supporting_claims": [
-        "clm_9f13737821"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 250000000.0,
-        "change_pct": 0.0,
-        "since": "2026-01-29"
-      },
-      "history_ref": "history/decagon/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 50000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-09-19",
-      "estimate_type": "reported",
-      "confidence": 0.051,
-      "supporting_claims": [
-        "clm_8a2441dff9"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 50000000.0,
-        "change_pct": 0.0,
-        "since": "2025-09-19"
-      },
-      "history_ref": "history/decagon/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 230000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-09-19",
-      "estimate_type": "reported",
-      "confidence": 0.4,
-      "supporting_claims": [
-        "clm_2e4eac4efc"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 230000000.0,
-        "change_pct": 0.0,
-        "since": "2025-09-19"
-      },
-      "history_ref": "history/decagon/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 30.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-09-19",
-      "estimate_type": "reported",
-      "confidence": 0.028,
-      "supporting_claims": [
-        "drv_c77657c866"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 30.0,
-        "change_pct": 0.0,
-        "since": "2025-09-19"
-      },
-      "history_ref": "history/decagon/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 4500000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Decagon",
+  "quarantined_claims": {
+    "round_amount": 1,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI agents for business processes.",
+  "subcategory": "general",
+  "summary": "Decagon creates AI agents focused on automating complex business processes and workflows for enterprises.",
+  "universe_rank": 96,
+  "vc_attention_score": 79.9,
+  "website": "decagon.ai"
 }

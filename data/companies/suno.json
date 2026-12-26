@@ -1,66 +1,43 @@
 {
-  "id": "suno",
-  "name": "Suno",
   "aliases": [],
-  "website": "suno.com",
   "category": "generative-media",
-  "subcategory": "music",
-  "specialty": "AI music generation.",
-  "summary": "Suno uses AI to generate original music, including vocals and instrumentation, from simple text prompts.",
-  "segment": "global",
+  "id": "suno",
   "in_universe": false,
-  "vc_attention_score": 80.5,
-  "universe_rank": 81,
+  "last_updated": "2026-07-12",
   "metrics": {
     "valuation": {
-      "metric": "valuation",
-      "value": 5400000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 5400000000.0,
-        "high": 5400000000.0
-      },
       "as_of": "2026-06-04",
-      "estimate_type": "consensus",
       "confidence": 0.853,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/suno/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 5400000000.0,
+        "low": 5400000000.0
+      },
       "supporting_claims": [
         "clm_7881daeb87",
         "clm_2944b34f58",
         "clm_95602c3621"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 5400000000.0,
-        "change_pct": -0.0,
-        "since": "2026-06-04"
-      },
-      "history_ref": "history/suno/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 400000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-06-03",
-      "estimate_type": "reported",
-      "confidence": 0.472,
-      "supporting_claims": [
-        "clm_8ba06f37a0"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 400000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-03"
-      },
-      "history_ref": "history/suno/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 5400000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Suno",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "AI music generation.",
+  "subcategory": "music",
+  "summary": "Suno uses AI to generate original music, including vocals and instrumentation, from simple text prompts.",
+  "universe_rank": 81,
+  "vc_attention_score": 80.5,
+  "website": "suno.com"
 }

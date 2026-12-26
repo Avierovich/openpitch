@@ -1,55 +1,41 @@
 {
-  "id": "climeworks",
-  "name": "Climeworks",
   "aliases": [],
-  "website": "climeworks.com",
   "category": "science",
-  "subcategory": "climate-energy",
-  "specialty": "Direct air capture carbon removal technology",
-  "summary": "Climeworks develops direct air capture technology powered by clean energy to remove carbon dioxide directly from the atmosphere.",
-  "segment": "global",
+  "id": "climeworks",
   "in_universe": false,
-  "vc_attention_score": 74.5,
-  "universe_rank": 222,
+  "last_updated": "2026-09-17",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 162000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-07-10",
-      "estimate_type": "consensus",
       "confidence": 0.402,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/climeworks/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_11e1225b6b",
         "clm_d2eeca34b2",
         "clm_d1122a5128"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/climeworks/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-07-02",
-      "estimate_type": "reported",
-      "confidence": 0.244,
-      "supporting_claims": [
-        "clm_d3aeb42826"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/climeworks/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 162000000.0
     }
   },
-  "last_updated": "2026-09-17"
+  "name": "Climeworks",
+  "quarantined_claims": {
+    "round_amount": 2,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Direct air capture carbon removal technology",
+  "subcategory": "climate-energy",
+  "summary": "Climeworks develops direct air capture technology powered by clean energy to remove carbon dioxide directly from the atmosphere.",
+  "universe_rank": 222,
+  "vc_attention_score": 74.5,
+  "website": "climeworks.com"
 }

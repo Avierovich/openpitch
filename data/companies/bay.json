@@ -1,80 +1,57 @@
 {
-  "id": "bay",
-  "name": "Bay",
   "aliases": [],
-  "website": "baysec.ai",
   "category": "ai-agents",
-  "subcategory": "agent-security",
-  "specialty": "AI agent application security",
-  "summary": "Bay provides security infrastructure to monitor, defend, and control autonomous AI agents against vulnerabilities and exploits.",
-  "segment": "global",
+  "id": "bay",
   "in_universe": false,
-  "vc_attention_score": 63.7,
-  "universe_rank": 428,
+  "last_updated": "2026-11-13",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 50000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 37000000.0,
-        "high": 50000000.0
-      },
-      "as_of": "2026-11-12",
-      "estimate_type": "consensus",
-      "confidence": 0.962,
-      "supporting_claims": [
-        "clm_4c1afc18bf",
-        "clm_6c626ce8ee",
-        "clm_9e1099e56e",
-        "clm_4aaa28d5e9",
-        "clm_21de1e9aaa",
-        "clm_16e2a40e51",
-        "clm_a078f86fb5"
-      ],
+    "round_amount": {
+      "as_of": "2026-11-10",
+      "confidence": 0.372,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/bay/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 37000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-11-10",
       "estimate_type": "reported",
-      "confidence": 0.372,
+      "history_ref": "history/bay/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_33d2391e15"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/bay/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 37000000.0
     },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": null,
+    "total_funding": {
       "as_of": "2026-11-10",
-      "estimate_type": "reported",
-      "confidence": 0.372,
-      "supporting_claims": [
-        "clm_dd5043c64c"
-      ],
+      "confidence": 0.373,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/bay/latest_round.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/bay/total_funding.jsonl",
+      "metric": "total_funding",
+      "range": null,
+      "supporting_claims": [
+        "clm_4aaa28d5e9"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 50000000.0
     }
   },
-  "last_updated": "2026-11-13"
+  "name": "Bay",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "total_funding": 7
+  },
+  "segment": "global",
+  "specialty": "AI agent application security",
+  "subcategory": "agent-security",
+  "summary": "Bay provides security infrastructure to monitor, defend, and control autonomous AI agents against vulnerabilities and exploits.",
+  "universe_rank": 428,
+  "vc_attention_score": 63.7,
+  "website": "baysec.ai"
 }

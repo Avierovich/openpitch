@@ -1,58 +1,46 @@
 {
-  "id": "flapping-airplanes",
-  "name": "Flapping Airplanes",
   "aliases": [],
-  "website": "flappingairplanes.com",
   "category": "robotics",
-  "subcategory": "drones",
-  "specialty": "Biomimetic flapping-wing micro drones",
-  "summary": "Flapping Airplanes designs and develops bio-inspired flapping-wing drones and aerial robotics for aerodynamic research and surveillance applications.",
-  "segment": "global",
+  "id": "flapping-airplanes",
   "in_universe": false,
-  "vc_attention_score": 80.9,
-  "universe_rank": 76,
+  "last_updated": "2026-10-27",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1000000000.0,
-        "high": 1000000000.0
-      },
-      "as_of": "2026-10-23",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_2393c44c96",
-        "clm_e6eaa90713",
-        "clm_395c986305",
-        "clm_7ebbf7a8e8",
-        "clm_c8ddfb7825",
-        "clm_219cee248c",
-        "clm_fd512c49c0",
-        "clm_4240620254",
-        "clm_e65ccae788",
-        "clm_17175e422c"
-      ],
+    "round_amount": {
+      "as_of": "2026-10-26",
+      "confidence": 0.77,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/flapping-airplanes/total_funding.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/flapping-airplanes/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 1000000000.0,
+        "low": 1000000000.0
+      },
+      "supporting_claims": [
+        "clm_dd2cdeac21",
+        "clm_eca83f7f60"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1000000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 5962303279.18,
-      "unit": "USD",
-      "range": {
-        "low": 6000000000.0,
-        "high": 6000000000.0
-      },
       "as_of": "2026-10-26",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/flapping-airplanes/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 6000000000.0,
+        "low": 6000000000.0
+      },
       "supporting_claims": [
         "clm_07f4ace0f1",
         "clm_9fdb7ea6c0",
@@ -69,58 +57,21 @@
         "clm_47092d1df6",
         "clm_0b92a1554f"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/flapping-airplanes/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1000000000.0,
       "unit": "USD",
-      "range": {
-        "low": 1000000000.0,
-        "high": 1000000000.0
-      },
-      "as_of": "2026-10-26",
-      "estimate_type": "consensus",
-      "confidence": 0.77,
-      "supporting_claims": [
-        "clm_dd2cdeac21",
-        "clm_eca83f7f60"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/flapping-airplanes/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": {
-        "low": 1.0,
-        "high": 1.0
-      },
-      "as_of": "2026-10-26",
-      "estimate_type": "consensus",
-      "confidence": 0.89,
-      "supporting_claims": [
-        "clm_f81bafc02a",
-        "clm_ed6160869e",
-        "clm_ac8ad73046"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/flapping-airplanes/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 5962303279.18
     }
   },
-  "last_updated": "2026-10-27"
+  "name": "Flapping Airplanes",
+  "quarantined_claims": {
+    "latest_round": 3,
+    "total_funding": 10
+  },
+  "segment": "global",
+  "specialty": "Biomimetic flapping-wing micro drones",
+  "subcategory": "drones",
+  "summary": "Flapping Airplanes designs and develops bio-inspired flapping-wing drones and aerial robotics for aerodynamic research and surveillance applications.",
+  "universe_rank": 76,
+  "vc_attention_score": 80.9,
+  "website": "flappingairplanes.com"
 }

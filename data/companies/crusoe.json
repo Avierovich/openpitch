@@ -1,50 +1,93 @@
 {
-  "id": "crusoe",
-  "name": "Crusoe",
   "aliases": [],
-  "website": "crusoe.ai",
   "category": "ai-infra",
-  "subcategory": "gpu-cloud",
-  "specialty": "Energy-efficient cloud computing.",
-  "summary": "Crusoe provides energy-efficient cloud computing solutions, leveraging stranded or waste energy sources for AI and HPC workloads.",
-  "segment": "global",
+  "id": "crusoe",
   "in_universe": true,
-  "vc_attention_score": 86.7,
-  "universe_rank": 17,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 4.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-04-14",
+    "open_roles": {
+      "as_of": "2026-12-24",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "reported",
+      "history_ref": "history/crusoe/open_roles.jsonl",
+      "metric": "open_roles",
+      "range": null,
+      "supporting_claims": [
+        "clm_717e647a4c"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 7.0
+    },
+    "revenue_growth": {
+      "as_of": "2026-04-14",
       "confidence": 0.044,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/crusoe/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
       "supporting_claims": [
         "clm_f6b7a66c37"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4.0,
-        "change_pct": 0.0,
-        "since": "2026-04-14"
-      },
-      "history_ref": "history/crusoe/revenue_growth.jsonl",
       "unconfirmed": true,
+      "unit": "pct",
+      "value": 4.0
+    },
+    "round_amount": {
+      "as_of": "2026-09-24",
+      "confidence": 0.97,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/crusoe/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 3900000000.0,
+        "low": 3000000000.0
+      },
+      "supporting_claims": [
+        "clm_0da6a19627",
+        "clm_fdd181ad84",
+        "clm_4c5bcc6a1b",
+        "clm_ab3859e31c",
+        "clm_5e34a841b3",
+        "clm_4711623561",
+        "clm_a7aa406aef",
+        "clm_a7aa406aef",
+        "clm_ebf21736cd",
+        "clm_5975ed8880",
+        "clm_3eeedf0175",
+        "clm_abefd87b5b",
+        "clm_559a581eec"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 3900000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 30483773038.46,
-      "unit": "USD",
-      "range": {
-        "low": 30000000000.0,
-        "high": 30900000000.0
-      },
       "as_of": "2026-10-03",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/crusoe/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 30900000000.0,
+        "low": 30000000000.0
+      },
       "supporting_claims": [
         "clm_324ed43ba1",
         "clm_73d31d71b1",
@@ -89,145 +132,22 @@
         "clm_00f6e2fb49",
         "clm_5fb253c65e"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 30483773038.46,
-        "change_pct": 0.0,
-        "since": "2026-10-03"
-      },
-      "history_ref": "history/crusoe/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 3000000000.0,
       "unit": "USD",
-      "range": {
-        "low": 3000000000.0,
-        "high": 6400000000.0
-      },
-      "as_of": "2026-09-12",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_bcc37a7741",
-        "clm_e7c868dd96",
-        "clm_d161182602",
-        "clm_68a7d82ab3",
-        "clm_e652b91d9f",
-        "clm_6cce75c216",
-        "clm_e992f4242f",
-        "clm_291cff70f4",
-        "clm_b3697d2cfa",
-        "clm_19a519fdf9",
-        "clm_093f57bfa6",
-        "clm_496b826738",
-        "clm_3de3a62455"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-09-04"
-      },
-      "history_ref": "history/crusoe/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 6.0,
-      "unit": "object",
-      "range": {
-        "low": 6.0,
-        "high": 3900000000.0
-      },
-      "as_of": "2026-09-18",
-      "estimate_type": "consensus",
-      "confidence": 0.836,
-      "supporting_claims": [
-        "clm_e6f525de45",
-        "clm_f43f2339b6",
-        "clm_747ca9ac5e",
-        "clm_232dc746ba"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 6.0,
-        "change_pct": 0.0,
-        "since": "2026-09-18"
-      },
-      "history_ref": "history/crusoe/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 3900000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 3000000000.0,
-        "high": 3900000000.0
-      },
-      "as_of": "2026-09-24",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_0da6a19627",
-        "clm_fdd181ad84",
-        "clm_4c5bcc6a1b",
-        "clm_ab3859e31c",
-        "clm_bf8f5d6926",
-        "clm_5e34a841b3",
-        "clm_1941d28041",
-        "clm_4711623561",
-        "clm_a7aa406aef",
-        "clm_a7aa406aef",
-        "clm_9b32c422d2",
-        "clm_ebf21736cd",
-        "clm_5975ed8880",
-        "clm_3eeedf0175",
-        "clm_abefd87b5b",
-        "clm_559a581eec",
-        "clm_fe1ae47d33"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3900000000.0,
-        "change_pct": 0.0,
-        "since": "2026-09-19"
-      },
-      "history_ref": "history/crusoe/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "open_roles": {
-      "metric": "open_roles",
-      "value": 7.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-24",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_717e647a4c"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 7.0,
-        "change_pct": 0.0,
-        "since": "2026-10-17"
-      },
-      "history_ref": "history/crusoe/open_roles.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 30483773038.46
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Crusoe",
+  "quarantined_claims": {
+    "latest_round": 11,
+    "round_amount": 5,
+    "total_funding": 23
+  },
+  "segment": "global",
+  "specialty": "Energy-efficient cloud computing.",
+  "subcategory": "gpu-cloud",
+  "summary": "Crusoe provides energy-efficient cloud computing solutions, leveraging stranded or waste energy sources for AI and HPC workloads.",
+  "universe_rank": 17,
+  "vc_attention_score": 86.7,
+  "website": "crusoe.ai"
 }

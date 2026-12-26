@@ -1,71 +1,56 @@
 {
-  "id": "cape-analytics",
-  "name": "Cape Analytics",
   "aliases": [],
-  "website": "capeanalytics.com",
   "category": "vertical-app",
-  "subcategory": "insurance",
-  "specialty": "Geospatial AI property intelligence for insurance",
-  "summary": "Cape Analytics uses computer vision on geospatial imagery to deliver instant property intelligence for insurance underwriting and real estate risk management.",
-  "segment": "global",
+  "id": "cape-analytics",
   "in_universe": false,
-  "vc_attention_score": 62.0,
-  "universe_rank": 485,
+  "last_updated": "2026-12-10",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 44000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2021-07-14",
-      "estimate_type": "reported",
-      "confidence": 0.002,
-      "supporting_claims": [
-        "clm_24172148d5"
-      ],
+    "arr": {
+      "as_of": "2021-05-15",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/cape-analytics/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 24300000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2021-05-15",
       "estimate_type": "reported",
-      "confidence": 0.0,
+      "history_ref": "history/cape-analytics/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_9b84e407d5"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/cape-analytics/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 31000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2021-05-15",
-      "estimate_type": "reported",
-      "confidence": 0.032,
-      "supporting_claims": [
-        "clm_033225ca53"
-      ],
+      "value": 24300000.0
+    },
+    "round_amount": {
+      "as_of": "2021-07-14",
+      "confidence": 0.002,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/cape-analytics/total_funding.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/cape-analytics/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_24172148d5"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 44000000.0
     }
   },
-  "last_updated": "2026-12-10"
+  "name": "Cape Analytics",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Geospatial AI property intelligence for insurance",
+  "subcategory": "insurance",
+  "summary": "Cape Analytics uses computer vision on geospatial imagery to deliver instant property intelligence for insurance underwriting and real estate risk management.",
+  "universe_rank": 485,
+  "vc_attention_score": 62.0,
+  "website": "capeanalytics.com"
 }

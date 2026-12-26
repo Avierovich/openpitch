@@ -1,55 +1,40 @@
 {
-  "id": "doxel",
-  "name": "Doxel",
   "aliases": [],
-  "website": "doxel.ai",
   "category": "vertical-app",
-  "subcategory": "construction",
-  "specialty": "AI-powered construction progress tracking",
-  "summary": "Doxel uses computer vision and AI to monitor construction sites in real-time, tracking progress and predicting schedule delays.",
-  "segment": "global",
+  "id": "doxel",
   "in_universe": false,
-  "vc_attention_score": 64.2,
-  "universe_rank": 415,
+  "last_updated": "2026-09-09",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 57000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-09-09",
-      "estimate_type": "reported",
-      "confidence": 0.438,
-      "supporting_claims": [
-        "clm_08490222f4",
-        "clm_08490222f4"
-      ],
+    "round_amount": {
+      "as_of": "2021-08-18",
+      "confidence": 0.005,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/doxel/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 40000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2021-08-18",
       "estimate_type": "consensus",
-      "confidence": 0.005,
+      "history_ref": "history/doxel/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_a1dc2e0f43",
         "clm_a55c37149a"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/doxel/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 40000000.0
     }
   },
-  "last_updated": "2026-09-09"
+  "name": "Doxel",
+  "quarantined_claims": {
+    "arr": 1,
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "AI-powered construction progress tracking",
+  "subcategory": "construction",
+  "summary": "Doxel uses computer vision and AI to monitor construction sites in real-time, tracking progress and predicting schedule delays.",
+  "universe_rank": 415,
+  "vc_attention_score": 64.2,
+  "website": "doxel.ai"
 }

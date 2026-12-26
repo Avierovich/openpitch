@@ -1,54 +1,38 @@
 {
-  "id": "ada-health",
-  "name": "Ada Health",
   "aliases": [],
-  "website": "ada.com",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "AI symptom assessment and clinical guidance software",
-  "summary": "Ada Health delivers a medical guidance platform that helps patients check symptoms and guides them to appropriate care.",
-  "segment": "global",
+  "id": "ada-health",
   "in_universe": false,
-  "vc_attention_score": 61.9,
-  "universe_rank": 486,
+  "last_updated": "2026-09-04",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 120000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2022-02-11",
-      "estimate_type": "consensus",
-      "confidence": 0.008,
-      "supporting_claims": [
-        "clm_67c32267a3",
-        "clm_ad5a331176"
-      ],
+    "round_amount": {
+      "as_of": "2022-02-13",
+      "confidence": 0.004,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/ada-health/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 30000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2022-02-13",
       "estimate_type": "reported",
-      "confidence": 0.004,
+      "history_ref": "history/ada-health/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_0c9d000c58"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/ada-health/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 30000000.0
     }
   },
-  "last_updated": "2026-09-04"
+  "name": "Ada Health",
+  "quarantined_claims": {
+    "latest_round": 4
+  },
+  "segment": "global",
+  "specialty": "AI symptom assessment and clinical guidance software",
+  "subcategory": "healthcare",
+  "summary": "Ada Health delivers a medical guidance platform that helps patients check symptoms and guides them to appropriate care.",
+  "universe_rank": 486,
+  "vc_attention_score": 61.9,
+  "website": "ada.com"
 }

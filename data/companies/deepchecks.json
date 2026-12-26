@@ -1,74 +1,39 @@
 {
-  "id": "deepchecks",
-  "name": "Deepchecks",
   "aliases": [],
-  "website": "deepchecks.com",
   "category": "data-eval",
-  "subcategory": "evaluation",
-  "specialty": "AI and LLM testing and evaluation",
-  "summary": "Deepchecks provides automated testing, continuous validation, and monitoring tools for machine learning models and LLMs. It enables data scientists to catch data drift, bias, and performance issues across the AI lifecycle.",
-  "segment": "global",
+  "id": "deepchecks",
   "in_universe": false,
-  "vc_attention_score": 60.4,
-  "universe_rank": 532,
+  "last_updated": "2026-09-07",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 14000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2023-06-15",
-      "estimate_type": "consensus",
-      "confidence": 0.207,
-      "supporting_claims": [
-        "clm_e78a1ab26d",
-        "clm_1c966d51bc",
-        "clm_8f08ce15ef"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepchecks/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 0.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2023-06-15",
-      "estimate_type": "consensus",
-      "confidence": 0.029,
-      "supporting_claims": [
-        "clm_b75c61607b",
-        "clm_a0b36fcc1b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepchecks/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
-      "metric": "valuation",
-      "value": 20000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-06-07",
-      "estimate_type": "reported",
       "confidence": 0.122,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/deepchecks/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_df6aadf74a"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepchecks/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 20000000.0
     }
   },
-  "last_updated": "2026-09-07"
+  "name": "Deepchecks",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "AI and LLM testing and evaluation",
+  "subcategory": "evaluation",
+  "summary": "Deepchecks provides automated testing, continuous validation, and monitoring tools for machine learning models and LLMs. It enables data scientists to catch data drift, bias, and performance issues across the AI lifecycle.",
+  "universe_rank": 532,
+  "vc_attention_score": 60.4,
+  "website": "deepchecks.com"
 }

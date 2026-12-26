@@ -1,26 +1,26 @@
 [
   {
-    "id": "clm_24389359e0",
+    "base_confidence": 0.25,
     "company_id": "adyen",
+    "derivation": null,
+    "extracted_at": "2026-10-02T11:05:56.740593",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "id": "clm_24389359e0",
     "metric": "headcount",
-    "value": 4000.0,
-    "unit": null,
-    "raw_text": "4000+ employees",
     "qualifiers": [],
+    "raw_text": "4000+ employees",
+    "source": {
+      "locator": null,
+      "name": "adyen.com",
+      "published_at": null,
+      "type": "web",
+      "url": "https://adyen.com/about"
+    },
     "speaker": {
       "name": null,
       "role": "unknown"
     },
-    "source": {
-      "type": "web",
-      "name": "adyen.com",
-      "url": "https://adyen.com/about",
-      "locator": null,
-      "published_at": null
-    },
-    "extracted_at": "2026-10-02T11:05:56.740593",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.25,
-    "derivation": null
+    "unit": null,
+    "value": 4000.0
   }
 ]

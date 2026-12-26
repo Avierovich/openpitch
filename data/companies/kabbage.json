@@ -1,54 +1,56 @@
 {
-  "id": "kabbage",
-  "name": "Kabbage",
   "aliases": [],
-  "website": "kabbage.com",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "Automated online lending and cash flow management for SMBs",
-  "summary": "Kabbage offers financial services and automated lending tools to provide small businesses with quick access to capital.",
-  "segment": "global",
+  "id": "kabbage",
   "in_universe": false,
-  "vc_attention_score": 69.5,
-  "universe_rank": 298,
+  "last_updated": "2026-10-17",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 250000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2017-08-03",
-      "estimate_type": "consensus",
+    "revenue_growth": {
+      "as_of": "2019-03-11",
       "confidence": 0.0,
-      "supporting_claims": [
-        "clm_798cb0aa67",
-        "clm_9aab2c6bb5"
-      ],
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/kabbage/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 100.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2019-03-11",
       "estimate_type": "reported",
-      "confidence": 0.0,
+      "history_ref": "history/kabbage/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
       "supporting_claims": [
         "clm_67d7897fbe"
       ],
+      "unconfirmed": true,
+      "unit": "pct",
+      "value": 100.0
+    },
+    "round_amount": {
+      "as_of": "2017-10-03",
+      "confidence": 0.0,
+      "confirmed_as_of": "2015-10-14",
+      "confirmed_value": 135000000.0,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/kabbage/revenue_growth.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/kabbage/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_1c63e9525e"
+      ],
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 161000000.0
     }
   },
-  "last_updated": "2026-10-17"
+  "name": "Kabbage",
+  "quarantined_claims": {
+    "round_amount": 4
+  },
+  "segment": "global",
+  "specialty": "Automated online lending and cash flow management for SMBs",
+  "subcategory": "finance",
+  "summary": "Kabbage offers financial services and automated lending tools to provide small businesses with quick access to capital.",
+  "universe_rank": 298,
+  "vc_attention_score": 69.5,
+  "website": "kabbage.com"
 }

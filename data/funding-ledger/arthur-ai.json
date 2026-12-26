@@ -1,0 +1,46 @@
+{
+  "company_id": "arthur-ai",
+  "lower_bound_receipts": [],
+  "lower_bound_usd": null,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": null,
+      "company_id": "arthur-ai",
+      "event_date": null,
+      "id": "fin_40f74f1f6def0aec",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_30b3795fc0",
+          "quote": "$42M investment",
+          "source": {
+            "locator": null,
+            "name": "techcrunch.com",
+            "published_at": "2022-09-27",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNT0szY3ZJU29ZX09tYkc3MGlRcWVrQ2IwZExleUcyQ0J1UkpsSFdSRVVlaGRfVHJiRXh5VEprUjJmelJWSTdfM2MxeE9PdlpnSml5STBncWtVM2FzM2g2ZFpQQkpKYlNHWjVLbTU2c2pwcHphd2QzVjNEQkxXT3JhU3UxRkhWRGZaSllvSi1YeUk0MXRnTHZZekRDRk1uc0xMUUhPN29fU0hSVmoyWkE?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_badf8247b1",
+          "quote": "Arthur Raises $42M",
+          "source": {
+            "locator": null,
+            "name": "AlleyWatch",
+            "published_at": "2022-09-29",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQajNQVHI2VDZtUWxMX0xGdEJ1bUVBd0RjS0dlX0IwcFFsRzR3QTZHTmpQOS1jamlvNEpGXzJkZnk2TUZ5Wk10dDQyYjlHb1VzaGxvUEZKc3NlR2lLZ2lXUS1aUXRId0lhdDJKem8zU20xNkVBU1dqSWt0SW02SzlyZy13dGNYTl9aSWxjN1dFVmdueFFBdnAxZllxeDRlT1dPVGNtLTlCOXdjVW1oZnJKYTE0TV84NGpNZkJxelFXTk1LVEtuZlFUY0xuSQ?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2022-09-27",
+      "reported_last": "2022-09-29",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    }
+  ]
+}

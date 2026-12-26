@@ -1,0 +1,36 @@
+{
+  "company_id": "hebbia",
+  "lower_bound_receipts": [
+    "clm_39d6331074"
+  ],
+  "lower_bound_usd": 130000000.0,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": 130000000.0,
+      "company_id": "hebbia",
+      "event_date": null,
+      "id": "fin_f1f234205abcd8d7",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": 130000000.0,
+          "claim_id": "clm_39d6331074",
+          "quote": "Hebbia raised $130M",
+          "source": {
+            "locator": null,
+            "name": "TechCrunch",
+            "published_at": "2024-07-09",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNb0h4bUFPLVBiSXpxd1dIZG5oYTRRTnRkczZ5SHVvTnA2XzZ2RjhCV3RYa2d6VXZzd2Ytb0RiYW50d2UxX0REYmRtRk1PVjE3ejF2d2x5VHpRcmQ2c3Q0Z3NxclNpNE5taXg3RnY2Qkd1cTR2ZXNOeEVYakVLR0R2dW1mdTRxb3ZKTGpwTU9xdFJYX2RZU0NXUmxObXFnMVJqYlkwSkE4bDB3VEZxWHZ3NURQVGk3TWZfdTA4?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2024-07-09",
+      "reported_last": "2024-07-09",
+      "scope": "primary",
+      "stage": null,
+      "status": "reported_closed"
+    }
+  ]
+}

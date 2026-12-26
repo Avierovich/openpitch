@@ -1,90 +1,58 @@
 {
-  "id": "bighat-biosciences",
-  "name": "BigHat Biosciences",
   "aliases": [],
-  "website": "bighatbio.com",
   "category": "science",
-  "subcategory": "drug-discovery",
-  "specialty": "AI-guided antibody design platform",
-  "summary": "BigHat Biosciences combines machine learning with synthetic biology to engineer safer and more effective antibody-based therapies.",
-  "segment": "global",
+  "id": "bighat-biosciences",
   "in_universe": false,
-  "vc_attention_score": 66.2,
-  "universe_rank": 346,
+  "last_updated": "2026-09-01",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 75000000.0,
-      "unit": "USD",
+    "headcount": {
+      "as_of": "2026-09-01",
+      "confidence": 0.5,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/bighat-biosciences/headcount.jsonl",
+      "metric": "headcount",
       "range": null,
+      "supporting_claims": [
+        "clm_215c4cb97f"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 80.0
+    },
+    "round_amount": {
       "as_of": "2022-07-20",
-      "estimate_type": "consensus",
       "confidence": 0.017,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/bighat-biosciences/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_0f658bb3db",
         "clm_5435aafa7c"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/bighat-biosciences/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2022-07-20",
-      "estimate_type": "reported",
-      "confidence": 0.009,
-      "supporting_claims": [
-        "clm_f9640291dd"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/bighat-biosciences/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 80.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-09-01",
-      "estimate_type": "reported",
-      "confidence": 0.5,
-      "supporting_claims": [
-        "clm_215c4cb97f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/bighat-biosciences/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 100000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-09-01",
-      "estimate_type": "reported",
-      "confidence": 0.5,
-      "supporting_claims": [
-        "clm_29117c4438"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/bighat-biosciences/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 75000000.0
     }
   },
-  "last_updated": "2026-09-01"
+  "name": "BigHat Biosciences",
+  "quarantined_claims": {
+    "latest_round": 3,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI-guided antibody design platform",
+  "subcategory": "drug-discovery",
+  "summary": "BigHat Biosciences combines machine learning with synthetic biology to engineer safer and more effective antibody-based therapies.",
+  "universe_rank": 346,
+  "vc_attention_score": 66.2,
+  "website": "bighatbio.com"
 }

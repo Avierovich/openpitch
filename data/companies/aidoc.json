@@ -1,41 +1,38 @@
 {
-  "id": "aidoc",
-  "name": "Aidoc",
   "aliases": [],
-  "website": "aidoc.com",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "Medical imaging",
-  "summary": "Aidoc provides medical imaging solutions and services for healthcare providers, using AI and machine learning to improve diagnosis and treatment outcomes.",
-  "segment": "global",
+  "id": "aidoc",
   "in_universe": false,
-  "vc_attention_score": 67.6,
-  "universe_rank": 327,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 150000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-04-30",
-      "estimate_type": "consensus",
       "confidence": 0.635,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/aidoc/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_1966c4f56e",
         "clm_bf3a0cfa93",
         "clm_4eef0a87dc"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 150000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-30"
-      },
-      "history_ref": "history/aidoc/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 150000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Aidoc",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Medical imaging",
+  "subcategory": "healthcare",
+  "summary": "Aidoc provides medical imaging solutions and services for healthcare providers, using AI and machine learning to improve diagnosis and treatment outcomes.",
+  "universe_rank": 327,
+  "vc_attention_score": 67.6,
+  "website": "aidoc.com"
 }

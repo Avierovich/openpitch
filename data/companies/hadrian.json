@@ -1,54 +1,42 @@
 {
-  "id": "hadrian",
-  "name": "Hadrian",
   "aliases": [],
-  "website": "hadrian.tech",
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "AI manufacturing",
-  "summary": "Hadrian develops AI-powered manufacturing solutions, improving production efficiency and product quality.",
-  "segment": "global",
+  "id": "hadrian",
   "in_universe": false,
-  "vc_attention_score": 81.9,
-  "universe_rank": 64,
+  "last_updated": "2026-08-26",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1370000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1370000000.0,
-        "high": 1370000000.0
-      },
-      "as_of": "2026-08-06",
-      "estimate_type": "consensus",
-      "confidence": 0.689,
-      "supporting_claims": [
-        "clm_8c87a29863",
-        "clm_40f23ab1e4"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1370000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-06"
-      },
-      "history_ref": "history/hadrian/total_funding.jsonl",
-      "unconfirmed": false,
+    "round_amount": {
+      "as_of": "2026-06-24",
+      "confidence": 0.189,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/hadrian/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_ed6f3aa401"
+      ],
+      "unconfirmed": true,
+      "unit": "USD",
+      "value": 1000000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 7873637679.26,
-      "unit": "USD",
-      "range": {
-        "low": 7870000000.0,
-        "high": 8000000000.0
-      },
       "as_of": "2026-08-14",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/hadrian/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 8000000000.0,
+        "low": 7870000000.0
+      },
       "supporting_claims": [
         "clm_941135f0b6",
         "clm_2887159408",
@@ -67,75 +55,22 @@
         "clm_1d44ca344e",
         "clm_a0d839a231"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 7848672537.04,
-        "change_pct": 0.3,
-        "since": "2026-08-14"
-      },
-      "history_ref": "history/hadrian/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1374365155.21,
       "unit": "USD",
-      "range": {
-        "low": 1370000000.0,
-        "high": 1400000000.0
-      },
-      "as_of": "2026-08-14",
-      "estimate_type": "consensus",
-      "confidence": 0.954,
-      "supporting_claims": [
-        "clm_a15f75a4c2",
-        "clm_0a7a8bcf7c",
-        "clm_5f10f53284",
-        "clm_cacfc1bd91",
-        "clm_af6ac76a00",
-        "clm_8ce76547ad",
-        "clm_eef1fa0f42"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1374365155.21,
-        "change_pct": 0.0,
-        "since": "2026-08-14"
-      },
-      "history_ref": "history/hadrian/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 4.0,
-      "unit": "object",
-      "range": {
-        "low": 4.0,
-        "high": 4.0
-      },
-      "as_of": "2026-08-14",
-      "estimate_type": "consensus",
-      "confidence": 0.735,
-      "supporting_claims": [
-        "clm_d2641be46f",
-        "clm_b91d2d39b1",
-        "clm_ac08522c86"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4.0,
-        "change_pct": 0.0,
-        "since": "2026-08-14"
-      },
-      "history_ref": "history/hadrian/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 7873637679.26
     }
   },
-  "last_updated": "2026-08-26"
+  "name": "Hadrian",
+  "quarantined_claims": {
+    "latest_round": 3,
+    "round_amount": 7,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI manufacturing",
+  "subcategory": "other",
+  "summary": "Hadrian develops AI-powered manufacturing solutions, improving production efficiency and product quality.",
+  "universe_rank": 64,
+  "vc_attention_score": 81.9,
+  "website": "hadrian.tech"
 }

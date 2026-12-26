@@ -1,66 +1,38 @@
 {
-  "id": "apptronik",
-  "name": "Apptronik",
   "aliases": [],
-  "website": "apptronik.com",
   "category": "robotics",
-  "subcategory": "humanoid",
-  "specialty": "AI humanoid robots",
-  "summary": "Apptronik is a company that uses AI to develop humanoid robots and robotic systems.",
-  "segment": "global",
+  "id": "apptronik",
   "in_universe": false,
-  "vc_attention_score": 80.2,
-  "universe_rank": 90,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 520000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 520000000.0,
-        "high": 935000000.0
-      },
-      "as_of": "2026-02-11",
-      "estimate_type": "consensus",
-      "confidence": 0.812,
-      "supporting_claims": [
-        "clm_3e026e14b4",
-        "clm_4ca5263899",
-        "clm_d2e880e60c"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 520000000.0,
-        "change_pct": -0.0,
-        "since": "2026-02-11"
-      },
-      "history_ref": "history/apptronik/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
-      "metric": "valuation",
-      "value": 5000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-02-11",
-      "estimate_type": "reported",
       "confidence": 0.347,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/apptronik/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_fdaf30a89b"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 5000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-02-11"
-      },
-      "history_ref": "history/apptronik/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 5000000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Apptronik",
+  "quarantined_claims": {
+    "total_funding": 4
+  },
+  "segment": "global",
+  "specialty": "AI humanoid robots",
+  "subcategory": "humanoid",
+  "summary": "Apptronik is a company that uses AI to develop humanoid robots and robotic systems.",
+  "universe_rank": 90,
+  "vc_attention_score": 80.2,
+  "website": "apptronik.com"
 }

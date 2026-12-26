@@ -1,0 +1,46 @@
+{
+  "company_id": "intercom",
+  "lower_bound_receipts": [],
+  "lower_bound_usd": null,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": null,
+      "company_id": "intercom",
+      "event_date": null,
+      "id": "fin_b50eea0978e6ef17",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_1733091509",
+          "quote": "Intercom raises $125 million",
+          "source": {
+            "locator": null,
+            "name": "Axios",
+            "published_at": "2018-03-27",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4zaGNaZ19QWXYxQ2tHYWFYTlIyMVJOdkx5Zzg5VURCTGgtZ2hzYXZHZ2p4SHZoT1U5SmpkLUViVHlpbXRPMTh4THRsa00tZWtXLUM5aHItSlhLWUNLWllwLUdZR2tOYWFnTWxz?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_18cbbd4a81",
+          "quote": "raises $125 million",
+          "source": {
+            "locator": null,
+            "name": "tech.eu",
+            "published_at": "2018-03-27",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE03S181ZHdVQmJvak9vVVA3aG9kQjFkY2tXajRFRFJTNUJMVDR0ZzMwRXdoYXpIMHMwVFlJUzBhLVBTazZGWm12VmFIb2tQYm9xc0w0WEM1cm1zdw?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2018-03-27",
+      "reported_last": "2018-03-27",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    }
+  ]
+}

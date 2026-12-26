@@ -1,50 +1,42 @@
 {
-  "id": "alpaca",
-  "name": "Alpaca",
   "aliases": [],
-  "website": "alpaca.markets",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "API-first stock and crypto trading infrastructure",
-  "summary": "Alpaca provides API infrastructure for stock and cryptocurrency trading, automated investing, and fintech integration.",
-  "segment": "global",
+  "id": "alpaca",
   "in_universe": false,
-  "vc_attention_score": 75.0,
-  "universe_rank": 207,
+  "last_updated": "2026-08-20",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 150000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-01-15",
+      "as_of": "2026-01-14",
+      "confidence": 0.682,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.899,
+      "history_ref": "history/alpaca/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_034a15926e",
         "clm_11b3bb210a",
-        "clm_1984942159",
-        "clm_f3fa5109f6",
         "clm_4031b61697",
-        "clm_2f9be7619a",
-        "clm_2c9672e15a",
-        "clm_15b8c0bdf9"
+        "clm_2f9be7619a"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/alpaca/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 150000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1150000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-01-15",
-      "estimate_type": "consensus",
       "confidence": 0.899,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/alpaca/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_dc37b2d2bc",
         "clm_e1178e1203",
@@ -55,35 +47,21 @@
         "clm_8979fd5ece",
         "clm_5780136c9a"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/alpaca/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 4.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-01-15",
-      "estimate_type": "consensus",
-      "confidence": 0.747,
-      "supporting_claims": [
-        "clm_48ab8043ec",
-        "clm_b2f814110c",
-        "clm_8c687bf42c",
-        "clm_f1fbb80688",
-        "clm_5aa4aa3c2d"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/alpaca/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1150000000.0
     }
   },
-  "last_updated": "2026-08-20"
+  "name": "Alpaca",
+  "quarantined_claims": {
+    "latest_round": 5,
+    "round_amount": 4
+  },
+  "segment": "global",
+  "specialty": "API-first stock and crypto trading infrastructure",
+  "subcategory": "finance",
+  "summary": "Alpaca provides API infrastructure for stock and cryptocurrency trading, automated investing, and fintech integration.",
+  "universe_rank": 207,
+  "vc_attention_score": 75.0,
+  "website": "alpaca.markets"
 }

@@ -1,25 +1,21 @@
 {
-  "id": "augur",
-  "name": "Augur",
   "aliases": [],
-  "website": "augur.security",
   "category": "vertical-app",
-  "subcategory": "security",
-  "specialty": "AI-powered cybersecurity threat intelligence and analysis",
-  "summary": "Augur delivers threat intelligence and predictive cybersecurity analytics using machine learning to help organizations preemptively defend against attacks.",
-  "segment": "global",
+  "id": "augur",
   "in_universe": false,
-  "vc_attention_score": 59.4,
-  "universe_rank": 558,
+  "last_updated": "2026-10-15",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 15000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-03-10",
-      "estimate_type": "consensus",
       "confidence": 0.869,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/augur/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_98c44c2198",
         "clm_3283e221f4",
@@ -28,31 +24,21 @@
         "clm_178468b714",
         "clm_f12efa9c2c"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/augur/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 15000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-10-14",
-      "estimate_type": "reported",
-      "confidence": 0.472,
-      "supporting_claims": [
-        "clm_4ba6e471c2"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/augur/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 15000000.0
     }
   },
-  "last_updated": "2026-10-15"
+  "name": "Augur",
+  "quarantined_claims": {
+    "round_amount": 1,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI-powered cybersecurity threat intelligence and analysis",
+  "subcategory": "security",
+  "summary": "Augur delivers threat intelligence and predictive cybersecurity analytics using machine learning to help organizations preemptively defend against attacks.",
+  "universe_rank": 558,
+  "vc_attention_score": 59.4,
+  "website": "augur.security"
 }

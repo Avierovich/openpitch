@@ -1,76 +1,41 @@
 {
-  "id": "feedzai",
-  "name": "Feedzai",
   "aliases": [],
-  "website": "feedzai.com",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "AI-powered financial crime and fraud prevention",
-  "summary": "Feedzai offers a risk management platform that uses machine learning to detect and prevent banking fraud and financial crime in real time.",
-  "segment": "global",
+  "id": "feedzai",
   "in_universe": false,
-  "vc_attention_score": 77.0,
-  "universe_rank": 173,
+  "last_updated": "2026-09-13",
   "metrics": {
     "valuation": {
-      "metric": "valuation",
-      "value": 2000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-10-07",
-      "estimate_type": "consensus",
       "confidence": 0.377,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/feedzai/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_f40188a5a2",
         "clm_1cc9c90172",
         "clm_8b5f9d7eb6"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/feedzai/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 5.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-10-07",
-      "estimate_type": "reported",
-      "confidence": 0.147,
-      "supporting_claims": [
-        "clm_68c580170f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/feedzai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 75000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-10-07",
-      "estimate_type": "consensus",
-      "confidence": 0.469,
-      "supporting_claims": [
-        "clm_7f48ff4918",
-        "clm_fd8a226a94",
-        "clm_94a5b95ab5",
-        "clm_6da91fddbc"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/feedzai/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 2000000000.0
     }
   },
-  "last_updated": "2026-09-13"
+  "name": "Feedzai",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 5
+  },
+  "segment": "global",
+  "specialty": "AI-powered financial crime and fraud prevention",
+  "subcategory": "finance",
+  "summary": "Feedzai offers a risk management platform that uses machine learning to detect and prevent banking fraud and financial crime in real time.",
+  "universe_rank": 173,
+  "vc_attention_score": 77.0,
+  "website": "feedzai.com"
 }

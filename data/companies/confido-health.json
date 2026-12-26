@@ -1,28 +1,24 @@
 {
-  "id": "confido-health",
-  "name": "Confido Health",
   "aliases": [],
-  "website": "confidohealth.com",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "AI automation for healthcare revenue cycle management",
-  "summary": "Confido Health builds AI solutions to streamline healthcare administrative and billing workflows for medical providers and revenue cycle teams.",
-  "segment": "global",
+  "id": "confido-health",
   "in_universe": false,
-  "vc_attention_score": 60.8,
-  "universe_rank": 524,
+  "last_updated": "2026-10-16",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 12500000.0,
-      "unit": "USD",
-      "range": {
-        "low": 12500000.0,
-        "high": 22500000.0
-      },
       "as_of": "2026-10-16",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/confido-health/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 22500000.0,
+        "low": 12500000.0
+      },
       "supporting_claims": [
         "clm_c8906013f9",
         "clm_c179e5830f",
@@ -36,57 +32,21 @@
         "clm_7754d85cc2",
         "clm_7eb4df02e2"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/confido-health/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 0.0,
-      "unit": "object",
-      "range": {
-        "low": 0.0,
-        "high": 0.0
-      },
-      "as_of": "2026-10-15",
-      "estimate_type": "consensus",
-      "confidence": 0.94,
-      "supporting_claims": [
-        "clm_6f75170c65",
-        "clm_d8859f2ff1",
-        "clm_c1da2b57a8",
-        "clm_f5fbc56a30",
-        "clm_1a39379577",
-        "clm_8c01fbc5e7"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/confido-health/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 22500000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-10-15",
-      "estimate_type": "reported",
-      "confidence": 0.374,
-      "supporting_claims": [
-        "clm_015f5743ba"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/confido-health/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 12500000.0
     }
   },
-  "last_updated": "2026-10-16"
+  "name": "Confido Health",
+  "quarantined_claims": {
+    "latest_round": 6,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI automation for healthcare revenue cycle management",
+  "subcategory": "healthcare",
+  "summary": "Confido Health builds AI solutions to streamline healthcare administrative and billing workflows for medical providers and revenue cycle teams.",
+  "universe_rank": 524,
+  "vc_attention_score": 60.8,
+  "website": "confidohealth.com"
 }

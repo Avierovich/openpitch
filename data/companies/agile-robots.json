@@ -1,60 +1,42 @@
 {
-  "id": "agile-robots",
-  "name": "Agile Robots",
   "aliases": [],
-  "website": "agile-robots.com",
   "category": "robotics",
-  "subcategory": "manipulation",
-  "specialty": "Force-sensitive robotic arms and manipulation systems",
-  "summary": "Agile Robots develops intelligent, force-controlled robotic arms and operating software for industrial automation and medical applications. Their systems leverage computer vision and machine learning to perform complex assembly and delicate handling tasks.",
-  "segment": "global",
+  "id": "agile-robots",
   "in_universe": false,
-  "vc_attention_score": 82.2,
-  "universe_rank": 60,
+  "last_updated": "2026-11-16",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 500000000.0,
-        "high": 500000000.0
-      },
-      "as_of": "2026-11-15",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_924aaca2cc",
-        "clm_d9826e1fc1",
-        "clm_1507dbd57b",
-        "clm_29fab1e164",
-        "clm_8aa22d8f0a",
-        "clm_e901a918ad",
-        "clm_ea2bf3ad14",
-        "clm_d79c91a119",
-        "clm_46c46c2dda",
-        "clm_8749cf7a10",
-        "clm_817d21a6a0",
-        "clm_efa42571be"
-      ],
+    "headcount": {
+      "as_of": "2026-11-16",
+      "confidence": 0.45,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/agile-robots/total_funding.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/agile-robots/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_6487e53e6d"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "count",
+      "value": 2000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 8500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 8500000000.0,
-        "high": 8500000000.0
-      },
       "as_of": "2026-11-15",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/agile-robots/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 8500000000.0,
+        "low": 8500000000.0
+      },
       "supporting_claims": [
         "clm_0d4b0e1891",
         "clm_6516f27919",
@@ -71,55 +53,21 @@
         "clm_8edef59c4a",
         "clm_eb378d4d65"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/agile-robots/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 2000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-11-16",
-      "estimate_type": "reported",
-      "confidence": 0.45,
-      "supporting_claims": [
-        "clm_6487e53e6d"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/agile-robots/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 6.0,
-      "unit": "object",
-      "range": {
-        "low": 6.0,
-        "high": 6.0
-      },
-      "as_of": "2026-11-13",
-      "estimate_type": "consensus",
-      "confidence": 0.947,
-      "supporting_claims": [
-        "clm_f864c9e1d1",
-        "clm_413eb76490",
-        "clm_e7fbc30ed2",
-        "clm_8e17376fe2"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/agile-robots/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 8500000000.0
     }
   },
-  "last_updated": "2026-11-16"
+  "name": "Agile Robots",
+  "quarantined_claims": {
+    "latest_round": 4,
+    "total_funding": 12
+  },
+  "segment": "global",
+  "specialty": "Force-sensitive robotic arms and manipulation systems",
+  "subcategory": "manipulation",
+  "summary": "Agile Robots develops intelligent, force-controlled robotic arms and operating software for industrial automation and medical applications. Their systems leverage computer vision and machine learning to perform complex assembly and delicate handling tasks.",
+  "universe_rank": 60,
+  "vc_attention_score": 82.2,
+  "website": "agile-robots.com"
 }

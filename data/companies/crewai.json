@@ -1,134 +1,94 @@
 {
-  "id": "crewai",
-  "name": "CrewAI",
   "aliases": [],
-  "website": "crewai.com",
   "category": "ai-agents",
-  "subcategory": "agent-infra",
-  "specialty": "Framework for agent orchestration.",
-  "summary": "CrewAI offers an open-source framework for orchestrating autonomous AI agents, enabling them to collaborate on complex tasks.",
-  "segment": "global",
+  "id": "crewai",
   "in_universe": false,
-  "vc_attention_score": 66.2,
-  "universe_rank": 353,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "notable_customers": {
-      "metric": "notable_customers",
-      "value": 63.0,
-      "unit": "list",
-      "range": null,
-      "as_of": "2026-07-12",
-      "estimate_type": "reported",
-      "confidence": 0.5,
-      "supporting_claims": [
-        "clm_8e6d94888c"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 63.0,
-        "change_pct": 0.0,
-        "since": "2026-06-20"
-      },
-      "history_ref": "history/crewai/notable_customers.jsonl",
-      "unconfirmed": false,
+    "headcount": {
+      "as_of": "2024-10-22",
+      "confidence": 0.016,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/crewai/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_d0d9a22a48"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 16.0
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 18000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-11-04",
-      "estimate_type": "consensus",
       "confidence": 0.182,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/crewai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_5782769ccf",
         "clm_8bd3cbed6d"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 18000000.0,
-        "change_pct": 0.0,
-        "since": "2024-11-04"
-      },
-      "history_ref": "history/crewai/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 100000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2024-10-22",
-      "estimate_type": "reported",
-      "confidence": 0.094,
-      "supporting_claims": [
-        "clm_3d6c4d8a89"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/crewai/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 18000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-10-22",
-      "estimate_type": "reported",
-      "confidence": 0.222,
-      "supporting_claims": [
-        "clm_ff4793d6bf"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/crewai/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 18000000.0
     },
     "subscribers": {
-      "metric": "subscribers",
-      "value": 150.0,
-      "unit": "count",
-      "range": null,
       "as_of": "2024-10-22",
-      "estimate_type": "reported",
       "confidence": 0.008,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/crewai/subscribers.jsonl",
+      "metric": "subscribers",
+      "range": null,
       "supporting_claims": [
         "clm_19e6a36c14"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/crewai/subscribers.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 16.0,
       "unit": "count",
-      "range": null,
+      "value": 150.0
+    },
+    "valuation": {
       "as_of": "2024-10-22",
-      "estimate_type": "reported",
-      "confidence": 0.016,
-      "supporting_claims": [
-        "clm_d0d9a22a48"
-      ],
+      "confidence": 0.094,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/crewai/headcount.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/crewai/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_3d6c4d8a89"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 100000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "CrewAI",
+  "quarantined_claims": {
+    "notable_customers": 1,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Framework for agent orchestration.",
+  "subcategory": "agent-infra",
+  "summary": "CrewAI offers an open-source framework for orchestrating autonomous AI agents, enabling them to collaborate on complex tasks.",
+  "universe_rank": 353,
+  "vc_attention_score": 66.2,
+  "website": "crewai.com"
 }

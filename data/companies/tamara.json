@@ -1,25 +1,57 @@
 {
-  "id": "tamara",
-  "name": "Tamara",
   "aliases": [],
-  "website": "tamara.co",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "AI financial platform",
-  "summary": "Tamara is a company that uses AI to create a platform for financial services and transactions.",
-  "segment": "mena",
+  "id": "tamara",
   "in_universe": false,
-  "vc_attention_score": 74.5,
-  "universe_rank": 239,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 1000000000.0,
-      "unit": "USD",
+    "revenue_growth": {
+      "as_of": "2026-05-13",
+      "confidence": 0.227,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/tamara/revenue_growth.jsonl",
+      "metric": "revenue_growth",
       "range": null,
+      "supporting_claims": [
+        "clm_a9bafcb2bb"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 378.0
+    },
+    "round_amount": {
+      "as_of": "2026-04-27",
+      "confidence": 0.305,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/tamara/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_51b8368fa4"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 412000000.0
+    },
+    "valuation": {
       "as_of": "2023-12-19",
-      "estimate_type": "consensus",
       "confidence": 0.31,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/tamara/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_ad6c96ae5b",
         "clm_88c2e1677b",
@@ -31,83 +63,20 @@
         "clm_791a2250e8",
         "clm_1ee0ae9008"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 0.0,
-        "since": "2023-12-19"
-      },
-      "history_ref": "history/tamara/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 412000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-04-27",
-      "estimate_type": "reported",
-      "confidence": 0.426,
-      "supporting_claims": [
-        "clm_eade07063f"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 412000000.0,
-        "change_pct": -0.0,
-        "since": "2026-04-27"
-      },
-      "history_ref": "history/tamara/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 378.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-05-13",
-      "estimate_type": "reported",
-      "confidence": 0.227,
-      "supporting_claims": [
-        "clm_a9bafcb2bb"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 378.0,
-        "change_pct": 0.0,
-        "since": "2026-05-13"
-      },
-      "history_ref": "history/tamara/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 412000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-04-27",
-      "estimate_type": "reported",
-      "confidence": 0.305,
-      "supporting_claims": [
-        "clm_51b8368fa4"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 412000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-27"
-      },
-      "history_ref": "history/tamara/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1000000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Tamara",
+  "quarantined_claims": {
+    "latest_round": 7
+  },
+  "segment": "mena",
+  "specialty": "AI financial platform",
+  "subcategory": "finance",
+  "summary": "Tamara is a company that uses AI to create a platform for financial services and transactions.",
+  "universe_rank": 239,
+  "vc_attention_score": 74.5,
+  "website": "tamara.co"
 }

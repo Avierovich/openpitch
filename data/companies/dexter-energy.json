@@ -1,54 +1,38 @@
 {
-  "id": "dexter-energy",
-  "name": "Dexter Energy",
   "aliases": [],
-  "website": "dexterenergy.ai",
   "category": "science",
-  "subcategory": "climate-energy",
-  "specialty": "AI power generation forecasting for renewable trading",
-  "summary": "Dexter Energy offers short-term power generation and load forecasting software to optimize renewable energy trading.",
-  "segment": "global",
+  "id": "dexter-energy",
   "in_universe": false,
-  "vc_attention_score": 60.9,
-  "universe_rank": 521,
+  "last_updated": "2026-09-08",
   "metrics": {
     "headcount": {
-      "metric": "headcount",
-      "value": 53.0,
-      "unit": "count",
-      "range": null,
       "as_of": "2026-09-08",
-      "estimate_type": "reported",
       "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/dexter-energy/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
       "supporting_claims": [
         "clm_b507dd899b"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/dexter-energy/headcount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 23000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-07-02",
-      "estimate_type": "consensus",
-      "confidence": 0.216,
-      "supporting_claims": [
-        "clm_38d0f0c7e6",
-        "clm_55c28fb462"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/dexter-energy/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "count",
+      "value": 53.0
     }
   },
-  "last_updated": "2026-09-08"
+  "name": "Dexter Energy",
+  "quarantined_claims": {
+    "round_amount": 2
+  },
+  "segment": "global",
+  "specialty": "AI power generation forecasting for renewable trading",
+  "subcategory": "climate-energy",
+  "summary": "Dexter Energy offers short-term power generation and load forecasting software to optimize renewable energy trading.",
+  "universe_rank": 521,
+  "vc_attention_score": 60.9,
+  "website": "dexterenergy.ai"
 }

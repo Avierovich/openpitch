@@ -1,79 +1,39 @@
 {
-  "id": "cognism",
-  "name": "Cognism",
   "aliases": [],
-  "website": "cognism.com",
   "category": "enterprise-ai",
-  "subcategory": "sales-cx",
-  "specialty": "B2B sales intelligence and lead generation",
-  "summary": "Cognism offers a B2B sales intelligence platform that provides verified contact data and sales trigger events for lead generation. It helps sales and marketing teams identify and engage ideal prospects more effectively.",
-  "segment": "global",
+  "id": "cognism",
   "in_universe": false,
-  "vc_attention_score": 67.1,
-  "universe_rank": 337,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 11500000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2020-03-11",
-      "estimate_type": "reported",
-      "confidence": 0.001,
-      "supporting_claims": [
-        "clm_dd6f9a7cc4"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 11500000.0,
-        "change_pct": 0.0,
-        "since": "2020-03-11"
-      },
-      "history_ref": "history/cognism/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 500.0,
-      "unit": "pct",
-      "range": null,
       "as_of": "2025-09-26",
-      "estimate_type": "reported",
       "confidence": 0.034,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/cognism/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
       "supporting_claims": [
         "clm_f0f8b7e5c9"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500.0,
-        "change_pct": -0.0,
-        "since": "2025-09-26"
-      },
-      "history_ref": "history/cognism/revenue_growth.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 130000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-02-26",
-      "estimate_type": "reported",
-      "confidence": 0.17,
-      "supporting_claims": [
-        "clm_a55c7cca66"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/cognism/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "pct",
+      "value": 500.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Cognism",
+  "quarantined_claims": {
+    "round_amount": 2,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "B2B sales intelligence and lead generation",
+  "subcategory": "sales-cx",
+  "summary": "Cognism offers a B2B sales intelligence platform that provides verified contact data and sales trigger events for lead generation. It helps sales and marketing teams identify and engage ideal prospects more effectively.",
+  "universe_rank": 337,
+  "vc_attention_score": 67.1,
+  "website": "cognism.com"
 }

@@ -1,57 +1,44 @@
 {
-  "id": "saronic",
-  "name": "Saronic",
   "aliases": [],
-  "website": "saronic.com",
   "category": "defense-ai",
-  "subcategory": "autonomy",
-  "specialty": "Autonomous systems",
-  "summary": "Saronic develops and deploys autonomous systems for defense and security applications using AI and machine learning.",
-  "segment": "global",
+  "id": "saronic",
   "in_universe": false,
-  "vc_attention_score": 82.4,
-  "universe_rank": 55,
+  "last_updated": "2026-09-08",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1759961423.07,
-      "unit": "USD",
-      "range": {
-        "low": 1750000000.0,
-        "high": 1800000000.0
-      },
-      "as_of": "2026-04-14",
-      "estimate_type": "consensus",
-      "confidence": 0.936,
-      "supporting_claims": [
-        "clm_893674d7a5",
-        "clm_e94bf0c2e6",
-        "clm_6cc20df5e9",
-        "clm_817a737794",
-        "clm_838b49d557"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1759961423.07,
-        "change_pct": -0.0,
-        "since": "2026-04-14"
-      },
-      "history_ref": "history/saronic/total_funding.jsonl",
-      "unconfirmed": false,
+    "round_amount": {
+      "as_of": "2026-04-01",
+      "confidence": 0.619,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/saronic/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_13e697bc82",
+        "clm_381067244a",
+        "clm_a016200df2"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 1750000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 9201461250.94,
-      "unit": "USD",
-      "range": {
-        "low": 9000000000.0,
-        "high": 9250000000.0
-      },
       "as_of": "2026-04-14",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/saronic/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 9250000000.0,
+        "low": 9000000000.0
+      },
       "supporting_claims": [
         "clm_e989310a8e",
         "clm_8d4ea07e6d",
@@ -65,73 +52,22 @@
         "clm_dde8491b88",
         "clm_7e3abcb8f3"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 9224357922.89,
-        "change_pct": -0.2,
-        "since": "2026-04-14"
-      },
-      "history_ref": "history/saronic/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1750000000.0,
       "unit": "USD",
-      "range": {
-        "low": 1750000000.0,
-        "high": 1750000000.0
-      },
-      "as_of": "2026-04-01",
-      "estimate_type": "consensus",
-      "confidence": 0.833,
-      "supporting_claims": [
-        "clm_49dc794396",
-        "clm_13e697bc82",
-        "clm_381067244a",
-        "clm_a016200df2",
-        "clm_729da3aee9"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1750000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-01"
-      },
-      "history_ref": "history/saronic/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 4.0,
-      "unit": "object",
-      "range": {
-        "low": 4.0,
-        "high": 4.0
-      },
-      "as_of": "2026-04-01",
-      "estimate_type": "consensus",
-      "confidence": 0.71,
-      "supporting_claims": [
-        "clm_0eaf580807",
-        "clm_31599b095f",
-        "clm_0e895c5c9e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4.0,
-        "change_pct": 0.0,
-        "since": "2026-04-01"
-      },
-      "history_ref": "history/saronic/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 9201461250.94
     }
   },
-  "last_updated": "2026-09-08"
+  "name": "Saronic",
+  "quarantined_claims": {
+    "latest_round": 3,
+    "round_amount": 2,
+    "total_funding": 5
+  },
+  "segment": "global",
+  "specialty": "Autonomous systems",
+  "subcategory": "autonomy",
+  "summary": "Saronic develops and deploys autonomous systems for defense and security applications using AI and machine learning.",
+  "universe_rank": 55,
+  "vc_attention_score": 82.4,
+  "website": "saronic.com"
 }

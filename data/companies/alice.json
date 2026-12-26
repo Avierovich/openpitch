@@ -1,96 +1,59 @@
 {
-  "id": "alice",
-  "name": "Alice",
   "aliases": [],
-  "website": "alice.ai",
   "category": "ai-agents",
-  "subcategory": "general",
-  "specialty": "Autonomous AI agents for work automation",
-  "summary": "Alice builds autonomous AI agents that automate everyday workflows and workplace tasks.",
-  "segment": "global",
+  "id": "alice",
   "in_universe": false,
-  "vc_attention_score": 73.5,
-  "universe_rank": 248,
+  "last_updated": "2026-08-26",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 140000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 140000000.0,
-        "high": 140000000.0
-      },
+    "revenue_growth": {
       "as_of": "2026-08-25",
-      "estimate_type": "consensus",
-      "confidence": 0.847,
-      "supporting_claims": [
-        "clm_717a75c36e",
-        "clm_ea9aabeb14",
-        "clm_d3a445a3ed",
-        "clm_038b7ad0be"
-      ],
+      "confidence": 0.372,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/alice/total_funding.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/alice/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_11ad35f491"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "pct",
+      "value": 500.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 761349693.25,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-08-25",
-      "estimate_type": "consensus",
       "confidence": 0.521,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/alice/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_e419bd41eb",
         "clm_290e066cd5"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/alice/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 4.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-08-25",
-      "estimate_type": "reported",
-      "confidence": 0.374,
-      "supporting_claims": [
-        "clm_8ba374b41c"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/alice/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 500.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-08-25",
-      "estimate_type": "reported",
-      "confidence": 0.372,
-      "supporting_claims": [
-        "clm_11ad35f491"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/alice/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 761349693.25
     }
   },
-  "last_updated": "2026-08-26"
+  "name": "Alice",
+  "quarantined_claims": {
+    "arr": 2,
+    "latest_round": 1,
+    "total_funding": 4
+  },
+  "segment": "global",
+  "specialty": "Autonomous AI agents for work automation",
+  "subcategory": "general",
+  "summary": "Alice builds autonomous AI agents that automate everyday workflows and workplace tasks.",
+  "universe_rank": 248,
+  "vc_attention_score": 73.5,
+  "website": "alice.ai"
 }

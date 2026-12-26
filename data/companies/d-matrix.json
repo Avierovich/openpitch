@@ -1,132 +1,98 @@
 {
-  "id": "d-matrix",
-  "name": "D-Matrix",
   "aliases": [],
-  "website": "d-matrix.ai",
   "category": "ai-infra",
-  "subcategory": "chips",
-  "specialty": "In-memory computing chips for generative AI inference",
-  "summary": "D-Matrix builds high-efficiency processing chips using in-memory computing to accelerate generative AI inference workloads.",
-  "segment": "global",
+  "id": "d-matrix",
   "in_universe": false,
-  "vc_attention_score": 77.0,
-  "universe_rank": 167,
+  "last_updated": "2026-09-07",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 275000000.0,
-      "unit": "USD",
+    "arr": {
+      "as_of": "2026-08-10",
+      "confidence": 0.297,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/d-matrix/arr.jsonl",
+      "metric": "arr",
       "range": null,
-      "as_of": "2025-11-18",
-      "estimate_type": "consensus",
-      "confidence": 0.596,
       "supporting_claims": [
-        "clm_5692ad1b26",
-        "clm_1ca8f328ea",
+        "clm_16db42d6c7"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 65300000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-08-10",
+      "confidence": 0.102,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/d-matrix/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_eaeebf94c1"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 30.63
+    },
+    "round_amount": {
+      "as_of": "2025-11-12",
+      "confidence": 0.418,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/d-matrix/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
         "clm_03efbdbf8d",
         "clm_015c8bdbbf",
         "clm_b8b85d6662"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/d-matrix/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 275000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 2000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-11-18",
-      "estimate_type": "consensus",
       "confidence": 0.421,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/d-matrix/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_0628aed1da",
         "clm_a3a510b8e5",
         "clm_afeba5859e"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/d-matrix/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 65300000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-08-10",
-      "estimate_type": "reported",
-      "confidence": 0.297,
-      "supporting_claims": [
-        "clm_16db42d6c7"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/d-matrix/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-11-12",
-      "estimate_type": "consensus",
-      "confidence": 0.303,
-      "supporting_claims": [
-        "clm_5347f017cc",
-        "clm_e1532a2060"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/d-matrix/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 275000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-12",
-      "estimate_type": "reported",
-      "confidence": 0.349,
-      "supporting_claims": [
-        "clm_5ce8ad2b5a"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/d-matrix/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 30.63,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-08-10",
-      "estimate_type": "reported",
-      "confidence": 0.102,
-      "supporting_claims": [
-        "drv_eaeebf94c1"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/d-matrix/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 2000000000.0
     }
   },
-  "last_updated": "2026-09-07"
+  "name": "D-Matrix",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "round_amount": 2,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "In-memory computing chips for generative AI inference",
+  "subcategory": "chips",
+  "summary": "D-Matrix builds high-efficiency processing chips using in-memory computing to accelerate generative AI inference workloads.",
+  "universe_rank": 167,
+  "vc_attention_score": 77.0,
+  "website": "d-matrix.ai"
 }

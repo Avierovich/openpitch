@@ -1,82 +1,103 @@
 {
-  "id": "cerebras",
-  "name": "Cerebras Systems",
   "aliases": [],
-  "website": "cerebras.ai",
   "category": "ai-infra",
-  "subcategory": "chips",
-  "specialty": "AI compute hardware and systems.",
-  "summary": "Cerebras Systems creates specialized wafer-scale processors and systems for accelerating AI and deep learning computation.",
-  "segment": "global",
+  "id": "cerebras",
   "in_universe": true,
-  "vc_attention_score": 85.8,
-  "universe_rank": 26,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1038456156.41,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-04-02",
+    "arr": {
+      "as_of": "2026-11-12",
+      "confidence": 0.503,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.863,
+      "history_ref": "history/cerebras/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_e32790969d",
+        "clm_e794c66901",
+        "clm_a187f9a1c4",
+        "clm_914cba9e60"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 204597381.06
+    },
+    "revenue_growth": {
+      "as_of": "2026-11-12",
+      "confidence": 0.264,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/cerebras/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_f6221bfe26"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 55.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-11-12",
+      "confidence": 0.128,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/cerebras/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_eb67f936b6"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 109.0
+    },
+    "round_amount": {
+      "as_of": "2026-04-02",
+      "confidence": 0.739,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/cerebras/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_298a19df06",
         "clm_963862988e",
         "clm_39dead2524",
         "clm_93a214a35d",
-        "clm_440804d702",
-        "clm_adfd0da588",
         "clm_9fa677d68e",
-        "clm_7e30366675",
         "clm_18c4a30a9d",
         "clm_700a429a25",
-        "clm_60b72b36f8",
         "clm_a8fdf04213"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1038456156.41,
-        "change_pct": 0.0,
-        "since": "2026-04-02"
-      },
-      "history_ref": "history/cerebras/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1024206484.12,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-02-05",
-      "estimate_type": "consensus",
-      "confidence": 0.397,
-      "supporting_claims": [
-        "clm_1fede69526",
-        "clm_f5a8ba9331",
-        "clm_98220177ab"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 1024206484.12,
-        "change_pct": -0.0,
-        "since": "2026-02-05"
-      },
-      "history_ref": "history/cerebras/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1039166002.05
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 23712657260.28,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-05-04",
-      "estimate_type": "consensus",
       "confidence": 0.914,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/cerebras/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_4bc81a9397",
         "clm_5e7814d1a3",
@@ -94,112 +115,23 @@
         "clm_3fa6a6ad83",
         "clm_fd0c8761ea"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 23712657260.28,
-        "change_pct": 0.0,
-        "since": "2026-05-04"
-      },
-      "history_ref": "history/cerebras/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 204597381.06,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-11-12",
-      "estimate_type": "consensus",
-      "confidence": 0.503,
-      "supporting_claims": [
-        "clm_e32790969d",
-        "clm_e794c66901",
-        "clm_a187f9a1c4",
-        "clm_914cba9e60"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 204597381.06,
-        "change_pct": 0.0,
-        "since": "2026-11-12"
-      },
-      "history_ref": "history/cerebras/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 55.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-11-12",
-      "estimate_type": "reported",
-      "confidence": 0.264,
-      "supporting_claims": [
-        "clm_f6221bfe26"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 55.0,
-        "change_pct": 0.0,
-        "since": "2026-11-12"
-      },
-      "history_ref": "history/cerebras/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-02-05",
-      "estimate_type": "consensus",
-      "confidence": 0.748,
-      "supporting_claims": [
-        "clm_8aba5a4f48",
-        "clm_ce869f304c",
-        "clm_17e3ffd877",
-        "clm_be94350f45",
-        "clm_56476fa9d4"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-02-05"
-      },
-      "history_ref": "history/cerebras/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 109.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-11-12",
-      "estimate_type": "reported",
-      "confidence": 0.128,
-      "supporting_claims": [
-        "drv_eb67f936b6"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 109.0,
-        "change_pct": 0.0,
-        "since": "2026-11-12"
-      },
-      "history_ref": "history/cerebras/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 23712657260.28
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Cerebras Systems",
+  "quarantined_claims": {
+    "arr": 5,
+    "latest_round": 8,
+    "round_amount": 8,
+    "total_funding": 7
+  },
+  "segment": "global",
+  "specialty": "AI compute hardware and systems.",
+  "subcategory": "chips",
+  "summary": "Cerebras Systems creates specialized wafer-scale processors and systems for accelerating AI and deep learning computation.",
+  "universe_rank": 26,
+  "vc_attention_score": 85.8,
+  "website": "cerebras.ai"
 }

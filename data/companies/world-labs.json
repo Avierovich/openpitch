@@ -1,71 +1,42 @@
 {
-  "id": "world-labs",
-  "name": "World Labs",
   "aliases": [],
-  "website": "worldlabs.ai",
   "category": "foundation-model",
-  "subcategory": "world-model",
-  "specialty": "spatial intelligence / large world models",
-  "summary": "Fei-Fei Li's startup building \"large world models\" that generate explorable, interactive 3D worlds from a single image — spatial intelligence for AI.",
-  "segment": "global",
+  "id": "world-labs",
   "in_universe": false,
-  "vc_attention_score": 80.2,
-  "universe_rank": 92,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 200000000.0,
-        "high": 1000000000.0
-      },
-      "as_of": "2026-06-05",
-      "estimate_type": "consensus",
-      "confidence": 0.882,
-      "supporting_claims": [
-        "clm_876b8debfa",
-        "clm_9302e1f2a9",
-        "clm_99c416b617",
-        "clm_d51a79ccc2"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-06-05"
-      },
-      "history_ref": "history/world-labs/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
-      "metric": "valuation",
-      "value": 5000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 5000000000.0,
-        "high": 5000000000.0
-      },
       "as_of": "2026-01-23",
-      "estimate_type": "consensus",
       "confidence": 0.719,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/world-labs/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 5000000000.0,
+        "low": 5000000000.0
+      },
       "supporting_claims": [
         "clm_1688435018",
         "clm_1aa9b44398"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 5000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-01-23"
-      },
-      "history_ref": "history/world-labs/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 5000000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "World Labs",
+  "quarantined_claims": {
+    "total_funding": 5
+  },
+  "segment": "global",
+  "specialty": "spatial intelligence / large world models",
+  "subcategory": "world-model",
+  "summary": "Fei-Fei Li's startup building \"large world models\" that generate explorable, interactive 3D worlds from a single image \u2014 spatial intelligence for AI.",
+  "universe_rank": 92,
+  "vc_attention_score": 80.2,
+  "website": "worldlabs.ai"
 }

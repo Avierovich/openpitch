@@ -1,62 +1,39 @@
 {
-  "id": "pika",
-  "name": "Pika",
   "aliases": [],
-  "website": "pika.art",
   "category": "generative-media",
-  "subcategory": "video",
-  "specialty": "AI video generation.",
-  "summary": "Pika offers an AI platform for generating and editing video content from text prompts and images, empowering creators.",
-  "segment": "global",
+  "id": "pika",
   "in_universe": false,
-  "vc_attention_score": 64.0,
-  "universe_rank": 420,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 80000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-06-07",
-      "estimate_type": "consensus",
       "confidence": 0.125,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/pika/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_6de2dbfa67",
         "clm_ad6f514f79"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 80000000.0,
-        "change_pct": -0.0,
-        "since": "2024-06-07"
-      },
-      "history_ref": "history/pika/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 55000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2023-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.142,
-      "supporting_claims": [
-        "clm_eca27f5d53"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 55000000.0,
-        "change_pct": 0.0,
-        "since": "2023-11-28"
-      },
-      "history_ref": "history/pika/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 80000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Pika",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI video generation.",
+  "subcategory": "video",
+  "summary": "Pika offers an AI platform for generating and editing video content from text prompts and images, empowering creators.",
+  "universe_rank": 420,
+  "vc_attention_score": 64.0,
+  "website": "pika.art"
 }

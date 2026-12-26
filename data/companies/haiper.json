@@ -1,56 +1,42 @@
 {
-  "id": "haiper",
-  "name": "Haiper",
   "aliases": [],
-  "website": "haiper.ai",
   "category": "generative-media",
-  "subcategory": "video",
-  "specialty": "Generative AI video platform for creative expression.",
-  "summary": "Haiper builds foundational video generation models that empower creators to produce and edit visual content effortlessly.",
-  "segment": "global",
+  "id": "haiper",
   "in_universe": false,
-  "vc_attention_score": 60.3,
-  "universe_rank": 540,
+  "last_updated": "2026-09-20",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 13800000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-03-08",
-      "estimate_type": "consensus",
       "confidence": 0.155,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/haiper/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_4ec5338622",
         "clm_34989f5147",
         "clm_056ec904f8",
         "clm_e7ae9a961f"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/haiper/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 19200000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-09-02",
-      "estimate_type": "reported",
-      "confidence": 0.512,
-      "supporting_claims": [
-        "clm_1c3b7f0738"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/haiper/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 13800000.0
     }
   },
-  "last_updated": "2026-09-20"
+  "name": "Haiper",
+  "quarantined_claims": {
+    "arr": 1,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Generative AI video platform for creative expression.",
+  "subcategory": "video",
+  "summary": "Haiper builds foundational video generation models that empower creators to produce and edit visual content effortlessly.",
+  "universe_rank": 540,
+  "vc_attention_score": 60.3,
+  "website": "haiper.ai"
 }

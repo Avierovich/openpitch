@@ -1,87 +1,87 @@
 [
   {
-    "id": "clm_3226d2a094",
+    "base_confidence": 0.2582,
     "company_id": "insitro",
+    "derivation": null,
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "id": "clm_3226d2a094",
     "metric": "arr",
-    "value": 69000000.0,
-    "unit": null,
-    "raw_text": "$69M Est. ARR",
     "qualifiers": [
       "run_rate",
       "rounded",
       "approximate"
     ],
+    "raw_text": "$69M Est. ARR",
+    "source": {
+      "locator": null,
+      "name": "GetLatka",
+      "published_at": "2026-09-10",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95MXlfc0JBWmliZTRJTUdfZnhjZ0ZRTmlMeTI4enlZZDlvRWpzdWpGNWdRWXZ0cXJ0UVlEQ045N3ZLeEI3Rm91bGJXRHk2LTA?oc=5"
+    },
     "speaker": {
       "name": null,
       "role": "unknown"
     },
-    "source": {
-      "type": "news",
-      "name": "GetLatka",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95MXlfc0JBWmliZTRJTUdfZnhjZ0ZRTmlMeTI4enlZZDlvRWpzdWpGNWdRWXZ0cXJ0UVlEQ045N3ZLeEI3Rm91bGJXRHk2LTA?oc=5",
-      "locator": null,
-      "published_at": "2026-09-10"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2582,
-    "derivation": null
+    "unit": null,
+    "value": 69000000.0
   },
   {
-    "id": "clm_d263ace0a4",
+    "base_confidence": 0.3375,
     "company_id": "insitro",
+    "derivation": null,
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "id": "clm_d263ace0a4",
     "metric": "valuation",
-    "value": 2400000000.0,
-    "unit": null,
-    "raw_text": "$2.4B Valuation (2021)",
     "qualifiers": [
       "rounded"
     ],
+    "raw_text": "$2.4B Valuation (2021)",
+    "source": {
+      "locator": null,
+      "name": "GetLatka",
+      "published_at": "2026-09-10",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95MXlfc0JBWmliZTRJTUdfZnhjZ0ZRTmlMeTI4enlZZDlvRWpzdWpGNWdRWXZ0cXJ0UVlEQ045N3ZLeEI3Rm91bGJXRHk2LTA?oc=5"
+    },
     "speaker": {
       "name": null,
       "role": "unknown"
     },
-    "source": {
-      "type": "news",
-      "name": "GetLatka",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE95MXlfc0JBWmliZTRJTUdfZnhjZ0ZRTmlMeTI4enlZZDlvRWpzdWpGNWdRWXZ0cXJ0UVlEQ045N3ZLeEI3Rm91bGJXRHk2LTA?oc=5",
-      "locator": null,
-      "published_at": "2026-09-10"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.3375,
-    "derivation": null
+    "unit": null,
+    "value": 2400000000.0
   },
   {
-    "id": "drv_8b7ecf1e04",
-    "company_id": "insitro",
-    "metric": "revenue_multiple",
-    "value": 34.78,
-    "unit": "x",
-    "raw_text": "revenue_multiple = valuation ÷ ARR",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "derived",
-      "name": "derived:revenue_multiple",
-      "url": null,
-      "locator": null,
-      "published_at": "2026-09-10"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "derive-engine",
     "base_confidence": 0.0802,
+    "company_id": "insitro",
     "derivation": {
-      "kind": "identity",
-      "formula": "revenue_multiple = valuation ÷ ARR",
+      "formula": "revenue_multiple = valuation \u00f7 ARR",
       "inputs": [
         "clm_d263ace0a4",
         "clm_3226d2a094"
-      ]
-    }
+      ],
+      "kind": "identity"
+    },
+    "extracted_at": "2026-09-26T09:51:51.353222",
+    "extractor_model": "derive-engine",
+    "id": "drv_8b7ecf1e04",
+    "metric": "revenue_multiple",
+    "qualifiers": [],
+    "raw_text": "revenue_multiple = valuation \u00f7 ARR",
+    "source": {
+      "locator": null,
+      "name": "derived:revenue_multiple",
+      "published_at": "2026-09-10",
+      "type": "derived",
+      "url": null
+    },
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "unit": "x",
+    "value": 34.78
   }
 ]

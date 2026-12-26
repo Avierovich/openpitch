@@ -1,112 +1,96 @@
 {
-  "id": "govini",
-  "name": "Govini",
   "aliases": [],
-  "website": "govini.com national security and government defense agencies to optimize procurement, supply chain integrity, and acquisition decisions.",
   "category": "vertical-app",
-  "subcategory": "government",
-  "specialty": "Defense acquisition and supply chain analytics",
-  "summary": "Govini provides a data and software platform for national security agencies to analyze supply chains, procurement, and defense acquisitions.",
-  "segment": "global",
+  "id": "govini",
   "in_universe": false,
-  "vc_attention_score": 74.5,
-  "universe_rank": 235,
+  "last_updated": "2026-10-27",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 150000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-10-14",
-      "estimate_type": "consensus",
-      "confidence": 0.51,
-      "supporting_claims": [
-        "clm_da78e1f7e2",
-        "clm_4a7e0ef451",
-        "clm_6cd7a9f20c",
-        "clm_4a7e0ef451",
-        "clm_4a7e0ef451"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/govini/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-10-14",
-      "estimate_type": "reported",
-      "confidence": 0.133,
-      "supporting_claims": [
-        "clm_2c1327872a"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/govini/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "arr": {
-      "metric": "arr",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-10-10",
-      "estimate_type": "consensus",
       "confidence": 0.031,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/govini/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_5c33d8601d",
         "clm_d7f8530b3a"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/govini/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 20000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2020-11-17",
-      "estimate_type": "reported",
-      "confidence": 0.019,
-      "supporting_claims": [
-        "clm_4a8357bfff"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/govini/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 100000000.0
     },
     "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 10.0,
-      "unit": "x",
-      "range": null,
       "as_of": "2025-10-14",
-      "estimate_type": "reported",
       "confidence": 0.006,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/govini/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
       "supporting_claims": [
         "drv_012baab627"
       ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 10.0
+    },
+    "round_amount": {
+      "as_of": "2025-10-14",
+      "confidence": 0.348,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/govini/revenue_multiple.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/govini/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_da78e1f7e2",
+        "clm_4a7e0ef451",
+        "clm_4a7e0ef451"
+      ],
       "unconfirmed": false,
+      "unit": "USD",
+      "value": 150000000.0
+    },
+    "valuation": {
+      "as_of": "2025-10-14",
+      "confidence": 0.133,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/govini/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_2c1327872a"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 1000000000.0
     }
   },
-  "last_updated": "2026-10-27"
+  "name": "Govini",
+  "quarantined_claims": {
+    "round_amount": 2,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Defense acquisition and supply chain analytics",
+  "subcategory": "government",
+  "summary": "Govini provides a data and software platform for national security agencies to analyze supply chains, procurement, and defense acquisitions.",
+  "universe_rank": 235,
+  "vc_attention_score": 74.5,
+  "website": "govini.com national security and government defense agencies to optimize procurement, supply chain integrity, and acquisition decisions."
 }

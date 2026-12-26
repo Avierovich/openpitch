@@ -1,69 +1,45 @@
 {
-  "id": "kastle",
-  "name": "Kastle",
   "aliases": [],
-  "website": "kastle.ai",
   "category": "vertical-app",
-  "subcategory": "security",
-  "specialty": "AI-enhanced property security and access control",
-  "summary": "Kastle provides intelligent building security systems, utilizing smart access control and video monitoring to protect commercial real estate properties.",
-  "segment": "global",
+  "id": "kastle",
   "in_universe": false,
-  "vc_attention_score": 61.1,
-  "universe_rank": 519,
+  "last_updated": "2026-10-17",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 24000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 24000000.0,
-        "high": 24000000.0
-      },
-      "as_of": "2026-09-23",
+      "as_of": "2026-09-18",
+      "confidence": 0.817,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.95,
+      "history_ref": "history/kastle/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 24000000.0,
+        "low": 24000000.0
+      },
       "supporting_claims": [
         "clm_a7a4c7a7ef",
-        "clm_51beba664a",
-        "clm_f0ede889b3",
-        "clm_0404623972",
         "clm_c89d5bdc92",
         "clm_c5e0be0ab6",
         "clm_95bac25706"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/kastle/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": {
-        "low": 1.0,
-        "high": 1.0
-      },
-      "as_of": "2026-09-23",
-      "estimate_type": "consensus",
-      "confidence": 0.881,
-      "supporting_claims": [
-        "clm_78c9182f43",
-        "clm_6835909d9c",
-        "clm_6f0c4a30d7",
-        "clm_6b44da542f",
-        "clm_d7f9f80bc4"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/kastle/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 24000000.0
     }
   },
-  "last_updated": "2026-10-17"
+  "name": "Kastle",
+  "quarantined_claims": {
+    "latest_round": 5,
+    "round_amount": 3
+  },
+  "segment": "global",
+  "specialty": "AI-enhanced property security and access control",
+  "subcategory": "security",
+  "summary": "Kastle provides intelligent building security systems, utilizing smart access control and video monitoring to protect commercial real estate properties.",
+  "universe_rank": 519,
+  "vc_attention_score": 61.1,
+  "website": "kastle.ai"
 }

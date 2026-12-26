@@ -1,68 +1,41 @@
 {
-  "id": "prometheus",
-  "name": "Prometheus",
   "aliases": [],
-  "website": "prometheus.ai",
   "category": "robotics",
-  "subcategory": "autonomous-driving",
-  "specialty": "AI robotics",
-  "summary": "Prometheus develops AI-powered robotics solutions for various industries, focusing on autonomous driving technology.",
-  "segment": "global",
+  "id": "prometheus",
   "in_universe": false,
-  "vc_attention_score": 79.4,
-  "universe_rank": 111,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 12000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 10000000000.0,
-        "high": 12000000000.0
-      },
-      "as_of": "2026-06-12",
-      "estimate_type": "consensus",
-      "confidence": 0.59,
-      "supporting_claims": [
-        "clm_3fe25aace6",
-        "clm_1685179e90"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 12000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-12"
-      },
-      "history_ref": "history/prometheus/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
-      "metric": "valuation",
-      "value": 4000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 4000000000.0,
-        "high": 41000000000.0
-      },
       "as_of": "2026-06-12",
-      "estimate_type": "reported",
       "confidence": 0.345,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/prometheus/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 41000000000.0,
+        "low": 4000000000.0
+      },
       "supporting_claims": [
         "clm_a02bdcb810"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 4000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-12"
-      },
-      "history_ref": "history/prometheus/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 4000000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Prometheus",
+  "quarantined_claims": {
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "AI robotics",
+  "subcategory": "autonomous-driving",
+  "summary": "Prometheus develops AI-powered robotics solutions for various industries, focusing on autonomous driving technology.",
+  "universe_rank": 111,
+  "vc_attention_score": 79.4,
+  "website": "prometheus.ai"
 }

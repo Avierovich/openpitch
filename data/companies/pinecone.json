@@ -1,35 +1,36 @@
 {
-  "id": "pinecone",
-  "name": "Pinecone",
   "aliases": [],
-  "website": "pinecone.io",
   "category": "ai-infra",
-  "subcategory": "vector-db",
-  "specialty": "Managed vector database.",
-  "summary": "Pinecone offers a fully managed vector database service designed for efficiently storing and searching high-dimensional vector embeddings used in AI applications.",
-  "segment": "global",
+  "id": "pinecone",
   "in_universe": false,
-  "vc_attention_score": 66.2,
-  "universe_rank": 367,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2023-04-27",
-      "estimate_type": "reported",
       "confidence": 0.021,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/pinecone/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_13d9f4aea7"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/pinecone/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 100000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Pinecone",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Managed vector database.",
+  "subcategory": "vector-db",
+  "summary": "Pinecone offers a fully managed vector database service designed for efficiently storing and searching high-dimensional vector embeddings used in AI applications.",
+  "universe_rank": 367,
+  "vc_attention_score": 66.2,
+  "website": "pinecone.io"
 }

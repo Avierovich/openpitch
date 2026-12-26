@@ -1,57 +1,130 @@
 {
-  "id": "eliseai",
-  "name": "EliseAI",
   "aliases": [],
-  "website": "eliseai.com",
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "Conversational AI platform for property management and leasing.",
-  "summary": "EliseAI provides conversational artificial intelligence solutions that automate leasing, resident communications, and property management workflows for real estate operators.",
-  "segment": "global",
+  "id": "eliseai",
   "in_universe": false,
-  "vc_attention_score": 79.4,
-  "universe_rank": 105,
+  "last_updated": "2026-09-30",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 350000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 140000000.0,
-        "high": 400000000.0
-      },
+    "arr": {
       "as_of": "2026-09-30",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_c1d3642bdf",
-        "clm_76c79ba481",
-        "clm_5793dfc43f",
-        "clm_0b021320d8",
-        "clm_a5760024bd",
-        "clm_8620805381",
-        "clm_c054818ea7",
-        "clm_7ff2109d1c",
-        "clm_d6951a0392"
-      ],
+      "confidence": 0.849,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/eliseai/total_funding.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/eliseai/arr.jsonl",
+      "metric": "arr",
+      "range": {
+        "high": 200000000.0,
+        "low": 200000000.0
+      },
+      "supporting_claims": [
+        "clm_ea96016333",
+        "clm_ea96016333",
+        "clm_ea96016333"
+      ],
       "unconfirmed": false,
+      "unit": "USD",
+      "value": 200000000.0
+    },
+    "headcount": {
+      "as_of": "2026-09-30",
+      "confidence": 0.5,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/eliseai/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_82b5bb1eec"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 40.0
+    },
+    "revenue_growth": {
+      "as_of": "2026-09-30",
+      "confidence": 0.75,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/eliseai/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": {
+        "high": 100.0,
+        "low": 100.0
+      },
+      "supporting_claims": [
+        "clm_b13851ca43",
+        "clm_b13851ca43"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 100.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-09-29",
+      "confidence": 0.239,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/eliseai/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_41249549f6"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 20.0
+    },
+    "round_amount": {
+      "as_of": "2026-09-29",
+      "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/eliseai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 350000000.0,
+        "low": 350000000.0
+      },
+      "supporting_claims": [
+        "clm_b56d388fd6",
+        "clm_61649310e9",
+        "clm_f3120f6026",
+        "clm_c8ad3956c8",
+        "clm_8b5595d8e8"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 350000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 4000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 4000000000.0,
-        "high": 4000000000.0
-      },
       "as_of": "2026-09-30",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/eliseai/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 4000000000.0,
+        "low": 4000000000.0
+      },
       "supporting_claims": [
         "clm_16940df390",
         "clm_e3d40d4faa",
@@ -70,119 +143,20 @@
         "clm_b255dcaef1",
         "clm_288743cae8"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/eliseai/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 40.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-09-30",
-      "estimate_type": "reported",
-      "confidence": 0.5,
-      "supporting_claims": [
-        "clm_82b5bb1eec"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/eliseai/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 100.0,
-      "unit": "pct",
-      "range": {
-        "low": 100.0,
-        "high": 100.0
-      },
-      "as_of": "2026-09-30",
-      "estimate_type": "reported",
-      "confidence": 0.75,
-      "supporting_claims": [
-        "clm_b13851ca43",
-        "clm_b13851ca43"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/eliseai/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 200000000.0,
       "unit": "USD",
-      "range": {
-        "low": 200000000.0,
-        "high": 200000000.0
-      },
-      "as_of": "2026-09-30",
-      "estimate_type": "reported",
-      "confidence": 0.849,
-      "supporting_claims": [
-        "clm_ea96016333",
-        "clm_ea96016333",
-        "clm_ea96016333"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/eliseai/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 350000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 350000000.0,
-        "high": 350000000.0
-      },
-      "as_of": "2026-09-29",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_b56d388fd6",
-        "clm_61649310e9",
-        "clm_f3120f6026",
-        "clm_c8ad3956c8",
-        "clm_8b5595d8e8"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/eliseai/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 20.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-09-29",
-      "estimate_type": "reported",
-      "confidence": 0.239,
-      "supporting_claims": [
-        "drv_41249549f6"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/eliseai/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 4000000000.0
     }
   },
-  "last_updated": "2026-09-30"
+  "name": "EliseAI",
+  "quarantined_claims": {
+    "total_funding": 11
+  },
+  "segment": "global",
+  "specialty": "Conversational AI platform for property management and leasing.",
+  "subcategory": "other",
+  "summary": "EliseAI provides conversational artificial intelligence solutions that automate leasing, resident communications, and property management workflows for real estate operators.",
+  "universe_rank": 105,
+  "vc_attention_score": 79.4,
+  "website": "eliseai.com"
 }

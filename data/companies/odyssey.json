@@ -1,96 +1,43 @@
 {
-  "id": "odyssey",
-  "name": "Odyssey",
   "aliases": [],
-  "website": "odyssey.ai",
   "category": "foundation-model",
-  "subcategory": "llm",
-  "specialty": "Large language models",
-  "summary": "Odyssey specializes in developing large language models for natural language processing and understanding.",
-  "segment": "global",
+  "id": "odyssey",
   "in_universe": false,
-  "vc_attention_score": 75.8,
-  "universe_rank": 193,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 310000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 310000000.0,
-        "high": 310000000.0
-      },
-      "as_of": "2026-06-17",
-      "estimate_type": "consensus",
-      "confidence": 0.741,
-      "supporting_claims": [
-        "clm_1b4ccbcb85",
-        "clm_63cd8a11c6",
-        "clm_c63ee9147e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 310000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-17"
-      },
-      "history_ref": "history/odyssey/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
-      "metric": "valuation",
-      "value": 1450000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1450000000.0,
-        "high": 1450000000.0
-      },
       "as_of": "2026-06-17",
-      "estimate_type": "consensus",
       "confidence": 0.578,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/odyssey/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1450000000.0,
+        "low": 1450000000.0
+      },
       "supporting_claims": [
         "clm_8419fe6c2d",
         "clm_a416fa34bc"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1450000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-17"
-      },
-      "history_ref": "history/odyssey/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 310000000.0,
-      "unit": "object",
-      "range": {
-        "low": 310000000.0,
-        "high": 310000000.0
-      },
-      "as_of": "2026-06-18",
-      "estimate_type": "consensus",
-      "confidence": 0.578,
-      "supporting_claims": [
-        "clm_0bf48f7d89",
-        "clm_84e5c86d5e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 310000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-18"
-      },
-      "history_ref": "history/odyssey/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1450000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Odyssey",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "Large language models",
+  "subcategory": "llm",
+  "summary": "Odyssey specializes in developing large language models for natural language processing and understanding.",
+  "universe_rank": 193,
+  "vc_attention_score": 75.8,
+  "website": "odyssey.ai"
 }

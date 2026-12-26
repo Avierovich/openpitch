@@ -1,86 +1,86 @@
 [
   {
-    "id": "clm_662f824fa1",
+    "base_confidence": 0.4252,
     "company_id": "abacus-insights",
+    "derivation": null,
+    "extracted_at": "2026-08-19T12:30:22.754661",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "id": "clm_662f824fa1",
     "metric": "arr",
-    "value": 5700000.0,
-    "unit": "USD",
-    "raw_text": "$5.7M Est. ARR",
     "qualifiers": [
       "run_rate",
       "rounded"
     ],
+    "raw_text": "$5.7M Est. ARR",
+    "source": {
+      "locator": null,
+      "name": "GetLatka",
+      "published_at": "2024-12-23",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVEplVDdOUmtGWDVyb3RFeDZsZ3prNlBfQ1BvZWs1X3pQYWNpU2FURUt4Q3pCeU1vUkFDckZQRzRqTl95MUxTN0FxdHF1V3lodWVmaEx4UVpHUQ?oc=5"
+    },
     "speaker": {
       "name": null,
       "role": "journalist"
     },
-    "source": {
-      "type": "news",
-      "name": "GetLatka",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVEplVDdOUmtGWDVyb3RFeDZsZ3prNlBfQ1BvZWs1X3pQYWNpU2FURUt4Q3pCeU1vUkFDckZQRzRqTl95MUxTN0FxdHF1V3lodWVmaEx4UVpHUQ?oc=5",
-      "locator": null,
-      "published_at": "2024-12-23"
-    },
-    "extracted_at": "2026-08-19T12:30:22.754661",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.4252,
-    "derivation": null
+    "unit": "USD",
+    "value": 5700000.0
   },
   {
-    "id": "clm_1532b435bd",
+    "base_confidence": 0.4725,
     "company_id": "abacus-insights",
+    "derivation": null,
+    "extracted_at": "2026-08-19T12:30:22.754661",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "id": "clm_1532b435bd",
     "metric": "valuation",
-    "value": 65000000.0,
-    "unit": "USD",
-    "raw_text": "$65M Valuation",
     "qualifiers": [
       "rounded"
     ],
+    "raw_text": "$65M Valuation",
+    "source": {
+      "locator": null,
+      "name": "GetLatka",
+      "published_at": "2024-12-23",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVEplVDdOUmtGWDVyb3RFeDZsZ3prNlBfQ1BvZWs1X3pQYWNpU2FURUt4Q3pCeU1vUkFDckZQRzRqTl95MUxTN0FxdHF1V3lodWVmaEx4UVpHUQ?oc=5"
+    },
     "speaker": {
       "name": null,
       "role": "journalist"
     },
-    "source": {
-      "type": "news",
-      "name": "GetLatka",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1DVEplVDdOUmtGWDVyb3RFeDZsZ3prNlBfQ1BvZWs1X3pQYWNpU2FURUt4Q3pCeU1vUkFDckZQRzRqTl95MUxTN0FxdHF1V3lodWVmaEx4UVpHUQ?oc=5",
-      "locator": null,
-      "published_at": "2024-12-23"
-    },
-    "extracted_at": "2026-08-19T12:30:22.754661",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.4725,
-    "derivation": null
+    "unit": "USD",
+    "value": 65000000.0
   },
   {
-    "id": "drv_506713883b",
+    "base_confidence": 0.1848,
     "company_id": "abacus-insights",
+    "derivation": {
+      "formula": "revenue_multiple = valuation \u00f7 ARR",
+      "inputs": [
+        "clm_1532b435bd",
+        "clm_662f824fa1"
+      ],
+      "kind": "identity"
+    },
+    "extracted_at": "2026-08-19T12:30:22.754661",
+    "extractor_model": "derive-engine",
+    "id": "drv_506713883b",
     "metric": "revenue_multiple",
-    "value": 11.4,
-    "unit": "x",
-    "raw_text": "revenue_multiple = valuation ÷ ARR",
     "qualifiers": [],
+    "raw_text": "revenue_multiple = valuation \u00f7 ARR",
+    "source": {
+      "locator": null,
+      "name": "derived:revenue_multiple",
+      "published_at": "2024-12-23",
+      "type": "derived",
+      "url": null
+    },
     "speaker": {
       "name": null,
       "role": "unknown"
     },
-    "source": {
-      "type": "derived",
-      "name": "derived:revenue_multiple",
-      "url": null,
-      "locator": null,
-      "published_at": "2024-12-23"
-    },
-    "extracted_at": "2026-08-19T12:30:22.754661",
-    "extractor_model": "derive-engine",
-    "base_confidence": 0.1848,
-    "derivation": {
-      "kind": "identity",
-      "formula": "revenue_multiple = valuation ÷ ARR",
-      "inputs": [
-        "clm_1532b435bd",
-        "clm_662f824fa1"
-      ]
-    }
+    "unit": "x",
+    "value": 11.4
   }
 ]

@@ -1,72 +1,39 @@
 {
-  "id": "defense-unicorns",
-  "name": "Defense Unicorns",
   "aliases": [],
-  "website": "defenseunicorns.com",
   "category": "defense-ai",
-  "subcategory": "c2",
-  "specialty": "Secure software delivery and AI for defense",
-  "summary": "Defense Unicorns provides secure software integration and AI capabilities to help the Department of Defense rapidly adopt modern technologies. They streamline secure deployments across air-gapped and cloud environments.",
-  "segment": "global",
+  "id": "defense-unicorns",
   "in_universe": false,
-  "vc_attention_score": 67.3,
-  "universe_rank": 333,
+  "last_updated": "2026-12-07",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 136000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-01-14",
-      "estimate_type": "consensus",
-      "confidence": 0.422,
-      "supporting_claims": [
-        "clm_a644df0d3f",
-        "clm_e69716ba78"
-      ],
+    "round_amount": {
+      "as_of": "2026-01-13",
+      "confidence": 0.153,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/defense-unicorns/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 136000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-01-13",
       "estimate_type": "reported",
-      "confidence": 0.153,
+      "history_ref": "history/defense-unicorns/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_5bec1e1a97"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/defense-unicorns/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-01-13",
-      "estimate_type": "reported",
-      "confidence": 0.153,
-      "supporting_claims": [
-        "clm_786854f557"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/defense-unicorns/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 136000000.0
     }
   },
-  "last_updated": "2026-12-07"
+  "name": "Defense Unicorns",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "Secure software delivery and AI for defense",
+  "subcategory": "c2",
+  "summary": "Defense Unicorns provides secure software integration and AI capabilities to help the Department of Defense rapidly adopt modern technologies. They streamline secure deployments across air-gapped and cloud environments.",
+  "universe_rank": 333,
+  "vc_attention_score": 67.3,
+  "website": "defenseunicorns.com"
 }

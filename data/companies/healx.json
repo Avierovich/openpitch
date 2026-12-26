@@ -1,72 +1,39 @@
 {
-  "id": "healx",
-  "name": "Healx",
   "aliases": [],
-  "website": "healx.io",
   "category": "science",
-  "subcategory": "drug-discovery",
-  "specialty": "Rare disease treatment",
-  "summary": "Healx uses AI and machine learning to develop new treatments for rare diseases and conditions.",
-  "segment": "global",
+  "id": "healx",
   "in_universe": false,
-  "vc_attention_score": 63.5,
-  "universe_rank": 446,
+  "last_updated": "2026-09-24",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 47000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-08-07",
-      "estimate_type": "reported",
-      "confidence": 0.129,
-      "supporting_claims": [
-        "clm_96e075bbcd"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/healx/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2024-08-07",
-      "estimate_type": "consensus",
-      "confidence": 0.103,
-      "supporting_claims": [
-        "clm_81083d5b7f",
-        "clm_18764f5284"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/healx/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 47000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-08-01",
-      "estimate_type": "reported",
       "confidence": 0.061,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/healx/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_b7bdeb3513"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/healx/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 47000000.0
     }
   },
-  "last_updated": "2026-09-24"
+  "name": "Healx",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "Rare disease treatment",
+  "subcategory": "drug-discovery",
+  "summary": "Healx uses AI and machine learning to develop new treatments for rare diseases and conditions.",
+  "universe_rank": 446,
+  "vc_attention_score": 63.5,
+  "website": "healx.io"
 }

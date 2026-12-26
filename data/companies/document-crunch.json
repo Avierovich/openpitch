@@ -1,111 +1,94 @@
 {
-  "id": "document-crunch",
-  "name": "Document Crunch",
   "aliases": [],
-  "website": "documentcrunch.com",
   "category": "vertical-app",
-  "subcategory": "construction",
-  "specialty": "AI contract review for construction",
-  "summary": "Document Crunch provides an AI-powered contract analysis platform tailored for construction professionals to identify and manage project risks.",
-  "segment": "global",
+  "id": "document-crunch",
   "in_universe": false,
-  "vc_attention_score": 62.9,
-  "universe_rank": 466,
+  "last_updated": "2026-09-09",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 21500000.0,
-      "unit": "USD",
+    "arr": {
+      "as_of": "2024-09-11",
+      "confidence": 0.001,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/document-crunch/arr.jsonl",
+      "metric": "arr",
       "range": null,
+      "supporting_claims": [
+        "clm_2b0967d165"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 4500000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2024-09-11",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/document-crunch/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_0cd023bb9a"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 8.89
+    },
+    "round_amount": {
       "as_of": "2024-10-13",
-      "estimate_type": "consensus",
       "confidence": 0.157,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/document-crunch/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_f9cb5c924f",
         "clm_f9312b4e17",
         "clm_f621837672"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/document-crunch/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2024-10-13",
-      "estimate_type": "consensus",
-      "confidence": 0.157,
-      "supporting_claims": [
-        "clm_51def30233",
-        "clm_df0360f28c",
-        "clm_25bfc9556f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/document-crunch/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 4500000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2024-09-11",
-      "estimate_type": "reported",
-      "confidence": 0.001,
-      "supporting_claims": [
-        "clm_2b0967d165"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/document-crunch/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 21500000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 40000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-09-11",
-      "estimate_type": "reported",
       "confidence": 0.051,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/document-crunch/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_cb3c176bca"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/document-crunch/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 8.89,
-      "unit": "x",
-      "range": null,
-      "as_of": "2024-09-11",
-      "estimate_type": "reported",
-      "confidence": 0.0,
-      "supporting_claims": [
-        "drv_0cd023bb9a"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/document-crunch/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 40000000.0
     }
   },
-  "last_updated": "2026-09-09"
+  "name": "Document Crunch",
+  "quarantined_claims": {
+    "latest_round": 3
+  },
+  "segment": "global",
+  "specialty": "AI contract review for construction",
+  "subcategory": "construction",
+  "summary": "Document Crunch provides an AI-powered contract analysis platform tailored for construction professionals to identify and manage project risks.",
+  "universe_rank": 466,
+  "vc_attention_score": 62.9,
+  "website": "documentcrunch.com"
 }

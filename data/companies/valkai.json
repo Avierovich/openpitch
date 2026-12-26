@@ -1,28 +1,84 @@
 {
-  "id": "valkai",
-  "name": "Valkai",
   "aliases": [],
-  "website": "valkai.com",
   "category": "vertical-app",
-  "subcategory": null,
-  "specialty": null,
-  "summary": null,
-  "segment": "global",
+  "id": "valkai",
   "in_universe": false,
-  "vc_attention_score": 75.9,
-  "universe_rank": 192,
+  "last_updated": "2026-12-22",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1500000000.0,
-        "high": 1500000000.0
-      },
-      "as_of": "2026-12-17",
+    "open_roles": {
+      "as_of": "2026-12-22",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/valkai/open_roles.jsonl",
+      "metric": "open_roles",
+      "range": null,
+      "supporting_claims": [
+        "clm_5c9e6f6d53"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 17.0
+    },
+    "round_amount": {
+      "as_of": "2026-12-10",
+      "confidence": 0.834,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/valkai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 250000000.0,
+        "low": 250000000.0
+      },
+      "supporting_claims": [
+        "clm_63193211cb",
+        "clm_9419e5ad12",
+        "clm_75fedae753",
+        "clm_aef367816c"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 250000000.0
+    },
+    "subscribers": {
+      "as_of": "2026-12-22",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/valkai/subscribers.jsonl",
+      "metric": "subscribers",
+      "range": null,
+      "supporting_claims": [
+        "clm_fb652b0553"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 20000.0
+    },
+    "valuation": {
+      "as_of": "2026-12-17",
       "confidence": 0.958,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/valkai/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1500000000.0,
+        "low": 1500000000.0
+      },
       "supporting_claims": [
         "clm_acff8cea8c",
         "clm_94f6baa54e",
@@ -32,95 +88,20 @@
         "clm_1548953f01",
         "clm_4ddbd52c86"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/valkai/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "subscribers": {
-      "metric": "subscribers",
-      "value": 20000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-22",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_fb652b0553"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/valkai/subscribers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "open_roles": {
-      "metric": "open_roles",
-      "value": 17.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-22",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_5c9e6f6d53"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/valkai/open_roles.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 250000000.0,
       "unit": "USD",
-      "range": {
-        "low": 250000000.0,
-        "high": 250000000.0
-      },
-      "as_of": "2026-12-10",
-      "estimate_type": "consensus",
-      "confidence": 0.834,
-      "supporting_claims": [
-        "clm_63193211cb",
-        "clm_9419e5ad12",
-        "clm_75fedae753",
-        "clm_aef367816c"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/valkai/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 250000000.0,
-      "unit": "object",
-      "range": {
-        "low": 250000000.0,
-        "high": 250000000.0
-      },
-      "as_of": "2026-12-09",
-      "estimate_type": "consensus",
-      "confidence": 0.558,
-      "supporting_claims": [
-        "clm_bb8131cf31",
-        "clm_cf4eb30b21"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/valkai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1500000000.0
     }
   },
-  "last_updated": "2026-12-22"
+  "name": "Valkai",
+  "quarantined_claims": {
+    "latest_round": 2
+  },
+  "segment": "global",
+  "specialty": null,
+  "subcategory": null,
+  "summary": null,
+  "universe_rank": 192,
+  "vc_attention_score": 75.9,
+  "website": "valkai.com"
 }

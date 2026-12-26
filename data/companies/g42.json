@@ -1,106 +1,75 @@
 {
-  "id": "g42",
-  "name": "G42",
   "aliases": [],
-  "website": "g42.ai",
   "category": "ai-infra",
-  "subcategory": "gpu-cloud",
-  "specialty": "AI cloud infrastructure",
-  "summary": "G42 is a company that uses AI to create a cloud infrastructure for businesses and organizations.",
-  "segment": "mena",
+  "id": "g42",
   "in_universe": false,
-  "vc_attention_score": 66.2,
-  "universe_rank": 359,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-09-04",
-      "estimate_type": "reported",
-      "confidence": 0.343,
-      "supporting_claims": [
-        "clm_77c1517dd4"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": 0.0,
-        "since": "2025-09-04"
-      },
-      "history_ref": "history/g42/total_funding.jsonl",
-      "unconfirmed": false,
+    "arr": {
+      "as_of": "2023-12-01",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/g42/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_78187c4888"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 149700000.0
     },
     "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 22.2,
-      "unit": "pct",
-      "range": null,
       "as_of": "2026-05-13",
-      "estimate_type": "consensus",
       "confidence": 0.421,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/g42/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
       "supporting_claims": [
         "clm_3dcee6990d",
         "clm_66a57b7873"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 22.2,
-        "change_pct": 0.0,
-        "since": "2026-05-13"
-      },
-      "history_ref": "history/g42/revenue_growth.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "pct",
+      "value": 22.2
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-09-04",
-      "estimate_type": "reported",
       "confidence": 0.16,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/g42/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_10971872b1"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": 0.0,
-        "since": "2025-09-04"
-      },
-      "history_ref": "history/g42/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 149700000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2023-12-01",
-      "estimate_type": "reported",
-      "confidence": 0.0,
-      "supporting_claims": [
-        "clm_78187c4888"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 149700000.0,
-        "change_pct": 0.0,
-        "since": "2023-12-01"
-      },
-      "history_ref": "history/g42/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 100000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "G42",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "mena",
+  "specialty": "AI cloud infrastructure",
+  "subcategory": "gpu-cloud",
+  "summary": "G42 is a company that uses AI to create a cloud infrastructure for businesses and organizations.",
+  "universe_rank": 359,
+  "vc_attention_score": 66.2,
+  "website": "g42.ai"
 }

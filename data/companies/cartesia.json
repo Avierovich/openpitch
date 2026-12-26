@@ -1,87 +1,42 @@
 {
-  "id": "cartesia",
-  "name": "Cartesia",
   "aliases": [],
-  "website": "cartesia.ai",
   "category": "generative-media",
-  "subcategory": "video",
-  "specialty": "AI video creation",
-  "summary": "Cartesia is a company that uses AI to create and edit videos for various applications.",
-  "segment": "global",
+  "id": "cartesia",
   "in_universe": false,
-  "vc_attention_score": 66.2,
-  "universe_rank": 350,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 64000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-03-18",
-      "estimate_type": "consensus",
       "confidence": 0.451,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/cartesia/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_58c7b54a86",
         "clm_855690f232",
         "clm_3e4c82eb97",
         "clm_8f1aa1cdc1"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 64000000.0,
-        "change_pct": -0.0,
-        "since": "2025-03-18"
-      },
-      "history_ref": "history/cartesia/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 100000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-10-30",
-      "estimate_type": "reported",
-      "confidence": 0.37,
-      "supporting_claims": [
-        "clm_86be6e8f60"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": -0.0,
-        "since": "2025-10-30"
-      },
-      "history_ref": "history/cartesia/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-03-14",
-      "estimate_type": "consensus",
-      "confidence": 0.258,
-      "supporting_claims": [
-        "clm_77462af576",
-        "clm_b554309562"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1.0,
-        "change_pct": 0.0,
-        "since": "2025-03-14"
-      },
-      "history_ref": "history/cartesia/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 64000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Cartesia",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI video creation",
+  "subcategory": "video",
+  "summary": "Cartesia is a company that uses AI to create and edit videos for various applications.",
+  "universe_rank": 350,
+  "vc_attention_score": 66.2,
+  "website": "cartesia.ai"
 }

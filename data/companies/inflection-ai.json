@@ -1,48 +1,39 @@
 {
-  "id": "inflection-ai",
-  "name": "Inflection AI",
   "aliases": [],
-  "website": "inflection.ai",
   "category": "consumer-ai",
-  "subcategory": "assistant",
-  "specialty": "Empathetic conversational AI assistants",
-  "summary": "Inflection AI builds intuitive and supportive personal AI assistants designed to chat, answer questions, and assist daily tasks. Its conversational interface emphasizes emotional intelligence and personalized utility.",
-  "segment": "global",
+  "id": "inflection-ai",
   "in_universe": false,
-  "vc_attention_score": 79.4,
-  "universe_rank": 106,
+  "last_updated": "2026-09-26",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1300000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2023-06-30",
-      "estimate_type": "consensus",
-      "confidence": 0.39,
-      "supporting_claims": [
-        "clm_24d0fac73b",
-        "clm_c6df655f09",
-        "clm_1d45da6b0f",
-        "clm_eb9676f69e",
-        "clm_74f3750334",
-        "clm_76e45e88cb"
-      ],
+    "arr": {
+      "as_of": "2025-11-22",
+      "confidence": 0.029,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/inflection-ai/total_funding.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/inflection-ai/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_f775d4d3dc"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1800000.0
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 1300000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2023-06-30",
-      "estimate_type": "consensus",
       "confidence": 0.071,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/inflection-ai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_f37c78ef6f",
         "clm_1d5920b77b",
@@ -50,68 +41,39 @@
         "clm_9aba25f590",
         "clm_1ca5951728"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/inflection-ai/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1300000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 4000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-11-22",
-      "estimate_type": "consensus",
       "confidence": 0.232,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/inflection-ai/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_a91531f4ab",
         "clm_729ef6f1b1"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/inflection-ai/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 1800000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-22",
-      "estimate_type": "reported",
-      "confidence": 0.029,
-      "supporting_claims": [
-        "clm_f775d4d3dc"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/inflection-ai/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 2222.22,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-11-22",
-      "estimate_type": "reported",
-      "confidence": 0.01,
-      "supporting_claims": [
-        "drv_853cf75cc1"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/inflection-ai/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 4000000000.0
     }
   },
-  "last_updated": "2026-09-26"
+  "name": "Inflection AI",
+  "quarantined_claims": {
+    "total_funding": 6
+  },
+  "segment": "global",
+  "specialty": "Empathetic conversational AI assistants",
+  "subcategory": "assistant",
+  "summary": "Inflection AI builds intuitive and supportive personal AI assistants designed to chat, answer questions, and assist daily tasks. Its conversational interface emphasizes emotional intelligence and personalized utility.",
+  "universe_rank": 106,
+  "vc_attention_score": 79.4,
+  "website": "inflection.ai"
 }

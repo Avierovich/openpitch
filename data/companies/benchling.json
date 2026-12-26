@@ -1,89 +1,74 @@
 {
-  "id": "benchling",
-  "name": "Benchling",
   "aliases": [],
-  "website": "benchling.com",
   "category": "science",
-  "subcategory": "geospatial",
-  "specialty": "Life Sciences Platform",
-  "summary": "Benchling provides a life sciences platform that helps researchers and scientists accelerate their work, from discovery to development, using AI-powered tools and workflows.",
-  "segment": "global",
+  "id": "benchling",
   "in_universe": false,
-  "vc_attention_score": 81.0,
-  "universe_rank": 74,
+  "last_updated": "2026-08-19",
   "metrics": {
     "arr": {
-      "metric": "arr",
-      "value": 200000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-11-28",
-      "estimate_type": "reported",
       "confidence": 0.042,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/benchling/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_7c59fc4223"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/benchling/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 6100000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.182,
-      "supporting_claims": [
-        "clm_b8c186c215"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/benchling/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 50000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2020-06-02",
-      "estimate_type": "reported",
-      "confidence": 0.001,
-      "supporting_claims": [
-        "clm_fc5152858f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/benchling/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 200000000.0
     },
     "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 30.5,
-      "unit": "x",
-      "range": null,
       "as_of": "2025-11-28",
-      "estimate_type": "reported",
       "confidence": 0.014,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/benchling/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
       "supporting_claims": [
         "drv_f81e518ec8"
       ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 30.5
+    },
+    "valuation": {
+      "as_of": "2025-11-28",
+      "confidence": 0.182,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/benchling/revenue_multiple.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/benchling/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_b8c186c215"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 6100000000.0
     }
   },
-  "last_updated": "2026-08-19"
+  "name": "Benchling",
+  "quarantined_claims": {
+    "latest_round": 2
+  },
+  "segment": "global",
+  "specialty": "Life Sciences Platform",
+  "subcategory": "geospatial",
+  "summary": "Benchling provides a life sciences platform that helps researchers and scientists accelerate their work, from discovery to development, using AI-powered tools and workflows.",
+  "universe_rank": 74,
+  "vc_attention_score": 81.0,
+  "website": "benchling.com"
 }

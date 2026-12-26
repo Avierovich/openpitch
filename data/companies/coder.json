@@ -1,55 +1,39 @@
 {
-  "id": "coder",
-  "name": "Coder",
   "aliases": [],
-  "website": "coder.com",
   "category": "coding-agent",
-  "subcategory": "code-generation",
-  "specialty": "Code generation",
-  "summary": "Coder uses AI and machine learning to generate high-quality code for software development projects.",
-  "segment": "global",
+  "id": "coder",
   "in_universe": false,
-  "vc_attention_score": 65.8,
-  "universe_rank": 376,
+  "last_updated": "2026-08-21",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 90000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-04-01",
-      "estimate_type": "consensus",
       "confidence": 0.444,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/coder/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_a5bfac6dc7",
         "clm_bc876182df"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/coder/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-04-01",
-      "estimate_type": "consensus",
-      "confidence": 0.444,
-      "supporting_claims": [
-        "clm_759b75c232",
-        "clm_0705bed849"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/coder/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 90000000.0
     }
   },
-  "last_updated": "2026-08-21"
+  "name": "Coder",
+  "quarantined_claims": {
+    "latest_round": 2
+  },
+  "segment": "global",
+  "specialty": "Code generation",
+  "subcategory": "code-generation",
+  "summary": "Coder uses AI and machine learning to generate high-quality code for software development projects.",
+  "universe_rank": 376,
+  "vc_attention_score": 65.8,
+  "website": "coder.com"
 }

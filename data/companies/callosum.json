@@ -1,28 +1,24 @@
 {
-  "id": "callosum",
-  "name": "Callosum",
   "aliases": [],
-  "website": "callosum.ai",
   "category": "ai-infra",
-  "subcategory": "orchestration",
-  "specialty": "AI compute orchestration and model infrastructure",
-  "summary": "Callosum develops infrastructure solutions designed to orchestrate and optimize compute workloads for complex AI models.",
-  "segment": "global",
+  "id": "callosum",
   "in_universe": false,
-  "vc_attention_score": 58.0,
-  "universe_rank": 574,
+  "last_updated": "2026-08-23",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 100000000.0,
-        "high": 100000000.0
-      },
       "as_of": "2026-08-21",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/callosum/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 100000000.0,
+        "low": 100000000.0
+      },
       "supporting_claims": [
         "clm_493b5c77c0",
         "clm_d869c6b5fa",
@@ -37,34 +33,20 @@
         "clm_6e59465f06",
         "clm_6b03ffee34"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/callosum/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 10250000.0,
       "unit": "USD",
-      "range": {
-        "low": 10250000.0,
-        "high": 100000000.0
-      },
-      "as_of": "2026-08-20",
-      "estimate_type": "reported",
-      "confidence": 0.373,
-      "supporting_claims": [
-        "clm_870f73677f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/callosum/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 100000000.0
     }
   },
-  "last_updated": "2026-08-23"
+  "name": "Callosum",
+  "quarantined_claims": {
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI compute orchestration and model infrastructure",
+  "subcategory": "orchestration",
+  "summary": "Callosum develops infrastructure solutions designed to orchestrate and optimize compute workloads for complex AI models.",
+  "universe_rank": 574,
+  "vc_attention_score": 58.0,
+  "website": "callosum.ai"
 }

@@ -1,0 +1,46 @@
+{
+  "company_id": "babylon",
+  "lower_bound_receipts": [],
+  "lower_bound_usd": null,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": null,
+      "company_id": "babylon",
+      "event_date": null,
+      "id": "fin_eaeeda523c01bbfb",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_5cb6e8f9a3",
+          "quote": "Saudi Arabia\u2019s sovereign wealth fund invested $550 million",
+          "source": {
+            "locator": null,
+            "name": "wired.com",
+            "published_at": "2023-09-19",
+            "type": "news",
+            "url": "https://www.wired.com/story/babylon-health-warning-ai-unicorns/"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_f552e25f54",
+          "quote": "$200M",
+          "source": {
+            "locator": null,
+            "name": "mobihealthnews.com",
+            "published_at": "2021-10-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczdBdjcwdnYxakQydTYtWVBoNF9Vam9STnhiUmdQd2tydkl3bTdfUUkzZ24yRXNPdmUyX3ExZmtxQkRlZ0gzOVZUV01nMXJBSmoyVXZNcHpJaGdmdDkzYU1wSm52YlY2ZG9aNi1uRUZRdW5hVDlaVzR2UWR2ZW5MbFdaRFNCdTB4ejlld0Q3YkZKa3huZXU0NjM5dTFqNGs?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2021-10-12",
+      "reported_last": "2023-09-19",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    }
+  ]
+}

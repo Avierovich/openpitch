@@ -1,83 +1,42 @@
 {
-  "id": "factory",
-  "name": "Factory",
   "aliases": [],
-  "website": "factory.ai",
   "category": "coding-agent",
-  "subcategory": "code-generation",
-  "specialty": "Autonomous AI droids for software engineering",
-  "summary": "Factory builds autonomous AI agents called Droids to automate routine software development lifecycle tasks and code maintenance.",
-  "segment": "global",
+  "id": "factory",
   "in_universe": false,
-  "vc_attention_score": 75.9,
-  "universe_rank": 190,
+  "last_updated": "2026-09-13",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 220000000.0,
-      "unit": "USD",
-      "range": null,
+    "round_amount": {
       "as_of": "2026-08-29",
-      "estimate_type": "reported",
-      "confidence": 0.588,
-      "supporting_claims": [
-        "clm_710cd0bb4f"
-      ],
+      "confidence": 0.82,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/factory/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 150000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-08-29",
       "estimate_type": "consensus",
-      "confidence": 0.865,
+      "history_ref": "history/factory/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_94e002420e",
         "clm_b507e06765",
         "clm_43291587d5",
-        "clm_d0663e2be4",
-        "clm_e6e630b8a0"
+        "clm_d0663e2be4"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/factory/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-08-29",
-      "estimate_type": "reported",
-      "confidence": 0.576,
-      "supporting_claims": [
-        "clm_fe335ba4b8"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/factory/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 150000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-08-29",
-      "estimate_type": "consensus",
       "confidence": 0.899,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/factory/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_351102a2d8",
         "clm_8f8c88bc01",
@@ -86,13 +45,22 @@
         "clm_c34c31dcfe",
         "clm_61eb6ce925"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/factory/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1500000000.0
     }
   },
-  "last_updated": "2026-09-13"
+  "name": "Factory",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 1,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Autonomous AI droids for software engineering",
+  "subcategory": "code-generation",
+  "summary": "Factory builds autonomous AI agents called Droids to automate routine software development lifecycle tasks and code maintenance.",
+  "universe_rank": 190,
+  "vc_attention_score": 75.9,
+  "website": "factory.ai"
 }

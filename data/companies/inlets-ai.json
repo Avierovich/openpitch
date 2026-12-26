@@ -1,40 +1,42 @@
 {
-  "id": "inlets-ai",
-  "name": "Inlets.ai",
   "aliases": [],
-  "website": "inlets.ai",
   "category": "vertical-app",
-  "subcategory": null,
-  "specialty": null,
-  "summary": null,
-  "segment": "global",
+  "id": "inlets-ai",
   "in_universe": false,
-  "vc_attention_score": 48.8,
-  "universe_rank": 650,
+  "last_updated": "2026-12-22",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 800000.0,
-      "unit": "USD",
-      "range": {
-        "low": 800000.0,
-        "high": 800000.0
-      },
       "as_of": "2026-12-15",
+      "confidence": 0.765,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.886,
+      "history_ref": "history/inlets-ai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 800000.0,
+        "low": 800000.0
+      },
       "supporting_claims": [
-        "clm_56e4a258a1",
         "clm_442c59f64f",
         "clm_fb1b261ce5"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/inlets-ai/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 800000.0
     }
   },
-  "last_updated": "2026-12-22"
+  "name": "Inlets.ai",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": null,
+  "subcategory": null,
+  "summary": null,
+  "universe_rank": 650,
+  "vc_attention_score": 48.8,
+  "website": "inlets.ai"
 }

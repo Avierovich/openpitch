@@ -1,41 +1,40 @@
 {
-  "id": "lucidya",
-  "name": "Lucidya",
   "aliases": [],
-  "website": "lucidya.com",
   "category": "enterprise-ai",
-  "subcategory": "productivity",
-  "specialty": "AI productivity platform",
-  "summary": "Lucidya is a company that uses AI to create a platform for productivity and workflow automation.",
-  "segment": "mena",
+  "id": "lucidya",
   "in_universe": false,
-  "vc_attention_score": 61.9,
-  "universe_rank": 500,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 30000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-07-14",
-      "estimate_type": "consensus",
       "confidence": 0.361,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/lucidya/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_0a9c80f44b",
         "clm_a3b80dcbda",
         "clm_e064e0a5c7"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 30000000.0,
-        "change_pct": 0.0,
-        "since": "2025-07-14"
-      },
-      "history_ref": "history/lucidya/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 30000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Lucidya",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "mena",
+  "specialty": "AI productivity platform",
+  "subcategory": "productivity",
+  "summary": "Lucidya is a company that uses AI to create a platform for productivity and workflow automation.",
+  "universe_rank": 500,
+  "vc_attention_score": 61.9,
+  "website": "lucidya.com"
 }

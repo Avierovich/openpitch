@@ -1,53 +1,39 @@
 {
-  "id": "farmwise",
-  "name": "FarmWise",
   "aliases": [],
-  "website": "farmwise.io",
   "category": "robotics",
-  "subcategory": "agriculture",
-  "specialty": "AI-powered agricultural weeding robots.",
-  "summary": "FarmWise builds autonomous agricultural machinery that uses computer vision and robotics to perform precise weed removal in crop fields.",
-  "segment": "global",
+  "id": "farmwise",
   "in_universe": false,
-  "vc_attention_score": 63.3,
-  "universe_rank": 453,
+  "last_updated": "2026-09-23",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 45000000.0,
-      "unit": "object",
-      "range": null,
+    "round_amount": {
       "as_of": "2022-06-01",
-      "estimate_type": "reported",
       "confidence": 0.007,
-      "supporting_claims": [
-        "clm_794fa406e1"
-      ],
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/farmwise/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 45000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2022-06-01",
       "estimate_type": "reported",
-      "confidence": 0.007,
+      "history_ref": "history/farmwise/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_11e722844a"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/farmwise/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 45000000.0
     }
   },
-  "last_updated": "2026-09-23"
+  "name": "FarmWise",
+  "quarantined_claims": {
+    "latest_round": 5,
+    "round_amount": 2
+  },
+  "segment": "global",
+  "specialty": "AI-powered agricultural weeding robots.",
+  "subcategory": "agriculture",
+  "summary": "FarmWise builds autonomous agricultural machinery that uses computer vision and robotics to perform precise weed removal in crop fields.",
+  "universe_rank": 453,
+  "vc_attention_score": 63.3,
+  "website": "farmwise.io"
 }

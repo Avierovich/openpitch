@@ -1,73 +1,59 @@
 {
-  "id": "katerra",
-  "name": "Katerra",
   "aliases": [],
-  "website": "katerra.com",
   "category": "vertical-app",
-  "subcategory": "construction",
-  "specialty": "Technology-driven construction and modular building",
-  "summary": "Katerra applied software-driven design, manufacturing, and supply chain logistics to modernize construction workflows.",
-  "segment": "global",
+  "id": "katerra",
   "in_universe": false,
-  "vc_attention_score": 79.4,
-  "universe_rank": 107,
+  "last_updated": "2026-10-17",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 4000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2019-12-16",
-      "estimate_type": "consensus",
-      "confidence": 0.001,
-      "supporting_claims": [
-        "clm_b90616e3c9",
-        "clm_6df5bdd4eb"
-      ],
+    "round_amount": {
+      "as_of": "2021-01-06",
+      "confidence": 0.002,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/katerra/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 200000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2021-01-06",
       "estimate_type": "consensus",
-      "confidence": 0.002,
+      "history_ref": "history/katerra/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_80ab7af73b",
         "clm_860b8668e4"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/katerra/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 3000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2021-06-29",
-      "estimate_type": "reported",
-      "confidence": 0.037,
-      "supporting_claims": [
-        "clm_074e3dba87"
-      ],
+      "value": 200000000.0
+    },
+    "valuation": {
+      "as_of": "2019-12-16",
+      "confidence": 0.001,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/katerra/total_funding.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/katerra/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_b90616e3c9",
+        "clm_6df5bdd4eb"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 4000000000.0
     }
   },
-  "last_updated": "2026-10-17"
+  "name": "Katerra",
+  "quarantined_claims": {
+    "round_amount": 3,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Technology-driven construction and modular building",
+  "subcategory": "construction",
+  "summary": "Katerra applied software-driven design, manufacturing, and supply chain logistics to modernize construction workflows.",
+  "universe_rank": 107,
+  "vc_attention_score": 79.4,
+  "website": "katerra.com"
 }

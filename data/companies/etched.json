@@ -1,56 +1,46 @@
 {
-  "id": "etched",
-  "name": "Etched",
   "aliases": [],
-  "website": "etched.com",
   "category": "ai-infra",
-  "subcategory": "gpu-cloud",
-  "specialty": "Managed GPU cloud.",
-  "summary": "Etched provides a managed cloud platform offering easy access to powerful GPUs for AI development and deployment.",
-  "segment": "global",
+  "id": "etched",
   "in_universe": true,
-  "vc_attention_score": 85.4,
-  "universe_rank": 27,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 700000000.0,
-      "unit": "object",
-      "range": {
-        "low": 300000000.0,
-        "high": 700000000.0
-      },
-      "as_of": "2026-08-19",
-      "estimate_type": "consensus",
-      "confidence": 0.843,
-      "supporting_claims": [
-        "clm_5435a94595",
-        "clm_ab31110485",
-        "clm_936dd89255",
-        "clm_4f5eb417bf"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 700000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-19"
-      },
-      "history_ref": "history/etched/latest_round.jsonl",
-      "unconfirmed": false,
+    "round_amount": {
+      "as_of": "2026-08-18",
+      "confidence": 0.603,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/etched/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 700000000.0,
+        "low": 300000000.0
+      },
+      "supporting_claims": [
+        "clm_5f1a240ac9",
+        "clm_3f52320569"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 700000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 21000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 5000000000.0,
-        "high": 21000000000.0
-      },
       "as_of": "2026-08-19",
-      "estimate_type": "consensus",
       "confidence": 0.901,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/etched/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 21000000000.0,
+        "low": 5000000000.0
+      },
       "supporting_claims": [
         "clm_1919326f1d",
         "clm_f48f9e840a",
@@ -58,65 +48,21 @@
         "clm_39e806a60e",
         "clm_9632b4aaf4"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 21000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-19"
-      },
-      "history_ref": "history/etched/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 400.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-24",
-      "estimate_type": "reported",
-      "confidence": 0.5,
-      "supporting_claims": [
-        "clm_0958a96e7a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 400.0,
-        "change_pct": 0.0,
-        "since": "2026-12-23"
-      },
-      "history_ref": "history/etched/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 700000000.0,
       "unit": "USD",
-      "range": {
-        "low": 300000000.0,
-        "high": 700000000.0
-      },
-      "as_of": "2026-08-18",
-      "estimate_type": "consensus",
-      "confidence": 0.603,
-      "supporting_claims": [
-        "clm_5f1a240ac9",
-        "clm_3f52320569"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 700000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-18"
-      },
-      "history_ref": "history/etched/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 21000000000.0
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Etched",
+  "quarantined_claims": {
+    "headcount": 1,
+    "latest_round": 7
+  },
+  "segment": "global",
+  "specialty": "Managed GPU cloud.",
+  "subcategory": "gpu-cloud",
+  "summary": "Etched provides a managed cloud platform offering easy access to powerful GPUs for AI development and deployment.",
+  "universe_rank": 27,
+  "vc_attention_score": 85.4,
+  "website": "etched.com"
 }

@@ -1,0 +1,88 @@
+{
+  "company_id": "legora",
+  "lower_bound_receipts": [
+    "clm_dbb84c6f69"
+  ],
+  "lower_bound_usd": 866000000.0,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": 866000000.0,
+      "company_id": "legora",
+      "event_date": null,
+      "id": "fin_4d7c2707ff3a450c",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": 866000000.0,
+          "claim_id": "clm_dbb84c6f69",
+          "quote": "Legora has raised a total of $866 million in funding",
+          "source": {
+            "locator": null,
+            "name": "20VC (Harry Stebbings)",
+            "published_at": "2026-06-06",
+            "type": "podcast",
+            "url": "https://thetwentyminutevc.libsyn.com/20productinside-legoras-tech-stack-why-token-maxing-is-failing-enterprise-startups-with-jacob-lauritzen-cto-legora"
+          }
+        }
+      ],
+      "reported_first": "2026-06-06",
+      "reported_last": "2026-06-06",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "legora",
+      "event_date": null,
+      "id": "fin_579d14368a54a8ce",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_5e70ec605d",
+          "quote": "the company's $550M Series D",
+          "source": {
+            "locator": null,
+            "name": "Unsupervised Learning",
+            "published_at": "2026-03-11",
+            "type": "podcast",
+            "url": "https://unsupervised-learning.simplecast.com/episodes/ep-82-behind-legoras-550m-raise-model-competition-doubling-revenue-every-quarter-us-expansion-NZdtRFa6"
+          }
+        }
+      ],
+      "reported_first": "2026-03-11",
+      "reported_last": "2026-03-11",
+      "scope": "unknown",
+      "stage": "seriesd",
+      "status": "unclear"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "legora",
+      "event_date": null,
+      "id": "fin_66b46aef50796edf",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_367b828a60",
+          "quote": "They recently raised a $550 million Series D",
+          "source": {
+            "locator": null,
+            "name": "20VC (Harry Stebbings)",
+            "published_at": "2026-05-11",
+            "type": "podcast",
+            "url": "https://thetwentyminutevc.libsyn.com/20vc-inside-legora-100m-arr-in-18-months-jude-law-generated-50m-in-sales-pipeline-the-economics-broken-down-competing-against-harvey-the-800-pound-gorilla-why-legora-is-undervalued-at-55bn-with-patrick-forquer-cro-legora"
+          }
+        }
+      ],
+      "reported_first": "2026-05-11",
+      "reported_last": "2026-05-11",
+      "scope": "primary",
+      "stage": "seriesd",
+      "status": "reported_closed"
+    }
+  ]
+}

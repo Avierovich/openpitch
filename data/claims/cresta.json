@@ -1,78 +1,78 @@
 [
   {
-    "id": "clm_4b16a6f686",
-    "company_id": "cresta",
-    "metric": "arr",
-    "value": 100000000.0,
-    "unit": "USD",
-    "raw_text": "Cresta hits $100M ARR",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHRDN0xwdUtuWWczUTIzaWZCem5NLVEzQ0RxZW9JXzFocnR0dWw1d2U2Tld4UU9LM19lZUlndTNtMkZiS3lQSExVajdzaFNJQ1pkS2hiMWVFMjZMVWhsVjZURnU2Z3ZYWE5VZGh5YU5ldUVnZk5CMVRLaGlLczRBNDc2ZkRZTEpUTzhSX0tqQW1Pa1NoYkFOTFJtdU9xSmxwdFZaZlBuM3J4bXJGQmc?oc=5",
-      "locator": null,
-      "published_at": "2026-04-30"
-    },
-    "extracted_at": "2026-06-20T22:06:34.303152",
-    "extractor_model": "gemini-2.5-flash",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_ebdb1b4780",
     "company_id": "cresta",
+    "derivation": null,
+    "extracted_at": "2026-06-20T22:06:34.303152",
+    "extractor_model": "gemini-2.5-flash",
+    "id": "clm_4b16a6f686",
     "metric": "arr",
-    "value": 52000000.0,
-    "unit": "USD",
-    "raw_text": "Cresta Revenue 2025: $52M ARR",
-    "qualifiers": [
-      "forward_looking"
-    ],
+    "qualifiers": [],
+    "raw_text": "Cresta hits $100M ARR",
+    "source": {
+      "locator": null,
+      "name": "Axios",
+      "published_at": "2026-04-30",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPOHRDN0xwdUtuWWczUTIzaWZCem5NLVEzQ0RxZW9JXzFocnR0dWw1d2U2Tld4UU9LM19lZUlndTNtMkZiS3lQSExVajdzaFNJQ1pkS2hiMWVFMjZMVWhsVjZURnU2Z3ZYWE5VZGh5YU5ldUVnZk5CMVRLaGlLczRBNDc2ZkRZTEpUTzhSX0tqQW1Pa1NoYkFOTFJtdU9xSmxwdFZaZlBuM3J4bXJGQmc?oc=5"
+    },
     "speaker": {
       "name": null,
       "role": "journalist"
     },
-    "source": {
-      "type": "news",
-      "name": "GetLatka",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sNUZYeVVFVzFwUERLQmhma05nZS1JRml4WHZoTndaR0k3UlY3VjdqTU1oU3pSRWpQZ2JoT3RCQWRHMUpkaGdJRDYtaGFoUQ?oc=5",
-      "locator": null,
-      "published_at": "2025-11-28"
-    },
-    "extracted_at": "2026-06-20T22:06:34.303152",
-    "extractor_model": "gemini-2.5-flash",
-    "base_confidence": 0.3675,
-    "derivation": null
+    "unit": "USD",
+    "value": 100000000.0
   },
   {
-    "id": "clm_249e8e5a03",
+    "base_confidence": 0.3675,
     "company_id": "cresta",
-    "metric": "valuation",
-    "value": 1600000000.0,
-    "unit": "USD",
-    "raw_text": "$1.6B Valuation",
+    "derivation": null,
+    "extracted_at": "2026-06-20T22:06:34.303152",
+    "extractor_model": "gemini-2.5-flash",
+    "id": "clm_ebdb1b4780",
+    "metric": "arr",
     "qualifiers": [
       "forward_looking"
     ],
+    "raw_text": "Cresta Revenue 2025: $52M ARR",
+    "source": {
+      "locator": null,
+      "name": "GetLatka",
+      "published_at": "2025-11-28",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sNUZYeVVFVzFwUERLQmhma05nZS1JRml4WHZoTndaR0k3UlY3VjdqTU1oU3pSRWpQZ2JoT3RCQWRHMUpkaGdJRDYtaGFoUQ?oc=5"
+    },
     "speaker": {
       "name": null,
       "role": "journalist"
     },
-    "source": {
-      "type": "news",
-      "name": "GetLatka",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sNUZYeVVFVzFwUERLQmhma05nZS1JRml4WHZoTndaR0k3UlY3VjdqTU1oU3pSRWpQZ2JoT3RCQWRHMUpkaGdJRDYtaGFoUQ?oc=5",
-      "locator": null,
-      "published_at": "2025-11-28"
-    },
+    "unit": "USD",
+    "value": 52000000.0
+  },
+  {
+    "base_confidence": 0.3675,
+    "company_id": "cresta",
+    "derivation": null,
     "extracted_at": "2026-06-20T22:06:34.303152",
     "extractor_model": "gemini-2.5-flash",
-    "base_confidence": 0.3675,
-    "derivation": null
+    "id": "clm_249e8e5a03",
+    "metric": "valuation",
+    "qualifiers": [
+      "forward_looking"
+    ],
+    "raw_text": "$1.6B Valuation",
+    "source": {
+      "locator": null,
+      "name": "GetLatka",
+      "published_at": "2025-11-28",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9sNUZYeVVFVzFwUERLQmhma05nZS1JRml4WHZoTndaR0k3UlY3VjdqTU1oU3pSRWpQZ2JoT3RCQWRHMUpkaGdJRDYtaGFoUQ?oc=5"
+    },
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "unit": "USD",
+    "value": 1600000000.0
   }
 ]

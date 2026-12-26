@@ -1,46 +1,82 @@
 {
-  "id": "synthesia",
-  "name": "Synthesia",
   "aliases": [],
-  "website": "synthesia.io",
   "category": "generative-media",
-  "subcategory": "avatar",
-  "specialty": "AI video generation with avatars.",
-  "summary": "Synthesia provides a platform for creating professional videos using AI avatars and text-to-speech, automating video production.",
-  "segment": "global",
+  "id": "synthesia",
   "in_universe": false,
-  "vc_attention_score": 79.4,
-  "universe_rank": 112,
+  "last_updated": "2026-07-12",
   "metrics": {
     "arr": {
-      "metric": "arr",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-04-15",
-      "estimate_type": "reported",
       "confidence": 0.007,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/synthesia/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_f4e8b9414e"
       ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 100000000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-01-26",
+      "confidence": 0.036,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/synthesia/arr.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/synthesia/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_23d781ee6e"
+      ],
       "unconfirmed": false,
+      "unit": "x",
+      "value": 40.0
+    },
+    "round_amount": {
+      "as_of": "2026-01-27",
+      "confidence": 0.555,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/synthesia/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 200000000.0,
+        "low": 200000000.0
+      },
+      "supporting_claims": [
+        "clm_19c7a2b661",
+        "clm_9290afcae5"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 200000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 4000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 4000000000.0,
-        "high": 4000000000.0
-      },
       "as_of": "2026-01-26",
-      "estimate_type": "consensus",
       "confidence": 0.867,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/synthesia/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 4000000000.0,
+        "low": 4000000000.0
+      },
       "supporting_claims": [
         "clm_48cf52c5af",
         "clm_3b306c6035",
@@ -48,61 +84,18 @@
         "clm_2aa590cb98",
         "clm_45bc4c0108"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-01-26"
-      },
-      "history_ref": "history/synthesia/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 200000000.0,
       "unit": "USD",
-      "range": {
-        "low": 200000000.0,
-        "high": 200000000.0
-      },
-      "as_of": "2026-01-27",
-      "estimate_type": "consensus",
-      "confidence": 0.555,
-      "supporting_claims": [
-        "clm_19c7a2b661",
-        "clm_9290afcae5"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 200000000.0,
-        "change_pct": -0.0,
-        "since": "2026-01-27"
-      },
-      "history_ref": "history/synthesia/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 40.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-01-26",
-      "estimate_type": "reported",
-      "confidence": 0.036,
-      "supporting_claims": [
-        "drv_23d781ee6e"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/synthesia/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 4000000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Synthesia",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "AI video generation with avatars.",
+  "subcategory": "avatar",
+  "summary": "Synthesia provides a platform for creating professional videos using AI avatars and text-to-speech, automating video production.",
+  "universe_rank": 112,
+  "vc_attention_score": 79.4,
+  "website": "synthesia.io"
 }

@@ -1,53 +1,38 @@
 {
-  "id": "amelia",
-  "name": "Amelia",
   "aliases": [],
-  "website": "amelia.ai",
   "category": "ai-agents",
-  "subcategory": "customer-support",
-  "specialty": "Conversational AI virtual agent",
-  "summary": "Amelia provides an advanced conversational AI virtual agent designed to automate complex enterprise tasks and customer interactions.",
-  "segment": "global",
+  "id": "amelia",
   "in_universe": false,
-  "vc_attention_score": 68.5,
-  "universe_rank": 317,
+  "last_updated": "2026-08-20",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 189000000.0,
-      "unit": "USD",
-      "range": null,
+    "arr": {
       "as_of": "2024-08-08",
-      "estimate_type": "reported",
-      "confidence": 0.19,
-      "supporting_claims": [
-        "clm_b99f0477d3"
-      ],
+      "confidence": 0.001,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/amelia/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 45000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-08-08",
       "estimate_type": "reported",
-      "confidence": 0.001,
+      "history_ref": "history/amelia/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_304a73ddad"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/amelia/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 45000000.0
     }
   },
-  "last_updated": "2026-08-20"
+  "name": "Amelia",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Conversational AI virtual agent",
+  "subcategory": "customer-support",
+  "summary": "Amelia provides an advanced conversational AI virtual agent designed to automate complex enterprise tasks and customer interactions.",
+  "universe_rank": 317,
+  "vc_attention_score": 68.5,
+  "website": "amelia.ai"
 }

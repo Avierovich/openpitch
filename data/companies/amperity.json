@@ -1,109 +1,95 @@
 {
-  "id": "amperity",
-  "name": "Amperity",
   "aliases": [],
-  "website": "amperity.com",
   "category": "enterprise-ai",
-  "subcategory": "knowledge",
-  "specialty": "Enterprise customer data platform and identity resolution",
-  "summary": "Amperity uses machine learning to resolve customer identities and unify enterprise data across fragmented customer touchpoints.",
-  "segment": "global",
+  "id": "amperity",
   "in_universe": false,
-  "vc_attention_score": 74.5,
-  "universe_rank": 217,
+  "last_updated": "2026-08-19",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
+    "arr": {
+      "as_of": "2025-11-28",
+      "confidence": 0.034,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/amperity/arr.jsonl",
+      "metric": "arr",
       "range": null,
+      "supporting_claims": [
+        "clm_a5930628f9"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 45000000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2025-11-28",
+      "confidence": 0.012,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/amperity/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_07ec705df6"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 22.22
+    },
+    "round_amount": {
       "as_of": "2021-07-13",
-      "estimate_type": "consensus",
       "confidence": 0.005,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/amperity/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_ed51b96ab3",
         "clm_aa407e0114"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/amperity/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 4.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2021-07-13",
-      "estimate_type": "reported",
-      "confidence": 0.002,
-      "supporting_claims": [
-        "clm_b377877e4a"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/amperity/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 100000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-11-28",
-      "estimate_type": "consensus",
       "confidence": 0.183,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/amperity/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_f51ae3b857",
         "clm_931792de76"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/amperity/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 45000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.034,
-      "supporting_claims": [
-        "clm_a5930628f9"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/amperity/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 22.22,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.012,
-      "supporting_claims": [
-        "drv_07ec705df6"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/amperity/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1000000000.0
     }
   },
-  "last_updated": "2026-08-19"
+  "name": "Amperity",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "Enterprise customer data platform and identity resolution",
+  "subcategory": "knowledge",
+  "summary": "Amperity uses machine learning to resolve customer identities and unify enterprise data across fragmented customer touchpoints.",
+  "universe_rank": 217,
+  "vc_attention_score": 74.5,
+  "website": "amperity.com"
 }

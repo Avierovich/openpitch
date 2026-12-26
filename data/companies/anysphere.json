@@ -1,68 +1,135 @@
 {
-  "id": "anysphere",
-  "name": "Anysphere (Cursor)",
   "aliases": [],
-  "website": "cursor.com",
   "category": "coding-agent",
-  "subcategory": "dev-environment",
-  "specialty": "AI coding environment.",
-  "summary": "Anysphere (Cursor) offers an AI-native code editor designed to enhance developer productivity through integrated AI assistance.",
-  "segment": "global",
+  "id": "anysphere",
   "in_universe": true,
-  "vc_attention_score": 89.1,
-  "universe_rank": 8,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "headcount": {
-      "metric": "headcount",
-      "value": 40000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-24",
+    "acv": {
+      "as_of": "2025-06-17",
+      "confidence": 0.052,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "reported",
+      "history_ref": "history/anysphere/acv.jsonl",
+      "metric": "acv",
+      "range": null,
+      "supporting_claims": [
+        "clm_c7b69b134c"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 2400.0
+    },
+    "arr": {
+      "as_of": "2026-06-16",
+      "confidence": 0.168,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/anysphere/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_b9c75ebd29",
+        "clm_cea5733ac3"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 4000000000.0
+    },
+    "headcount": {
+      "as_of": "2026-12-24",
       "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/anysphere/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
       "supporting_claims": [
         "clm_ac5400b1a9"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 40000.0,
-        "change_pct": 0.0,
-        "since": "2026-12-07"
-      },
-      "history_ref": "history/anysphere/headcount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "count",
+      "value": 40000.0
     },
     "open_roles": {
-      "metric": "open_roles",
-      "value": 0.0,
-      "unit": "count",
-      "range": null,
       "as_of": "2026-12-24",
-      "estimate_type": "reported",
       "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/anysphere/open_roles.jsonl",
+      "metric": "open_roles",
+      "range": null,
       "supporting_claims": [
         "clm_07a76ab04a"
       ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 0.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-11-03",
+      "confidence": 0.166,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/anysphere/open_roles.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/anysphere/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_cbbe43a88e"
+      ],
       "unconfirmed": false,
+      "unit": "x",
+      "value": 15.0
+    },
+    "round_amount": {
+      "as_of": "2025-06-09",
+      "confidence": 0.267,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/anysphere/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_32d2c910e2",
+        "clm_aba27b1a36",
+        "clm_9b3ac7d0b9"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 900000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 58978277853.34,
-      "unit": "USD",
-      "range": {
-        "low": 60000000000.0,
-        "high": 60000000000.0
-      },
       "as_of": "2026-11-03",
-      "estimate_type": "consensus",
       "confidence": 0.954,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/anysphere/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 60000000000.0,
+        "low": 60000000000.0
+      },
       "supporting_claims": [
         "clm_2a3c0b1ffe",
         "clm_f83b793890",
@@ -75,154 +142,21 @@
         "clm_4c03c157bd",
         "clm_96d64be7f5"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 58978277853.34,
-        "change_pct": -0.0,
-        "since": "2026-11-03"
-      },
-      "history_ref": "history/anysphere/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 4000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-06-16",
-      "estimate_type": "consensus",
-      "confidence": 0.168,
-      "supporting_claims": [
-        "clm_b9c75ebd29",
-        "clm_cea5733ac3"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-06-16"
-      },
-      "history_ref": "history/anysphere/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 900000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-06-05",
-      "estimate_type": "consensus",
-      "confidence": 0.433,
-      "supporting_claims": [
-        "clm_788a169181",
-        "clm_dfd08a3f47",
-        "clm_6438de8ecd"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 900000000.0,
-        "change_pct": 0.0,
-        "since": "2025-06-05"
-      },
-      "history_ref": "history/anysphere/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 900000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-06-09",
-      "estimate_type": "consensus",
-      "confidence": 0.267,
-      "supporting_claims": [
-        "clm_32d2c910e2",
-        "clm_aba27b1a36",
-        "clm_9b3ac7d0b9"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 900000000.0,
-        "change_pct": 0.0,
-        "since": "2025-06-09"
-      },
-      "history_ref": "history/anysphere/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2024-08-09",
-      "estimate_type": "reported",
-      "confidence": 0.049,
-      "supporting_claims": [
-        "clm_126fbdd69c"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1.0,
-        "change_pct": 0.0,
-        "since": "2024-08-09"
-      },
-      "history_ref": "history/anysphere/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "acv": {
-      "metric": "acv",
-      "value": 2400.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-06-17",
-      "estimate_type": "reported",
-      "confidence": 0.052,
-      "supporting_claims": [
-        "clm_c7b69b134c"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2400.0,
-        "change_pct": 0.0,
-        "since": "2025-06-17"
-      },
-      "history_ref": "history/anysphere/acv.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 15.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-11-03",
-      "estimate_type": "reported",
-      "confidence": 0.166,
-      "supporting_claims": [
-        "drv_cbbe43a88e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 15.0,
-        "change_pct": 0.0,
-        "since": "2026-11-03"
-      },
-      "history_ref": "history/anysphere/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 58978277853.34
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Anysphere (Cursor)",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "AI coding environment.",
+  "subcategory": "dev-environment",
+  "summary": "Anysphere (Cursor) offers an AI-native code editor designed to enhance developer productivity through integrated AI assistance.",
+  "universe_rank": 8,
+  "vc_attention_score": 89.1,
+  "website": "cursor.com"
 }

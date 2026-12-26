@@ -1,105 +1,40 @@
 {
-  "id": "writer",
-  "name": "Writer",
   "aliases": [],
-  "website": "writer.com",
   "category": "enterprise-ai",
-  "subcategory": "productivity",
-  "specialty": "AI writing assistant",
-  "summary": "Writer is a company that uses AI to help businesses and organizations with writing and content creation.",
-  "segment": "global",
+  "id": "writer",
   "in_universe": false,
-  "vc_attention_score": 72.0,
-  "universe_rank": 274,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-11-21",
-      "estimate_type": "reported",
-      "confidence": 0.209,
-      "supporting_claims": [
-        "clm_04b509532f"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": 0.0,
-        "since": "2024-11-21"
-      },
-      "history_ref": "history/writer/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-11-21",
-      "estimate_type": "reported",
-      "confidence": 0.092,
-      "supporting_claims": [
-        "clm_c5540496ff"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": 0.0,
-        "since": "2024-11-21"
-      },
-      "history_ref": "history/writer/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "equity_sold_pct": {
-      "metric": "equity_sold_pct",
-      "value": 20.0,
-      "unit": "pct",
-      "range": null,
       "as_of": "2024-11-21",
-      "estimate_type": "reported",
       "confidence": 0.092,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/writer/equity_sold_pct.jsonl",
+      "metric": "equity_sold_pct",
+      "range": null,
       "supporting_claims": [
         "clm_6f1ecc58c5"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 20.0,
-        "change_pct": 0.0,
-        "since": "2024-11-21"
-      },
-      "history_ref": "history/writer/equity_sold_pct.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-11-21",
-      "estimate_type": "reported",
-      "confidence": 0.04,
-      "supporting_claims": [
-        "drv_deea438f2f"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": 0.0,
-        "since": "2024-11-21"
-      },
-      "history_ref": "history/writer/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "pct",
+      "value": 20.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Writer",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 1,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI writing assistant",
+  "subcategory": "productivity",
+  "summary": "Writer is a company that uses AI to help businesses and organizations with writing and content creation.",
+  "universe_rank": 274,
+  "vc_attention_score": 72.0,
+  "website": "writer.com"
 }

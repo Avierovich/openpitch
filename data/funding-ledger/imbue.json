@@ -1,0 +1,88 @@
+{
+  "company_id": "imbue",
+  "lower_bound_receipts": [
+    "clm_d87b01a088"
+  ],
+  "lower_bound_usd": 220000000.0,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": null,
+      "company_id": "imbue",
+      "event_date": null,
+      "id": "fin_037a7e99e80e3499",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_c58381b4b3",
+          "quote": "what\u2019s behind their $200M Series B fundraise",
+          "source": {
+            "locator": null,
+            "name": "No Priors",
+            "published_at": "2023-11-16",
+            "type": "podcast",
+            "url": null
+          }
+        }
+      ],
+      "reported_first": "2023-11-16",
+      "reported_last": "2023-11-16",
+      "scope": "unknown",
+      "stage": "seriesb",
+      "status": "unclear"
+    },
+    {
+      "amount_usd": 220000000.0,
+      "company_id": "imbue",
+      "event_date": null,
+      "id": "fin_47f2de9d416d4a39",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": 220000000.0,
+          "claim_id": "clm_d87b01a088",
+          "quote": "The new tranche takes Imbue\u2019s total raised to $220 million",
+          "source": {
+            "locator": null,
+            "name": "techcrunch.com",
+            "published_at": "2023-09-07",
+            "type": "news",
+            "url": "https://techcrunch.com/2023/09/07/imbue-raises-200m-to-build-ai-models-that-can-robustly-reason/"
+          }
+        }
+      ],
+      "reported_first": "2023-09-07",
+      "reported_last": "2023-09-07",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "imbue",
+      "event_date": null,
+      "id": "fin_c2b1d4241300fb1a",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_6aba73ab83",
+          "quote": "Imbue raises $200M to build AI models that can \u2018robustly reason\u2019",
+          "source": {
+            "locator": null,
+            "name": "techcrunch.com",
+            "published_at": "2023-09-07",
+            "type": "news",
+            "url": "https://techcrunch.com/2023/09/07/imbue-raises-200m-to-build-ai-models-that-can-robustly-reason/"
+          }
+        }
+      ],
+      "reported_first": "2023-09-07",
+      "reported_last": "2023-09-07",
+      "scope": "unknown",
+      "stage": null,
+      "status": "unclear"
+    }
+  ]
+}

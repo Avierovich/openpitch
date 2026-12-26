@@ -1,66 +1,61 @@
 {
-  "id": "nscale",
-  "name": "Nscale",
   "aliases": [],
-  "website": "nscale.com",
   "category": "ai-infra",
-  "subcategory": "gpu-cloud",
-  "specialty": "AI cloud infrastructure",
-  "summary": "Nscale is a company that uses AI to create a cloud infrastructure for businesses and organizations.",
-  "segment": "global",
+  "id": "nscale",
   "in_universe": true,
-  "vc_attention_score": 87.0,
-  "universe_rank": 15,
+  "last_updated": "2026-12-23",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 32776387492.35,
-      "unit": "USD",
-      "range": {
-        "low": 30000000000.0,
-        "high": 106000000000.0
-      },
-      "as_of": "2026-12-10",
-      "estimate_type": "consensus",
-      "confidence": 0.967,
-      "supporting_claims": [
-        "clm_43470b0b7e",
-        "clm_fea1ff8f11",
-        "clm_68ad36e9c1",
-        "clm_e5c61678cb",
-        "clm_5b0bf1adae",
-        "clm_d6354f274d",
-        "clm_e4abf1fb1a",
-        "clm_a3d2486db1",
-        "clm_8129909a1a",
-        "clm_e0662b1bb1",
-        "clm_9ce34c137a",
-        "clm_d740a1f0ad",
-        "clm_381d25a1f3",
-        "clm_e00e0c5ca2"
-      ],
+    "arr": {
+      "as_of": "2026-09-02",
+      "confidence": 0.277,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
-      "delta": {
-        "previous": 32776387492.35,
-        "change_pct": -0.0,
-        "since": "2026-12-10"
-      },
-      "history_ref": "history/nscale/valuation.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": 106000000000.0,
-      "confirmed_as_of": "2026-12-10"
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/nscale/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_ccae9f8568",
+        "clm_a773856afb"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 103000000000.0
+    },
+    "revenue_growth": {
+      "as_of": "2026-11-13",
+      "confidence": 0.376,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/nscale/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_532e80bc95"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 1400.0
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 3360000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 3360000000.0,
-        "high": 3360000000.0
-      },
       "as_of": "2026-09-28",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/nscale/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 3360000000.0,
+        "low": 3360000000.0
+      },
       "supporting_claims": [
         "clm_d8f34a09a3",
         "clm_7070204690",
@@ -71,153 +66,77 @@
         "clm_1ed76beb20",
         "clm_709109f967",
         "clm_4d0a926a02",
-        "clm_1aacedf89c",
         "clm_ae2595dd3a",
         "clm_0244b68e9f",
         "clm_671cfc243b",
         "clm_05b9f07de1"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3360000000.0,
-        "change_pct": 0.0,
-        "since": "2026-09-26"
-      },
-      "history_ref": "history/nscale/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 3366989068.03,
       "unit": "USD",
-      "range": {
-        "low": 300000000.0,
-        "high": 106000000000.0
-      },
-      "as_of": "2026-10-14",
-      "estimate_type": "consensus",
+      "value": 3360000000.0
+    },
+    "valuation": {
+      "as_of": "2026-09-21",
       "confidence": 0.97,
-      "supporting_claims": [
-        "clm_ab74b82002",
-        "clm_91d7f8d374",
-        "clm_e66afd0d1f",
-        "clm_d92d78548e",
-        "clm_89ec5b47b5",
-        "clm_d3c02727f6",
-        "clm_25fd9eac71",
-        "clm_d5816d0e38",
-        "clm_3fa1a7f4bc",
-        "clm_3047248f8b",
-        "clm_94b350254c",
-        "clm_87d5724d06",
-        "clm_d3673bc22d"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3366989068.03,
-        "change_pct": -0.0,
-        "since": "2026-10-14"
-      },
-      "history_ref": "history/nscale/total_funding.jsonl",
-      "unconfirmed": false,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3360000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-09-26",
+      "contradiction": true,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.825,
-      "supporting_claims": [
-        "clm_cadf8cb693",
-        "clm_08bcbe65ad",
-        "clm_29be7def3d",
-        "clm_81e4a53def",
-        "clm_183055e400"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3360000000.0,
-        "change_pct": 0.0,
-        "since": "2026-09-26"
+      "history_ref": "history/nscale/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 106000000000.0,
+        "low": 14600000000.0
       },
-      "history_ref": "history/nscale/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 1400.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-11-13",
-      "estimate_type": "reported",
-      "confidence": 0.376,
       "supporting_claims": [
-        "clm_532e80bc95"
+        "clm_f5e0eb6eaf",
+        "clm_4859071d2b",
+        "clm_2f0403b605",
+        "clm_2358e1779a",
+        "clm_87d69e5029",
+        "clm_38763d5315",
+        "clm_a704835097",
+        "clm_7608f35b48",
+        "clm_bedb697b91",
+        "clm_70f4f74b18",
+        "clm_4297eb0d3e",
+        "clm_3ab2953bcf",
+        "clm_a6824c384b",
+        "clm_11cd6421ef",
+        "clm_709b25e974",
+        "clm_12a0a5c2bc",
+        "clm_b3262d5b82",
+        "clm_b09ece551d",
+        "clm_f2820b3a44",
+        "clm_d9ab8d96d1",
+        "clm_f6b1324568",
+        "clm_93c50e051a",
+        "clm_a06d966094",
+        "clm_0707d150f1",
+        "clm_a868b1f756",
+        "clm_5cd62120f1",
+        "clm_2eef84d917",
+        "clm_a99c98e0a0",
+        "clm_134a69db8a"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1400.0,
-        "change_pct": 0.0,
-        "since": "2026-11-13"
-      },
-      "history_ref": "history/nscale/revenue_growth.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 103000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-09-02",
-      "estimate_type": "consensus",
-      "confidence": 0.277,
-      "supporting_claims": [
-        "clm_ccae9f8568",
-        "clm_a773856afb"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 103000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-09-02"
-      },
-      "history_ref": "history/nscale/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 0.14,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-09-02",
-      "estimate_type": "reported",
-      "confidence": 0.09,
-      "supporting_claims": [
-        "drv_dd93c477ec"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 0.14,
-        "change_pct": 0.0,
-        "since": "2026-09-02"
-      },
-      "history_ref": "history/nscale/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 14600000000.0
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Nscale",
+  "quarantined_claims": {
+    "arr": 4,
+    "latest_round": 12,
+    "round_amount": 4,
+    "total_funding": 30
+  },
+  "segment": "global",
+  "specialty": "AI cloud infrastructure",
+  "subcategory": "gpu-cloud",
+  "summary": "Nscale is a company that uses AI to create a cloud infrastructure for businesses and organizations.",
+  "universe_rank": 15,
+  "vc_attention_score": 87.0,
+  "website": "nscale.com"
 }

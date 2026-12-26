@@ -1,28 +1,125 @@
 {
-  "id": "databricks",
-  "name": "Databricks",
   "aliases": [],
-  "website": "databricks.com",
   "category": "ai-infra",
-  "subcategory": "data-platform",
-  "specialty": "AI data platform",
-  "summary": "Databricks is a company that uses AI to create a data platform for businesses and organizations.",
-  "segment": "global",
+  "id": "databricks",
   "in_universe": true,
-  "vc_attention_score": 93.7,
-  "universe_rank": 4,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 4000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 4000000000.0,
-        "high": 5000000000.0
-      },
+    "arr": {
       "as_of": "2026-12-20",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/databricks/arr.jsonl",
+      "metric": "arr",
+      "range": {
+        "high": 8000000000.0,
+        "low": 8000000000.0
+      },
+      "supporting_claims": [
+        "clm_6eb11d243d",
+        "clm_6e5df8955c",
+        "clm_45e6e79641",
+        "clm_6009a03fe3",
+        "clm_d2fca435ff",
+        "clm_1fa279d24f",
+        "clm_c8b1cad372",
+        "clm_bda6c121d0",
+        "clm_2a8e31e2cc",
+        "clm_4e1a3f0fac",
+        "clm_40018b8e8e",
+        "clm_1dfbbc8cb9",
+        "clm_96a111af0c",
+        "clm_d67941a611",
+        "clm_51f77724ce",
+        "clm_334e1f70b4",
+        "clm_fd6eabef29",
+        "clm_05cacbaeff",
+        "clm_fd8a1eb188",
+        "clm_88dc222b9a",
+        "clm_cd4dfb9179",
+        "clm_6321aa95b0",
+        "clm_5cb798a7f6",
+        "clm_41e40e5beb",
+        "clm_eb3ad68ccd",
+        "clm_3bc540ce72"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 7548851129.89
+    },
+    "headcount": {
+      "as_of": "2026-12-07",
+      "confidence": 0.382,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/databricks/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_ea947c49df"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 12000.0
+    },
+    "revenue_growth": {
+      "as_of": "2026-08-13",
+      "confidence": 0.18,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/databricks/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_5ddcbd568a",
+        "clm_45db87797a"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 80.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-12-17",
+      "confidence": 0.239,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/databricks/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_36c0ce9f07"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 43.7
+    },
+    "round_amount": {
+      "as_of": "2026-12-20",
+      "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/databricks/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 5000000000.0,
+        "low": 4000000000.0
+      },
       "supporting_claims": [
         "clm_541a58754b",
         "clm_2a7b0f3f24",
@@ -38,28 +135,24 @@
         "clm_36b69ae42f",
         "clm_84543000a5"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-12-20"
-      },
-      "history_ref": "history/databricks/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 4000000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 211919229815.45,
-      "unit": "USD",
-      "range": {
-        "low": 134000000000.0,
-        "high": 236000000000.0
-      },
       "as_of": "2026-12-20",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/databricks/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 236000000000.0,
+        "low": 134000000000.0
+      },
       "supporting_claims": [
         "clm_d535a779c1",
         "clm_aa49621cbe",
@@ -94,190 +187,21 @@
         "clm_fa49db95f2",
         "clm_c596afc325"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 211124604699.44,
-        "change_pct": 0.4,
-        "since": "2026-12-20"
-      },
-      "history_ref": "history/databricks/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 7548851129.89,
       "unit": "USD",
-      "range": {
-        "low": 8000000000.0,
-        "high": 8000000000.0
-      },
-      "as_of": "2026-12-20",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_6eb11d243d",
-        "clm_6e5df8955c",
-        "clm_45e6e79641",
-        "clm_6009a03fe3",
-        "clm_d2fca435ff",
-        "clm_1fa279d24f",
-        "clm_c8b1cad372",
-        "clm_bda6c121d0",
-        "clm_2a8e31e2cc",
-        "clm_4e1a3f0fac",
-        "clm_40018b8e8e",
-        "clm_1dfbbc8cb9",
-        "clm_96a111af0c",
-        "clm_d67941a611",
-        "clm_51f77724ce",
-        "clm_334e1f70b4",
-        "clm_fd6eabef29",
-        "clm_05cacbaeff",
-        "clm_fd8a1eb188",
-        "clm_88dc222b9a",
-        "clm_cd4dfb9179",
-        "clm_6321aa95b0",
-        "clm_5cb798a7f6",
-        "clm_41e40e5beb",
-        "clm_eb3ad68ccd",
-        "clm_3bc540ce72"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 7548851129.89,
-        "change_pct": 0.0,
-        "since": "2026-12-20"
-      },
-      "history_ref": "history/databricks/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 12000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-07",
-      "estimate_type": "reported",
-      "confidence": 0.382,
-      "supporting_claims": [
-        "clm_ea947c49df"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 12000.0,
-        "change_pct": 0.0,
-        "since": "2026-12-07"
-      },
-      "history_ref": "history/databricks/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 5000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 5000000000.0,
-        "high": 5000000000.0
-      },
-      "as_of": "2026-08-14",
-      "estimate_type": "consensus",
-      "confidence": 0.968,
-      "supporting_claims": [
-        "clm_dd358898d5",
-        "clm_0c81e0bfe0",
-        "clm_7b1940eca6",
-        "clm_9ae619c146",
-        "clm_eec4e55c3b",
-        "clm_463bfcaa4a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 5000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-14"
-      },
-      "history_ref": "history/databricks/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 5000000000.0,
-      "unit": "object",
-      "range": {
-        "low": 5000000000.0,
-        "high": 5000000000.0
-      },
-      "as_of": "2026-08-14",
-      "estimate_type": "consensus",
-      "confidence": 0.597,
-      "supporting_claims": [
-        "clm_1924a6ce61",
-        "clm_5e4a85be56"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 5000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-14"
-      },
-      "history_ref": "history/databricks/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 80.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-08-13",
-      "estimate_type": "consensus",
-      "confidence": 0.18,
-      "supporting_claims": [
-        "clm_5ddcbd568a",
-        "clm_45db87797a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 80.0,
-        "change_pct": 0.0,
-        "since": "2026-08-13"
-      },
-      "history_ref": "history/databricks/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 43.7,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-12-17",
-      "estimate_type": "reported",
-      "confidence": 0.239,
-      "supporting_claims": [
-        "drv_36c0ce9f07"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 43.7,
-        "change_pct": 0.0,
-        "since": "2026-12-17"
-      },
-      "history_ref": "history/databricks/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 211919229815.45
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Databricks",
+  "quarantined_claims": {
+    "latest_round": 4,
+    "total_funding": 6
+  },
+  "segment": "global",
+  "specialty": "AI data platform",
+  "subcategory": "data-platform",
+  "summary": "Databricks is a company that uses AI to create a data platform for businesses and organizations.",
+  "universe_rank": 4,
+  "vc_attention_score": 93.7,
+  "website": "databricks.com"
 }

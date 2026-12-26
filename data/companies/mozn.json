@@ -1,61 +1,38 @@
 {
-  "id": "mozn",
-  "name": "Mozn",
   "aliases": [],
-  "website": "mozn.ai",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "AI financial platform",
-  "summary": "Mozn is a company that uses AI to create a platform for financial services and transactions.",
-  "segment": "mena",
+  "id": "mozn",
   "in_universe": false,
-  "vc_attention_score": 57.9,
-  "universe_rank": 583,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 10000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2022-02-04",
-      "estimate_type": "reported",
       "confidence": 0.006,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/mozn/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_16ef0e19e6"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10000000.0,
-        "change_pct": 0.0,
-        "since": "2022-02-04"
-      },
-      "history_ref": "history/mozn/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 10000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2022-02-04",
-      "estimate_type": "reported",
-      "confidence": 0.057,
-      "supporting_claims": [
-        "clm_8281b0abf7"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10000000.0,
-        "change_pct": 0.0,
-        "since": "2022-02-04"
-      },
-      "history_ref": "history/mozn/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 10000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Mozn",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "mena",
+  "specialty": "AI financial platform",
+  "subcategory": "finance",
+  "summary": "Mozn is a company that uses AI to create a platform for financial services and transactions.",
+  "universe_rank": 583,
+  "vc_attention_score": 57.9,
+  "website": "mozn.ai"
 }

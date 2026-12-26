@@ -1,92 +1,166 @@
 {
-  "id": "fireworks",
-  "name": "Fireworks AI",
   "aliases": [],
-  "website": "fireworks.ai",
   "category": "ai-infra",
-  "subcategory": "inference",
-  "specialty": "Optimized LLM inference.",
-  "summary": "Fireworks AI provides a platform for highly optimized inference of large language models, enabling fast and cost-effective AI deployment.",
-  "segment": "global",
+  "id": "fireworks",
   "in_universe": true,
-  "vc_attention_score": 84.6,
-  "universe_rank": 34,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1500000000.0,
+    "arr": {
+      "as_of": "2026-07-20",
+      "confidence": 0.114,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/fireworks/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_4a3e2def68"
+      ],
+      "unconfirmed": false,
       "unit": "USD",
-      "range": {
-        "low": 1500000000.0,
-        "high": 1500000000.0
-      },
+      "value": 1000000000.0
+    },
+    "headcount": {
+      "as_of": "2026-07-20",
+      "confidence": 0.176,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/fireworks/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_0d1ff77229"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 200.0
+    },
+    "open_roles": {
+      "as_of": "2026-12-24",
+      "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/fireworks/open_roles.jsonl",
+      "metric": "open_roles",
+      "range": null,
+      "supporting_claims": [
+        "clm_d5731c74f5",
+        "clm_16dd08f1fe",
+        "clm_53955508f4",
+        "clm_ed71eb142c",
+        "clm_683bd1c4f9",
+        "clm_d4d2e93468",
+        "clm_c85d89005d",
+        "clm_e133dbe586",
+        "clm_d89bb71dad",
+        "clm_cd696eaf3a",
+        "clm_0a7a7135e0",
+        "clm_0d58fc8559",
+        "clm_ad0f41859d",
+        "clm_2711f6bf83",
+        "clm_665352d227",
+        "clm_42f736368e",
+        "clm_00b0c6dde2",
+        "clm_0062dfd32a",
+        "clm_299a63b40c",
+        "clm_41597bd972",
+        "clm_73dc8817fa",
+        "clm_a21e96e45e",
+        "clm_796cb96dc3",
+        "clm_b9949a70b3",
+        "clm_04ccc5150b",
+        "clm_73f8813133"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 81.55
+    },
+    "revenue_multiple": {
       "as_of": "2026-07-21",
+      "confidence": 0.055,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/fireworks/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_4b2f3cd2ee"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 17.5
+    },
+    "round_amount": {
+      "as_of": "2026-07-21",
+      "confidence": 0.913,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.948,
+      "history_ref": "history/fireworks/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 1500000000.0,
+        "low": 1500000000.0
+      },
       "supporting_claims": [
         "clm_21b62cca59",
         "clm_db6464301b",
         "clm_095da7a5d1",
         "clm_1da0d87f45",
-        "clm_e3060b4ce1",
         "clm_4e9ffc2564",
         "clm_8d19df115e",
-        "clm_bbc48fb6f1",
         "clm_31cbeb5136"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-07-21"
-      },
-      "history_ref": "history/fireworks/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1500000000.0
     },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 4.0,
-      "unit": "object",
-      "range": {
-        "low": 4.0,
-        "high": 1500000000.0
-      },
-      "as_of": "2026-07-21",
-      "estimate_type": "consensus",
-      "confidence": 0.88,
-      "supporting_claims": [
-        "clm_4455734ec4",
-        "clm_b58301e14c",
-        "clm_b49cbd1271",
-        "clm_f05bcc0b12",
-        "clm_0ae690d1a2",
-        "clm_4d74671a27",
-        "clm_5a045db549"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4.0,
-        "change_pct": 0.0,
-        "since": "2026-07-21"
-      },
-      "history_ref": "history/fireworks/latest_round.jsonl",
-      "unconfirmed": false,
+    "subscribers": {
+      "as_of": "2026-12-24",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/fireworks/subscribers.jsonl",
+      "metric": "subscribers",
+      "range": null,
+      "supporting_claims": [
+        "clm_a0c39f0fc2"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 10000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 16682673905.54,
-      "unit": "USD",
-      "range": {
-        "low": 17500000000.0,
-        "high": 17500000000.0
-      },
       "as_of": "2026-07-21",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/fireworks/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 17500000000.0,
+        "low": 17500000000.0
+      },
       "supporting_claims": [
         "clm_9f83fa2051",
         "clm_6075e9f8c4",
@@ -114,200 +188,25 @@
         "clm_b021dfc009",
         "clm_e05fafcd2b"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 16682802015.66,
-        "change_pct": -0.0,
-        "since": "2026-07-21"
-      },
-      "history_ref": "history/fireworks/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "open_roles": {
-      "metric": "open_roles",
-      "value": 84.11,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-24",
-      "estimate_type": "reported",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_d5731c74f5",
-        "clm_16dd08f1fe",
-        "clm_53955508f4",
-        "clm_ed71eb142c",
-        "clm_683bd1c4f9",
-        "clm_d4d2e93468",
-        "clm_c85d89005d",
-        "clm_e133dbe586",
-        "clm_d89bb71dad",
-        "clm_cd696eaf3a",
-        "clm_0a7a7135e0",
-        "clm_0d58fc8559",
-        "clm_ad0f41859d",
-        "clm_2711f6bf83",
-        "clm_665352d227",
-        "clm_42f736368e",
-        "clm_00b0c6dde2",
-        "clm_0062dfd32a",
-        "clm_299a63b40c",
-        "clm_41597bd972",
-        "clm_73dc8817fa",
-        "clm_cc124ad884",
-        "clm_a21e96e45e",
-        "clm_796cb96dc3",
-        "clm_b9949a70b3",
-        "clm_04ccc5150b",
-        "clm_73f8813133",
-        "clm_774a6dd02b",
-        "clm_c29e553cf3",
-        "clm_1879e753df"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 84.11,
-        "change_pct": -0.0,
-        "since": "2026-12-22"
-      },
-      "history_ref": "history/fireworks/open_roles.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1500000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-07-20",
-      "estimate_type": "reported",
-      "confidence": 0.339,
-      "supporting_claims": [
-        "clm_025a8011f4"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-07-20"
-      },
-      "history_ref": "history/fireworks/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 200.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-07-20",
-      "estimate_type": "reported",
-      "confidence": 0.176,
-      "supporting_claims": [
-        "clm_0d1ff77229"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 200.0,
-        "change_pct": 0.0,
-        "since": "2026-07-20"
-      },
-      "history_ref": "history/fireworks/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-07-20",
-      "estimate_type": "reported",
-      "confidence": 0.114,
-      "supporting_claims": [
-        "clm_4a3e2def68"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-07-20"
-      },
-      "history_ref": "history/fireworks/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "notable_customers": {
-      "metric": "notable_customers",
-      "value": 10000.0,
-      "unit": "list",
-      "range": null,
-      "as_of": "2026-12-24",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_dee39b9646"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10000.0,
-        "change_pct": 0.0,
-        "since": "2026-12-08"
-      },
-      "history_ref": "history/fireworks/notable_customers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "subscribers": {
-      "metric": "subscribers",
-      "value": 10000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-24",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_a0c39f0fc2"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10000.0,
-        "change_pct": 0.0,
-        "since": "2026-11-04"
-      },
-      "history_ref": "history/fireworks/subscribers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 17.5,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-07-21",
-      "estimate_type": "reported",
-      "confidence": 0.055,
-      "supporting_claims": [
-        "drv_4b2f3cd2ee"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 17.5,
-        "change_pct": 0.0,
-        "since": "2026-07-21"
-      },
-      "history_ref": "history/fireworks/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 16682673905.54
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Fireworks AI",
+  "quarantined_claims": {
+    "arr": 1,
+    "latest_round": 10,
+    "notable_customers": 1,
+    "open_roles": 4,
+    "round_amount": 4,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Optimized LLM inference.",
+  "subcategory": "inference",
+  "summary": "Fireworks AI provides a platform for highly optimized inference of large language models, enabling fast and cost-effective AI deployment.",
+  "universe_rank": 34,
+  "vc_attention_score": 84.6,
+  "website": "fireworks.ai"
 }

@@ -1,61 +1,56 @@
 {
-  "id": "cresta",
-  "name": "Cresta",
   "aliases": [],
-  "website": "cresta.com",
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "AI customer support",
-  "summary": "Cresta is a company that uses AI to help with customer support and service.",
-  "segment": "global",
+  "id": "cresta",
   "in_universe": false,
-  "vc_attention_score": 76.2,
-  "universe_rank": 184,
+  "last_updated": "2026-07-12",
   "metrics": {
     "arr": {
-      "metric": "arr",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-04-30",
-      "estimate_type": "reported",
       "confidence": 0.286,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/cresta/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_4b16a6f686"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-30"
-      },
-      "history_ref": "history/cresta/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 100000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1600000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-11-28",
-      "estimate_type": "reported",
       "confidence": 0.198,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/cresta/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_249e8e5a03"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1600000000.0,
-        "change_pct": -0.0,
-        "since": "2025-11-28"
-      },
-      "history_ref": "history/cresta/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1600000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Cresta",
+  "quarantined_claims": {
+    "arr": 1
+  },
+  "segment": "global",
+  "specialty": "AI customer support",
+  "subcategory": "other",
+  "summary": "Cresta is a company that uses AI to help with customer support and service.",
+  "universe_rank": 184,
+  "vc_attention_score": 76.2,
+  "website": "cresta.com"
 }

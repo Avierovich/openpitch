@@ -1,28 +1,48 @@
 {
-  "id": "physical-intelligence",
-  "name": "Physical Intelligence",
   "aliases": [],
-  "website": "physicalintelligence.company",
   "category": "robotics",
-  "subcategory": "industrial",
-  "specialty": "AI robotics platform",
-  "summary": "Physical Intelligence is a company that uses AI to create a platform for industrial robotics and automation.",
-  "segment": "global",
+  "id": "physical-intelligence",
   "in_universe": true,
-  "vc_attention_score": 85.3,
-  "universe_rank": 28,
+  "last_updated": "2026-12-23",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 20444639390.06,
-      "unit": "USD",
-      "range": {
-        "low": 20000000000.0,
-        "high": 32000000000.0
-      },
+    "round_amount": {
       "as_of": "2026-12-20",
+      "confidence": 0.842,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/physical-intelligence/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 2300000000.0,
+        "low": 1500000000.0
+      },
+      "supporting_claims": [
+        "clm_21edf557b6",
+        "clm_f1770d3d8f",
+        "clm_7dfb45d0c0",
+        "clm_1c057ccbc5"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 1500000000.0
+    },
+    "valuation": {
+      "as_of": "2026-12-20",
       "confidence": 0.947,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/physical-intelligence/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 32000000000.0,
+        "low": 20000000000.0
+      },
       "supporting_claims": [
         "clm_97e9925714",
         "clm_965d740684",
@@ -33,93 +53,22 @@
         "clm_535871d462",
         "clm_743338bef7"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 11000000000.0,
-        "change_pct": 85.9,
-        "since": "2026-03-31"
-      },
-      "history_ref": "history/physical-intelligence/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1500000000.0,
       "unit": "USD",
-      "range": {
-        "low": 1500000000.0,
-        "high": 2300000000.0
-      },
-      "as_of": "2026-12-20",
-      "estimate_type": "consensus",
-      "confidence": 0.842,
-      "supporting_claims": [
-        "clm_21edf557b6",
-        "clm_f1770d3d8f",
-        "clm_7dfb45d0c0",
-        "clm_1c057ccbc5"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 50.0,
-        "since": "2026-03-30"
-      },
-      "history_ref": "history/physical-intelligence/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-03-27",
-      "estimate_type": "consensus",
-      "confidence": 0.437,
-      "supporting_claims": [
-        "clm_27efd5a5ed",
-        "clm_2db503624c"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1.0,
-        "change_pct": 0.0,
-        "since": "2026-03-27"
-      },
-      "history_ref": "history/physical-intelligence/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 600000000.0,
-        "high": 1000000000.0
-      },
-      "as_of": "2026-01-31",
-      "estimate_type": "reported",
-      "confidence": 0.336,
-      "supporting_claims": [
-        "clm_1d9c8f4302"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-01-31"
-      },
-      "history_ref": "history/physical-intelligence/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 20444639390.06
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Physical Intelligence",
+  "quarantined_claims": {
+    "latest_round": 3,
+    "round_amount": 2,
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "AI robotics platform",
+  "subcategory": "industrial",
+  "summary": "Physical Intelligence is a company that uses AI to create a platform for industrial robotics and automation.",
+  "universe_rank": 28,
+  "vc_attention_score": 85.3,
+  "website": "physicalintelligence.company"
 }

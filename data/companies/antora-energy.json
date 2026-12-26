@@ -1,28 +1,24 @@
 {
-  "id": "antora-energy",
-  "name": "Antora Energy",
   "aliases": [],
-  "website": "antoraenergy.com",
   "category": "science",
-  "subcategory": "climate-energy",
-  "specialty": "Thermal energy storage and zero-carbon industrial heat",
-  "summary": "Antora Energy builds thermal battery systems that turn renewable power into reliable zero-carbon industrial heat and electricity.",
-  "segment": "global",
+  "id": "antora-energy",
   "in_universe": false,
-  "vc_attention_score": 72.3,
-  "universe_rank": 265,
+  "last_updated": "2026-08-26",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 550000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 550000000.0,
-        "high": 550000000.0
-      },
       "as_of": "2026-08-11",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/antora-energy/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 550000000.0,
+        "low": 550000000.0
+      },
       "supporting_claims": [
         "clm_4dcba07d26",
         "clm_81446c840b",
@@ -35,36 +31,20 @@
         "clm_254ec13e6f",
         "clm_13ad88b530"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/antora-energy/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": {
-        "low": 3.0,
-        "high": 3.0
-      },
-      "as_of": "2026-07-31",
-      "estimate_type": "consensus",
-      "confidence": 0.724,
-      "supporting_claims": [
-        "clm_c666e4371f",
-        "clm_cc86f5ea9c",
-        "clm_155f9206d7"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/antora-energy/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 550000000.0
     }
   },
-  "last_updated": "2026-08-26"
+  "name": "Antora Energy",
+  "quarantined_claims": {
+    "latest_round": 3
+  },
+  "segment": "global",
+  "specialty": "Thermal energy storage and zero-carbon industrial heat",
+  "subcategory": "climate-energy",
+  "summary": "Antora Energy builds thermal battery systems that turn renewable power into reliable zero-carbon industrial heat and electricity.",
+  "universe_rank": 265,
+  "vc_attention_score": 72.3,
+  "website": "antoraenergy.com"
 }

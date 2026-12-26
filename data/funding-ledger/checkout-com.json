@@ -1,0 +1,238 @@
+{
+  "company_id": "checkout-com",
+  "lower_bound_receipts": [
+    "clm_4767129f40"
+  ],
+  "lower_bound_usd": 1000000000.0,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": 1000000000.0,
+      "company_id": "checkout-com",
+      "event_date": null,
+      "id": "fin_2802cde10b3b0f10",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": 1000000000.0,
+          "claim_id": "clm_4767129f40",
+          "quote": "secured bumper $1bn Series D round",
+          "source": {
+            "locator": null,
+            "name": "FinTech Futures",
+            "published_at": "2022-01-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVWQ4ekNtdzJIc2VjVGY3bGpVSG1OUFlxNGE5bzJDY3c0dUJBeFVXWl92YjMwV2NWWTVCYWxfU3c3ODhkQ0V6blBRRkVubml3MTJlSHdIaEZXcXRJZDRRYW85bGE4XzRjTWNDX3Z2SXNhQjA3bnY0MkhJZFpKQ3R3ZXVsMGJFMW10WmFKeGRtdzlELUtTVjA2MG5YeUN1aUVWNGYzSEFMUXQ3dmJZR04wU280bV9FY0tNTFQ1YTZMM1VFNmNrZ2tVcEp6MUR6NHVLQ1p6MQ?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2022-01-12",
+      "reported_last": "2022-01-12",
+      "scope": "primary",
+      "stage": "seriesd",
+      "status": "reported_closed"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "checkout-com",
+      "event_date": null,
+      "id": "fin_543e671d8b1cba44",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_23ace66a16",
+          "quote": "$1bn",
+          "source": {
+            "locator": null,
+            "name": "fintechfutures.com",
+            "published_at": "2022-01-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVWQ4ekNtdzJIc2VjVGY3bGpVSG1OUFlxNGE5bzJDY3c0dUJBeFVXWl92YjMwV2NWWTVCYWxfU3c3ODhkQ0V6blBRRkVubml3MTJlSHdIaEZXcXRJZDRRYW85bGE4XzRjTWNDX3Z2SXNhQjA3bnY0MkhJZFpKQ3R3ZXVsMGJFMW10WmFKeGRtdzlELUtTVjA2MG5YeUN1aUVWNGYzSEFMUXQ3dmJZR04wU280bV9FY0tNTFQ1YTZMM1VFNmNrZ2tVcEp6MUR6NHVLQ1p6MQ?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_35b5ae8f89",
+          "quote": "$150m",
+          "source": {
+            "locator": null,
+            "name": "FF News",
+            "published_at": "2020-06-23",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcThCcUhld1VrZUZMeVJVVEt6SWl2Z3daVklxVVVGV3c1VUlreEtNY3Yycm0wT3pOQ2hxM053cjBLVi1RQlFZQTQyMFo0VHZMN2hZU3lLbVh1dTVpQ3B3UzBjX3hycFI1VUR0aWN4WmpRNlp0TVQ3WEN2RlNyanV2VWFCZW5DZUFaNnZmYmtJTzEtNmpyeWYwWUhxT1ZLYlVWWFE?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_95c62f36de",
+          "quote": "$1B funding round",
+          "source": {
+            "locator": null,
+            "name": "siliconangle.com",
+            "published_at": "2022-01-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUZndGxabHI4SlZUcXBPdkQ1QmV1RGdNcjVHRm1nWDkzWk94OE0wMkJuYTRFY2RJU3hEYXE1ZXp1dmpaUkl1RXBLQjFNeERKU3NPbGF6RmJmMzNpY2RkM2htcndNWTNJa3hzLS1vNXF6LVVUeWVfNEFUYnk3RmRXNHVuMFpzQ19RcDhjbE1KYUpUOEFIRjhDT0NWcjdLTFg3OTFWQkJR?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_d0bd4c1a0e",
+          "quote": "$1B round",
+          "source": {
+            "locator": null,
+            "name": "techcrunch.com",
+            "published_at": "2022-01-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNaTIxRHdQUFpNUEhkY3l4OC1rYzA2SWQxOUlzaWNoNldhS2NESDZxVWJxNHA1VW8wQk5pSlA3cmw2WHhBM2JHWVFaMmZMVUtsWWZHRHM1cDRfb2RDN3VMR05JM0NhQkFtYU9ibG15Y1l6MmU3LTl4clhEYU8yajNYTEJMdERReWs?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2020-06-23",
+      "reported_last": "2022-01-12",
+      "scope": "unknown",
+      "stage": null,
+      "status": "unclear"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "checkout-com",
+      "event_date": null,
+      "id": "fin_844f0a2d7977a4fa",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_c7e218c9bf",
+          "quote": "Raises $450m Funding",
+          "source": {
+            "locator": null,
+            "name": "businessinsider.com",
+            "published_at": "2021-01-11",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWklqb3hlZWlVeVB6ZTZReHgzbm90bmZaSURMaXhoMkduU1A3cTNITVNsWEVMNzZIZWhVZkppdHk3QjNLdzhwcGpoVDJiZzlQWkFCZG5fYzYxU1UzOGRqelNvSGxDenZhSnMzY1FUaG5PV19aZHBuNjRYNE1kdEtodTdqQklCaHpVcFE?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_f811084f21",
+          "quote": "$1B funding round",
+          "source": {
+            "locator": null,
+            "name": "SiliconANGLE",
+            "published_at": "2022-01-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdUZndGxabHI4SlZUcXBPdkQ1QmV1RGdNcjVHRm1nWDkzWk94OE0wMkJuYTRFY2RJU3hEYXE1ZXp1dmpaUkl1RXBLQjFNeERKU3NPbGF6RmJmMzNpY2RkM2htcndNWTNJa3hzLS1vNXF6LVVUeWVfNEFUYnk3RmRXNHVuMFpzQ19RcDhjbE1KYUpUOEFIRjhDT0NWcjdLTFg3OTFWQkJR?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2021-01-11",
+      "reported_last": "2022-01-12",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "checkout-com",
+      "event_date": null,
+      "id": "fin_ab8cb365febc6831",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_574c7acbd1",
+          "quote": "Series B",
+          "source": {
+            "locator": null,
+            "name": "FF News",
+            "published_at": "2020-06-23",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQcThCcUhld1VrZUZMeVJVVEt6SWl2Z3daVklxVVVGV3c1VUlreEtNY3Yycm0wT3pOQ2hxM053cjBLVi1RQlFZQTQyMFo0VHZMN2hZU3lLbVh1dTVpQ3B3UzBjX3hycFI1VUR0aWN4WmpRNlp0TVQ3WEN2RlNyanV2VWFCZW5DZUFaNnZmYmtJTzEtNmpyeWYwWUhxT1ZLYlVWWFE?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_e0a86e7f1e",
+          "quote": "Series B",
+          "source": {
+            "locator": null,
+            "name": "FF News",
+            "published_at": "2020-06-22",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOcVFsSzIwdmktRjFVYTVpSkNyNEpIS3o2anFlb0hjZUcyV21mQXZYRXJtNksyeGoyMmR4Z0lmWV9rVUdYbUF1T2Y2dXEzRkYyd2hSN1d1ZUxTQWhZVW9SWVg1djhGTV9DaGRkdktXa3lBNnZZbzl0YmtPMzNUM0JsdjEwemhhRnRpZFM3VUZB?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2020-06-22",
+      "reported_last": "2020-06-23",
+      "scope": "unknown",
+      "stage": "seriesb",
+      "status": "unclear"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "checkout-com",
+      "event_date": null,
+      "id": "fin_d39c3a9c3e5a90b2",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_b800eb6c5c",
+          "quote": "Closes $450 Million Series C",
+          "source": {
+            "locator": null,
+            "name": "PYMNTS.com",
+            "published_at": "2021-01-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOaW5zc3dNcnVIRUlCbkNJLTJtakNfaFE1ak96M2ZldEhSNVhFb01YdVhWcDdEV3ZKdjhnc2YxUURXQzY0UjZyUC0wM19yVjFFRGhLdDB6VFBUS2sydl9YbDN2X2pnb3ZPYUhKYzRkTTVCYmVXc1NkbEdEaFFCY2Z3R25kU3ctYU1ZWnh3M0xZYktYRUF3WHN2LTBmZmNtUHBreXZPajNLckEzQUdpaHpwOW1pVVdhdUdncWc?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2021-01-12",
+      "reported_last": "2021-01-12",
+      "scope": "unknown",
+      "stage": "seriesc",
+      "status": "unclear"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "checkout-com",
+      "event_date": null,
+      "id": "fin_d6e13561c157b70e",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_4b8e41603e",
+          "quote": "Series D",
+          "source": {
+            "locator": null,
+            "name": "fintechfutures.com",
+            "published_at": "2022-01-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQVWQ4ekNtdzJIc2VjVGY3bGpVSG1OUFlxNGE5bzJDY3c0dUJBeFVXWl92YjMwV2NWWTVCYWxfU3c3ODhkQ0V6blBRRkVubml3MTJlSHdIaEZXcXRJZDRRYW85bGE4XzRjTWNDX3Z2SXNhQjA3bnY0MkhJZFpKQ3R3ZXVsMGJFMW10WmFKeGRtdzlELUtTVjA2MG5YeUN1aUVWNGYzSEFMUXQ3dmJZR04wU280bV9FY0tNTFQ1YTZMM1VFNmNrZ2tVcEp6MUR6NHVLQ1p6MQ?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_d0bd4c1a0e",
+          "quote": "$1B Series D",
+          "source": {
+            "locator": null,
+            "name": "techcrunch.com",
+            "published_at": "2022-01-12",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTTM4TXZ5OTVfNDNGUmctUTFPSTBwZUFyZjdNdUtZUV9QY0lDT2FORUNsakxvdWtnN1ZjN256UFU3V3VFd3AxcDV3N0IxZGJLQkljOUdtVGJ6S1lXRVBvUFV0VGlaejBDekMtVVlBLUpmS0RFS1pPT3lUbjFxQ1lEY3ViZFhyVGZfS2M4V3QyTlhIa1VDOEd3WlJTQ2FtSGdJOWxwUWItdHlfbFgwZVFMd0NvZUdvVUJQ?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2022-01-12",
+      "reported_last": "2022-01-12",
+      "scope": "unknown",
+      "stage": "seriesd",
+      "status": "unclear"
+    }
+  ]
+}

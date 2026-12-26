@@ -1,28 +1,53 @@
 {
-  "id": "forus",
-  "name": "Forus",
   "aliases": [],
-  "website": "forushealth.com",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "AI eye screening and diagnostics",
-  "summary": "Forus Health develops affordable medical devices and AI tools to screen and diagnose eye diseases.",
-  "segment": "global",
+  "id": "forus",
   "in_universe": false,
-  "vc_attention_score": 78.4,
-  "universe_rank": 136,
+  "last_updated": "2026-09-13",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 3000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 3000000000.0,
-        "high": 3000000000.0
-      },
+    "round_amount": {
       "as_of": "2026-09-11",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/forus/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 150000000.0,
+        "low": 150000000.0
+      },
+      "supporting_claims": [
+        "clm_cd518a0f38",
+        "clm_2ce1f2c91f",
+        "clm_d8ead9ec1f",
+        "clm_8281fdffaf",
+        "clm_b282836c00",
+        "clm_a7b48bcd25",
+        "clm_27a762cfa1",
+        "clm_b88165593f",
+        "clm_fd38f28643"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 150000000.0
+    },
+    "valuation": {
+      "as_of": "2026-09-11",
+      "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/forus/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 3000000000.0,
+        "low": 3000000000.0
+      },
       "supporting_claims": [
         "clm_6d2cae4b2f",
         "clm_4872c22ec3",
@@ -36,64 +61,20 @@
         "clm_8cdfdcc07f",
         "clm_441e7491fb"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/forus/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 150000000.0,
       "unit": "USD",
-      "range": {
-        "low": 150000000.0,
-        "high": 150000000.0
-      },
-      "as_of": "2026-09-11",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_cd518a0f38",
-        "clm_2ce1f2c91f",
-        "clm_d8ead9ec1f",
-        "clm_8281fdffaf",
-        "clm_b282836c00",
-        "clm_a7b48bcd25",
-        "clm_27a762cfa1",
-        "clm_b88165593f",
-        "clm_fd38f28643"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/forus/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": {
-        "low": 3.0,
-        "high": 3.0
-      },
-      "as_of": "2026-09-08",
-      "estimate_type": "consensus",
-      "confidence": 0.603,
-      "supporting_claims": [
-        "clm_bcb00e5e5e",
-        "clm_e0ae810266"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/forus/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 3000000000.0
     }
   },
-  "last_updated": "2026-09-13"
+  "name": "Forus",
+  "quarantined_claims": {
+    "latest_round": 2
+  },
+  "segment": "global",
+  "specialty": "AI eye screening and diagnostics",
+  "subcategory": "healthcare",
+  "summary": "Forus Health develops affordable medical devices and AI tools to screen and diagnose eye diseases.",
+  "universe_rank": 136,
+  "vc_attention_score": 78.4,
+  "website": "forushealth.com"
 }

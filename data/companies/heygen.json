@@ -1,157 +1,100 @@
 {
-  "id": "heygen",
-  "name": "HeyGen",
   "aliases": [],
-  "website": "heygen.com",
   "category": "generative-media",
-  "subcategory": "avatar",
-  "specialty": "AI video generation platform.",
-  "summary": "HeyGen offers an AI-powered video generation platform that allows users to create marketing and corporate videos with talking avatars.",
-  "segment": "global",
+  "id": "heygen",
   "in_universe": false,
-  "vc_attention_score": 71.8,
-  "universe_rank": 275,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 60000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-06-24",
-      "estimate_type": "consensus",
-      "confidence": 0.251,
-      "supporting_claims": [
-        "clm_dbb0244253",
-        "clm_465950426f"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 60000000.0,
-        "change_pct": 0.0,
-        "since": "2024-06-24"
-      },
-      "history_ref": "history/heygen/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 478278824.21,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-06-20",
-      "estimate_type": "consensus",
-      "confidence": 0.102,
-      "supporting_claims": [
-        "clm_9ab4744446",
-        "clm_5bf69856e3"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": -4.3,
-        "since": "2024-06-20"
-      },
-      "history_ref": "history/heygen/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "arr": {
-      "metric": "arr",
-      "value": 200000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 200000000.0,
-        "high": 200000000.0
-      },
       "as_of": "2026-06-25",
-      "estimate_type": "consensus",
       "confidence": 0.693,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/heygen/arr.jsonl",
+      "metric": "arr",
+      "range": {
+        "high": 200000000.0,
+        "low": 200000000.0
+      },
       "supporting_claims": [
         "clm_f387dd4186",
         "clm_512893b04b",
         "clm_c18d4e12ea"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 200000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-25"
-      },
-      "history_ref": "history/heygen/arr.jsonl",
       "unconfirmed": false,
+      "unit": "USD",
+      "value": 200000000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2025-10-18",
+      "confidence": 0.027,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/heygen/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_6ebea6ad8f"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 5.0
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 60000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-06-24",
-      "estimate_type": "consensus",
       "confidence": 0.112,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/heygen/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_414b066338",
         "clm_ccc678733f"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 60000000.0,
-        "change_pct": 0.0,
-        "since": "2024-06-24"
-      },
-      "history_ref": "history/heygen/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 60000000.0
     },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 500000000.0,
-      "unit": "object",
-      "range": null,
+    "valuation": {
       "as_of": "2024-06-20",
-      "estimate_type": "reported",
-      "confidence": 0.067,
-      "supporting_claims": [
-        "clm_a99e7e85a0"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": 0.0,
-        "since": "2024-06-20"
-      },
-      "history_ref": "history/heygen/latest_round.jsonl",
-      "unconfirmed": false,
+      "confidence": 0.102,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 5.0,
-      "unit": "x",
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/heygen/valuation.jsonl",
+      "metric": "valuation",
       "range": null,
-      "as_of": "2025-10-18",
-      "estimate_type": "reported",
-      "confidence": 0.027,
       "supporting_claims": [
-        "drv_6ebea6ad8f"
+        "clm_9ab4744446",
+        "clm_5bf69856e3"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 5.0,
-        "change_pct": -0.0,
-        "since": "2025-10-18"
-      },
-      "history_ref": "history/heygen/revenue_multiple.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 478278824.21
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "HeyGen",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "total_funding": 4
+  },
+  "segment": "global",
+  "specialty": "AI video generation platform.",
+  "subcategory": "avatar",
+  "summary": "HeyGen offers an AI-powered video generation platform that allows users to create marketing and corporate videos with talking avatars.",
+  "universe_rank": 275,
+  "vc_attention_score": 71.8,
+  "website": "heygen.com"
 }

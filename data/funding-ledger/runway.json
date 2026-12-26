@@ -1,0 +1,36 @@
+{
+  "company_id": "runway",
+  "lower_bound_receipts": [
+    "clm_21acbf98b6"
+  ],
+  "lower_bound_usd": 315000000.0,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": 315000000.0,
+      "company_id": "runway",
+      "event_date": null,
+      "id": "fin_f798460f0757e034",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": 315000000.0,
+          "claim_id": "clm_21acbf98b6",
+          "quote": "raised a $315 million Series E round",
+          "source": {
+            "locator": null,
+            "name": "TechCrunch",
+            "published_at": "2026-02-10",
+            "type": "news",
+            "url": "https://techcrunch.com/2026/02/10/ai-video-startup-runway-raises-315m-at-5-3b-valuation-eyes-more-capable-world-models/"
+          }
+        }
+      ],
+      "reported_first": "2026-02-10",
+      "reported_last": "2026-02-10",
+      "scope": "primary",
+      "stage": "seriese",
+      "status": "reported_closed"
+    }
+  ]
+}

@@ -1,53 +1,38 @@
 {
-  "id": "codiumai",
-  "name": "CodiumAI",
   "aliases": [],
-  "website": "codium.ai",
   "category": "coding-agent",
-  "subcategory": "code-review",
-  "specialty": "AI-powered code integrity and test generation",
-  "summary": "CodiumAI provides an AI-powered tool that automatically generates meaningful tests for code, ensuring its integrity and functionality. It helps developers improve code quality and reduce bugs by validating logic across different scenarios.",
-  "segment": "global",
+  "id": "codiumai",
   "in_universe": false,
-  "vc_attention_score": 62.9,
-  "universe_rank": 464,
+  "last_updated": "2026-08-21",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 40000000.0,
-      "unit": "USD",
-      "range": null,
+    "round_amount": {
       "as_of": "2024-09-30",
-      "estimate_type": "reported",
-      "confidence": 0.204,
-      "supporting_claims": [
-        "clm_339ae0fc32"
-      ],
+      "confidence": 0.079,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/codiumai/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 40000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-09-30",
       "estimate_type": "reported",
-      "confidence": 0.079,
+      "history_ref": "history/codiumai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_e39bf33907"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/codiumai/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 40000000.0
     }
   },
-  "last_updated": "2026-08-21"
+  "name": "CodiumAI",
+  "quarantined_claims": {
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI-powered code integrity and test generation",
+  "subcategory": "code-review",
+  "summary": "CodiumAI provides an AI-powered tool that automatically generates meaningful tests for code, ensuring its integrity and functionality. It helps developers improve code quality and reduce bugs by validating logic across different scenarios.",
+  "universe_rank": 464,
+  "vc_attention_score": 62.9,
+  "website": "codium.ai"
 }

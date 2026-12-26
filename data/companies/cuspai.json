@@ -1,53 +1,24 @@
 {
-  "id": "cuspai",
-  "name": "CuspAI",
   "aliases": [],
-  "website": "cusp.ai",
   "category": "science",
-  "subcategory": "materials",
-  "specialty": "AI-driven discovery of advanced materials",
-  "summary": "CuspAI uses generative AI and machine learning to search for and design novel materials for sustainability and industrial applications.",
-  "segment": "global",
+  "id": "cuspai",
   "in_universe": false,
-  "vc_attention_score": 77.9,
-  "universe_rank": 148,
+  "last_updated": "2026-09-07",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": {
-        "low": 2.0,
-        "high": 2.0
-      },
-      "as_of": "2026-07-20",
-      "estimate_type": "consensus",
-      "confidence": 0.858,
-      "supporting_claims": [
-        "clm_15dd8d8eba",
-        "clm_989aa431b0",
-        "clm_29525b80a9",
-        "clm_14c6c41221",
-        "clm_418962796b"
-      ],
+    "round_amount": {
+      "as_of": "2026-07-21",
+      "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/cuspai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 450000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 450000000.0,
-        "high": 450000000.0
-      },
-      "as_of": "2026-07-21",
       "estimate_type": "consensus",
-      "confidence": 0.97,
+      "history_ref": "history/cuspai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 450000000.0,
+        "low": 450000000.0
+      },
       "supporting_claims": [
         "clm_6ed8421356",
         "clm_1fb44ddf57",
@@ -60,24 +31,24 @@
         "clm_95fdaa2ee0",
         "clm_9e98a4d22a"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/cuspai/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 450000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 2600000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 2600000000.0,
-        "high": 2600000000.0
-      },
       "as_of": "2026-07-21",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/cuspai/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 2600000000.0,
+        "low": 2600000000.0
+      },
       "supporting_claims": [
         "clm_a8d94d8d41",
         "clm_2a48f150d1",
@@ -92,13 +63,20 @@
         "clm_b24e453b06",
         "clm_c16006d0d0"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/cuspai/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 2600000000.0
     }
   },
-  "last_updated": "2026-09-07"
+  "name": "CuspAI",
+  "quarantined_claims": {
+    "latest_round": 6
+  },
+  "segment": "global",
+  "specialty": "AI-driven discovery of advanced materials",
+  "subcategory": "materials",
+  "summary": "CuspAI uses generative AI and machine learning to search for and design novel materials for sustainability and industrial applications.",
+  "universe_rank": 148,
+  "vc_attention_score": 77.9,
+  "website": "cusp.ai"
 }

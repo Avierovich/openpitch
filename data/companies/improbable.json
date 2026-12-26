@@ -1,71 +1,72 @@
 {
-  "id": "improbable",
-  "name": "Improbable",
   "aliases": [],
-  "website": "improbable.io",
   "category": "defense-ai",
-  "subcategory": "c2",
-  "specialty": "Large-scale virtual environments for defense simulation",
-  "summary": "Improbable creates massive virtual environments and simulations for defense and national security applications, allowing for complex training and strategic planning. Their technology enables realistic scenarios for decision-makers.",
-  "segment": "global",
+  "id": "improbable",
   "in_universe": false,
-  "vc_attention_score": 78.4,
-  "universe_rank": 141,
+  "last_updated": "2026-09-26",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 150000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2022-04-07",
-      "estimate_type": "reported",
-      "confidence": 0.006,
-      "supporting_claims": [
-        "clm_e90cc41d55"
-      ],
+    "arr": {
+      "as_of": "2025-11-23",
+      "confidence": 0.041,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/improbable/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 118000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-23",
       "estimate_type": "reported",
-      "confidence": 0.041,
+      "history_ref": "history/improbable/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_59676c67a6"
       ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 118000000.0
+    },
+    "round_amount": {
+      "as_of": "2022-04-07",
+      "confidence": 0.006,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/improbable/arr.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/improbable/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_e90cc41d55"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 150000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 3000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-11-23",
-      "estimate_type": "reported",
       "confidence": 0.158,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/improbable/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_b36f67b71d"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/improbable/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 3000000000.0
     }
   },
-  "last_updated": "2026-09-26"
+  "name": "Improbable",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Large-scale virtual environments for defense simulation",
+  "subcategory": "c2",
+  "summary": "Improbable creates massive virtual environments and simulations for defense and national security applications, allowing for complex training and strategic planning. Their technology enables realistic scenarios for decision-makers.",
+  "universe_rank": 141,
+  "vc_attention_score": 78.4,
+  "website": "improbable.io"
 }

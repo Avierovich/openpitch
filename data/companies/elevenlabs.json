@@ -1,28 +1,126 @@
 {
-  "id": "elevenlabs",
-  "name": "ElevenLabs",
   "aliases": [],
-  "website": "elevenlabs.io",
   "category": "generative-media",
-  "subcategory": "voice",
-  "specialty": "AI voice synthesis and cloning.",
-  "summary": "ElevenLabs provides advanced AI-powered tools for realistic text-to-speech synthesis and voice cloning for various applications.",
-  "segment": "global",
+  "id": "elevenlabs",
   "in_universe": true,
-  "vc_attention_score": 83.1,
-  "universe_rank": 50,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 11000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 11000000000.0,
-        "high": 11000000000.0
-      },
-      "as_of": "2026-11-18",
+    "arr": {
+      "as_of": "2026-11-26",
+      "confidence": 0.855,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/elevenlabs/arr.jsonl",
+      "metric": "arr",
+      "range": {
+        "high": 700000000.0,
+        "low": 600000000.0
+      },
+      "supporting_claims": [
+        "clm_6f9a8b7fd8",
+        "clm_3de6666ff9",
+        "clm_7f75f0ba67",
+        "clm_0033ed2ef4"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 674559314.72
+    },
+    "headcount": {
+      "as_of": "2026-12-24",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/elevenlabs/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_b2c25c4136"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 246.0
+    },
+    "open_roles": {
+      "as_of": "2026-12-24",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/elevenlabs/open_roles.jsonl",
+      "metric": "open_roles",
+      "range": null,
+      "supporting_claims": [
+        "clm_7cb71bbe80"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 74.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-11-18",
+      "confidence": 0.188,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/elevenlabs/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_004eb1580a"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 18.33
+    },
+    "round_amount": {
+      "as_of": "2026-05-05",
+      "confidence": 0.79,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/elevenlabs/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_52a1e675ab",
+        "clm_da3421c8da",
+        "clm_834f74ca34",
+        "clm_c291b2c9ab",
+        "clm_e45ca86752",
+        "clm_227fd5cc6e",
+        "clm_5b478923ac"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 500000000.0
+    },
+    "valuation": {
+      "as_of": "2026-11-18",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/elevenlabs/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 11000000000.0,
+        "low": 11000000000.0
+      },
       "supporting_claims": [
         "clm_9242abf614",
         "clm_32f7920304",
@@ -47,189 +145,22 @@
         "clm_e687f69293",
         "clm_c301750568"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 11000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-21"
-      },
-      "history_ref": "history/elevenlabs/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 674559314.72,
       "unit": "USD",
-      "range": {
-        "low": 600000000.0,
-        "high": 700000000.0
-      },
-      "as_of": "2026-11-26",
-      "estimate_type": "consensus",
-      "confidence": 0.855,
-      "supporting_claims": [
-        "clm_6f9a8b7fd8",
-        "clm_3de6666ff9",
-        "clm_7f75f0ba67",
-        "clm_0033ed2ef4"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 674559314.72,
-        "change_pct": -0.0,
-        "since": "2026-11-26"
-      },
-      "history_ref": "history/elevenlabs/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "open_roles": {
-      "metric": "open_roles",
-      "value": 74.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-24",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_7cb71bbe80"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 74.0,
-        "change_pct": 0.0,
-        "since": "2026-12-23"
-      },
-      "history_ref": "history/elevenlabs/open_roles.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-05-05",
-      "estimate_type": "consensus",
-      "confidence": 0.836,
-      "supporting_claims": [
-        "clm_52a1e675ab",
-        "clm_da3421c8da",
-        "clm_452bd22f6a",
-        "clm_834f74ca34",
-        "clm_c291b2c9ab",
-        "clm_e45ca86752",
-        "clm_227fd5cc6e",
-        "clm_5b478923ac"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-05-05"
-      },
-      "history_ref": "history/elevenlabs/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 500000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-02-06",
-      "estimate_type": "consensus",
-      "confidence": 0.752,
-      "supporting_claims": [
-        "clm_420da59804",
-        "clm_645864d166",
-        "clm_03b8c8b9e0",
-        "clm_206dd73dd5",
-        "clm_499adc12cf",
-        "clm_5ef4eab156"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": -0.0,
-        "since": "2026-02-06"
-      },
-      "history_ref": "history/elevenlabs/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-02-04",
-      "estimate_type": "reported",
-      "confidence": 0.337,
-      "supporting_claims": [
-        "clm_88ccbfb04a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-02-04"
-      },
-      "history_ref": "history/elevenlabs/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 246.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-24",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_b2c25c4136"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 246.0,
-        "change_pct": 0.0,
-        "since": "2026-08-26"
-      },
-      "history_ref": "history/elevenlabs/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 18.33,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-11-18",
-      "estimate_type": "reported",
-      "confidence": 0.188,
-      "supporting_claims": [
-        "drv_004eb1580a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 18.33,
-        "change_pct": 0.0,
-        "since": "2026-11-18"
-      },
-      "history_ref": "history/elevenlabs/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 11000000000.0
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "ElevenLabs",
+  "quarantined_claims": {
+    "latest_round": 8,
+    "round_amount": 1,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI voice synthesis and cloning.",
+  "subcategory": "voice",
+  "summary": "ElevenLabs provides advanced AI-powered tools for realistic text-to-speech synthesis and voice cloning for various applications.",
+  "universe_rank": 50,
+  "vc_attention_score": 83.1,
+  "website": "elevenlabs.io"
 }

@@ -1,89 +1,90 @@
 {
-  "id": "crescendo",
-  "name": "Crescendo",
   "aliases": [],
-  "website": "crescendo.ai",
   "category": "ai-agents",
-  "subcategory": "customer-support",
-  "specialty": "Autonomous AI customer support agents",
-  "summary": "Crescendo builds AI customer service agents designed to automate customer operations and deliver automated support resolution.",
-  "segment": "global",
+  "id": "crescendo",
   "in_universe": false,
-  "vc_attention_score": 72.0,
-  "universe_rank": 271,
+  "last_updated": "2026-12-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-10-02",
-      "estimate_type": "reported",
-      "confidence": 0.042,
-      "supporting_claims": [
-        "clm_21e3837912"
-      ],
+    "arr": {
+      "as_of": "2026-04-22",
+      "confidence": 0.053,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/crescendo/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-04-22",
       "estimate_type": "reported",
-      "confidence": 0.053,
+      "history_ref": "history/crescendo/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_6f3bbbe9ac"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/crescendo/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 50000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2024-10-02",
-      "estimate_type": "reported",
-      "confidence": 0.058,
-      "supporting_claims": [
-        "clm_c2a7401577"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/crescendo/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 100000000.0
     },
     "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 5.0,
-      "unit": "x",
-      "range": null,
       "as_of": "2026-04-22",
-      "estimate_type": "reported",
       "confidence": 0.018,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/crescendo/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
       "supporting_claims": [
         "drv_9759636dea"
       ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 5.0
+    },
+    "round_amount": {
+      "as_of": "2024-10-02",
+      "confidence": 0.058,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/crescendo/revenue_multiple.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/crescendo/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_c2a7401577"
+      ],
       "unconfirmed": false,
+      "unit": "USD",
+      "value": 50000000.0
+    },
+    "valuation": {
+      "as_of": "2024-10-02",
+      "confidence": 0.042,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/crescendo/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_21e3837912"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 500000000.0
     }
   },
-  "last_updated": "2026-12-12"
+  "name": "Crescendo",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Autonomous AI customer support agents",
+  "subcategory": "customer-support",
+  "summary": "Crescendo builds AI customer service agents designed to automate customer operations and deliver automated support resolution.",
+  "universe_rank": 271,
+  "vc_attention_score": 72.0,
+  "website": "crescendo.ai"
 }

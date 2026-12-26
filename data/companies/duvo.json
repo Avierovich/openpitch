@@ -1,95 +1,59 @@
 {
-  "id": "duvo",
-  "name": "Duvo",
   "aliases": [],
-  "website": "duvo.ai",
   "category": "enterprise-ai",
-  "subcategory": "productivity",
-  "specialty": "Enterprise team collaboration and knowledge sharing",
-  "summary": "Duvo offers enterprise productivity solutions that enhance team collaboration and internal communication through intelligent workflow integration.",
-  "segment": "global",
+  "id": "duvo",
   "in_universe": false,
-  "vc_attention_score": 62.1,
-  "universe_rank": 482,
+  "last_updated": "2026-10-15",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 32000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 32000000.0,
-        "high": 32000000.0
-      },
-      "as_of": "2026-10-15",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_683282a5b4",
-        "clm_0a559f79b5",
-        "clm_d0b3799d7b",
-        "clm_898c502ef4",
-        "clm_8745311896",
-        "clm_fd94243888",
-        "clm_b2b079de85",
-        "clm_63ab1ae764",
-        "clm_42352a83ab",
-        "clm_1916a154af",
-        "clm_d686466149"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/duvo/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": {
-        "low": 1.0,
-        "high": 1.0
-      },
-      "as_of": "2026-10-15",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_0ed6287c40",
-        "clm_62118d4c0c",
-        "clm_0522e2e680",
-        "clm_1936d2c77f",
-        "clm_0b29170acb",
-        "clm_06e6a7f79f",
-        "clm_e95d5b4eb2",
-        "clm_bfe4f96bb5"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/duvo/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "headcount": {
-      "metric": "headcount",
-      "value": 50.0,
-      "unit": "count",
-      "range": null,
       "as_of": "2026-10-15",
-      "estimate_type": "reported",
       "confidence": 0.38,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/duvo/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
       "supporting_claims": [
         "clm_cc5f0de399",
         "clm_cc5f0de399"
       ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 50.0
+    },
+    "round_amount": {
+      "as_of": "2025-12-02",
+      "confidence": 0.392,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/duvo/headcount.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/duvo/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_85eafcfe40",
+        "clm_9364805870"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 15000000.0
     }
   },
-  "last_updated": "2026-10-15"
+  "name": "Duvo",
+  "quarantined_claims": {
+    "latest_round": 9,
+    "round_amount": 13
+  },
+  "segment": "global",
+  "specialty": "Enterprise team collaboration and knowledge sharing",
+  "subcategory": "productivity",
+  "summary": "Duvo offers enterprise productivity solutions that enhance team collaboration and internal communication through intelligent workflow integration.",
+  "universe_rank": 482,
+  "vc_attention_score": 62.1,
+  "website": "duvo.ai"
 }

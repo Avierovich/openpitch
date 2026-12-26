@@ -1,28 +1,50 @@
 {
-  "id": "modal",
-  "name": "Modal",
   "aliases": [],
-  "website": "modal.com",
   "category": "ai-infra",
-  "subcategory": "gpu-cloud",
-  "specialty": "Serverless GPUs for Python.",
-  "summary": "Modal provides a serverless platform that allows Python developers to easily run code on GPUs in the cloud for AI and other compute-intensive tasks.",
-  "segment": "global",
+  "id": "modal",
   "in_universe": false,
-  "vc_attention_score": 80.0,
-  "universe_rank": 93,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 4633433949.63,
-      "unit": "USD",
-      "range": {
-        "low": 4650000000.0,
-        "high": 4650000000.0
-      },
-      "as_of": "2026-05-24",
+    "round_amount": {
+      "as_of": "2026-05-26",
+      "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/modal/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 355000000.0,
+        "low": 355000000.0
+      },
+      "supporting_claims": [
+        "clm_089e7fc284",
+        "clm_902a35904a",
+        "clm_c16d878721",
+        "clm_7d2611063c",
+        "clm_f4ca98c7d8",
+        "clm_cfd5de4060"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 355000000.0
+    },
+    "valuation": {
+      "as_of": "2026-05-24",
       "confidence": 0.957,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/modal/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 4650000000.0,
+        "low": 4650000000.0
+      },
       "supporting_claims": [
         "clm_5a74a42567",
         "clm_66882bfcf4",
@@ -31,92 +53,23 @@
         "clm_59e68a3430",
         "clm_15c5b667c7"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 4633433949.63,
-        "change_pct": 0.0,
-        "since": "2026-05-24"
-      },
-      "history_ref": "history/modal/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 466000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-07-12",
-      "estimate_type": "reported",
-      "confidence": 0.425,
-      "supporting_claims": [
-        "clm_72f9ddbb4e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 466000000.0,
-        "change_pct": 0.0,
-        "since": "2026-07-06"
-      },
-      "history_ref": "history/modal/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 355000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 355000000.0,
-        "high": 355000000.0
-      },
-      "as_of": "2026-05-26",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_089e7fc284",
-        "clm_902a35904a",
-        "clm_c16d878721",
-        "clm_4e5c985f58",
-        "clm_7d2611063c",
-        "clm_f4ca98c7d8",
-        "clm_cfd5de4060"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 355000000.0,
-        "change_pct": 0.0,
-        "since": "2026-05-26"
-      },
-      "history_ref": "history/modal/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 87000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-10-01",
-      "estimate_type": "reported",
-      "confidence": 0.172,
-      "supporting_claims": [
-        "clm_debbb9865d"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 87000000.0,
-        "change_pct": 0.0,
-        "since": "2025-10-01"
-      },
-      "history_ref": "history/modal/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 4633433949.63
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Modal",
+  "quarantined_claims": {
+    "arr": 1,
+    "latest_round": 1,
+    "round_amount": 1,
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Serverless GPUs for Python.",
+  "subcategory": "gpu-cloud",
+  "summary": "Modal provides a serverless platform that allows Python developers to easily run code on GPUs in the cloud for AI and other compute-intensive tasks.",
+  "universe_rank": 93,
+  "vc_attention_score": 80.0,
+  "website": "modal.com"
 }

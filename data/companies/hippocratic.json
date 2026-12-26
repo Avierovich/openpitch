@@ -1,130 +1,60 @@
 {
-  "id": "hippocratic",
-  "name": "Hippocratic AI",
   "aliases": [],
-  "website": "hippocraticai.com",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "AI medical diagnosis",
-  "summary": "Hippocratic is a company that uses AI to help with medical diagnosis and patient care.",
-  "segment": "global",
+  "id": "hippocratic",
   "in_universe": false,
-  "vc_attention_score": 79.0,
-  "universe_rank": 119,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 3500000000.0,
-      "unit": "USD",
+    "round_amount": {
+      "as_of": "2025-11-07",
+      "confidence": 0.191,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/hippocratic/round_amount.jsonl",
+      "metric": "round_amount",
       "range": null,
+      "supporting_claims": [
+        "clm_004c75bb5c"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 126000000.0
+    },
+    "valuation": {
       "as_of": "2025-11-03",
-      "estimate_type": "consensus",
       "confidence": 0.458,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/hippocratic/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_3dc9a66737",
         "clm_be697fed08"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 3500000000.0,
-        "change_pct": 0.0,
-        "since": "2025-11-03"
-      },
-      "history_ref": "history/hippocratic/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 126000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-07",
-      "estimate_type": "reported",
-      "confidence": 0.191,
-      "supporting_claims": [
-        "clm_004c75bb5c"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/hippocratic/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 126000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-11-07",
-      "estimate_type": "consensus",
-      "confidence": 0.785,
-      "supporting_claims": [
-        "clm_be6ea62d19",
-        "clm_23883e4aeb",
-        "clm_33adcf1e0f",
-        "clm_f9fdcb364a",
-        "clm_baaaec3bf1"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 126000000.0,
-        "change_pct": 0.0,
-        "since": "2025-11-07"
-      },
-      "history_ref": "history/hippocratic/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 404000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-07-12",
-      "estimate_type": "reported",
-      "confidence": 0.438,
-      "supporting_claims": [
-        "clm_29fd71504f",
-        "clm_29fd71504f"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 404000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-20"
-      },
-      "history_ref": "history/hippocratic/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "notable_customers": {
-      "metric": "notable_customers",
-      "value": 50.0,
-      "unit": "list",
-      "range": null,
-      "as_of": "2026-07-12",
-      "estimate_type": "reported",
-      "confidence": 0.438,
-      "supporting_claims": [
-        "clm_27e53fe35a",
-        "clm_27e53fe35a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 50.0,
-        "change_pct": 0.0,
-        "since": "2026-06-20"
-      },
-      "history_ref": "history/hippocratic/notable_customers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 3500000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Hippocratic AI",
+  "quarantined_claims": {
+    "latest_round": 5,
+    "notable_customers": 2,
+    "round_amount": 1,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI medical diagnosis",
+  "subcategory": "healthcare",
+  "summary": "Hippocratic is a company that uses AI to help with medical diagnosis and patient care.",
+  "universe_rank": 119,
+  "vc_attention_score": 79.0,
+  "website": "hippocraticai.com"
 }

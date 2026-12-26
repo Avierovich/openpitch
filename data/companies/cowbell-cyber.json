@@ -1,53 +1,39 @@
 {
-  "id": "cowbell-cyber",
-  "name": "Cowbell Cyber",
   "aliases": [],
-  "website": "cowbell.insure",
   "category": "vertical-app",
-  "subcategory": "insurance",
-  "specialty": "AI-powered cyber insurance underwriting platform",
-  "summary": "Cowbell Cyber provides adaptive cyber insurance and continuous risk assessment tools for small and medium-sized enterprises.",
-  "segment": "global",
+  "id": "cowbell-cyber",
   "in_universe": false,
-  "vc_attention_score": 64.4,
-  "universe_rank": 409,
+  "last_updated": "2026-10-29",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 60000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-07-26",
-      "estimate_type": "reported",
-      "confidence": 0.055,
-      "supporting_claims": [
-        "clm_918522f3ef"
-      ],
+      "as_of": "2023-11-01",
+      "confidence": 0.026,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
+      "estimate_type": "reported",
       "history_ref": "history/cowbell-cyber/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
+      "metric": "round_amount",
       "range": null,
-      "as_of": "2022-07-31",
-      "estimate_type": "reported",
-      "confidence": 0.007,
       "supporting_claims": [
-        "clm_40dd15018c"
+        "clm_1251e30cc3"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/cowbell-cyber/latest_round.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 25000000.0
     }
   },
-  "last_updated": "2026-10-29"
+  "name": "Cowbell Cyber",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "AI-powered cyber insurance underwriting platform",
+  "subcategory": "insurance",
+  "summary": "Cowbell Cyber provides adaptive cyber insurance and continuous risk assessment tools for small and medium-sized enterprises.",
+  "universe_rank": 409,
+  "vc_attention_score": 64.4,
+  "website": "cowbell.insure"
 }

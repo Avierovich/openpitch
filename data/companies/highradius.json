@@ -1,73 +1,58 @@
 {
-  "id": "highradius",
-  "name": "HighRadius",
   "aliases": [],
-  "website": "highradius.com",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "Accounts Receivable Automation",
-  "summary": "HighRadius offers an accounts receivable automation platform that helps businesses streamline their cash application, payment processing, and credit management operations.",
-  "segment": "global",
+  "id": "highradius",
   "in_universe": false,
-  "vc_attention_score": 78.5,
-  "universe_rank": 130,
+  "last_updated": "2026-09-24",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2021-03-30",
-      "estimate_type": "reported",
-      "confidence": 0.002,
-      "supporting_claims": [
-        "clm_a1e07e2410"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/highradius/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 300000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2021-03-30",
-      "estimate_type": "consensus",
-      "confidence": 0.004,
-      "supporting_claims": [
-        "clm_cd88adac43",
-        "clm_3cca8e34d7"
-      ],
+      "confidence": 0.002,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
+      "estimate_type": "reported",
       "history_ref": "history/highradius/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_cd88adac43"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 300000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 3100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2021-03-30",
-      "estimate_type": "consensus",
       "confidence": 0.004,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/highradius/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_9b9ba97f49",
         "clm_4768d4118c"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/highradius/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 3100000000.0
     }
   },
-  "last_updated": "2026-09-24"
+  "name": "HighRadius",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "Accounts Receivable Automation",
+  "subcategory": "finance",
+  "summary": "HighRadius offers an accounts receivable automation platform that helps businesses streamline their cash application, payment processing, and credit management operations.",
+  "universe_rank": 130,
+  "vc_attention_score": 78.5,
+  "website": "highradius.com"
 }

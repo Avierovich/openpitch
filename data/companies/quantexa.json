@@ -1,61 +1,38 @@
 {
-  "id": "quantexa",
-  "name": "Quantexa",
   "aliases": [],
-  "website": "quantexa.com",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "AI for financial crime detection",
-  "summary": "Quantexa provides an AI-driven platform for contextual decision intelligence, helping organizations combat financial crime and improve risk management. It unifies data to reveal hidden connections.",
-  "segment": "global",
+  "id": "quantexa",
   "in_universe": false,
-  "vc_attention_score": 77.0,
-  "universe_rank": 176,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 175000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-03-04",
-      "estimate_type": "reported",
       "confidence": 0.135,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/quantexa/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_3ec7d8bff8"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 175000000.0,
-        "change_pct": 0.0,
-        "since": "2025-03-04"
-      },
-      "history_ref": "history/quantexa/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 2000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-03-05",
-      "estimate_type": "reported",
-      "confidence": 0.136,
-      "supporting_claims": [
-        "clm_8761165777"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2000000000.0,
-        "change_pct": 0.0,
-        "since": "2025-03-05"
-      },
-      "history_ref": "history/quantexa/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 175000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Quantexa",
+  "quarantined_claims": {
+    "valuation": 1
+  },
+  "segment": "global",
+  "specialty": "AI for financial crime detection",
+  "subcategory": "finance",
+  "summary": "Quantexa provides an AI-driven platform for contextual decision intelligence, helping organizations combat financial crime and improve risk management. It unifies data to reveal hidden connections.",
+  "universe_rank": 176,
+  "vc_attention_score": 77.0,
+  "website": "quantexa.com"
 }

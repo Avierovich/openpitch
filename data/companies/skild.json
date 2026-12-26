@@ -1,52 +1,85 @@
 {
-  "id": "skild",
-  "name": "Skild AI",
   "aliases": [],
-  "website": "skild.ai",
   "category": "robotics",
-  "subcategory": "autonomous-driving",
-  "specialty": "AI autonomous vehicles",
-  "summary": "Skild is a company that uses AI to develop autonomous vehicles and driving systems.",
-  "segment": "global",
+  "id": "skild",
   "in_universe": true,
-  "vc_attention_score": 83.9,
-  "universe_rank": 39,
+  "last_updated": "2026-12-23",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1400000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-08-24",
+    "arr": {
+      "as_of": "2026-11-04",
+      "confidence": 0.85,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.775,
+      "history_ref": "history/skild/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_8f5246bd74",
+        "clm_253cfb132f",
+        "clm_1f86e2b181",
+        "clm_f7b4548852",
+        "clm_5bfe0f931d",
+        "clm_3ca8b6787c",
+        "clm_c100e3ec56",
+        "clm_30f08282de"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 100000000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-09-18",
+      "confidence": 0.114,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/skild/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_6f9677308c"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 140.0
+    },
+    "round_amount": {
+      "as_of": "2026-08-24",
+      "confidence": 0.651,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/skild/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_61f186a654",
         "clm_b32fa20cd6",
-        "clm_80007ea25f",
-        "clm_dc3c1bca51",
         "clm_6d39f8d288",
         "clm_1fdb451bd5"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1400000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-24"
-      },
-      "history_ref": "history/skild/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1400000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 14000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-08-24",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/skild/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_d3a50a9900",
         "clm_213537243b",
@@ -78,125 +111,22 @@
         "clm_fce9997dd2",
         "clm_e19ee77782"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 14000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-08-24"
-      },
-      "history_ref": "history/skild/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1400000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-04-16",
-      "estimate_type": "consensus",
-      "confidence": 0.53,
-      "supporting_claims": [
-        "clm_3a36dab3f7",
-        "clm_d7100f11b6",
-        "clm_e55c4eb26b",
-        "clm_78036325a9"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1400000000.0,
-        "change_pct": -0.0,
-        "since": "2026-04-16"
-      },
-      "history_ref": "history/skild/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 100000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-11-04",
-      "estimate_type": "consensus",
-      "confidence": 0.85,
-      "supporting_claims": [
-        "clm_8f5246bd74",
-        "clm_253cfb132f",
-        "clm_1f86e2b181",
-        "clm_f7b4548852",
-        "clm_5bfe0f931d",
-        "clm_3ca8b6787c",
-        "clm_c100e3ec56",
-        "clm_30f08282de"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": 0.0,
-        "since": "2026-11-04"
-      },
-      "history_ref": "history/skild/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1400000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1400000000.0,
-        "high": 2200000000.0
-      },
-      "as_of": "2026-01-16",
-      "estimate_type": "consensus",
-      "confidence": 0.953,
-      "supporting_claims": [
-        "clm_e8202326c7",
-        "clm_e6a38076a7",
-        "clm_a424ade035",
-        "clm_81bfecad49",
-        "clm_ac5e66b65f",
-        "clm_c6ce50d92d",
-        "clm_e9736c0928",
-        "clm_e4cb8e58d2"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1400000000.0,
-        "change_pct": 0.0,
-        "since": "2026-01-16"
-      },
-      "history_ref": "history/skild/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 140.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-09-18",
-      "estimate_type": "reported",
-      "confidence": 0.114,
-      "supporting_claims": [
-        "drv_6f9677308c"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 140.0,
-        "change_pct": 0.0,
-        "since": "2026-09-18"
-      },
-      "history_ref": "history/skild/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 14000000000.0
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Skild AI",
+  "quarantined_claims": {
+    "latest_round": 6,
+    "round_amount": 4,
+    "total_funding": 9
+  },
+  "segment": "global",
+  "specialty": "AI autonomous vehicles",
+  "subcategory": "autonomous-driving",
+  "summary": "Skild is a company that uses AI to develop autonomous vehicles and driving systems.",
+  "universe_rank": 39,
+  "vc_attention_score": 83.9,
+  "website": "skild.ai"
 }

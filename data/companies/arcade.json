@@ -1,28 +1,24 @@
 {
-  "id": "arcade",
-  "name": "Arcade",
   "aliases": [],
-  "website": "arcade.dev",
   "category": "ai-agents",
-  "subcategory": "general",
-  "specialty": "AI agents",
-  "summary": "Arcade develops AI-powered agents for various applications, including gaming and simulation.",
-  "segment": "global",
+  "id": "arcade",
   "in_universe": false,
-  "vc_attention_score": 64.4,
-  "universe_rank": 405,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 60000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 60000000.0,
-        "high": 60000000.0
-      },
       "as_of": "2026-06-22",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/arcade/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 60000000.0,
+        "low": 60000000.0
+      },
       "supporting_claims": [
         "clm_298621a5d3",
         "clm_7178309de8",
@@ -31,17 +27,18 @@
         "clm_d7ab0ca321",
         "clm_f837133e4a"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 60000000.0,
-        "change_pct": -0.0,
-        "since": "2026-06-22"
-      },
-      "history_ref": "history/arcade/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 60000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Arcade",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "AI agents",
+  "subcategory": "general",
+  "summary": "Arcade develops AI-powered agents for various applications, including gaming and simulation.",
+  "universe_rank": 405,
+  "vc_attention_score": 64.4,
+  "website": "arcade.dev"
 }

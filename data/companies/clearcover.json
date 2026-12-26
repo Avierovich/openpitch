@@ -1,54 +1,39 @@
 {
-  "id": "clearcover",
-  "name": "Clearcover",
   "aliases": [],
-  "website": "clearcover.com",
   "category": "vertical-app",
-  "subcategory": "insurance",
-  "specialty": "Car Insurance Platform",
-  "summary": "Clearcover offers a car insurance platform that uses AI to provide fast, affordable, and personalized insurance quotes to drivers.",
-  "segment": "global",
+  "id": "clearcover",
   "in_universe": false,
-  "vc_attention_score": 63.2,
-  "universe_rank": 456,
+  "last_updated": "2026-09-01",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 43000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-03-26",
-      "estimate_type": "consensus",
       "confidence": 0.089,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/clearcover/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_3f2ccc90e3",
         "clm_035c47a9c3"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/clearcover/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 50000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2020-01-03",
-      "estimate_type": "reported",
-      "confidence": 0.0,
-      "supporting_claims": [
-        "clm_5eb5a2534d"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/clearcover/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 43000000.0
     }
   },
-  "last_updated": "2026-09-01"
+  "name": "Clearcover",
+  "quarantined_claims": {
+    "latest_round": 1
+  },
+  "segment": "global",
+  "specialty": "Car Insurance Platform",
+  "subcategory": "insurance",
+  "summary": "Clearcover offers a car insurance platform that uses AI to provide fast, affordable, and personalized insurance quotes to drivers.",
+  "universe_rank": 456,
+  "vc_attention_score": 63.2,
+  "website": "clearcover.com"
 }

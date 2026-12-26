@@ -1,35 +1,36 @@
 {
-  "id": "character-ai",
-  "name": "Character.AI",
   "aliases": [],
-  "website": "character.ai",
   "category": "consumer-ai",
-  "subcategory": "companion",
-  "specialty": "AI chatbot for creating and interacting with characters",
-  "summary": "Character.AI allows users to create and converse with AI-powered characters, enabling interactive storytelling and companionship.",
-  "segment": "global",
+  "id": "character-ai",
   "in_universe": false,
-  "vc_attention_score": 68.7,
-  "universe_rank": 310,
+  "last_updated": "2026-08-21",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 200000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-02-23",
-      "estimate_type": "reported",
       "confidence": 0.02,
+      "confirmed_as_of": "2023-03-23",
+      "confirmed_value": 150000000.0,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/character-ai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_961ad8f552"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/character-ai/round_amount.jsonl",
       "unconfirmed": true,
-      "confirmed_value": 150000000.0,
-      "confirmed_as_of": "2023-03-23"
+      "unit": "USD",
+      "value": 200000000.0
     }
   },
-  "last_updated": "2026-08-21"
+  "name": "Character.AI",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "AI chatbot for creating and interacting with characters",
+  "subcategory": "companion",
+  "summary": "Character.AI allows users to create and converse with AI-powered characters, enabling interactive storytelling and companionship.",
+  "universe_rank": 310,
+  "vc_attention_score": 68.7,
+  "website": "character.ai"
 }

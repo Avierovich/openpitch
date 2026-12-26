@@ -1,71 +1,56 @@
 {
-  "id": "sourcegraph",
-  "name": "Sourcegraph",
   "aliases": [],
-  "website": "sourcegraph.com",
   "category": "coding-agent",
-  "subcategory": "code-review",
-  "specialty": "Code intelligence platform.",
-  "summary": "Sourcegraph offers a code intelligence platform that helps developers understand, collaborate on, and manage large codebases with AI assistance.",
-  "segment": "global",
+  "id": "sourcegraph",
   "in_universe": false,
-  "vc_attention_score": 77.9,
-  "universe_rank": 147,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 2600000000.0,
-      "unit": "USD",
-      "range": null,
+    "round_amount": {
       "as_of": "2021-07-13",
-      "estimate_type": "reported",
       "confidence": 0.004,
-      "supporting_claims": [
-        "clm_8f68f47a61"
-      ],
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/sourcegraph/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 125000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2021-07-13",
       "estimate_type": "reported",
-      "confidence": 0.004,
+      "history_ref": "history/sourcegraph/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_6c80fdf97d"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/sourcegraph/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 125000000.0
     },
-    "notable_customers": {
-      "metric": "notable_customers",
-      "value": 200.0,
-      "unit": "list",
-      "range": null,
-      "as_of": "2026-07-12",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_641ecc39ea"
-      ],
+    "valuation": {
+      "as_of": "2021-07-13",
+      "confidence": 0.004,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/sourcegraph/notable_customers.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/sourcegraph/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_8f68f47a61"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 2600000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Sourcegraph",
+  "quarantined_claims": {
+    "notable_customers": 1
+  },
+  "segment": "global",
+  "specialty": "Code intelligence platform.",
+  "subcategory": "code-review",
+  "summary": "Sourcegraph offers a code intelligence platform that helps developers understand, collaborate on, and manage large codebases with AI assistance.",
+  "universe_rank": 147,
+  "vc_attention_score": 77.9,
+  "website": "sourcegraph.com"
 }

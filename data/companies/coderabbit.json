@@ -1,57 +1,46 @@
 {
-  "id": "coderabbit",
-  "name": "CodeRabbit",
   "aliases": [],
-  "website": "coderabbit.ai",
   "category": "coding-agent",
-  "subcategory": "code-review",
-  "specialty": "AI-powered code review and PR summaries",
-  "summary": "CodeRabbit is an AI-powered coding assistant that performs automated code reviews, generates pull request summaries, and helps development teams ship cleaner code faster.",
-  "segment": "global",
+  "id": "coderabbit",
   "in_universe": false,
-  "vc_attention_score": 75.9,
-  "universe_rank": 188,
+  "last_updated": "2026-09-01",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 143000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 143000000.0,
-        "high": 143000000.0
-      },
-      "as_of": "2026-08-17",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_da5d96fc7c",
-        "clm_50838a25b9",
-        "clm_50838a25b9",
-        "clm_0232a9e539",
-        "clm_50838a25b9",
-        "clm_04f40cfb09",
-        "clm_b8f5d061c1",
-        "clm_b1f0a62b1a",
-        "clm_2bab143d2c"
-      ],
+    "round_amount": {
+      "as_of": "2026-08-13",
+      "confidence": 0.748,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/coderabbit/total_funding.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/coderabbit/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 143000000.0,
+        "low": 143000000.0
+      },
+      "supporting_claims": [
+        "clm_e85cf87e85",
+        "clm_7bc004d9e8"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 143000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1500000000.0,
-        "high": 1500000000.0
-      },
       "as_of": "2026-08-17",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/coderabbit/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1500000000.0,
+        "low": 1500000000.0
+      },
       "supporting_claims": [
         "clm_2e34e56daf",
         "clm_c5bb967236",
@@ -65,54 +54,22 @@
         "clm_3c33e75934",
         "clm_5b04286782"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/coderabbit/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-08-13",
-      "estimate_type": "reported",
-      "confidence": 0.356,
-      "supporting_claims": [
-        "clm_aab0176625"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/coderabbit/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 143000000.0,
       "unit": "USD",
-      "range": {
-        "low": 143000000.0,
-        "high": 143000000.0
-      },
-      "as_of": "2026-08-13",
-      "estimate_type": "consensus",
-      "confidence": 0.874,
-      "supporting_claims": [
-        "clm_86e6f3d21d",
-        "clm_e85cf87e85",
-        "clm_7bc004d9e8"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/coderabbit/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1500000000.0
     }
   },
-  "last_updated": "2026-09-01"
+  "name": "CodeRabbit",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "round_amount": 1,
+    "total_funding": 10
+  },
+  "segment": "global",
+  "specialty": "AI-powered code review and PR summaries",
+  "subcategory": "code-review",
+  "summary": "CodeRabbit is an AI-powered coding assistant that performs automated code reviews, generates pull request summaries, and helps development teams ship cleaner code faster.",
+  "universe_rank": 188,
+  "vc_attention_score": 75.9,
+  "website": "coderabbit.ai"
 }

@@ -1,25 +1,21 @@
 {
-  "id": "braintrust",
-  "name": "Braintrust",
   "aliases": [],
-  "website": "braintrust.dev",
   "category": "data-eval",
-  "subcategory": "labeling",
-  "specialty": "AI data labeling",
-  "summary": "Braintrust is a company that uses AI to help with data labeling and annotation for various applications.",
-  "segment": "global",
+  "id": "braintrust",
   "in_universe": false,
-  "vc_attention_score": 73.7,
-  "universe_rank": 246,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 80000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-02-19",
-      "estimate_type": "consensus",
       "confidence": 0.767,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/braintrust/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_051d478d11",
         "clm_662a4df722",
@@ -27,61 +23,38 @@
         "clm_20491012d9",
         "clm_d54cb8f4a1"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 80000000.0,
-        "change_pct": 0.0,
-        "since": "2026-02-19"
-      },
-      "history_ref": "history/braintrust/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 80000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-02-17",
-      "estimate_type": "reported",
-      "confidence": 0.307,
-      "supporting_claims": [
-        "clm_787cb28059"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 80000000.0,
-        "change_pct": 0.0,
-        "since": "2026-02-17"
-      },
-      "history_ref": "history/braintrust/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 80000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 800000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-02-17",
-      "estimate_type": "reported",
       "confidence": 0.252,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/braintrust/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_0301b18c48"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 800000000.0,
-        "change_pct": 0.0,
-        "since": "2026-02-17"
-      },
-      "history_ref": "history/braintrust/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 800000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Braintrust",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI data labeling",
+  "subcategory": "labeling",
+  "summary": "Braintrust is a company that uses AI to help with data labeling and annotation for various applications.",
+  "universe_rank": 246,
+  "vc_attention_score": 73.7,
+  "website": "braintrust.dev"
 }

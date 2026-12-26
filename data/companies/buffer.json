@@ -1,71 +1,56 @@
 {
-  "id": "buffer",
-  "name": "Buffer",
   "aliases": [],
-  "website": "buffer.com",
   "category": "vertical-app",
-  "subcategory": "marketing",
-  "specialty": "Social media management and publishing",
-  "summary": "Buffer provides a social media management platform that helps businesses schedule posts, analyze performance, and engage audiences.",
-  "segment": "global",
+  "id": "buffer",
   "in_universe": false,
-  "vc_attention_score": 54.6,
-  "universe_rank": 617,
+  "last_updated": "2026-11-07",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 3300000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2019-03-29",
-      "estimate_type": "reported",
+    "arr": {
+      "as_of": "2020-12-01",
       "confidence": 0.0,
-      "supporting_claims": [
-        "clm_97dc732d9a"
-      ],
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/buffer/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 22500000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2020-12-01",
       "estimate_type": "reported",
-      "confidence": 0.0,
+      "history_ref": "history/buffer/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_b4047f7399"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/buffer/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 4000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2020-12-01",
-      "estimate_type": "reported",
-      "confidence": 0.027,
-      "supporting_claims": [
-        "clm_52168eb90e"
-      ],
+      "value": 22500000.0
+    },
+    "round_amount": {
+      "as_of": "2019-03-29",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/buffer/total_funding.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/buffer/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_97dc732d9a"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 3300000.0
     }
   },
-  "last_updated": "2026-11-07"
+  "name": "Buffer",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "Social media management and publishing",
+  "subcategory": "marketing",
+  "summary": "Buffer provides a social media management platform that helps businesses schedule posts, analyze performance, and engage audiences.",
+  "universe_rank": 617,
+  "vc_attention_score": 54.6,
+  "website": "buffer.com"
 }

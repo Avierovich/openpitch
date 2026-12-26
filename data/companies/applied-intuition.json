@@ -1,51 +1,60 @@
 {
-  "id": "applied-intuition",
-  "name": "Applied Intuition",
   "aliases": [],
-  "website": "appliedintuition.com",
   "category": "robotics",
-  "subcategory": "autonomous-driving",
-  "specialty": "AI autonomous vehicles",
-  "summary": "Applied Intuition is a company that uses AI to develop autonomous vehicles and driving systems.",
-  "segment": "global",
+  "id": "applied-intuition",
   "in_universe": true,
-  "vc_attention_score": 86.7,
-  "universe_rank": 19,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1500000000.0,
-      "unit": "USD",
+    "headcount": {
+      "as_of": "2026-12-24",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/applied-intuition/headcount.jsonl",
+      "metric": "headcount",
       "range": null,
+      "supporting_claims": [
+        "clm_8128fd91ef"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 1300.0
+    },
+    "round_amount": {
       "as_of": "2026-11-12",
+      "confidence": 0.732,
+      "confirmed_as_of": "2025-06-25",
+      "confirmed_value": 600000000.0,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.807,
+      "history_ref": "history/applied-intuition/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_d5e92c5b4a",
         "clm_6fd701249f",
-        "clm_0175c09120",
         "clm_820c8ca438",
         "clm_98561b9978"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-11-12"
-      },
-      "history_ref": "history/applied-intuition/round_amount.jsonl",
       "unconfirmed": true,
-      "confirmed_value": 600000000.0,
-      "confirmed_as_of": "2025-06-25"
+      "unit": "USD",
+      "value": 1500000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 30000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-11-12",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": "2026-03-16",
+      "confirmed_value": 15000000000.0,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/applied-intuition/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_dd53134121",
         "clm_d7a6e9d888",
@@ -62,65 +71,22 @@
         "clm_d08f1feb2a",
         "clm_94d402959c"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 30000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-11-12"
-      },
-      "history_ref": "history/applied-intuition/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": 15000000000.0,
-      "confirmed_as_of": "2026-03-16"
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 1000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-24",
-      "estimate_type": "reported",
-      "confidence": 0.564,
-      "supporting_claims": [
-        "clm_da8f3aa7bb",
-        "clm_da8f3aa7bb",
-        "clm_da8f3aa7bb"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000.0,
-        "change_pct": 0.0,
-        "since": "2026-12-22"
-      },
-      "history_ref": "history/applied-intuition/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 6.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-06-17",
-      "estimate_type": "consensus",
-      "confidence": 0.254,
-      "supporting_claims": [
-        "clm_ac0cece984",
-        "clm_7026559435",
-        "clm_6e2e490ba6"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 6.0,
-        "change_pct": 0.0,
-        "since": "2025-06-17"
-      },
-      "history_ref": "history/applied-intuition/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 30000000000.0
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Applied Intuition",
+  "quarantined_claims": {
+    "headcount": 3,
+    "latest_round": 8,
+    "round_amount": 5
+  },
+  "segment": "global",
+  "specialty": "AI autonomous vehicles",
+  "subcategory": "autonomous-driving",
+  "summary": "Applied Intuition is a company that uses AI to develop autonomous vehicles and driving systems.",
+  "universe_rank": 19,
+  "vc_attention_score": 86.7,
+  "website": "appliedintuition.com"
 }

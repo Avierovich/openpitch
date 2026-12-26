@@ -1,54 +1,39 @@
 {
-  "id": "exscientia",
-  "name": "Exscientia",
   "aliases": [],
-  "website": "exscientia.ai",
   "category": "science",
-  "subcategory": "drug-discovery",
-  "specialty": "AI-designed small molecule drug discovery",
-  "summary": "Exscientia uses an AI-driven platform to design novel small-molecule drugs and accelerate preclinical drug discovery pipelines.",
-  "segment": "global",
+  "id": "exscientia",
   "in_universe": false,
-  "vc_attention_score": 66.2,
-  "universe_rank": 357,
+  "last_updated": "2026-09-13",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2021-09-10",
-      "estimate_type": "consensus",
-      "confidence": 0.004,
-      "supporting_claims": [
-        "clm_9439933b39",
-        "clm_0aee152eb1"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/exscientia/round_amount.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": 510000000.0,
-      "confirmed_as_of": "2021-10-06"
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2020-05-26",
-      "estimate_type": "reported",
-      "confidence": 0.001,
-      "supporting_claims": [
-        "clm_3d1a40b46e"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/exscientia/latest_round.jsonl",
-      "unconfirmed": false,
+      "as_of": "2021-10-06",
+      "confidence": 0.003,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/exscientia/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_5fe7a605dd"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 510000000.0
     }
   },
-  "last_updated": "2026-09-13"
+  "name": "Exscientia",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 2
+  },
+  "segment": "global",
+  "specialty": "AI-designed small molecule drug discovery",
+  "subcategory": "drug-discovery",
+  "summary": "Exscientia uses an AI-driven platform to design novel small-molecule drugs and accelerate preclinical drug discovery pipelines.",
+  "universe_rank": 357,
+  "vc_attention_score": 66.2,
+  "website": "exscientia.ai"
 }

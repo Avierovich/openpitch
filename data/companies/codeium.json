@@ -1,75 +1,59 @@
 {
-  "id": "codeium",
-  "name": "Codeium",
   "aliases": [],
-  "website": "codeium.com",
   "category": "coding-agent",
-  "subcategory": "code-generation",
-  "specialty": "AI code completion and developer tools",
-  "summary": "Codeium offers an AI-powered code acceleration platform providing autocomplete, chat, and repository search across popular IDEs.",
-  "segment": "global",
+  "id": "codeium",
   "in_universe": false,
-  "vc_attention_score": 75.3,
-  "universe_rank": 203,
+  "last_updated": "2026-09-01",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 1250000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2024-08-29",
+    "round_amount": {
+      "as_of": "2024-03-02",
+      "confidence": 0.081,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/codeium/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_c750bfa8ed",
+        "clm_5212b18a08"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 65000000.0
+    },
+    "valuation": {
+      "as_of": "2024-08-29",
       "confidence": 0.136,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/codeium/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_3428108b86",
         "clm_a1e0c27a83"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/codeium/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 150000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2024-08-29",
-      "estimate_type": "consensus",
-      "confidence": 0.253,
-      "supporting_claims": [
-        "clm_2bb3f99a18",
-        "clm_95d9a2156d",
-        "clm_e7af20476a",
-        "clm_163639ddf8"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/codeium/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 3.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2024-08-29",
-      "estimate_type": "reported",
-      "confidence": 0.07,
-      "supporting_claims": [
-        "clm_616b22e08e"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/codeium/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1250000000.0
     }
   },
-  "last_updated": "2026-09-01"
+  "name": "Codeium",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 5
+  },
+  "segment": "global",
+  "specialty": "AI code completion and developer tools",
+  "subcategory": "code-generation",
+  "summary": "Codeium offers an AI-powered code acceleration platform providing autocomplete, chat, and repository search across popular IDEs.",
+  "universe_rank": 203,
+  "vc_attention_score": 75.3,
+  "website": "codeium.com"
 }

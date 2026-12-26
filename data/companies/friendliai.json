@@ -1,37 +1,39 @@
 {
-  "id": "friendliai",
-  "name": "FriendliAI",
   "aliases": [],
-  "website": "friendli.ai",
   "category": "ai-infra",
-  "subcategory": "inference",
-  "specialty": "High-performance generative AI inference optimization",
-  "summary": "FriendliAI provides an enterprise-grade inference engine and cloud infrastructure to serve generative AI models with high throughput and low latency.",
-  "segment": "global",
+  "id": "friendliai",
   "in_universe": false,
-  "vc_attention_score": 60.4,
-  "universe_rank": 534,
+  "last_updated": "2026-12-11",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 20000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-05-27",
-      "estimate_type": "consensus",
-      "confidence": 0.492,
-      "supporting_claims": [
-        "clm_d602a85341",
-        "clm_3d0d043369",
-        "clm_3098e1a2a5"
-      ],
+      "as_of": "2025-08-29",
+      "confidence": 0.269,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
+      "estimate_type": "consensus",
       "history_ref": "history/friendliai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_d602a85341",
+        "clm_3d0d043369"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 20000000.0
     }
   },
-  "last_updated": "2026-12-11"
+  "name": "FriendliAI",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "High-performance generative AI inference optimization",
+  "subcategory": "inference",
+  "summary": "FriendliAI provides an enterprise-grade inference engine and cloud infrastructure to serve generative AI models with high throughput and low latency.",
+  "universe_rank": 534,
+  "vc_attention_score": 60.4,
+  "website": "friendli.ai"
 }

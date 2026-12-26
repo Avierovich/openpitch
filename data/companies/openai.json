@@ -1,65 +1,161 @@
 {
-  "id": "openai",
-  "name": "OpenAI",
   "aliases": [],
-  "website": "openai.com",
   "category": "foundation-model",
-  "subcategory": "llm",
-  "specialty": "Leading provider of large language models and AI research.",
-  "summary": "OpenAI develops advanced AI models like GPT-4, offering them through APIs and products for developers and businesses to build AI-powered applications.",
-  "segment": "global",
+  "id": "openai",
   "in_universe": true,
-  "vc_attention_score": 100.0,
-  "universe_rank": 1,
+  "last_updated": "2026-12-23",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 11000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 11000000000.0,
-        "high": 122000000000.0
-      },
-      "as_of": "2026-12-17",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_af1b49da68",
-        "clm_14b407b1e7",
-        "clm_e3bf9f332e",
-        "clm_ebd1251f56",
-        "clm_654f20d6f2",
-        "clm_f16f420162",
-        "clm_d6d30df474",
-        "clm_580a0e07a1",
-        "clm_31deae1bab",
-        "clm_6b43ab1d9e",
-        "clm_9ca126a4b3",
-        "clm_7f63b37d22",
-        "clm_c1ae259aab"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 11000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-11-07"
-      },
-      "history_ref": "history/openai/total_funding.jsonl",
-      "unconfirmed": false,
+    "arr": {
+      "as_of": "2026-12-08",
+      "confidence": 0.782,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/openai/arr.jsonl",
+      "metric": "arr",
+      "range": {
+        "high": 50000000000.0,
+        "low": 1000000000.0
+      },
+      "supporting_claims": [
+        "clm_addd45511a",
+        "clm_39847574e3",
+        "clm_93a68ad560",
+        "clm_3acd9e2be1",
+        "clm_9c9d8929cd"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 50000000000.0
+    },
+    "headcount": {
+      "as_of": "2026-10-18",
+      "confidence": 0.364,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/openai/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_b48589fcec"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 600.0
+    },
+    "revenue_growth": {
+      "as_of": "2026-10-18",
+      "confidence": 0.303,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/openai/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_5c3ffb40b2"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 70.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-08-20",
+      "confidence": 0.164,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/openai/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_7fc32de45e"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 21.3
+    },
+    "round_amount": {
+      "as_of": "2026-10-24",
+      "confidence": 0.97,
+      "confirmed_as_of": "2026-11-12",
+      "confirmed_value": 15000000000.0,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/openai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 122000000000.0,
+        "low": 11000000000.0
+      },
+      "supporting_claims": [
+        "clm_7f6254a422",
+        "clm_2f27f2f63d",
+        "clm_1e8b35d294",
+        "clm_76226439b2",
+        "clm_976d940ce9",
+        "clm_c64546b7fd",
+        "clm_59bf73f0af",
+        "clm_17c760ff7a",
+        "clm_807dcb866b",
+        "clm_f1ca0d37a4",
+        "clm_57cca07465",
+        "clm_9c96676c2f",
+        "clm_983777c708",
+        "clm_26725a437e",
+        "clm_f9fb4e219a",
+        "clm_b0a9f01612",
+        "clm_9db9a735d5",
+        "clm_0548e403fe",
+        "clm_5e62c50fbe",
+        "clm_2daf1bc45e"
+      ],
+      "unconfirmed": true,
+      "unit": "USD",
+      "value": 30000000000.0
+    },
+    "subscribers": {
+      "as_of": "2026-10-20",
+      "confidence": 0.392,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/openai/subscribers.jsonl",
+      "metric": "subscribers",
+      "range": null,
+      "supporting_claims": [
+        "clm_579f57f4c4"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 300000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1220451000656.35,
-      "unit": "USD",
-      "range": {
-        "low": 125000000000.0,
-        "high": 1400000000000.0
-      },
       "as_of": "2026-12-17",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/openai/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1400000000000.0,
+        "low": 125000000000.0
+      },
       "supporting_claims": [
         "clm_d68bb17b66",
         "clm_09d42baaaa",
@@ -165,215 +261,24 @@
         "clm_c0a220e5cb",
         "clm_77495ff39b"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1220128952352.49,
-        "change_pct": 0.0,
-        "since": "2026-12-17"
-      },
-      "history_ref": "history/openai/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 30000000000.0,
       "unit": "USD",
-      "range": {
-        "low": 7000000000.0,
-        "high": 122000000000.0
-      },
-      "as_of": "2026-10-24",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_7f6254a422",
-        "clm_2f27f2f63d",
-        "clm_1e8b35d294",
-        "clm_76226439b2",
-        "clm_976d940ce9",
-        "clm_976d940ce9",
-        "clm_c64546b7fd",
-        "clm_59bf73f0af",
-        "clm_17c760ff7a",
-        "clm_807dcb866b",
-        "clm_f1ca0d37a4",
-        "clm_57cca07465",
-        "clm_9c96676c2f",
-        "clm_983777c708",
-        "clm_e43f9e3f83",
-        "clm_855ecb2d43",
-        "clm_a60539349a",
-        "clm_26725a437e",
-        "clm_2f12b30adc",
-        "clm_f9fb4e219a",
-        "clm_b0a9f01612",
-        "clm_3aa818e8e6",
-        "clm_bd7c96a892",
-        "clm_9db9a735d5",
-        "clm_0548e403fe",
-        "clm_5e62c50fbe",
-        "clm_2daf1bc45e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 30000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-10-01"
-      },
-      "history_ref": "history/openai/round_amount.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": 15000000000.0,
-      "confirmed_as_of": "2026-11-12"
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 50000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1000000000.0,
-        "high": 50000000000.0
-      },
-      "as_of": "2026-12-08",
-      "estimate_type": "consensus",
-      "confidence": 0.782,
-      "supporting_claims": [
-        "clm_addd45511a",
-        "clm_39847574e3",
-        "clm_93a68ad560",
-        "clm_3acd9e2be1",
-        "clm_9c9d8929cd"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 50000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-12-08"
-      },
-      "history_ref": "history/openai/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 11000000000.0,
-      "unit": "object",
-      "range": {
-        "low": 11000000000.0,
-        "high": 11000000000.0
-      },
-      "as_of": "2026-11-08",
-      "estimate_type": "consensus",
-      "confidence": 0.961,
-      "supporting_claims": [
-        "clm_4ee95cd98b",
-        "clm_a64007ffd3",
-        "clm_c7411d03af",
-        "clm_0c8f569995",
-        "clm_5381d5137e",
-        "clm_e388e01ee8"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 11000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-11-08"
-      },
-      "history_ref": "history/openai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "subscribers": {
-      "metric": "subscribers",
-      "value": 300000000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-10-20",
-      "estimate_type": "reported",
-      "confidence": 0.392,
-      "supporting_claims": [
-        "clm_579f57f4c4"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 300000000.0,
-        "change_pct": 0.0,
-        "since": "2026-10-20"
-      },
-      "history_ref": "history/openai/subscribers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 600.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-10-18",
-      "estimate_type": "reported",
-      "confidence": 0.364,
-      "supporting_claims": [
-        "clm_b48589fcec"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 600.0,
-        "change_pct": 0.0,
-        "since": "2026-10-18"
-      },
-      "history_ref": "history/openai/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 70.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-10-18",
-      "estimate_type": "reported",
-      "confidence": 0.303,
-      "supporting_claims": [
-        "clm_5c3ffb40b2"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 70.0,
-        "change_pct": 0.0,
-        "since": "2026-10-18"
-      },
-      "history_ref": "history/openai/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 21.3,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-08-20",
-      "estimate_type": "reported",
-      "confidence": 0.164,
-      "supporting_claims": [
-        "drv_7fc32de45e"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 21.3,
-        "change_pct": 0.0,
-        "since": "2026-08-20"
-      },
-      "history_ref": "history/openai/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 1220451000656.35
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "OpenAI",
+  "quarantined_claims": {
+    "arr": 6,
+    "latest_round": 14,
+    "round_amount": 10,
+    "subscribers": 1,
+    "total_funding": 29
+  },
+  "segment": "global",
+  "specialty": "Leading provider of large language models and AI research.",
+  "subcategory": "llm",
+  "summary": "OpenAI develops advanced AI models like GPT-4, offering them through APIs and products for developers and businesses to build AI-powered applications.",
+  "universe_rank": 1,
+  "vc_attention_score": 100.0,
+  "website": "openai.com"
 }

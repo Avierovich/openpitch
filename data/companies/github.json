@@ -1,53 +1,56 @@
 {
-  "id": "github",
-  "name": "GitHub",
   "aliases": [],
-  "website": "github.com",
   "category": "coding-agent",
-  "subcategory": "code-generation",
-  "specialty": "AI-powered developer coding assistant",
-  "summary": "GitHub provides software development tools, notably GitHub Copilot, which uses AI to assist developers with code generation and review directly within their development environments.",
-  "segment": "global",
+  "id": "github",
   "in_universe": false,
-  "vc_attention_score": 0.0,
-  "universe_rank": 685,
+  "last_updated": "2026-09-30",
   "metrics": {
-    "subscribers": {
-      "metric": "subscribers",
-      "value": 150000000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-09-30",
-      "estimate_type": "reported",
-      "confidence": 0.225,
-      "supporting_claims": [
-        "clm_78356b7170"
-      ],
+    "arr": {
+      "as_of": "2023-10-10",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/github/subscribers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2023-10-10",
       "estimate_type": "reported",
-      "confidence": 0.0,
+      "history_ref": "history/github/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_a46d682e01"
       ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 100000000.0
+    },
+    "subscribers": {
+      "as_of": "2022-10-25",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/github/arr.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/github/subscribers.jsonl",
+      "metric": "subscribers",
+      "range": null,
+      "supporting_claims": [
+        "clm_e33fd52d59"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "count",
+      "value": 90000000.0
     }
   },
-  "last_updated": "2026-09-30"
+  "name": "GitHub",
+  "quarantined_claims": {
+    "subscribers": 1
+  },
+  "segment": "global",
+  "specialty": "AI-powered developer coding assistant",
+  "subcategory": "code-generation",
+  "summary": "GitHub provides software development tools, notably GitHub Copilot, which uses AI to assist developers with code generation and review directly within their development environments.",
+  "universe_rank": 685,
+  "vc_attention_score": 0.0,
+  "website": "github.com"
 }

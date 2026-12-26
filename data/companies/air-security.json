@@ -1,40 +1,42 @@
 {
-  "id": "air-security",
-  "name": "AIR Security",
   "aliases": [],
-  "website": null,
   "category": "vertical-app",
-  "subcategory": "security",
-  "specialty": "Intelligent security and threat detection systems.",
-  "summary": "AIR Security delivers advanced AI-powered security monitoring and threat detection solutions.",
-  "segment": "global",
+  "id": "air-security",
   "in_universe": false,
-  "vc_attention_score": 63.7,
-  "universe_rank": 424,
+  "last_updated": "2026-09-03",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 50000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 50000000.0,
-        "high": 50000000.0
-      },
-      "as_of": "2026-09-02",
-      "estimate_type": "consensus",
-      "confidence": 0.891,
-      "supporting_claims": [
-        "clm_77434a26e2",
-        "clm_9f6f48b2e6",
-        "clm_9cd08d7010"
-      ],
+      "as_of": "2026-09-01",
+      "confidence": 0.772,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
+      "estimate_type": "consensus",
       "history_ref": "history/air-security/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 50000000.0,
+        "low": 50000000.0
+      },
+      "supporting_claims": [
+        "clm_77434a26e2",
+        "clm_9f6f48b2e6"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 50000000.0
     }
   },
-  "last_updated": "2026-09-03"
+  "name": "AIR Security",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "Intelligent security and threat detection systems.",
+  "subcategory": "security",
+  "summary": "AIR Security delivers advanced AI-powered security monitoring and threat detection solutions.",
+  "universe_rank": 424,
+  "vc_attention_score": 63.7,
+  "website": null
 }

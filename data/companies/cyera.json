@@ -1,58 +1,91 @@
 {
-  "id": "cyera",
-  "name": "Cyera",
   "aliases": [],
-  "website": "cyera.io",
   "category": "vertical-app",
-  "subcategory": "security",
-  "specialty": "AI security",
-  "summary": "Cyera provides AI-powered security solutions for businesses, protecting against cyber threats and data breaches.",
-  "segment": "global",
+  "id": "cyera",
   "in_universe": true,
-  "vc_attention_score": 83.4,
-  "universe_rank": 47,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1000000000.0,
-      "unit": "object",
-      "range": {
-        "low": 7.0,
-        "high": 1000000000.0
-      },
-      "as_of": "2026-12-21",
-      "estimate_type": "consensus",
-      "confidence": 0.924,
-      "supporting_claims": [
-        "clm_138a2c951c",
-        "clm_87bbee4a4d",
-        "clm_a00c25cd08",
-        "clm_4f7378b95a",
-        "clm_19af70addc",
-        "clm_cc9111934c"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-12-21"
-      },
-      "history_ref": "history/cyera/latest_round.jsonl",
-      "unconfirmed": false,
+    "headcount": {
+      "as_of": "2025-05-09",
+      "confidence": 0.022,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/cyera/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_4ac8eef288"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 100.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-06-02",
+      "confidence": 0.153,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/cyera/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "clm_d35e24cf73",
+        "clm_bbdf879ccd",
+        "clm_6af31875b8"
+      ],
+      "unconfirmed": true,
+      "unit": "x",
+      "value": 80.0
+    },
+    "round_amount": {
+      "as_of": "2026-06-11",
+      "confidence": 0.94,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/cyera/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 1000000000.0,
+        "low": 400000000.0
+      },
+      "supporting_claims": [
+        "clm_1f2c7aa555",
+        "clm_cf8e33e717",
+        "clm_3b2510b3f7",
+        "clm_8b98fd5685",
+        "clm_a9ddb3a823",
+        "clm_ed0b8c7d33",
+        "clm_a672d641f5",
+        "clm_6f3323cf0f",
+        "clm_39dd0bd356"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 600000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 12000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 12000000000.0,
-        "high": 20000000000.0
-      },
       "as_of": "2026-09-23",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/cyera/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 20000000000.0,
+        "low": 12000000000.0
+      },
       "supporting_claims": [
         "clm_88488c1e0d",
         "clm_197972eb0f",
@@ -84,149 +117,23 @@
         "clm_5ba5e9fc54",
         "clm_dbc1125ab7"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 12000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-11"
-      },
-      "history_ref": "history/cyera/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 600000000.0,
       "unit": "USD",
-      "range": {
-        "low": 400000000.0,
-        "high": 1000000000.0
-      },
-      "as_of": "2026-06-11",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_c192c709ee",
-        "clm_7b34f8c257",
-        "clm_1f2c7aa555",
-        "clm_cf8e33e717",
-        "clm_3b2510b3f7",
-        "clm_8b98fd5685",
-        "clm_a9ddb3a823",
-        "clm_ed0b8c7d33",
-        "clm_a672d641f5",
-        "clm_6f3323cf0f",
-        "clm_25d74c8ecd",
-        "clm_f5fa5465b4",
-        "clm_9018225fb7",
-        "clm_b3c10c491f",
-        "clm_3ef4d5b426",
-        "clm_39dd0bd356",
-        "clm_c2b4ef5d73"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 600000000.0,
-        "change_pct": -0.0,
-        "since": "2026-06-11"
-      },
-      "history_ref": "history/cyera/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 100.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2025-05-09",
-      "estimate_type": "reported",
-      "confidence": 0.022,
-      "supporting_claims": [
-        "clm_4ac8eef288"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100.0,
-        "change_pct": 0.0,
-        "since": "2025-05-09"
-      },
-      "history_ref": "history/cyera/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 80.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-06-02",
-      "estimate_type": "consensus",
-      "confidence": 0.153,
-      "supporting_claims": [
-        "clm_d35e24cf73",
-        "clm_bbdf879ccd",
-        "clm_6af31875b8"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 80.0,
-        "change_pct": 0.0,
-        "since": "2026-06-02"
-      },
-      "history_ref": "history/cyera/revenue_multiple.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 600000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-06-10",
-      "estimate_type": "consensus",
-      "confidence": 0.491,
-      "supporting_claims": [
-        "clm_706a506c16",
-        "clm_9c8aaebae0"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 600000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-10"
-      },
-      "history_ref": "history/cyera/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 80.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-06-02",
-      "estimate_type": "reported",
-      "confidence": 0.041,
-      "supporting_claims": [
-        "clm_5c256d86b4"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 80.0,
-        "change_pct": 0.0,
-        "since": "2026-06-02"
-      },
-      "history_ref": "history/cyera/arr.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 12000000000.0
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Cyera",
+  "quarantined_claims": {
+    "arr": 1,
+    "latest_round": 14,
+    "round_amount": 10,
+    "total_funding": 6
+  },
+  "segment": "global",
+  "specialty": "AI security",
+  "subcategory": "security",
+  "summary": "Cyera provides AI-powered security solutions for businesses, protecting against cyber threats and data breaches.",
+  "universe_rank": 47,
+  "vc_attention_score": 83.4,
+  "website": "cyera.io"
 }

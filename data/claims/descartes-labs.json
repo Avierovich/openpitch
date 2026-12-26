@@ -1,26 +1,26 @@
 [
   {
-    "id": "clm_acae1dbac4",
+    "base_confidence": 0.525,
     "company_id": "descartes-labs",
+    "derivation": null,
+    "extracted_at": "2026-09-08T09:45:47.974558",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "id": "clm_acae1dbac4",
     "metric": "round_amount",
-    "value": 30000000.0,
-    "unit": "USD",
-    "raw_text": "Descartes Labs’ $30m Series B",
     "qualifiers": [],
+    "raw_text": "Descartes Labs\u2019 $30m Series B",
+    "source": {
+      "locator": null,
+      "name": "AgFunderNews",
+      "published_at": "2017-08-24",
+      "type": "news",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0WVBsUm5NVFB6X1hSbFR2b0lfM3NHQzI0YmgwWXo2dXR3WTJ4Z0t5c1JNX0k0RW9aRTVHVk5hMjMybkJ4TU9CdmtfanJNQjdub3c?oc=5"
+    },
     "speaker": {
       "name": null,
       "role": "journalist"
     },
-    "source": {
-      "type": "news",
-      "name": "AgFunderNews",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA0WVBsUm5NVFB6X1hSbFR2b0lfM3NHQzI0YmgwWXo2dXR3WTJ4Z0t5c1JNX0k0RW9aRTVHVk5hMjMybkJ4TU9CdmtfanJNQjdub3c?oc=5",
-      "locator": null,
-      "published_at": "2017-08-24"
-    },
-    "extracted_at": "2026-09-08T09:45:47.974558",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
+    "unit": "USD",
+    "value": 30000000.0
   }
 ]

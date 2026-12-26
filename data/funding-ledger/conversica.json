@@ -1,0 +1,88 @@
+{
+  "company_id": "conversica",
+  "lower_bound_receipts": [
+    "clm_dc203f35ca"
+  ],
+  "lower_bound_usd": 20000000.0,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": null,
+      "company_id": "conversica",
+      "event_date": null,
+      "id": "fin_6872446dbe709900",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_22ba98733a",
+          "quote": "Series D",
+          "source": {
+            "locator": null,
+            "name": "Business Insider",
+            "published_at": "2020-09-02",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSkFkOVdZYjV4UVhCdGFuRnQzN3diTmNqWkNaSkdSakFwZTVqc29tMkpUdWRBc2toWEprSGttNGo5SlV4ZFhHbXBGNlcwZXFJMHNGTWZYNUdLbHZlNU5paERsVWpORnJhMjFMNzFiYUJKdkVjckUtVHVzdmcyS2duSUp0blBFOWZFQS1oeFVjc2h3NTAtcGhZekNtd3poMEVFa0lQag?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2020-09-02",
+      "reported_last": "2020-09-02",
+      "scope": "unknown",
+      "stage": "seriesd",
+      "status": "unclear"
+    },
+    {
+      "amount_usd": null,
+      "company_id": "conversica",
+      "event_date": null,
+      "id": "fin_8a18503d44f74a38",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_7e4119288f",
+          "quote": "$132M Raised",
+          "source": {
+            "locator": null,
+            "name": "GetLatka",
+            "published_at": "2026-08-10",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE04eHBKcU1EQVd0bTRER0FCS2dGNm8zMENGeVRRVWE5UXFxTmxRV2JnVmdsOXN2NnZHQ251bFFmU1J0aC1UcXg2QTZRUko2REdOLTVV?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2026-08-10",
+      "reported_last": "2026-08-10",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    },
+    {
+      "amount_usd": 20000000.0,
+      "company_id": "conversica",
+      "event_date": null,
+      "id": "fin_a77357304f10eea7",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": 20000000.0,
+          "claim_id": "clm_dc203f35ca",
+          "quote": "raised $20 million in Series D funding",
+          "source": {
+            "locator": null,
+            "name": "Business Insider",
+            "published_at": "2020-09-02",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSkFkOVdZYjV4UVhCdGFuRnQzN3diTmNqWkNaSkdSakFwZTVqc29tMkpUdWRBc2toWEprSGttNGo5SlV4ZFhHbXBGNlcwZXFJMHNGTWZYNUdLbHZlNU5paERsVWpORnJhMjFMNzFiYUJKdkVjckUtVHVzdmcyS2duSUp0blBFOWZFQS1oeFVjc2h3NTAtcGhZekNtd3poMEVFa0lQag?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2020-09-02",
+      "reported_last": "2020-09-02",
+      "scope": "primary",
+      "stage": "seriesd",
+      "status": "reported_closed"
+    }
+  ]
+}

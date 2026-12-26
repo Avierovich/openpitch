@@ -1,108 +1,58 @@
 {
-  "id": "chaos-industries",
-  "name": "Chaos Industries",
   "aliases": [],
-  "website": "chaosindustries.com",
   "category": "defense-ai",
-  "subcategory": "sensing",
-  "specialty": "Advanced defense sensing and signal processing platforms",
-  "summary": "Chaos Industries builds next-generation radar and sensor technologies to improve situational awareness and early threat detection for defense applications.",
-  "segment": "global",
+  "id": "chaos-industries",
   "in_universe": false,
-  "vc_attention_score": 80.0,
-  "universe_rank": 94,
+  "last_updated": "2026-08-23",
   "metrics": {
     "arr": {
-      "metric": "arr",
-      "value": 134600000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-11-24",
-      "estimate_type": "reported",
       "confidence": 0.054,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/chaos-industries/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_55c4651ea7"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/chaos-industries/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 4604726277.29,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-12-01",
-      "estimate_type": "consensus",
-      "confidence": 0.653,
-      "supporting_claims": [
-        "clm_c1d0e337e3",
-        "clm_808fd73748",
-        "clm_8cb3fb70af",
-        "clm_4fdb9f25f1"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/chaos-industries/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 134600000.0
     },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 510000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 510000000.0,
-        "high": 510000000.0
-      },
-      "as_of": "2025-11-14",
-      "estimate_type": "consensus",
-      "confidence": 0.733,
-      "supporting_claims": [
-        "clm_08612c6690",
-        "clm_d256db77d1",
-        "clm_e40ef425d2"
-      ],
+    "revenue_multiple": {
+      "as_of": "2025-11-24",
+      "confidence": 0.026,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/chaos-industries/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 4.0,
-      "unit": "object",
+      "estimate_type": "reported",
+      "history_ref": "history/chaos-industries/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
       "range": null,
-      "as_of": "2025-11-17",
-      "estimate_type": "consensus",
-      "confidence": 0.427,
       "supporting_claims": [
-        "clm_9d2917025e",
-        "clm_ded45d7cf5"
+        "drv_602468962c"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/chaos-industries/latest_round.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "x",
+      "value": 33.43
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 510000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-11-18",
+      "confidence": 0.812,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.858,
+      "history_ref": "history/chaos-industries/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
-        "clm_89bacd73fe",
         "clm_f622d6247f",
         "clm_68bf193caa",
         "clm_6f66b0fae1",
@@ -110,31 +60,43 @@
         "clm_3b54fe3c7d",
         "clm_0ba34a93df"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/chaos-industries/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 510000000.0
     },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 33.43,
-      "unit": "x",
-      "range": null,
-      "as_of": "2025-11-24",
-      "estimate_type": "reported",
-      "confidence": 0.026,
-      "supporting_claims": [
-        "drv_602468962c"
-      ],
+    "valuation": {
+      "as_of": "2025-12-01",
+      "confidence": 0.653,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/chaos-industries/revenue_multiple.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/chaos-industries/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_c1d0e337e3",
+        "clm_808fd73748",
+        "clm_8cb3fb70af",
+        "clm_4fdb9f25f1"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 4604726277.29
     }
   },
-  "last_updated": "2026-08-23"
+  "name": "Chaos Industries",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "round_amount": 1,
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "Advanced defense sensing and signal processing platforms",
+  "subcategory": "sensing",
+  "summary": "Chaos Industries builds next-generation radar and sensor technologies to improve situational awareness and early threat detection for defense applications.",
+  "universe_rank": 94,
+  "vc_attention_score": 80.0,
+  "website": "chaosindustries.com"
 }

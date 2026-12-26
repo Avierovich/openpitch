@@ -1,25 +1,73 @@
 {
-  "id": "thinking-machines",
-  "name": "Thinking Machines Lab",
   "aliases": [],
-  "website": "thinkingmachines.ai",
   "category": "foundation-model",
-  "subcategory": "llm",
-  "specialty": "AI for societal challenges.",
-  "summary": "Thinking Machines Lab focuses on developing AI solutions, including large language models, to address complex societal and development challenges.",
-  "segment": "global",
+  "id": "thinking-machines",
   "in_universe": true,
-  "vc_attention_score": 88.5,
-  "universe_rank": 10,
+  "last_updated": "2026-12-23",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 50000000000.0,
-      "unit": "USD",
+    "open_roles": {
+      "as_of": "2026-12-23",
+      "confidence": 0.684,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/thinking-machines/open_roles.jsonl",
+      "metric": "open_roles",
       "range": null,
-      "as_of": "2026-06-05",
+      "supporting_claims": [
+        "clm_6008bada15",
+        "clm_586257105a",
+        "clm_586257105a",
+        "clm_586257105a"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 4.75
+    },
+    "round_amount": {
+      "as_of": "2026-09-07",
+      "confidence": 0.942,
+      "confirmed_as_of": "2026-11-08",
+      "confirmed_value": 5000000000.0,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/thinking-machines/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_21a425b57f",
+        "clm_da28ed0c33",
+        "clm_3e9568dc1d",
+        "clm_80c775812e",
+        "clm_8ad0bb3b29",
+        "clm_4927848104",
+        "clm_dfbe3fd14d",
+        "clm_a3d388b915",
+        "clm_89ec939de8",
+        "clm_292043d32c",
+        "clm_3ce446602a",
+        "clm_8e1b7167c3",
+        "clm_d9e8937731",
+        "clm_5abfac85f7"
+      ],
+      "unconfirmed": true,
+      "unit": "USD",
+      "value": 1000000000.0
+    },
+    "valuation": {
+      "as_of": "2026-06-05",
       "confidence": 0.737,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/thinking-machines/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_52909847e2",
         "clm_5558984c3f",
@@ -36,114 +84,21 @@
         "clm_b909ae8b89",
         "clm_e090999817"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 50000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-05"
-      },
-      "history_ref": "history/thinking-machines/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1000000000.0,
       "unit": "USD",
-      "range": {
-        "low": 3000000000.0,
-        "high": 30000000000.0
-      },
-      "as_of": "2026-09-07",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_fbba91aafc",
-        "clm_21a425b57f",
-        "clm_da28ed0c33",
-        "clm_3727a05e75",
-        "clm_bf36fad9ec",
-        "clm_3e9568dc1d",
-        "clm_80c775812e",
-        "clm_8ad0bb3b29",
-        "clm_4927848104",
-        "clm_dfbe3fd14d",
-        "clm_a3d388b915",
-        "clm_89ec939de8",
-        "clm_292043d32c",
-        "clm_7874de7184",
-        "clm_f0ded85f4b",
-        "clm_3ce446602a",
-        "clm_8e1b7167c3",
-        "clm_d9e8937731",
-        "clm_5abfac85f7"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": -0.0,
-        "since": "2026-09-07"
-      },
-      "history_ref": "history/thinking-machines/round_amount.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": 5000000000.0,
-      "confirmed_as_of": "2026-11-08"
-    },
-    "open_roles": {
-      "metric": "open_roles",
-      "value": 4.75,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-23",
-      "estimate_type": "reported",
-      "confidence": 0.684,
-      "supporting_claims": [
-        "clm_6008bada15",
-        "clm_586257105a",
-        "clm_586257105a",
-        "clm_586257105a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 4.75,
-        "change_pct": 0.0,
-        "since": "2026-12-07"
-      },
-      "history_ref": "history/thinking-machines/open_roles.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 2000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 3000000000.0,
-        "high": 30000000000.0
-      },
-      "as_of": "2025-07-16",
-      "estimate_type": "consensus",
-      "confidence": 0.761,
-      "supporting_claims": [
-        "clm_64343e2d56",
-        "clm_089f0f5131",
-        "clm_543818333c",
-        "clm_679d83d559",
-        "clm_230d0efee5"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2000000000.0,
-        "change_pct": 0.0,
-        "since": "2025-07-16"
-      },
-      "history_ref": "history/thinking-machines/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 50000000000.0
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Thinking Machines Lab",
+  "quarantined_claims": {
+    "round_amount": 10,
+    "total_funding": 7
+  },
+  "segment": "global",
+  "specialty": "AI for societal challenges.",
+  "subcategory": "llm",
+  "summary": "Thinking Machines Lab focuses on developing AI solutions, including large language models, to address complex societal and development challenges.",
+  "universe_rank": 10,
+  "vc_attention_score": 88.5,
+  "website": "thinkingmachines.ai"
 }

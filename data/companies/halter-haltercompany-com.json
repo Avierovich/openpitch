@@ -1,56 +1,51 @@
 {
-  "id": "halter-haltercompany-com",
-  "name": "Halter",
   "aliases": [],
-  "website": "haltercompany.com",
   "category": "vertical-app",
-  "subcategory": "agriculture",
-  "specialty": null,
-  "summary": null,
-  "segment": "global",
+  "id": "halter-haltercompany-com",
   "in_universe": false,
-  "vc_attention_score": 80.5,
-  "universe_rank": 86,
+  "last_updated": "2026-12-23",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 255000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 255000000.0,
-        "high": 500000000.0
-      },
       "as_of": "2026-12-16",
+      "confidence": 0.959,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.97,
+      "history_ref": "history/halter-haltercompany-com/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 385000000.0,
+        "low": 255000000.0
+      },
       "supporting_claims": [
         "clm_233a6838ae",
         "clm_b0bd22bce6",
         "clm_f83faba2a2",
-        "clm_a6b0aa4c9a",
         "clm_58dffc6be7",
         "clm_669d622705",
         "clm_1581785626",
         "clm_a417edfe7f"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/halter-haltercompany-com/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 255000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 5300000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 5300000000.0,
-        "high": 10000000000.0
-      },
       "as_of": "2026-12-16",
-      "estimate_type": "consensus",
       "confidence": 0.959,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/halter-haltercompany-com/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 10000000000.0,
+        "low": 5300000000.0
+      },
       "supporting_claims": [
         "clm_cfa96e9ab7",
         "clm_d49f37b875",
@@ -60,38 +55,21 @@
         "clm_4b5f7df5b1",
         "clm_db4ef30278"
       ],
-      "contradiction": true,
-      "delta": null,
-      "history_ref": "history/halter-haltercompany-com/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 6.0,
-      "unit": "object",
-      "range": {
-        "low": 6.0,
-        "high": 6.0
-      },
-      "as_of": "2026-12-15",
-      "estimate_type": "consensus",
-      "confidence": 0.898,
-      "supporting_claims": [
-        "clm_87ab5eb1e4",
-        "clm_6e51284071",
-        "clm_fba6b845a1",
-        "clm_434ed29264",
-        "clm_21e06e886b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/halter-haltercompany-com/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 5300000000.0
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Halter",
+  "quarantined_claims": {
+    "latest_round": 5,
+    "round_amount": 2
+  },
+  "segment": "global",
+  "specialty": null,
+  "subcategory": "agriculture",
+  "summary": null,
+  "universe_rank": 86,
+  "vc_attention_score": 80.5,
+  "website": "haltercompany.com"
 }

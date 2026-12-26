@@ -1,28 +1,24 @@
 {
-  "id": "mnt-halan",
-  "name": "MNT-Halan",
   "aliases": [],
-  "website": "halan.com",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "AI financial platform",
-  "summary": "MNT-Halan is a company that uses AI to create a platform for financial services and transactions.",
-  "segment": "mena",
+  "id": "mnt-halan",
   "in_universe": false,
-  "vc_attention_score": 75.7,
-  "universe_rank": 195,
+  "last_updated": "2026-07-12",
   "metrics": {
     "valuation": {
-      "metric": "valuation",
-      "value": 1400000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1400000000.0,
-        "high": 1400000000.0
-      },
       "as_of": "2026-06-14",
-      "estimate_type": "consensus",
       "confidence": 0.965,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/mnt-halan/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1400000000.0,
+        "low": 1400000000.0
+      },
       "supporting_claims": [
         "clm_2f0998fe39",
         "clm_ad157c965c",
@@ -33,17 +29,18 @@
         "clm_d9fa9005d8",
         "clm_8342d75804"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1400000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-14"
-      },
-      "history_ref": "history/mnt-halan/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1400000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "MNT-Halan",
+  "quarantined_claims": {},
+  "segment": "mena",
+  "specialty": "AI financial platform",
+  "subcategory": "finance",
+  "summary": "MNT-Halan is a company that uses AI to create a platform for financial services and transactions.",
+  "universe_rank": 195,
+  "vc_attention_score": 75.7,
+  "website": "halan.com"
 }

@@ -1,68 +1,62 @@
 {
-  "id": "collate",
-  "name": "Collate",
   "aliases": [],
-  "website": "collate.ai",
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "Data collaboration",
-  "summary": "Collate offers a platform for data collaboration and integration, using AI to streamline workflows and improve productivity.",
-  "segment": "global",
+  "id": "collate",
   "in_universe": false,
-  "vc_attention_score": 74.5,
-  "universe_rank": 223,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 95000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 95000000.0,
-        "high": 95000000.0
-      },
       "as_of": "2026-06-07",
+      "confidence": 0.809,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
-      "confidence": 0.873,
+      "history_ref": "history/collate/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 95000000.0,
+        "low": 95000000.0
+      },
       "supporting_claims": [
         "clm_a0228eac00",
         "clm_7856c99334",
         "clm_98a18e46fe",
-        "clm_714ca92229",
         "clm_d610f4c59f"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 95000000.0,
-        "change_pct": -0.0,
-        "since": "2026-06-07"
-      },
-      "history_ref": "history/collate/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 95000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-06-05",
-      "estimate_type": "reported",
       "confidence": 0.339,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/collate/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_2389811859"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-05"
-      },
-      "history_ref": "history/collate/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1000000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Collate",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "Data collaboration",
+  "subcategory": "other",
+  "summary": "Collate offers a platform for data collaboration and integration, using AI to streamline workflows and improve productivity.",
+  "universe_rank": 223,
+  "vc_attention_score": 74.5,
+  "website": "collate.ai"
 }

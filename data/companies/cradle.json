@@ -1,77 +1,41 @@
 {
-  "id": "cradle",
-  "name": "Cradle",
   "aliases": [],
-  "website": "cradle.bio",
   "category": "science",
-  "subcategory": "drug-discovery",
-  "specialty": "Generative AI for protein design",
-  "summary": "Cradle provides a generative design platform helping biologists and bioengineers design customized proteins and enzymes.",
-  "segment": "global",
+  "id": "cradle",
   "in_universe": false,
-  "vc_attention_score": 65.1,
-  "universe_rank": 393,
+  "last_updated": "2026-08-26",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 73000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-05-14",
-      "estimate_type": "consensus",
-      "confidence": 0.708,
-      "supporting_claims": [
-        "clm_b79ad16e46",
-        "clm_31458ae5ab",
-        "clm_e30df828d3",
-        "clm_faf2bc5d83",
-        "clm_42cbf32cd1"
-      ],
+    "round_amount": {
+      "as_of": "2023-11-28",
+      "confidence": 0.08,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/cradle/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 24000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2023-11-28",
       "estimate_type": "consensus",
-      "confidence": 0.08,
+      "history_ref": "history/cradle/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_57940975b3",
         "clm_15a62df076",
         "clm_9615167d49"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/cradle/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2024-11-27",
-      "estimate_type": "reported",
-      "confidence": 0.065,
-      "supporting_claims": [
-        "clm_f71cf1509c"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/cradle/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 24000000.0
     }
   },
-  "last_updated": "2026-08-26"
+  "name": "Cradle",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "total_funding": 6
+  },
+  "segment": "global",
+  "specialty": "Generative AI for protein design",
+  "subcategory": "drug-discovery",
+  "summary": "Cradle provides a generative design platform helping biologists and bioengineers design customized proteins and enzymes.",
+  "universe_rank": 393,
+  "vc_attention_score": 65.1,
+  "website": "cradle.bio"
 }

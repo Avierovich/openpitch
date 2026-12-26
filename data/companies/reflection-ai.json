@@ -1,28 +1,45 @@
 {
-  "id": "reflection-ai",
-  "name": "Reflection AI",
   "aliases": [],
-  "website": "reflection.ai",
   "category": "foundation-model",
-  "subcategory": "llm",
-  "specialty": "AI language model",
-  "summary": "Reflection AI is a company that uses AI to develop large language models for various applications.",
-  "segment": "global",
+  "id": "reflection-ai",
   "in_universe": true,
-  "vc_attention_score": 86.0,
-  "universe_rank": 24,
+  "last_updated": "2026-12-23",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 24746534379.08,
-      "unit": "USD",
-      "range": {
-        "low": 25000000000.0,
-        "high": 25000000000.0
-      },
-      "as_of": "2026-10-11",
+    "round_amount": {
+      "as_of": "2026-03-27",
+      "confidence": 0.39,
+      "confirmed_as_of": "2025-10-09",
+      "confirmed_value": 2000000000.0,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/reflection-ai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_8881ca7ca1",
+        "clm_5fb6673f1f",
+        "clm_ddc57b3d6e",
+        "clm_66a27bffbb"
+      ],
+      "unconfirmed": true,
+      "unit": "USD",
+      "value": 2500000000.0
+    },
+    "valuation": {
+      "as_of": "2026-10-11",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/reflection-ai/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 25000000000.0,
+        "low": 25000000000.0
+      },
       "supporting_claims": [
         "clm_51059079c9",
         "clm_97e42542c7",
@@ -55,98 +72,22 @@
         "clm_5860913bbe",
         "clm_5c60522562"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 24746534379.08,
-        "change_pct": -0.0,
-        "since": "2026-10-11"
-      },
-      "history_ref": "history/reflection-ai/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 2000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-04-08",
-      "estimate_type": "consensus",
-      "confidence": 0.948,
-      "supporting_claims": [
-        "clm_aa3ef5dd7b",
-        "clm_1b3303d785",
-        "clm_8b4ccef88a",
-        "clm_7787044b25",
-        "clm_4ca2e2a17e",
-        "clm_43f7bb8c70",
-        "clm_47b2e80a00",
-        "clm_f5959906af",
-        "clm_f2e156f5cd"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-08"
-      },
-      "history_ref": "history/reflection-ai/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 2500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-03-27",
-      "estimate_type": "consensus",
-      "confidence": 0.618,
-      "supporting_claims": [
-        "clm_22595e4d77",
-        "clm_8881ca7ca1",
-        "clm_5fb6673f1f",
-        "clm_ddc57b3d6e",
-        "clm_66a27bffbb",
-        "clm_b0b72cec26",
-        "clm_174407f29a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-03-27"
-      },
-      "history_ref": "history/reflection-ai/round_amount.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": 6300000000.0,
-      "confirmed_as_of": "2026-06-22"
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2000000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-10-09",
-      "estimate_type": "consensus",
-      "confidence": 0.212,
-      "supporting_claims": [
-        "clm_7ee3f17fb6",
-        "clm_d6772a2972"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2000000000.0,
-        "change_pct": 0.0,
-        "since": "2025-10-09"
-      },
-      "history_ref": "history/reflection-ai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 24746534379.08
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Reflection AI",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "round_amount": 4,
+    "total_funding": 10
+  },
+  "segment": "global",
+  "specialty": "AI language model",
+  "subcategory": "llm",
+  "summary": "Reflection AI is a company that uses AI to develop large language models for various applications.",
+  "universe_rank": 24,
+  "vc_attention_score": 86.0,
+  "website": "reflection.ai"
 }

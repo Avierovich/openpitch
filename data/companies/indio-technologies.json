@@ -1,77 +1,59 @@
 {
-  "id": "indio-technologies",
-  "name": "Indio Technologies",
   "aliases": [],
-  "website": "useindio.com",
   "category": "vertical-app",
-  "subcategory": "insurance",
-  "specialty": "Commercial insurance application and data collection platform",
-  "summary": "Indio Technologies digitizes and automates the commercial insurance application and renewal process for brokers and their business clients.",
-  "segment": "global",
+  "id": "indio-technologies",
   "in_universe": false,
-  "vc_attention_score": 60.4,
-  "universe_rank": 536,
+  "last_updated": "2026-09-26",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 20000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-03-27",
-      "estimate_type": "consensus",
-      "confidence": 0.084,
-      "supporting_claims": [
-        "clm_9e8a82478b",
-        "clm_02e6c9b89c",
-        "clm_bf384c9238",
-        "clm_0d11ddd32f"
-      ],
+    "headcount": {
+      "as_of": "2026-09-26",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/indio-technologies/latest_round.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/indio-technologies/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_e377697709"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "count",
+      "value": 75.0
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 20000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-03-27",
-      "estimate_type": "consensus",
       "confidence": 0.084,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/indio-technologies/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_3869af0817",
         "clm_d8767757ff",
         "clm_d8b021d23a",
         "clm_0fcc1d9eef"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/indio-technologies/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 75.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-09-26",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_e377697709"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/indio-technologies/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 20000000.0
     }
   },
-  "last_updated": "2026-09-26"
+  "name": "Indio Technologies",
+  "quarantined_claims": {
+    "latest_round": 4
+  },
+  "segment": "global",
+  "specialty": "Commercial insurance application and data collection platform",
+  "subcategory": "insurance",
+  "summary": "Indio Technologies digitizes and automates the commercial insurance application and renewal process for brokers and their business clients.",
+  "universe_rank": 536,
+  "vc_attention_score": 60.4,
+  "website": "useindio.com"
 }

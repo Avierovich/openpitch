@@ -1,28 +1,24 @@
 {
-  "id": "eve-security",
-  "name": "Eve Security",
   "aliases": [],
-  "website": null,
   "category": "ai-agents",
-  "subcategory": "agent-security",
-  "specialty": "Autonomous security agent platform",
-  "summary": "Eve Security offers AI-driven security automation to protect enterprise applications and cloud environments.",
-  "segment": "global",
+  "id": "eve-security",
   "in_universe": false,
-  "vc_attention_score": 55.0,
-  "universe_rank": 614,
+  "last_updated": "2026-09-16",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 4500000.0,
-      "unit": "USD",
-      "range": {
-        "low": 4500000.0,
-        "high": 4500000.0
-      },
       "as_of": "2026-09-15",
-      "estimate_type": "consensus",
       "confidence": 0.904,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/eve-security/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 4500000.0,
+        "low": 4500000.0
+      },
       "supporting_claims": [
         "clm_4d2ddea1e5",
         "clm_e0374522dc",
@@ -30,13 +26,18 @@
         "clm_354f611078",
         "clm_2669371096"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/eve-security/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 4500000.0
     }
   },
-  "last_updated": "2026-09-16"
+  "name": "Eve Security",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Autonomous security agent platform",
+  "subcategory": "agent-security",
+  "summary": "Eve Security offers AI-driven security automation to protect enterprise applications and cloud environments.",
+  "universe_rank": 614,
+  "vc_attention_score": 55.0,
+  "website": null
 }

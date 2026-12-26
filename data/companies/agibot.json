@@ -1,72 +1,59 @@
 {
-  "id": "agibot",
-  "name": "AGIBOT",
   "aliases": [],
-  "website": "agibot.com",
   "category": "robotics",
-  "subcategory": "humanoid",
-  "specialty": "General-purpose humanoid robots with embodied AI",
-  "summary": "AGIBOT develops general-purpose humanoid robots integrated with embodied AI for industrial and commercial automation.",
-  "segment": "global",
+  "id": "agibot",
   "in_universe": false,
-  "vc_attention_score": 81.1,
-  "universe_rank": 71,
+  "last_updated": "2026-09-04",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 6400000000.0,
-      "unit": "USD",
+    "round_amount": {
+      "as_of": "2023-12-15",
+      "confidence": 0.034,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/agibot/round_amount.jsonl",
+      "metric": "round_amount",
       "range": null,
+      "supporting_claims": [
+        "clm_a4efc0b54b"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 85000000.0
+    },
+    "valuation": {
       "as_of": "2026-08-06",
-      "estimate_type": "consensus",
       "confidence": 0.475,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/agibot/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_e4c1eb4fed",
         "clm_22307e4519"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/agibot/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 10000000000.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-04-20",
-      "estimate_type": "reported",
-      "confidence": 0.168,
-      "supporting_claims": [
-        "clm_e06a7ab1b0"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/agibot/revenue_growth.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 85000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2023-12-15",
-      "estimate_type": "reported",
-      "confidence": 0.034,
-      "supporting_claims": [
-        "clm_a4efc0b54b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/agibot/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 6400000000.0
     }
   },
-  "last_updated": "2026-09-04"
+  "name": "AGIBOT",
+  "quarantined_claims": {
+    "arr": 1,
+    "revenue_growth": 2,
+    "valuation": 1
+  },
+  "segment": "global",
+  "specialty": "General-purpose humanoid robots with embodied AI",
+  "subcategory": "humanoid",
+  "summary": "AGIBOT develops general-purpose humanoid robots integrated with embodied AI for industrial and commercial automation.",
+  "universe_rank": 71,
+  "vc_attention_score": 81.1,
+  "website": "agibot.com"
 }

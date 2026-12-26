@@ -1,58 +1,61 @@
 {
-  "id": "gradium",
-  "name": "Gradium",
   "aliases": [],
-  "website": "Generative Voice AI",
   "category": "generative-media",
-  "subcategory": "voice",
-  "specialty": "AI-powered voice generation and synthesis",
-  "summary": "Gradium specializes in creating realistic and expressive synthetic voices using artificial intelligence. Their technology aims to provide high-quality voice solutions for various applications, including content creation and accessibility.",
-  "segment": "global",
+  "id": "gradium",
   "in_universe": false,
-  "vc_attention_score": 66.2,
-  "universe_rank": 361,
+  "last_updated": "2026-09-17",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 30000000.0,
-        "high": 100000000.0
-      },
       "as_of": "2026-07-10",
-      "estimate_type": "consensus",
       "confidence": 0.777,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/gradium/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 100000000.0,
+        "low": 30000000.0
+      },
       "supporting_claims": [
         "clm_5e39e34d1c",
         "clm_f70355b03c",
         "clm_f743a38553"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/gradium/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 100000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-07-10",
-      "estimate_type": "reported",
       "confidence": 0.435,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/gradium/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_9c573642f7"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/gradium/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 100000000.0
     }
   },
-  "last_updated": "2026-09-17"
+  "name": "Gradium",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "AI-powered voice generation and synthesis",
+  "subcategory": "voice",
+  "summary": "Gradium specializes in creating realistic and expressive synthetic voices using artificial intelligence. Their technology aims to provide high-quality voice solutions for various applications, including content creation and accessibility.",
+  "universe_rank": 361,
+  "vc_attention_score": 66.2,
+  "website": "Generative Voice AI"
 }

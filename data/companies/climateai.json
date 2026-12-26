@@ -1,53 +1,38 @@
 {
-  "id": "climateai",
-  "name": "ClimateAI",
   "aliases": [],
-  "website": "climate.ai",
   "category": "vertical-app",
-  "subcategory": "agriculture",
-  "specialty": "Climate risk analytics and forecasting",
-  "summary": "ClimateAI provides a climate risk platform that uses machine learning to help enterprises forecast weather impacts on supply chains and agriculture.",
-  "segment": "global",
+  "id": "climateai",
   "in_universe": false,
-  "vc_attention_score": 62.7,
-  "universe_rank": 470,
+  "last_updated": "2026-09-07",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 38000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-08-11",
-      "estimate_type": "reported",
-      "confidence": 0.361,
-      "supporting_claims": [
-        "clm_bd7825b65f"
-      ],
+    "arr": {
+      "as_of": "2023-12-01",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/climateai/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 15200000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2023-12-01",
       "estimate_type": "reported",
-      "confidence": 0.0,
+      "history_ref": "history/climateai/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_9d7ab8f3a4"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/climateai/arr.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 15200000.0
     }
   },
-  "last_updated": "2026-09-07"
+  "name": "ClimateAI",
+  "quarantined_claims": {
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "Climate risk analytics and forecasting",
+  "subcategory": "agriculture",
+  "summary": "ClimateAI provides a climate risk platform that uses machine learning to help enterprises forecast weather impacts on supply chains and agriculture.",
+  "universe_rank": 470,
+  "vc_attention_score": 62.7,
+  "website": "climate.ai"
 }

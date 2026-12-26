@@ -1,105 +1,74 @@
 {
-  "id": "chroma",
-  "name": "Chroma",
   "aliases": [],
-  "website": "trychroma.com",
   "category": "ai-infra",
-  "subcategory": "vector-db",
-  "specialty": "Open-source embedding database.",
-  "summary": "Chroma is an open-source embedding database that makes it easy to build LLM applications by storing and querying embeddings.",
-  "segment": "global",
+  "id": "chroma",
   "in_universe": false,
-  "vc_attention_score": 65.2,
-  "universe_rank": 389,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "subscribers": {
-      "metric": "subscribers",
-      "value": 15000000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-07-12",
-      "estimate_type": "reported",
-      "confidence": 0.225,
-      "supporting_claims": [
-        "clm_575e481aee"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 15000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-20"
-      },
-      "history_ref": "history/chroma/subscribers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "open_roles": {
-      "metric": "open_roles",
-      "value": 6.0,
-      "unit": "count",
-      "range": null,
       "as_of": "2026-07-12",
-      "estimate_type": "reported",
       "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/chroma/open_roles.jsonl",
+      "metric": "open_roles",
+      "range": null,
       "supporting_claims": [
         "clm_932cd8f676"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 6.0,
-        "change_pct": 0.0,
-        "since": "2026-06-20"
-      },
-      "history_ref": "history/chroma/open_roles.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "count",
+      "value": 6.0
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 18000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2023-04-06",
-      "estimate_type": "reported",
       "confidence": 0.02,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/chroma/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_b5b2a46d60"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 18000000.0,
-        "change_pct": 0.0,
-        "since": "2023-04-06"
-      },
-      "history_ref": "history/chroma/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 18000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 75000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2023-04-06",
-      "estimate_type": "reported",
       "confidence": 0.02,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/chroma/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_ceefcbfd10"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 75000000.0,
-        "change_pct": 0.0,
-        "since": "2023-04-06"
-      },
-      "history_ref": "history/chroma/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 75000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Chroma",
+  "quarantined_claims": {
+    "subscribers": 1
+  },
+  "segment": "global",
+  "specialty": "Open-source embedding database.",
+  "subcategory": "vector-db",
+  "summary": "Chroma is an open-source embedding database that makes it easy to build LLM applications by storing and querying embeddings.",
+  "universe_rank": 389,
+  "vc_attention_score": 65.2,
+  "website": "trychroma.com"
 }

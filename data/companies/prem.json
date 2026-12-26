@@ -1,67 +1,38 @@
 {
-  "id": "prem",
-  "name": "Prem",
   "aliases": [],
-  "website": "premai.io",
   "category": "foundation-model",
-  "subcategory": "llm",
-  "specialty": "Large language models",
-  "summary": "Prem specializes in developing large language models for natural language processing and understanding.",
-  "segment": "global",
+  "id": "prem",
   "in_universe": false,
-  "vc_attention_score": 72.0,
-  "universe_rank": 273,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 100000000.0,
-      "unit": "object",
-      "range": {
-        "low": 100000000.0,
-        "high": 100000000.0
-      },
-      "as_of": "2026-06-18",
-      "estimate_type": "consensus",
-      "confidence": 0.933,
-      "supporting_claims": [
-        "clm_10212e1281",
-        "clm_bb9fdddb67",
-        "clm_0b87211ad1",
-        "clm_be63a44f14"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-18"
-      },
-      "history_ref": "history/prem/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
-      "metric": "valuation",
-      "value": 500000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-06-18",
-      "estimate_type": "reported",
       "confidence": 0.492,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/prem/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_14dd8d8006"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-18"
-      },
-      "history_ref": "history/prem/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 500000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Prem",
+  "quarantined_claims": {
+    "latest_round": 4
+  },
+  "segment": "global",
+  "specialty": "Large language models",
+  "subcategory": "llm",
+  "summary": "Prem specializes in developing large language models for natural language processing and understanding.",
+  "universe_rank": 273,
+  "vc_attention_score": 72.0,
+  "website": "premai.io"
 }

@@ -1,62 +1,65 @@
 {
-  "id": "caddi",
-  "name": "CADDi",
   "aliases": [],
-  "website": null,
   "category": "vertical-app",
-  "subcategory": "manufacturing",
-  "specialty": "Global procurement and manufacturing platform",
-  "summary": "CADDi provides a cloud-based platform connecting manufacturing buyers with a global network of suppliers to streamline procurement and production.",
-  "segment": "global",
+  "id": "caddi",
   "in_universe": false,
-  "vc_attention_score": 75.1,
-  "universe_rank": 205,
+  "last_updated": "2026-09-16",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 1200000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1200000000.0,
-        "high": 1200000000.0
-      },
+    "round_amount": {
       "as_of": "2026-09-15",
-      "estimate_type": "consensus",
-      "confidence": 0.773,
-      "supporting_claims": [
-        "clm_9b03e6b60b",
-        "clm_8d6a0cc644"
-      ],
+      "confidence": 0.942,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/caddi/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 112832001.83,
-      "unit": "USD",
-      "range": {
-        "low": 110000000.0,
-        "high": 114000000.0
-      },
-      "as_of": "2026-09-15",
       "estimate_type": "consensus",
-      "confidence": 0.942,
+      "history_ref": "history/caddi/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 114000000.0,
+        "low": 110000000.0
+      },
       "supporting_claims": [
         "clm_ea1ec58bcc",
         "clm_58dd78aa33",
         "clm_d80b40f54f"
       ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 112832001.83
+    },
+    "valuation": {
+      "as_of": "2026-09-15",
+      "confidence": 0.773,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/caddi/round_amount.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/caddi/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1200000000.0,
+        "low": 1200000000.0
+      },
+      "supporting_claims": [
+        "clm_9b03e6b60b",
+        "clm_8d6a0cc644"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1200000000.0
     }
   },
-  "last_updated": "2026-09-16"
+  "name": "CADDi",
+  "quarantined_claims": {
+    "round_amount": 3
+  },
+  "segment": "global",
+  "specialty": "Global procurement and manufacturing platform",
+  "subcategory": "manufacturing",
+  "summary": "CADDi provides a cloud-based platform connecting manufacturing buyers with a global network of suppliers to streamline procurement and production.",
+  "universe_rank": 205,
+  "vc_attention_score": 75.1,
+  "website": null
 }

@@ -1,53 +1,38 @@
 {
-  "id": "hangar",
-  "name": "Hangar",
   "aliases": [],
-  "website": "hangar.com",
   "category": "robotics",
-  "subcategory": "drones",
-  "specialty": "AI for drone data analysis",
-  "summary": "Hangar uses AI to analyze drone data, providing insights for various industries like infrastructure and agriculture. They automate the processing of aerial imagery.",
-  "segment": "global",
+  "id": "hangar",
   "in_universe": false,
-  "vc_attention_score": 56.4,
-  "universe_rank": 604,
+  "last_updated": "2026-10-17",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 6500000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2016-10-20",
-      "estimate_type": "reported",
-      "confidence": 0.004,
-      "supporting_claims": [
-        "clm_345a1e45e8"
-      ],
+    "round_amount": {
+      "as_of": "2016-12-12",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/hangar/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 6500000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2016-12-12",
       "estimate_type": "reported",
-      "confidence": 0.0,
+      "history_ref": "history/hangar/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_fc822a7a78"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/hangar/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 6500000.0
     }
   },
-  "last_updated": "2026-10-17"
+  "name": "Hangar",
+  "quarantined_claims": {
+    "total_funding": 1
+  },
+  "segment": "global",
+  "specialty": "AI for drone data analysis",
+  "subcategory": "drones",
+  "summary": "Hangar uses AI to analyze drone data, providing insights for various industries like infrastructure and agriculture. They automate the processing of aerial imagery.",
+  "universe_rank": 604,
+  "vc_attention_score": 56.4,
+  "website": "hangar.com"
 }

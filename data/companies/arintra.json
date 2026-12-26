@@ -1,71 +1,47 @@
 {
-  "id": "arintra",
-  "name": "Arintra",
   "aliases": [],
-  "website": null,
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "AI-powered medical coding and clinical documentation automation.",
-  "summary": "Arintra automates clinical documentation and medical coding processes for healthcare providers to improve accuracy and revenue cycle management.",
-  "segment": "global",
+  "id": "arintra",
   "in_universe": false,
-  "vc_attention_score": 61.2,
-  "universe_rank": 508,
+  "last_updated": "2026-09-03",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 25000000.0,
-      "unit": "object",
-      "range": {
-        "low": 25000000.0,
-        "high": 25000000.0
-      },
+    "round_amount": {
       "as_of": "2026-08-27",
-      "estimate_type": "consensus",
       "confidence": 0.97,
-      "supporting_claims": [
-        "clm_3a0f3cc5a8",
-        "clm_9e32083fcd",
-        "clm_824b912b61",
-        "clm_95bdc532a6",
-        "clm_e729b0e9e2",
-        "clm_250af2cecf",
-        "clm_d161663c8f"
-      ],
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/arintra/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 25000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 25000000.0,
-        "high": 25000000.0
-      },
-      "as_of": "2026-08-27",
       "estimate_type": "consensus",
-      "confidence": 0.97,
+      "history_ref": "history/arintra/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 25000000.0,
+        "low": 25000000.0
+      },
       "supporting_claims": [
         "clm_d5a9849eec",
         "clm_fa2dd01121",
         "clm_5b4bb8e305",
         "clm_229c1a6229",
         "clm_ef236476b7",
-        "clm_935cd6c873",
-        "clm_c124fc055e"
+        "clm_935cd6c873"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/arintra/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 25000000.0
     }
   },
-  "last_updated": "2026-09-03"
+  "name": "Arintra",
+  "quarantined_claims": {
+    "latest_round": 7,
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "AI-powered medical coding and clinical documentation automation.",
+  "subcategory": "healthcare",
+  "summary": "Arintra automates clinical documentation and medical coding processes for healthcare providers to improve accuracy and revenue cycle management.",
+  "universe_rank": 508,
+  "vc_attention_score": 61.2,
+  "website": null
 }

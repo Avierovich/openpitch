@@ -1,0 +1,46 @@
+{
+  "company_id": "augment",
+  "lower_bound_receipts": [],
+  "lower_bound_usd": null,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": null,
+      "company_id": "augment",
+      "event_date": null,
+      "id": "fin_a645fe0916225905",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_207bef5c9e",
+          "quote": "Augment Code raises $227 Million",
+          "source": {
+            "locator": null,
+            "name": "Augment Code",
+            "published_at": "2024-04-26",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1kNkRJaTRRRmd3dkdCd1FXZ3NVSk1KM2tNNzk0Y0ducVN3TnprXzBxSkhHb1B2RjNNeHRwbnpXMGdVdDJHWEtlTVBMZGVNb1YwVUVWN0hjY0JyNkxoMmtvUW5wVzA4UjA1a3liN05ETUY?oc=5"
+          }
+        },
+        {
+          "amount_usd": null,
+          "claim_id": "clm_f9216ed6b0",
+          "quote": "$252M Raised",
+          "source": {
+            "locator": null,
+            "name": "GetLatka",
+            "published_at": "2025-10-04",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1TWVBSdEZGRDFUZnpPeC1mUGlqUWhVQVNSRjJLYVNidHRWcEhTSTZQM3lpRXNpYjFPS2ZPQVB5WjYzQThWRmhoS25HSDdob1ktbFBfSmZrNnBsZw?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2024-04-26",
+      "reported_last": "2025-10-04",
+      "scope": "cumulative",
+      "stage": null,
+      "status": "reported_closed"
+    }
+  ]
+}

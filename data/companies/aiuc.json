@@ -1,28 +1,24 @@
 {
-  "id": "aiuc",
-  "name": "AIUC",
   "aliases": [],
-  "website": "aiuc.org",
   "category": "ai-agents",
-  "subcategory": "general",
-  "specialty": "AI agent orchestration and coordination",
-  "summary": "AIUC builds frameworks and platforms for coordinating multi-agent systems and automated workflows.",
-  "segment": "global",
+  "id": "aiuc",
   "in_universe": false,
-  "vc_attention_score": 62.9,
-  "universe_rank": 460,
+  "last_updated": "2026-10-01",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 40000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 40000000.0,
-        "high": 40000000.0
-      },
       "as_of": "2026-09-16",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/aiuc/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 40000000.0,
+        "low": 40000000.0
+      },
       "supporting_claims": [
         "clm_7b0d60a5d9",
         "clm_8f2b608e9d",
@@ -30,64 +26,25 @@
         "clm_8f8ac311ff",
         "clm_bd028c1203",
         "clm_53e20f34e8",
-        "clm_3837d4cdfa",
         "clm_4653f9248c",
         "clm_b598239489"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/aiuc/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 40000000.0,
       "unit": "USD",
-      "range": {
-        "low": 40000000.0,
-        "high": 40000000.0
-      },
-      "as_of": "2026-09-16",
-      "estimate_type": "consensus",
-      "confidence": 0.746,
-      "supporting_claims": [
-        "clm_5adf124201",
-        "clm_597360b64b",
-        "clm_bfa84cf98f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/aiuc/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 1.0,
-      "unit": "object",
-      "range": {
-        "low": 1.0,
-        "high": 1.0
-      },
-      "as_of": "2026-09-16",
-      "estimate_type": "consensus",
-      "confidence": 0.831,
-      "supporting_claims": [
-        "clm_cf038ad0d8",
-        "clm_325364e997",
-        "clm_1417d86e4c",
-        "clm_8ee97c9b08"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/aiuc/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 40000000.0
     }
   },
-  "last_updated": "2026-10-01"
+  "name": "AIUC",
+  "quarantined_claims": {
+    "latest_round": 4,
+    "round_amount": 1,
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "AI agent orchestration and coordination",
+  "subcategory": "general",
+  "summary": "AIUC builds frameworks and platforms for coordinating multi-agent systems and automated workflows.",
+  "universe_rank": 460,
+  "vc_attention_score": 62.9,
+  "website": "aiuc.org"
 }

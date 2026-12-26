@@ -1,59 +1,44 @@
 {
-  "id": "earendil",
-  "name": "Earendil",
   "aliases": [],
-  "website": "earendil.ai",
   "category": "vertical-app",
-  "subcategory": null,
-  "specialty": null,
-  "summary": null,
-  "segment": "global",
+  "id": "earendil",
   "in_universe": false,
-  "vc_attention_score": 61.2,
-  "universe_rank": 512,
+  "last_updated": "2026-12-22",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 25000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 25000000.0,
-        "high": 25000000.0
-      },
       "as_of": "2026-12-22",
-      "estimate_type": "consensus",
       "confidence": 0.949,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/earendil/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 25000000.0,
+        "low": 25000000.0
+      },
       "supporting_claims": [
         "clm_1d2f034c65",
         "clm_684ddadd5e",
         "clm_9afde6f41d",
         "clm_f6cdca56ae"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/earendil/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 25000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-12-21",
-      "estimate_type": "reported",
-      "confidence": 0.524,
-      "supporting_claims": [
-        "clm_ef5e5b02b9"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/earendil/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 25000000.0
     }
   },
-  "last_updated": "2026-12-22"
+  "name": "Earendil",
+  "quarantined_claims": {
+    "latest_round": 1
+  },
+  "segment": "global",
+  "specialty": null,
+  "subcategory": null,
+  "summary": null,
+  "universe_rank": 512,
+  "vc_attention_score": 61.2,
+  "website": "earendil.ai"
 }

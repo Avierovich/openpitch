@@ -1,59 +1,24 @@
 {
-  "id": "armadin",
-  "name": "Armadin",
   "aliases": [],
-  "website": "armadin.com",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "Healthcare intelligence and data analytics",
-  "summary": "Armadin provides specialized analytics and AI solutions tailored for healthcare and life sciences organizations.",
-  "segment": "global",
+  "id": "armadin",
   "in_universe": false,
-  "vc_attention_score": 77.8,
-  "universe_rank": 150,
+  "last_updated": "2026-10-02",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 255458731.17,
-      "unit": "USD",
-      "range": {
-        "low": 255000000.0,
-        "high": 255500000.0
-      },
+    "valuation": {
       "as_of": "2026-10-02",
-      "estimate_type": "consensus",
       "confidence": 0.97,
-      "supporting_claims": [
-        "clm_4461b4406e",
-        "clm_6f358b2c37",
-        "clm_c713288952",
-        "clm_17b05b9bcb",
-        "clm_97adefe712",
-        "clm_3ef9c68b92",
-        "clm_9726f918fc",
-        "clm_8b1fdafbcf",
-        "clm_69ca301e87",
-        "clm_9c6c8c8991",
-        "clm_eb239d998e"
-      ],
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/armadin/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 2500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 2500000000.0,
-        "high": 2500000000.0
-      },
-      "as_of": "2026-10-02",
       "estimate_type": "consensus",
-      "confidence": 0.97,
+      "history_ref": "history/armadin/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 2500000000.0,
+        "low": 2500000000.0
+      },
       "supporting_claims": [
         "clm_b39fd7eb3d",
         "clm_af3dfeabfe",
@@ -68,37 +33,21 @@
         "clm_1a15274752",
         "clm_1c942d4e7e"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/armadin/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": {
-        "low": 2.0,
-        "high": 2.0
-      },
-      "as_of": "2026-10-01",
-      "estimate_type": "consensus",
-      "confidence": 0.948,
-      "supporting_claims": [
-        "clm_3c00751578",
-        "clm_274dd14486",
-        "clm_277d9a6d65",
-        "clm_58218857ba"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/armadin/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 2500000000.0
     }
   },
-  "last_updated": "2026-10-02"
+  "name": "Armadin",
+  "quarantined_claims": {
+    "latest_round": 4,
+    "total_funding": 11
+  },
+  "segment": "global",
+  "specialty": "Healthcare intelligence and data analytics",
+  "subcategory": "healthcare",
+  "summary": "Armadin provides specialized analytics and AI solutions tailored for healthcare and life sciences organizations.",
+  "universe_rank": 150,
+  "vc_attention_score": 77.8,
+  "website": "armadin.com"
 }

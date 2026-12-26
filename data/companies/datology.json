@@ -1,54 +1,24 @@
 {
-  "id": "datology",
-  "name": "Datology",
   "aliases": [],
-  "website": "datology.ai",
   "category": "data-eval",
-  "subcategory": "evaluation",
-  "specialty": "Automated AI training data curation platform",
-  "summary": "Datology AI provides automated dataset selection and curation tools to optimize model training data. It helps AI teams improve model performance while reducing compute costs.",
-  "segment": "global",
+  "id": "datology",
   "in_universe": false,
-  "vc_attention_score": 74.5,
-  "universe_rank": 226,
+  "last_updated": "2026-12-11",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 100000000.0,
-        "high": 100000000.0
-      },
+    "valuation": {
       "as_of": "2026-12-07",
-      "estimate_type": "consensus",
-      "confidence": 0.939,
-      "supporting_claims": [
-        "clm_00c1a3d760",
-        "clm_cc4ee13d01",
-        "clm_34166d3f43",
-        "clm_7dc36d74f1",
-        "clm_cfac19327d",
-        "clm_9befd34e09"
-      ],
+      "confidence": 0.901,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/datology/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 1000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1000000000.0,
-        "high": 1000000000.0
-      },
-      "as_of": "2026-12-07",
       "estimate_type": "consensus",
-      "confidence": 0.901,
+      "history_ref": "history/datology/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 1000000000.0,
+        "low": 1000000000.0
+      },
       "supporting_claims": [
         "clm_588b8813aa",
         "clm_1bb87a1fcc",
@@ -56,13 +26,20 @@
         "clm_8716c6af17",
         "clm_c2757c8790"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/datology/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1000000000.0
     }
   },
-  "last_updated": "2026-12-11"
+  "name": "Datology",
+  "quarantined_claims": {
+    "total_funding": 6
+  },
+  "segment": "global",
+  "specialty": "Automated AI training data curation platform",
+  "subcategory": "evaluation",
+  "summary": "Datology AI provides automated dataset selection and curation tools to optimize model training data. It helps AI teams improve model performance while reducing compute costs.",
+  "universe_rank": 226,
+  "vc_attention_score": 74.5,
+  "website": "datology.ai"
 }

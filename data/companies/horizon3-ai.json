@@ -1,28 +1,70 @@
 {
-  "id": "horizon3-ai",
-  "name": "Horizon3.ai",
   "aliases": [],
-  "website": null,
   "category": "vertical-app",
-  "subcategory": "security",
-  "specialty": "Autonomous cybersecurity penetration testing",
-  "summary": "Horizon3.ai provides NodeZero, an autonomous penetration testing platform that continuously discovers and verifies attack vectors in corporate networks.",
-  "segment": "global",
+  "id": "horizon3-ai",
   "in_universe": false,
-  "vc_attention_score": 77.0,
-  "universe_rank": 175,
+  "last_updated": "2026-09-24",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 2000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 2000000000.0,
-        "high": 2000000000.0
-      },
+    "revenue_growth": {
+      "as_of": "2026-03-25",
+      "confidence": 0.082,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/horizon3-ai/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_c278f25088"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 100.0
+    },
+    "round_amount": {
       "as_of": "2026-08-04",
-      "estimate_type": "consensus",
       "confidence": 0.957,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/horizon3-ai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 250000000.0,
+        "low": 250000000.0
+      },
+      "supporting_claims": [
+        "clm_cf46935b6c",
+        "clm_c623603104",
+        "clm_592b69a589",
+        "clm_33e63a4f57",
+        "clm_da4b1c2dd3",
+        "clm_248d661e20",
+        "clm_3f82cc40cd",
+        "clm_991215b0c9"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 250000000.0
+    },
+    "valuation": {
+      "as_of": "2026-08-04",
+      "confidence": 0.957,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/horizon3-ai/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 2000000000.0,
+        "low": 2000000000.0
+      },
       "supporting_claims": [
         "clm_82aef43da8",
         "clm_47124c3a6f",
@@ -33,85 +75,21 @@
         "clm_5a38db8f35",
         "clm_087a63abce"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/horizon3-ai/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 250000000.0,
       "unit": "USD",
-      "range": {
-        "low": 250000000.0,
-        "high": 250000000.0
-      },
-      "as_of": "2026-08-04",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_cf46935b6c",
-        "clm_c623603104",
-        "clm_592b69a589",
-        "clm_33e63a4f57",
-        "clm_f4db801ce4",
-        "clm_da4b1c2dd3",
-        "clm_248d661e20",
-        "clm_3f82cc40cd",
-        "clm_991215b0c9"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/horizon3-ai/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 5.0,
-      "unit": "object",
-      "range": {
-        "low": 5.0,
-        "high": 5.0
-      },
-      "as_of": "2026-08-04",
-      "estimate_type": "consensus",
-      "confidence": 0.86,
-      "supporting_claims": [
-        "clm_312124ac2a",
-        "clm_e70e98f22b",
-        "clm_cc30ff4385",
-        "clm_ac5f7b91e9",
-        "clm_b2f3046b60"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/horizon3-ai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 100.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-03-25",
-      "estimate_type": "reported",
-      "confidence": 0.082,
-      "supporting_claims": [
-        "clm_c278f25088"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/horizon3-ai/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 2000000000.0
     }
   },
-  "last_updated": "2026-09-24"
+  "name": "Horizon3.ai",
+  "quarantined_claims": {
+    "latest_round": 6,
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "Autonomous cybersecurity penetration testing",
+  "subcategory": "security",
+  "summary": "Horizon3.ai provides NodeZero, an autonomous penetration testing platform that continuously discovers and verifies attack vectors in corporate networks.",
+  "universe_rank": 175,
+  "vc_attention_score": 77.0,
+  "website": null
 }

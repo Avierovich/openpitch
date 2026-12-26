@@ -1,57 +1,40 @@
 {
-  "id": "attention",
-  "name": "Attention",
   "aliases": [],
-  "website": "attention.tech",
   "category": "enterprise-ai",
-  "subcategory": "sales-cx",
-  "specialty": "AI copilot for sales and account management teams",
-  "summary": "Attention provides an AI-powered conversational intelligence platform designed for sales and customer-facing teams to analyze interactions and streamline workflows.",
-  "segment": "global",
+  "id": "attention",
   "in_universe": false,
-  "vc_attention_score": 61.9,
-  "universe_rank": 488,
+  "last_updated": "2026-09-18",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 30000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-06-24",
-      "estimate_type": "consensus",
       "confidence": 0.651,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/attention/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_4b74ca25e5",
         "clm_8f5e1e6765",
         "clm_c69c962ab6"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/attention/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-06-24",
-      "estimate_type": "consensus",
-      "confidence": 0.651,
-      "supporting_claims": [
-        "clm_05d52af5a7",
-        "clm_a35cbef379",
-        "clm_e409585fb4"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/attention/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 30000000.0
     }
   },
-  "last_updated": "2026-09-18"
+  "name": "Attention",
+  "quarantined_claims": {
+    "latest_round": 3
+  },
+  "segment": "global",
+  "specialty": "AI copilot for sales and account management teams",
+  "subcategory": "sales-cx",
+  "summary": "Attention provides an AI-powered conversational intelligence platform designed for sales and customer-facing teams to analyze interactions and streamline workflows.",
+  "universe_rank": 488,
+  "vc_attention_score": 61.9,
+  "website": "attention.tech"
 }

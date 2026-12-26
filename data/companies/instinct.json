@@ -1,51 +1,46 @@
 {
-  "id": "instinct",
-  "name": "Instinct",
   "aliases": [],
-  "website": null,
   "category": "consumer-ai",
-  "subcategory": "assistant",
-  "specialty": "Consumer AI personal assistant",
-  "summary": "Instinct offers an intuitive AI-powered assistant designed to help everyday users automate personal tasks and daily workflows.",
-  "segment": "global",
+  "id": "instinct",
   "in_universe": false,
-  "vc_attention_score": 77.8,
-  "universe_rank": 151,
+  "last_updated": "2026-09-26",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 250000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 250000000.0,
-        "high": 350000000.0
-      },
+    "round_amount": {
       "as_of": "2026-08-28",
-      "estimate_type": "consensus",
-      "confidence": 0.738,
-      "supporting_claims": [
-        "clm_2bbc45b762",
-        "clm_68a0d9d43f",
-        "clm_9c927a0176"
-      ],
+      "confidence": 0.572,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/instinct/total_funding.jsonl",
+      "estimate_type": "consensus",
+      "history_ref": "history/instinct/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 250000000.0,
+        "low": 250000000.0
+      },
+      "supporting_claims": [
+        "clm_375191adfd",
+        "clm_f373631ab4"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 250000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 2500000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 2500000000.0,
-        "high": 2500000000.0
-      },
       "as_of": "2026-09-03",
-      "estimate_type": "consensus",
       "confidence": 0.944,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/instinct/valuation.jsonl",
+      "metric": "valuation",
+      "range": {
+        "high": 2500000000.0,
+        "low": 2500000000.0
+      },
       "supporting_claims": [
         "clm_df63eaae82",
         "clm_2811657876",
@@ -55,53 +50,22 @@
         "clm_8bb2730405",
         "clm_bc35c5daa4"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/instinct/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 250000000.0,
       "unit": "USD",
-      "range": {
-        "low": 250000000.0,
-        "high": 250000000.0
-      },
-      "as_of": "2026-08-28",
-      "estimate_type": "consensus",
-      "confidence": 0.572,
-      "supporting_claims": [
-        "clm_375191adfd",
-        "clm_f373631ab4"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/instinct/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-08-27",
-      "estimate_type": "reported",
-      "confidence": 0.345,
-      "supporting_claims": [
-        "clm_2bc73c72b5"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/instinct/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 2500000000.0
     }
   },
-  "last_updated": "2026-09-26"
+  "name": "Instinct",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 2,
+    "total_funding": 4
+  },
+  "segment": "global",
+  "specialty": "Consumer AI personal assistant",
+  "subcategory": "assistant",
+  "summary": "Instinct offers an intuitive AI-powered assistant designed to help everyday users automate personal tasks and daily workflows.",
+  "universe_rank": 151,
+  "vc_attention_score": 77.8,
+  "website": null
 }

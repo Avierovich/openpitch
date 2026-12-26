@@ -1,36 +1,57 @@
 {
-  "id": "sorare",
-  "name": "Sorare",
   "aliases": [],
-  "website": "sorare.com",
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "Fantasy sports platform with NFTs",
-  "summary": "Sorare is a fantasy sports game platform built on blockchain technology, using NFTs for player cards. It combines gaming with digital collectibles for sports fans.",
-  "segment": "global",
+  "id": "sorare",
   "in_universe": false,
-  "vc_attention_score": 73.1,
-  "universe_rank": 256,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 680000000.0,
-      "unit": "USD",
-      "range": null,
+    "latest_round": {
       "as_of": "2021-09-21",
-      "estimate_type": "consensus",
+      "confidence": 0.004,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/sorare/latest_round.jsonl",
+      "metric": "latest_round",
+      "range": null,
+      "supporting_claims": [
+        "clm_61431faca3"
+      ],
+      "unconfirmed": false,
+      "unit": "object",
+      "value": "Series B"
+    },
+    "round_amount": {
+      "as_of": "2021-09-21",
       "confidence": 0.009,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/sorare/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_06a308c27e",
         "clm_07f1f5b12a"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/sorare/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 680000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Sorare",
+  "quarantined_claims": {
+    "latest_round": 1
+  },
+  "segment": "global",
+  "specialty": "Fantasy sports platform with NFTs",
+  "subcategory": "other",
+  "summary": "Sorare is a fantasy sports game platform built on blockchain technology, using NFTs for player cards. It combines gaming with digital collectibles for sports fans.",
+  "universe_rank": 256,
+  "vc_attention_score": 73.1,
+  "website": "sorare.com"
 }

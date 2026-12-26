@@ -1,59 +1,44 @@
 {
-  "id": "kime",
-  "name": "KIME",
   "aliases": [],
-  "website": "kime.ai",
   "category": "vertical-app",
-  "subcategory": null,
-  "specialty": null,
-  "summary": null,
-  "segment": "global",
+  "id": "kime",
   "in_universe": false,
-  "vc_attention_score": 56.2,
-  "universe_rank": 605,
+  "last_updated": "2026-12-22",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 6225199.96,
-      "unit": "USD",
-      "range": {
-        "low": 6200000.0,
-        "high": 6300000.0
-      },
       "as_of": "2026-12-18",
-      "estimate_type": "consensus",
       "confidence": 0.944,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/kime/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 6300000.0,
+        "low": 6200000.0
+      },
       "supporting_claims": [
         "clm_0c772b1176",
         "clm_e816485b52",
         "clm_1450a90964",
         "clm_6136875c1e"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/kime/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 6200000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-12-17",
-      "estimate_type": "reported",
-      "confidence": 0.518,
-      "supporting_claims": [
-        "clm_7b9da52882"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/kime/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 6225199.96
     }
   },
-  "last_updated": "2026-12-22"
+  "name": "KIME",
+  "quarantined_claims": {
+    "latest_round": 1
+  },
+  "segment": "global",
+  "specialty": null,
+  "subcategory": null,
+  "summary": null,
+  "universe_rank": 605,
+  "vc_attention_score": 56.2,
+  "website": "kime.ai"
 }

@@ -1,88 +1,77 @@
 {
-  "id": "sarvam-ai",
-  "name": "Sarvam AI",
   "aliases": [],
-  "website": "sarvam.ai",
   "category": "foundation-model",
-  "subcategory": "llm",
-  "specialty": "Large language models",
-  "summary": "Sarvam AI specializes in developing large language models for natural language processing and understanding.",
-  "segment": "global",
+  "id": "sarvam-ai",
   "in_universe": false,
-  "vc_attention_score": 75.9,
-  "universe_rank": 191,
+  "last_updated": "2026-07-12",
   "metrics": {
+    "equity_sold_pct": {
+      "as_of": "2026-06-15",
+      "confidence": 0.488,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/sarvam-ai/equity_sold_pct.jsonl",
+      "metric": "equity_sold_pct",
+      "range": null,
+      "supporting_claims": [
+        "clm_47bd080322"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 10.5
+    },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 234000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 234000000.0,
-        "high": 300000000.0
-      },
       "as_of": "2026-06-16",
-      "estimate_type": "consensus",
       "confidence": 0.866,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/sarvam-ai/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 300000000.0,
+        "low": 234000000.0
+      },
       "supporting_claims": [
         "clm_0c7cdded2a",
         "clm_dd0a8fdb35",
         "clm_23289addb9"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 234000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-16"
-      },
-      "history_ref": "history/sarvam-ai/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "equity_sold_pct": {
-      "metric": "equity_sold_pct",
-      "value": 10.5,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-06-15",
-      "estimate_type": "reported",
-      "confidence": 0.488,
-      "supporting_claims": [
-        "clm_47bd080322"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 10.5,
-        "change_pct": 0.0,
-        "since": "2026-06-15"
-      },
-      "history_ref": "history/sarvam-ai/equity_sold_pct.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 234000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-06-15",
-      "estimate_type": "reported",
       "confidence": 0.488,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/sarvam-ai/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_bcd80a543f"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-15"
-      },
-      "history_ref": "history/sarvam-ai/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1500000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Sarvam AI",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Large language models",
+  "subcategory": "llm",
+  "summary": "Sarvam AI specializes in developing large language models for natural language processing and understanding.",
+  "universe_rank": 191,
+  "vc_attention_score": 75.9,
+  "website": "sarvam.ai"
 }

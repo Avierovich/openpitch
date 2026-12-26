@@ -1,0 +1,62 @@
+{
+  "company_id": "biomap",
+  "lower_bound_receipts": [
+    "clm_f260b223f9"
+  ],
+  "lower_bound_usd": 100000000.0,
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations",
+  "observations": [
+    {
+      "amount_usd": null,
+      "company_id": "biomap",
+      "event_date": null,
+      "id": "fin_6ff8a005710d691a",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": null,
+          "claim_id": "clm_266dc03720",
+          "quote": "Series A",
+          "source": {
+            "locator": null,
+            "name": "36Kr",
+            "published_at": "2026-10-28",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mUV9jWkdfX2ltN1RzMmEtUmxpOGp2dm03LUthcDJ5bUw2OHg1UXNFNEdLSzAwVF9YMjBBNUtpMVFCODBfaHhKd1VwWDVBVWtuX2xR?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2026-10-28",
+      "reported_last": "2026-10-28",
+      "scope": "unknown",
+      "stage": "seriesa",
+      "status": "unclear"
+    },
+    {
+      "amount_usd": 100000000.0,
+      "company_id": "biomap",
+      "event_date": null,
+      "id": "fin_f4e14398bec8644e",
+      "overlap_uncertain": true,
+      "receipts": [
+        {
+          "amount_usd": 100000000.0,
+          "claim_id": "clm_f260b223f9",
+          "quote": "BioMap Secured $100M Series A Financing",
+          "source": {
+            "locator": null,
+            "name": "36Kr",
+            "published_at": "2026-10-28",
+            "type": "news",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1mUV9jWkdfX2ltN1RzMmEtUmxpOGp2dm03LUthcDJ5bUw2OHg1UXNFNEdLSzAwVF9YMjBBNUtpMVFCODBfaHhKd1VwWDVBVWtuX2xR?oc=5"
+          }
+        }
+      ],
+      "reported_first": "2026-10-28",
+      "reported_last": "2026-10-28",
+      "scope": "primary",
+      "stage": "seriesa",
+      "status": "reported_closed"
+    }
+  ]
+}

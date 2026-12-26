@@ -1,25 +1,45 @@
 {
-  "id": "anduril-industries",
-  "name": "Anduril Industries",
   "aliases": [],
-  "website": "anduril.com",
   "category": "defense-ai",
-  "subcategory": "autonomy",
-  "specialty": "AI-powered autonomous defense systems",
-  "summary": "Anduril Industries develops advanced AI-powered defense capabilities, including autonomous surveillance towers, drones, and other military systems. They aim to modernize national defense with cutting-edge technology and software.",
-  "segment": "global",
+  "id": "anduril-industries",
   "in_universe": true,
-  "vc_attention_score": 89.2,
-  "universe_rank": 7,
+  "last_updated": "2026-12-24",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 60938701079.99,
-      "unit": "USD",
-      "range": null,
+    "round_amount": {
       "as_of": "2026-05-15",
+      "confidence": 0.903,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "consensus",
+      "history_ref": "history/anduril-industries/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_2f58ccd7ef",
+        "clm_b3044b72e5",
+        "clm_2bf7810011",
+        "clm_a3ad51c5a1",
+        "clm_bba95d7a9c",
+        "clm_c147b6f676",
+        "clm_b8496c4ca1"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 5000000000.0
+    },
+    "valuation": {
+      "as_of": "2026-05-15",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/anduril-industries/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_cfae0a4b2c",
         "clm_d2a6750efd",
@@ -36,98 +56,22 @@
         "clm_7b516d38cf",
         "clm_71cd2b1b65"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 60938701079.99,
-        "change_pct": -0.0,
-        "since": "2026-05-15"
-      },
-      "history_ref": "history/anduril-industries/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 5000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2026-05-15",
-      "estimate_type": "consensus",
-      "confidence": 0.931,
-      "supporting_claims": [
-        "clm_2f58ccd7ef",
-        "clm_b3044b72e5",
-        "clm_2bf7810011",
-        "clm_a3ad51c5a1",
-        "clm_bba95d7a9c",
-        "clm_c147b6f676",
-        "clm_b8496c4ca1",
-        "clm_ef7833d1b2"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 5000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-05-15"
-      },
-      "history_ref": "history/anduril-industries/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 8.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-05-21",
-      "estimate_type": "consensus",
-      "confidence": 0.636,
-      "supporting_claims": [
-        "clm_5bd3f5f14f",
-        "clm_ef6e15cd2a",
-        "clm_b760717069"
-      ],
-      "contradiction": true,
-      "delta": {
-        "previous": 8.0,
-        "change_pct": 0.0,
-        "since": "2026-05-21"
-      },
-      "history_ref": "history/anduril-industries/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 5000000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 5000000000.0,
-        "high": 5000000000.0
-      },
-      "as_of": "2026-05-14",
-      "estimate_type": "consensus",
-      "confidence": 0.858,
-      "supporting_claims": [
-        "clm_a9bff12c77",
-        "clm_3301f13c8e",
-        "clm_1eeef0fdba",
-        "clm_2cf2e81a12"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 5000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-05-14"
-      },
-      "history_ref": "history/anduril-industries/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 60938701079.99
     }
   },
-  "last_updated": "2026-12-24"
+  "name": "Anduril Industries",
+  "quarantined_claims": {
+    "latest_round": 5,
+    "round_amount": 1,
+    "total_funding": 5
+  },
+  "segment": "global",
+  "specialty": "AI-powered autonomous defense systems",
+  "subcategory": "autonomy",
+  "summary": "Anduril Industries develops advanced AI-powered defense capabilities, including autonomous surveillance towers, drones, and other military systems. They aim to modernize national defense with cutting-edge technology and software.",
+  "universe_rank": 7,
+  "vc_attention_score": 89.2,
+  "website": "anduril.com"
 }

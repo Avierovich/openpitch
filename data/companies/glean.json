@@ -1,25 +1,93 @@
 {
-  "id": "glean",
-  "name": "Glean",
   "aliases": [],
-  "website": "glean.com",
   "category": "enterprise-ai",
-  "subcategory": "knowledge",
-  "specialty": "AI knowledge management",
-  "summary": "Glean is a company that uses AI to help businesses and organizations manage and share knowledge.",
-  "segment": "global",
+  "id": "glean",
   "in_universe": false,
-  "vc_attention_score": 81.6,
-  "universe_rank": 65,
+  "last_updated": "2026-08-26",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 7200000000.0,
-      "unit": "USD",
+    "arr": {
+      "as_of": "2026-05-29",
+      "confidence": 0.225,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/glean/arr.jsonl",
+      "metric": "arr",
       "range": null,
+      "supporting_claims": [
+        "clm_6e40888138"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 300000000.0
+    },
+    "revenue_growth": {
+      "as_of": "2024-02-27",
+      "confidence": 0.0,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/glean/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_9697b9f059"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 400.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-05-29",
+      "confidence": 0.109,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/glean/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_a53a965c4a"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 7.33
+    },
+    "round_amount": {
+      "as_of": "2025-06-10",
+      "confidence": 0.149,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/glean/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_dd8de252e0"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 150000000.0
+    },
+    "valuation": {
       "as_of": "2025-06-11",
-      "estimate_type": "consensus",
       "confidence": 0.569,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/glean/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_15826c1a6b",
         "clm_1365693e31",
@@ -27,129 +95,20 @@
         "clm_1b27a90b2b",
         "clm_6b797a8c92"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 7200000000.0,
-        "change_pct": 0.0,
-        "since": "2025-06-11"
-      },
-      "history_ref": "history/glean/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 400.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2024-02-27",
-      "estimate_type": "reported",
-      "confidence": 0.0,
-      "supporting_claims": [
-        "clm_9697b9f059"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 400.0,
-        "change_pct": 0.0,
-        "since": "2024-02-27"
-      },
-      "history_ref": "history/glean/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 150000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-06-11",
-      "estimate_type": "consensus",
-      "confidence": 0.4,
-      "supporting_claims": [
-        "clm_8dbe95c627",
-        "clm_ac5796a1b3",
-        "clm_bac8ebf4a6"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 150000000.0,
-        "change_pct": -0.0,
-        "since": "2025-06-11"
-      },
-      "history_ref": "history/glean/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 150000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-06-10",
-      "estimate_type": "reported",
-      "confidence": 0.149,
-      "supporting_claims": [
-        "clm_dd8de252e0"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 150000000.0,
-        "change_pct": 0.0,
-        "since": "2025-06-10"
-      },
-      "history_ref": "history/glean/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 300000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-05-29",
-      "estimate_type": "reported",
-      "confidence": 0.225,
-      "supporting_claims": [
-        "clm_6e40888138"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 300000000.0,
-        "change_pct": 0.0,
-        "since": "2026-05-29"
-      },
-      "history_ref": "history/glean/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 7.33,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-05-29",
-      "estimate_type": "reported",
-      "confidence": 0.109,
-      "supporting_claims": [
-        "drv_a53a965c4a"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 7.33,
-        "change_pct": 0.0,
-        "since": "2026-05-29"
-      },
-      "history_ref": "history/glean/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 7200000000.0
     }
   },
-  "last_updated": "2026-08-26"
+  "name": "Glean",
+  "quarantined_claims": {
+    "latest_round": 5
+  },
+  "segment": "global",
+  "specialty": "AI knowledge management",
+  "subcategory": "knowledge",
+  "summary": "Glean is a company that uses AI to help businesses and organizations manage and share knowledge.",
+  "universe_rank": 65,
+  "vc_attention_score": 81.6,
+  "website": "glean.com"
 }

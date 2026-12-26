@@ -1,54 +1,39 @@
 {
-  "id": "eigen-technologies",
-  "name": "Eigen Technologies",
   "aliases": [],
-  "website": "eigentech.com",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "AI for financial document analysis",
-  "summary": "Eigen Technologies uses AI to extract and analyze data from unstructured financial documents for businesses.",
-  "segment": "global",
+  "id": "eigen-technologies",
   "in_universe": false,
-  "vc_attention_score": 63.1,
-  "universe_rank": 458,
+  "last_updated": "2026-09-09",
   "metrics": {
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 2.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2019-11-14",
-      "estimate_type": "reported",
-      "confidence": 0.001,
-      "supporting_claims": [
-        "clm_14cf9b97c9"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/eigen-technologies/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 42000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2020-03-16",
-      "estimate_type": "consensus",
-      "confidence": 0.002,
-      "supporting_claims": [
-        "clm_d10c163b29",
-        "clm_26276012e9"
-      ],
+      "confidence": 0.001,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
+      "estimate_type": "reported",
       "history_ref": "history/eigen-technologies/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
+      "supporting_claims": [
+        "clm_d10c163b29"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 42000000.0
     }
   },
-  "last_updated": "2026-09-09"
+  "name": "Eigen Technologies",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "AI for financial document analysis",
+  "subcategory": "finance",
+  "summary": "Eigen Technologies uses AI to extract and analyze data from unstructured financial documents for businesses.",
+  "universe_rank": 458,
+  "vc_attention_score": 63.1,
+  "website": "eigentech.com"
 }

@@ -1,53 +1,54 @@
 {
-  "id": "einride",
-  "name": "Einride",
   "aliases": [],
-  "website": "einride.tech",
   "category": "robotics",
-  "subcategory": "autonomous-driving",
-  "specialty": "Autonomous electric freight transport",
-  "summary": "Einride develops and operates autonomous electric freight vehicles, aiming to create a more sustainable and efficient transportation system. They focus on 'Saga' autonomous trucks.",
-  "segment": "global",
+  "id": "einride",
   "in_universe": false,
-  "vc_attention_score": 75.5,
-  "universe_rank": 196,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 1350000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-06-10",
-      "estimate_type": "reported",
-      "confidence": 0.344,
-      "supporting_claims": [
-        "clm_66efb607fa"
-      ],
+    "round_amount": {
+      "as_of": "2026-02-26",
+      "confidence": 0.258,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/einride/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 113000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-02-26",
       "estimate_type": "reported",
-      "confidence": 0.258,
+      "history_ref": "history/einride/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_bb4812187a"
       ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 113000000.0
+    },
+    "valuation": {
+      "as_of": "2026-06-10",
+      "confidence": 0.344,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/einride/round_amount.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/einride/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_66efb607fa"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 1350000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Einride",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Autonomous electric freight transport",
+  "subcategory": "autonomous-driving",
+  "summary": "Einride develops and operates autonomous electric freight vehicles, aiming to create a more sustainable and efficient transportation system. They focus on 'Saga' autonomous trucks.",
+  "universe_rank": 196,
+  "vc_attention_score": 75.5,
+  "website": "einride.tech"
 }

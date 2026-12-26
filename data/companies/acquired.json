@@ -1,35 +1,36 @@
 {
-  "id": "acquired",
-  "name": "acquired",
   "aliases": [],
-  "website": null,
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "Acquired corporate entity",
-  "summary": "Represents a company that has been acquired within the market landscape.",
-  "segment": "global",
+  "id": "acquired",
   "in_universe": false,
-  "vc_attention_score": 0.0,
-  "universe_rank": 654,
+  "last_updated": "2026-12-12",
   "metrics": {
     "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 4500.0,
-      "unit": "pct",
-      "range": null,
       "as_of": "2026-12-04",
-      "estimate_type": "reported",
       "confidence": 0.393,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/acquired/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
       "supporting_claims": [
         "clm_433834e5e9"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/acquired/revenue_growth.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "pct",
+      "value": 4500.0
     }
   },
-  "last_updated": "2026-12-12"
+  "name": "acquired",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "Acquired corporate entity",
+  "subcategory": "other",
+  "summary": "Represents a company that has been acquired within the market landscape.",
+  "universe_rank": 654,
+  "vc_attention_score": 0.0,
+  "website": null
 }

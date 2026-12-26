@@ -1,128 +1,95 @@
 {
-  "id": "fivetran",
-  "name": "Fivetran",
   "aliases": [],
-  "website": "fivetran.com",
   "category": "ai-infra",
-  "subcategory": "data-platform",
-  "specialty": "Automated data pipeline and ETL platform",
-  "summary": "Fivetran provides automated data integration pipelines that centralize business data from disparate sources into cloud warehouses.",
-  "segment": "global",
+  "id": "fivetran",
   "in_universe": false,
-  "vc_attention_score": 80.7,
-  "universe_rank": 78,
+  "last_updated": "2026-09-13",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 565000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2021-09-21",
-      "estimate_type": "consensus",
-      "confidence": 0.061,
-      "supporting_claims": [
-        "clm_59b5bf21ad",
-        "clm_e0a18f21e7"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/fivetran/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 5600000000.0,
-      "unit": "USD",
-      "range": null,
+    "arr": {
       "as_of": "2025-11-28",
+      "confidence": 0.038,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "reported",
-      "confidence": 0.214,
-      "supporting_claims": [
-        "clm_7ef4f3e36b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/fivetran/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 4.0,
-      "unit": "object",
+      "history_ref": "history/fivetran/arr.jsonl",
+      "metric": "arr",
       "range": null,
-      "as_of": "2021-09-21",
-      "estimate_type": "consensus",
-      "confidence": 0.005,
       "supporting_claims": [
-        "clm_b42a6183b5",
-        "clm_77aec6bcb5"
+        "clm_ef376762d3"
       ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 300000000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2025-11-28",
+      "confidence": 0.017,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/fivetran/latest_round.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/fivetran/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_d83b59163c"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "x",
+      "value": 18.67
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-12-06",
-      "estimate_type": "reported",
       "confidence": 0.08,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/fivetran/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_e6d7533426"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/fivetran/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 299930464.94,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-28",
-      "estimate_type": "consensus",
-      "confidence": 0.04,
-      "supporting_claims": [
-        "clm_fae6a9a656",
-        "clm_ef376762d3"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/fivetran/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 100000000.0
     },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 18.75,
-      "unit": "x",
-      "range": null,
+    "valuation": {
       "as_of": "2025-11-28",
-      "estimate_type": "reported",
-      "confidence": 0.018,
-      "supporting_claims": [
-        "drv_bdef01732b"
-      ],
+      "confidence": 0.214,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/fivetran/revenue_multiple.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/fivetran/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
+      "supporting_claims": [
+        "clm_7ef4f3e36b"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 5600000000.0
     }
   },
-  "last_updated": "2026-09-13"
+  "name": "Fivetran",
+  "quarantined_claims": {
+    "arr": 1,
+    "latest_round": 4,
+    "round_amount": 1,
+    "total_funding": 4
+  },
+  "segment": "global",
+  "specialty": "Automated data pipeline and ETL platform",
+  "subcategory": "data-platform",
+  "summary": "Fivetran provides automated data integration pipelines that centralize business data from disparate sources into cloud warehouses.",
+  "universe_rank": 78,
+  "vc_attention_score": 80.7,
+  "website": "fivetran.com"
 }

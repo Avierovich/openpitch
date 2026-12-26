@@ -1,72 +1,40 @@
 {
-  "id": "deepcure",
-  "name": "DeepCure",
   "aliases": [],
-  "website": "deepcure.ai",
   "category": "science",
-  "subcategory": "drug-discovery",
-  "specialty": "AI-driven drug discovery and development",
-  "summary": "DeepCure uses artificial intelligence and deep learning to accelerate the discovery and design of novel small-molecule therapeutics.",
-  "segment": "global",
+  "id": "deepcure",
   "in_universe": false,
-  "vc_attention_score": 62.9,
-  "universe_rank": 465,
+  "last_updated": "2026-09-17",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 24000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-04-12",
-      "estimate_type": "reported",
       "confidence": 0.033,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/deepcure/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_3cb054ca85"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepcure/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 40000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2021-11-08",
-      "estimate_type": "reported",
-      "confidence": 0.003,
-      "supporting_claims": [
-        "clm_96f48d0ebf"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepcure/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 40000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2021-11-09",
-      "estimate_type": "consensus",
-      "confidence": 0.065,
-      "supporting_claims": [
-        "clm_3247830cac",
-        "clm_f4cf162e0f"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepcure/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 24000000.0
     }
   },
-  "last_updated": "2026-09-17"
+  "name": "DeepCure",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 1,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI-driven drug discovery and development",
+  "subcategory": "drug-discovery",
+  "summary": "DeepCure uses artificial intelligence and deep learning to accelerate the discovery and design of novel small-molecule therapeutics.",
+  "universe_rank": 465,
+  "vc_attention_score": 62.9,
+  "website": "deepcure.ai"
 }

@@ -1,87 +1,43 @@
 {
-  "id": "lambda",
-  "name": "Lambda",
   "aliases": [],
-  "website": "lambdalabs.com",
   "category": "ai-infra",
-  "subcategory": "gpu-cloud",
-  "specialty": "GPU cloud and hardware.",
-  "summary": "Lambda offers affordable GPU cloud instances and high-performance GPU hardware designed for deep learning and AI research.",
-  "segment": "global",
+  "id": "lambda",
   "in_universe": false,
-  "vc_attention_score": 79.4,
-  "universe_rank": 108,
+  "last_updated": "2026-07-12",
   "metrics": {
     "valuation": {
-      "metric": "valuation",
-      "value": 4000000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-08-19",
-      "estimate_type": "consensus",
       "confidence": 0.455,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": true,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/lambda/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_f119c95e63",
         "clm_b96e6619e5",
         "clm_2580e1737f",
         "clm_0241b2807f"
       ],
-      "contradiction": true,
-      "delta": {
-        "previous": 4000000000.0,
-        "change_pct": -0.0,
-        "since": "2025-08-19"
-      },
-      "history_ref": "history/lambda/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 480000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-08-18",
-      "estimate_type": "reported",
-      "confidence": 0.214,
-      "supporting_claims": [
-        "clm_3858344afe"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 480000000.0,
-        "change_pct": 0.0,
-        "since": "2025-08-18"
-      },
-      "history_ref": "history/lambda/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1500000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2025-11-18",
-      "estimate_type": "consensus",
-      "confidence": 0.469,
-      "supporting_claims": [
-        "clm_eeb213f074",
-        "clm_57cda55986"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1500000000.0,
-        "change_pct": 0.0,
-        "since": "2025-11-18"
-      },
-      "history_ref": "history/lambda/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 4000000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Lambda",
+  "quarantined_claims": {
+    "arr": 1,
+    "latest_round": 2,
+    "total_funding": 3
+  },
+  "segment": "global",
+  "specialty": "GPU cloud and hardware.",
+  "subcategory": "gpu-cloud",
+  "summary": "Lambda offers affordable GPU cloud instances and high-performance GPU hardware designed for deep learning and AI research.",
+  "universe_rank": 108,
+  "vc_attention_score": 79.4,
+  "website": "lambdalabs.com"
 }

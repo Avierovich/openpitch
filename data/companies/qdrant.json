@@ -1,66 +1,42 @@
 {
-  "id": "qdrant",
-  "name": "Qdrant",
   "aliases": [],
-  "website": "qdrant.tech",
   "category": "ai-infra",
-  "subcategory": "vector-db",
-  "specialty": "Vector similarity search engine.",
-  "summary": "Qdrant is an open-source vector similarity search engine and database, optimized for fast and accurate retrieval of similar items.",
-  "segment": "global",
+  "id": "qdrant",
   "in_universe": false,
-  "vc_attention_score": 63.7,
-  "universe_rank": 441,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 50000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 50000000.0,
-        "high": 50000000.0
-      },
       "as_of": "2026-03-12",
-      "estimate_type": "consensus",
       "confidence": 0.61,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/qdrant/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 50000000.0,
+        "low": 50000000.0
+      },
       "supporting_claims": [
         "clm_1c10d13972",
         "clm_bb01fcc757"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/qdrant/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 50000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-06-03",
-      "estimate_type": "consensus",
-      "confidence": 0.861,
-      "supporting_claims": [
-        "clm_ae283cdcee",
-        "clm_647016e3fa",
-        "clm_a3c3494950",
-        "clm_a0115a3278",
-        "clm_0385e6b59b",
-        "clm_b6a52fa316"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 50000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-03"
-      },
-      "history_ref": "history/qdrant/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 50000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Qdrant",
+  "quarantined_claims": {
+    "latest_round": 6
+  },
+  "segment": "global",
+  "specialty": "Vector similarity search engine.",
+  "subcategory": "vector-db",
+  "summary": "Qdrant is an open-source vector similarity search engine and database, optimized for fast and accurate retrieval of similar items.",
+  "universe_rank": 441,
+  "vc_attention_score": 63.7,
+  "website": "qdrant.tech"
 }

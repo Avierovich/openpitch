@@ -1,64 +1,39 @@
 {
-  "id": "deepinfra",
-  "name": "DeepInfra",
   "aliases": [],
-  "website": "deepinfra.com status private category ai-infra subcategory inference specialty serverless AI inference API platform summary DeepInfra provides scalable low-cost API endpoints for running modern open-source LLMs and generative models. It focuses on providing affordable compute rates per token for developers.",
   "category": "ai-infra",
-  "subcategory": "inference",
-  "specialty": "Serverless AI inference API platform",
-  "summary": "DeepInfra provides scalable low-cost API endpoints for running modern open-source LLMs and generative models.",
-  "segment": "global",
+  "id": "deepinfra",
   "in_universe": false,
-  "vc_attention_score": 66.4,
-  "universe_rank": 343,
+  "last_updated": "2026-09-07",
   "metrics": {
     "round_amount": {
+      "as_of": "2026-05-04",
+      "confidence": 0.372,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/deepinfra/round_amount.jsonl",
       "metric": "round_amount",
-      "value": 106332783.78,
-      "unit": "USD",
       "range": null,
-      "as_of": "2026-06-06",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
       "supporting_claims": [
-        "clm_e5a67b7454",
-        "clm_eda9765ef2",
-        "clm_373959f657",
-        "clm_bc7bbb5f5b",
-        "clm_08f65c01e0",
-        "clm_85aa3d4659",
-        "clm_608696ad82",
-        "clm_fb9d28280c",
-        "clm_d0956e7e34",
-        "clm_9addfbed69",
-        "clm_dfc71460f8",
         "clm_79d98f70a0"
       ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepinfra/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 107000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-05-04",
-      "estimate_type": "reported",
-      "confidence": 0.372,
-      "supporting_claims": [
-        "clm_e921e8481b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/deepinfra/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 107000000.0
     }
   },
-  "last_updated": "2026-09-07"
+  "name": "DeepInfra",
+  "quarantined_claims": {
+    "latest_round": 1,
+    "round_amount": 11
+  },
+  "segment": "global",
+  "specialty": "Serverless AI inference API platform",
+  "subcategory": "inference",
+  "summary": "DeepInfra provides scalable low-cost API endpoints for running modern open-source LLMs and generative models.",
+  "universe_rank": 343,
+  "vc_attention_score": 66.4,
+  "website": "deepinfra.com status private category ai-infra subcategory inference specialty serverless AI inference API platform summary DeepInfra provides scalable low-cost API endpoints for running modern open-source LLMs and generative models. It focuses on providing affordable compute rates per token for developers."
 }

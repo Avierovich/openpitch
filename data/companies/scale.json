@@ -1,197 +1,98 @@
 {
-  "id": "scale",
-  "name": "Scale AI",
   "aliases": [],
-  "website": "scale.com",
   "category": "data-eval",
-  "subcategory": "labeling",
-  "specialty": "AI data labeling",
-  "summary": "Scale is a company that uses AI to help with data labeling and annotation for various applications.",
-  "segment": "global",
+  "id": "scale",
   "in_universe": true,
-  "vc_attention_score": 86.5,
-  "universe_rank": 22,
+  "last_updated": "2026-12-23",
   "metrics": {
     "arr": {
-      "metric": "arr",
-      "value": 1500000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-08-06",
-      "estimate_type": "reported",
       "confidence": 0.094,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/scale/arr.jsonl",
+      "metric": "arr",
+      "range": null,
       "supporting_claims": [
         "clm_a66030b533"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1500000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-06"
-      },
-      "history_ref": "history/scale/arr.jsonl",
       "unconfirmed": false,
+      "unit": "USD",
+      "value": 1500000000.0
+    },
+    "headcount": {
+      "as_of": "2026-12-23",
+      "confidence": 0.213,
+      "confirmed_as_of": null,
       "confirmed_value": null,
-      "confirmed_as_of": null
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/scale/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_275088b251"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 1000.0
+    },
+    "revenue_multiple": {
+      "as_of": "2026-04-15",
+      "confidence": 0.024,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/scale/revenue_multiple.jsonl",
+      "metric": "revenue_multiple",
+      "range": null,
+      "supporting_claims": [
+        "drv_4e24b9bd86"
+      ],
+      "unconfirmed": false,
+      "unit": "x",
+      "value": 6.9
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 28326832307.73,
-      "unit": "USD",
-      "range": null,
       "as_of": "2025-06-12",
-      "estimate_type": "consensus",
       "confidence": 0.383,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/scale/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_9336375d87",
         "clm_4d5e487ab1",
         "clm_03c45c7ac6",
         "clm_2e72a2e2ff"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 28320495352.13,
-        "change_pct": 0.0,
-        "since": "2025-06-12"
-      },
-      "history_ref": "history/scale/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 1000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-23",
-      "estimate_type": "reported",
-      "confidence": 0.213,
-      "supporting_claims": [
-        "clm_275088b251"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000.0,
-        "change_pct": 0.0,
-        "since": "2026-12-07"
-      },
-      "history_ref": "history/scale/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "notable_customers": {
-      "metric": "notable_customers",
-      "value": 90.0,
-      "unit": "list",
-      "range": null,
-      "as_of": "2026-12-23",
-      "estimate_type": "reported",
-      "confidence": 0.225,
-      "supporting_claims": [
-        "clm_34b1d678cf"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 90.0,
-        "change_pct": 0.0,
-        "since": "2026-12-16"
-      },
-      "history_ref": "history/scale/notable_customers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "subscribers": {
-      "metric": "subscribers",
-      "value": 25.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-12-23",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_ab75f5ada2"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 25.0,
-        "change_pct": 0.0,
-        "since": "2026-12-07"
-      },
-      "history_ref": "history/scale/subscribers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 15000000000.0,
-      "unit": "object",
-      "range": null,
-      "as_of": "2025-06-12",
-      "estimate_type": "reported",
-      "confidence": 0.102,
-      "supporting_claims": [
-        "clm_d1391bdcfd"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 15000000000.0,
-        "change_pct": -0.0,
-        "since": "2025-06-12"
-      },
-      "history_ref": "history/scale/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 1000000000.0,
       "unit": "USD",
-      "range": null,
-      "as_of": "2024-05-22",
-      "estimate_type": "consensus",
-      "confidence": 0.255,
-      "supporting_claims": [
-        "clm_55278be60b",
-        "clm_7c141bf4b7"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1000000000.0,
-        "change_pct": 0.0,
-        "since": "2024-05-22"
-      },
-      "history_ref": "history/scale/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 6.9,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-04-15",
-      "estimate_type": "reported",
-      "confidence": 0.024,
-      "supporting_claims": [
-        "drv_4e24b9bd86"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 6.9,
-        "change_pct": 0.0,
-        "since": "2026-04-15"
-      },
-      "history_ref": "history/scale/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 28326832307.73
     }
   },
-  "last_updated": "2026-12-23"
+  "name": "Scale AI",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "notable_customers": 1,
+    "subscribers": 1,
+    "total_funding": 2
+  },
+  "segment": "global",
+  "specialty": "AI data labeling",
+  "subcategory": "labeling",
+  "summary": "Scale is a company that uses AI to help with data labeling and annotation for various applications.",
+  "universe_rank": 22,
+  "vc_attention_score": 86.5,
+  "website": "scale.com"
 }

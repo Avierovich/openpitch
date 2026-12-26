@@ -1,124 +1,58 @@
 {
-  "id": "genhealth-ai",
-  "name": "GenHealth.ai",
   "aliases": [],
-  "website": "genhealth.ai",
   "category": "vertical-app",
-  "subcategory": "healthcare",
-  "specialty": "Generative AI models for healthcare",
-  "summary": "GenHealth.ai trains generative foundation models on health data to predict clinical outcomes and optimize patient care.",
-  "segment": "global",
+  "id": "genhealth-ai",
   "in_universe": false,
-  "vc_attention_score": 59.7,
-  "universe_rank": 552,
+  "last_updated": "2026-09-15",
   "metrics": {
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 16500000.0,
-      "unit": "USD",
-      "range": {
-        "low": 16500000.0,
-        "high": 16500000.0
-      },
-      "as_of": "2026-09-11",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_22f3866d23",
-        "clm_49288543dc",
-        "clm_3ef9814a96",
-        "clm_d4c2697f57",
-        "clm_ec51845f67",
-        "clm_97b08e3efe",
-        "clm_9c4ee812ca",
-        "clm_fa762293f1",
-        "clm_91f9f135bc",
-        "clm_c35c6be89b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/genhealth-ai/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": 16500000.0,
-      "unit": "object",
-      "range": {
-        "low": 16500000.0,
-        "high": 16500000.0
-      },
-      "as_of": "2026-09-11",
-      "estimate_type": "consensus",
-      "confidence": 0.693,
-      "supporting_claims": [
-        "clm_f2637991a0",
-        "clm_e61afd0cae"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/genhealth-ai/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 34.2,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-09-15",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_f6b0315725"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/genhealth-ai/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 6.75,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-09-15",
-      "estimate_type": "reported",
-      "confidence": 0.438,
-      "supporting_claims": [
-        "clm_731adcd814",
-        "clm_3cef874558"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/genhealth-ai/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "open_roles": {
-      "metric": "open_roles",
-      "value": 13.0,
-      "unit": "count",
-      "range": null,
       "as_of": "2026-09-15",
-      "estimate_type": "reported",
       "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/genhealth-ai/open_roles.jsonl",
+      "metric": "open_roles",
+      "range": null,
       "supporting_claims": [
         "clm_cb903e3bfb"
       ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 13.0
+    },
+    "revenue_growth": {
+      "as_of": "2026-09-15",
+      "confidence": 0.25,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/genhealth-ai/open_roles.jsonl",
+      "estimate_type": "reported",
+      "history_ref": "history/genhealth-ai/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_f6b0315725"
+      ],
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "pct",
+      "value": 34.2
     }
   },
-  "last_updated": "2026-09-15"
+  "name": "GenHealth.ai",
+  "quarantined_claims": {
+    "latest_round": 2,
+    "revenue_multiple": 2,
+    "total_funding": 10
+  },
+  "segment": "global",
+  "specialty": "Generative AI models for healthcare",
+  "subcategory": "healthcare",
+  "summary": "GenHealth.ai trains generative foundation models on health data to predict clinical outcomes and optimize patient care.",
+  "universe_rank": 552,
+  "vc_attention_score": 59.7,
+  "website": "genhealth.ai"
 }

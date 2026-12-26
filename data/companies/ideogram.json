@@ -1,40 +1,39 @@
 {
-  "id": "ideogram",
-  "name": "Ideogram",
   "aliases": [],
-  "website": "ideogram.ai",
   "category": "generative-media",
-  "subcategory": "image",
-  "specialty": "AI image generation with text.",
-  "summary": "Ideogram is an AI image generator known for its ability to accurately render text within images.",
-  "segment": "global",
+  "id": "ideogram",
   "in_universe": false,
-  "vc_attention_score": 65.4,
-  "universe_rank": 383,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 80000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2024-03-01",
-      "estimate_type": "consensus",
       "confidence": 0.096,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/ideogram/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_3abc479527",
         "clm_1751bdfb6b"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 80000000.0,
-        "change_pct": 0.0,
-        "since": "2024-03-01"
-      },
-      "history_ref": "history/ideogram/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 80000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Ideogram",
+  "quarantined_claims": {
+    "arr": 1
+  },
+  "segment": "global",
+  "specialty": "AI image generation with text.",
+  "subcategory": "image",
+  "summary": "Ideogram is an AI image generator known for its ability to accurately render text within images.",
+  "universe_rank": 383,
+  "vc_attention_score": 65.4,
+  "website": "ideogram.ai"
 }

@@ -1,107 +1,76 @@
 {
-  "id": "foodics",
-  "name": "Foodics",
   "aliases": [],
-  "website": "foodics.com",
   "category": "vertical-app",
-  "subcategory": "other",
-  "specialty": "AI restaurant management",
-  "summary": "Foodics is a company that uses AI to create a platform for restaurant management and operations.",
-  "segment": "mena",
+  "id": "foodics",
   "in_universe": false,
-  "vc_attention_score": 68.1,
-  "universe_rank": 322,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 29.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2025-07-29",
+    "arr": {
+      "as_of": "2024-12-20",
+      "confidence": 0.003,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
       "estimate_type": "reported",
+      "history_ref": "history/foodics/arr.jsonl",
+      "metric": "arr",
+      "range": null,
+      "supporting_claims": [
+        "clm_e8444cb47e"
+      ],
+      "unconfirmed": false,
+      "unit": "USD",
+      "value": 20800000.0
+    },
+    "revenue_growth": {
+      "as_of": "2025-07-29",
       "confidence": 0.029,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/foodics/revenue_growth.jsonl",
+      "metric": "revenue_growth",
+      "range": null,
       "supporting_claims": [
         "clm_8a4c7afb15"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 29.0,
-        "change_pct": 0.0,
-        "since": "2025-07-29"
-      },
-      "history_ref": "history/foodics/revenue_growth.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "pct",
+      "value": 29.0
     },
     "round_amount": {
-      "metric": "round_amount",
-      "value": 170000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2022-04-22",
-      "estimate_type": "consensus",
       "confidence": 0.015,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/foodics/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": null,
       "supporting_claims": [
         "clm_fa522e1304",
         "clm_755c65f8fe"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 170000000.0,
-        "change_pct": -0.0,
-        "since": "2022-04-22"
-      },
-      "history_ref": "history/foodics/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "arr": {
-      "metric": "arr",
-      "value": 20.8,
       "unit": "USD",
-      "range": null,
-      "as_of": "2024-12-20",
-      "estimate_type": "reported",
-      "confidence": 0.005,
-      "supporting_claims": [
-        "clm_d88443f97d"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 20.8,
-        "change_pct": 0.0,
-        "since": "2024-12-20"
-      },
-      "history_ref": "history/foodics/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "total_funding": {
-      "metric": "total_funding",
-      "value": 170000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2025-07-29",
-      "estimate_type": "consensus",
-      "confidence": 0.268,
-      "supporting_claims": [
-        "clm_9c9b966c23",
-        "clm_a6fd4723f8"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 170000000.0,
-        "change_pct": -0.0,
-        "since": "2025-07-29"
-      },
-      "history_ref": "history/foodics/total_funding.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "value": 170000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Foodics",
+  "quarantined_claims": {
+    "arr": 1,
+    "total_funding": 4
+  },
+  "segment": "mena",
+  "specialty": "AI restaurant management",
+  "subcategory": "other",
+  "summary": "Foodics is a company that uses AI to create a platform for restaurant management and operations.",
+  "universe_rank": 322,
+  "vc_attention_score": 68.1,
+  "website": "foodics.com"
 }

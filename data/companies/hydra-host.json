@@ -1,28 +1,24 @@
 {
-  "id": "hydra-host",
-  "name": "Hydra Host",
   "aliases": [],
-  "website": "hydrahost.ai",
   "category": "ai-infra",
-  "subcategory": "gpu-cloud",
-  "specialty": "Cloud infrastructure",
-  "summary": "Hydra Host provides cloud infrastructure solutions for AI workloads, including GPU acceleration and high-performance computing.",
-  "segment": "global",
+  "id": "hydra-host",
   "in_universe": false,
-  "vc_attention_score": 73.7,
-  "universe_rank": 247,
+  "last_updated": "2026-07-12",
   "metrics": {
     "round_amount": {
-      "metric": "round_amount",
-      "value": 100000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 100000000.0,
-        "high": 100000000.0
-      },
       "as_of": "2026-06-17",
-      "estimate_type": "consensus",
       "confidence": 0.97,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/hydra-host/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 100000000.0,
+        "low": 100000000.0
+      },
       "supporting_claims": [
         "clm_0ea7e2b292",
         "clm_0ca78ffff2",
@@ -30,44 +26,42 @@
         "clm_d7f307e09c",
         "clm_1fa10f2411",
         "clm_90c9ddf57e",
-        "clm_953bf22c45",
         "clm_0737e8923b",
         "clm_40a4ae6cdb",
         "clm_fa99d47ac4"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-17"
-      },
-      "history_ref": "history/hydra-host/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 100000000.0
     },
     "valuation": {
-      "metric": "valuation",
-      "value": 800000000.0,
-      "unit": "USD",
-      "range": null,
       "as_of": "2026-06-15",
-      "estimate_type": "reported",
       "confidence": 0.348,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/hydra-host/valuation.jsonl",
+      "metric": "valuation",
+      "range": null,
       "supporting_claims": [
         "clm_c13da1f439"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 800000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-15"
-      },
-      "history_ref": "history/hydra-host/valuation.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 800000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Hydra Host",
+  "quarantined_claims": {
+    "round_amount": 1
+  },
+  "segment": "global",
+  "specialty": "Cloud infrastructure",
+  "subcategory": "gpu-cloud",
+  "summary": "Hydra Host provides cloud infrastructure solutions for AI workloads, including GPU acceleration and high-performance computing.",
+  "universe_rank": 247,
+  "vc_attention_score": 73.7,
+  "website": "hydrahost.ai"
 }

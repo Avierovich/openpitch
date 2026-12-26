@@ -1,28 +1,60 @@
 {
-  "id": "gray-swan",
-  "name": "Gray Swan",
   "aliases": [],
-  "website": "grayswan.io",
   "category": "vertical-app",
-  "subcategory": "finance",
-  "specialty": "AI finance",
-  "summary": "Gray Swan develops AI-powered financial solutions, including risk management and investment analysis tools.",
-  "segment": "global",
+  "id": "gray-swan",
   "in_universe": false,
-  "vc_attention_score": 62.9,
-  "universe_rank": 468,
+  "last_updated": "2026-07-12",
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 40000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 40000000.0,
-        "high": 40000000.0
-      },
+    "headcount": {
+      "as_of": "2026-05-28",
+      "confidence": 0.292,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/gray-swan/headcount.jsonl",
+      "metric": "headcount",
+      "range": null,
+      "supporting_claims": [
+        "clm_f13b0793a1"
+      ],
+      "unconfirmed": false,
+      "unit": "count",
+      "value": 15000.0
+    },
+    "headcount_growth": {
       "as_of": "2026-06-14",
-      "estimate_type": "consensus",
+      "confidence": 0.321,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "reported",
+      "history_ref": "history/gray-swan/headcount_growth.jsonl",
+      "metric": "headcount_growth",
+      "range": null,
+      "supporting_claims": [
+        "clm_8fcfea1583"
+      ],
+      "unconfirmed": false,
+      "unit": "pct",
+      "value": 100.0
+    },
+    "round_amount": {
+      "as_of": "2026-06-14",
       "confidence": 0.914,
+      "confirmed_as_of": null,
+      "confirmed_value": null,
+      "contradiction": false,
+      "delta": null,
+      "estimate_type": "consensus",
+      "history_ref": "history/gray-swan/round_amount.jsonl",
+      "metric": "round_amount",
+      "range": {
+        "high": 40000000.0,
+        "low": 40000000.0
+      },
       "supporting_claims": [
         "clm_66d3e45cad",
         "clm_9abce099bb",
@@ -31,61 +63,18 @@
         "clm_e5480583d0",
         "clm_628894f534"
       ],
-      "contradiction": false,
-      "delta": {
-        "previous": 40000000.0,
-        "change_pct": 0.0,
-        "since": "2026-06-14"
-      },
-      "history_ref": "history/gray-swan/round_amount.jsonl",
       "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount_growth": {
-      "metric": "headcount_growth",
-      "value": 100.0,
-      "unit": "pct",
-      "range": null,
-      "as_of": "2026-06-14",
-      "estimate_type": "reported",
-      "confidence": 0.321,
-      "supporting_claims": [
-        "clm_8fcfea1583"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 100.0,
-        "change_pct": 0.0,
-        "since": "2026-06-14"
-      },
-      "history_ref": "history/gray-swan/headcount_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 15000.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-05-28",
-      "estimate_type": "reported",
-      "confidence": 0.292,
-      "supporting_claims": [
-        "clm_f13b0793a1"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 15000.0,
-        "change_pct": 0.0,
-        "since": "2026-05-28"
-      },
-      "history_ref": "history/gray-swan/headcount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
+      "unit": "USD",
+      "value": 40000000.0
     }
   },
-  "last_updated": "2026-07-12"
+  "name": "Gray Swan",
+  "quarantined_claims": {},
+  "segment": "global",
+  "specialty": "AI finance",
+  "subcategory": "finance",
+  "summary": "Gray Swan develops AI-powered financial solutions, including risk management and investment analysis tools.",
+  "universe_rank": 468,
+  "vc_attention_score": 62.9,
+  "website": "grayswan.io"
 }

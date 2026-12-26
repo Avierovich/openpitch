@@ -13,6 +13,7 @@ from html import escape
 
 from .. import serving_gate as gate
 from .. import store
+from ..lifecycle import eligible, info as lifecycle_info, metric_held, review_signals
 from ..company_identity import ambiguous_names, canonical_alias_map, canonical_ranking, source_domain
 from ..config import load_issuer_aliases, load_watchlist
 from ..paths import config_dir, data_dir
@@ -91,13 +92,13 @@ class QualitySnapshot:
 
 def _metric_number(company, metric: str) -> float:
     rv = company.metrics.get(metric)
-    return float(rv.value) if rv and isinstance(rv.value, (int, float)) else 0.0
+    return float(rv.value) if rv and not metric_held(company, metric) and isinstance(rv.value, (int, float)) else 0.0
 
 
 def _ranked_companies():
     issuers = canonical_ranking(store.read_all_companies(), load_issuer_aliases(), store.read_index_aliases())
     return sorted(
-        (c for c in issuers if c.listing is None),
+        (c for c in issuers if eligible(c)),
         key=lambda c: (-_metric_number(c, "valuation"), -_metric_number(c, "arr"), c.name),
     )
 
@@ -147,19 +148,21 @@ def build_snapshot(top_n: int = 50) -> QualitySnapshot:
     previous = store.read_index_aliases()
     redirects = canonical_alias_map(raw, aliases, previous)
     companies = sorted(
-        (c for c in raw if c.id not in redirects and c.listing is None),
+        (c for c in raw if c.id not in redirects and eligible(c)),
         key=lambda c: (-_metric_number(c, "valuation"), -_metric_number(c, "arr"), c.name),
     )
     review = ambiguous_names(raw, aliases, previous)
     review += [f"{c.name}: malformed/non-dedicated issuer website quarantined from collection and links."
                for c in companies if c.website and source_domain(c.website) is None]
-    lifecycle = config_dir() / "lifecycle_review.yaml"
-    if lifecycle.exists():
-        import yaml
-        rows = (yaml.safe_load(lifecycle.read_text()) or {}).get("companies", {})
-        for c in companies:
-            if c.id in rows:
-                review.append(f"{c.name}: lifecycle review required — {rows[c.id]['finding']}")
+    for c in raw:
+        if c.id in redirects:
+            continue
+        if record := lifecycle_info(c):
+            review.append(f"{c.name}: lifecycle {record['state']} — {record['finding']}")
+        if eligible(c):
+            for signal in review_signals(c, store.read_claims(c.id)):
+                review.append(f"{c.name}: possible completed lifecycle event, verify issuer and closing "
+                              f"({signal['source_date']}, claim {signal['claim_id']}, {signal['source_url']})")
     discovered = config_dir() / "discovered.yaml"
     if discovered.exists():
         import yaml
@@ -171,7 +174,7 @@ def build_snapshot(top_n: int = 50) -> QualitySnapshot:
     watchlist = [c for c in load_watchlist() if c["id"] not in aliases
                  and c["id"] not in redirects]
 
-    top50_missing_valuation = [c.name for c in top if "valuation" not in c.metrics]
+    top50_missing_valuation = [c.name for c in top if "valuation" not in c.metrics or metric_held(c, "valuation")]
     # Only flag missing ARR where ARR is the expected, usually-disclosed headline
     # metric — not for frontier/infra/robotics/defense where it's rarely public.
     top50_missing_arr = [
@@ -204,7 +207,7 @@ def build_snapshot(top_n: int = 50) -> QualitySnapshot:
     # ranked too LOW because its valuation is missing.
     funded_no_valuation = [
         c.name for c in companies
-        if "valuation" not in c.metrics
+        if ("valuation" not in c.metrics or metric_held(c, "valuation"))
         and (_metric_number(c, "total_funding") >= FUNDING_VALUATION_FLOOR
              or _metric_number(c, "round_amount") >= ROUND_VALUATION_FLOOR)
     ]

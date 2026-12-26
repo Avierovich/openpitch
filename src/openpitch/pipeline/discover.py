@@ -358,6 +358,7 @@ def merge_discovered(found: list[dict]) -> int:
     (no/blank name, single generic word with no domain), and drops US-listed PUBLIC
     companies (out of scope) via an authoritative SEC company_tickers.json match.
     """
+    from ..lifecycle import eligible_candidate
     path = config_dir() / "discovered.yaml"
     data = (yaml.safe_load(path.read_text()) if path.exists() else None) or {"companies": []}
     existing = _curated_entries() + data["companies"]
@@ -390,7 +391,7 @@ def merge_discovered(found: list[dict]) -> int:
         hint = c.pop("discovery_hint", None)
         cid = c.get("id", "")
         host = company_host(c.get("domain"))
-        if not cid:
+        if not cid or not eligible_candidate(cid, host):
             continue
         if (nm := _norm_name(c.get("name", ""))) and nm in public:
             continue
@@ -431,6 +432,8 @@ def merge_discovered(found: list[dict]) -> int:
         if not host and "-" not in cid and len(cid) <= 4:
             continue
         target = resolve_alias(cid, aliases)
+        if not eligible_candidate(target, host):
+            continue
         if (hint and hint["date"] >= cutoff
                 and hint["date"] > active_hints.get(target, {}).get("date", "")):
             active_hints[target] = hint

@@ -83,7 +83,9 @@ def load_watchlist() -> list[dict]:
         for c in (yaml.safe_load(disc.read_text()) or {}).get("companies", []):
             if c.get("id") and c["id"] not in have:
                 out.append({**c, "segment": c.get("segment", "global"), "discovered": True})
-    return [apply_taxonomy(c) for c in out if not c.get("listing")]
+    from .lifecycle import eligible_candidate
+    return [apply_taxonomy(c) for c in out if not c.get("listing")
+            and eligible_candidate(c["id"], c.get("domain"))]
 
 
 @lru_cache(maxsize=1)

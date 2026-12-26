@@ -11,9 +11,15 @@ Read it before editing, especially when Codex and Claude Code are both active.
 - No runtime code changes were made by Codex during the competitive-research/doc pass.
 - OpenPitch's trust model remains: public sources, provenance, confidence, auditability, and conservative ToS posture.
 
-## Current State (2026-06-26)
+## Current state and handover
 
-Authoritative snapshot — the dated logs below are historical and may be stale.
+Read the newest dated entry at the end of this file first. The December 26
+refresh/lifecycle maintenance is the current handoff for those areas; verify
+remote main, the exact PR head and deployment status before operating the data.
+See `docs/LIFECYCLE.md` and the updated `run-openpitch` skill. The June snapshot
+below is historical, not an authoritative description of the current release.
+
+## Historical snapshot (2026-06-26)
 
 - **v0.1.0, functional end-to-end.** 64 tests passing; `ruff check .` clean.
 - **Two-level taxonomy:** controlled main category + subcategory + free-text specialty +
@@ -403,3 +409,47 @@ Then read this file and inspect any file you plan to touch. If implementing the 
 - `src/openpitch/models.py`
 - `src/openpitch/pipeline/sources/base.py`
 - existing adapters in `src/openpitch/pipeline/sources/`
+
+## 2026-12-26 - Refresh resilience and reviewed issuer lifecycle (staged)
+
+This entry supersedes the older snapshot above for these areas. The changes were
+rehearsed from remote main `66a5518c9657c0d981d5841215c35e2a2b78c548` in an
+isolated checkout; the original shared worktree must not be reset.
+
+- The Dec 26 scheduled refresh was cancelled at its 120-minute ceiling before
+  committing or deploying. The revised collector checks a 45-minute overall
+  budget inside operations: 180 seconds per issuer, 30 seconds per source,
+  45 seconds transcription, 75 seconds extraction batch and 60 seconds gap
+  recovery. A 60-minute process ceiling protects the build window. An emergency
+  hard kill fails closed and can require repeating the unfinished batch. Completed
+  attempts rotate separately from factual source freshness; no key or budget
+  increases. A checked-out workflow never fetches missing files from remote main.
+- The lifecycle registry holds sourced closed listings and whole-issuer exits
+  separately from numeric plausibility. Pending deals, minority investments and
+  asset sales do not establish a closed exit. The independent-private surfaces,
+  including discovery, collection, rank, dashboard, comparison and MCP current
+  metrics, consistently consult this registry. Archive pages, dated receipts and
+  exact issuer lookups survive. Hugging Face remains pending with a separate
+  standalone valuation review hold. New closure-like source phrases generate
+  review leads, never automatic proof of closure. See `docs/LIFECYCLE.md`.
+- Fixed two identity edge cases: bounded independent revalidation of a transitive
+  alias bridge and explicit reviewed alias refresh before the target profile exists.
+  Reconciliation now ignores invalid historic metric receipts as delta baselines;
+  raw append-only history remains untouched.
+- Combined native Apple Silicon Python 3.11 and 3.12 suites: 225 tests passed each;
+  Ruff, diff and workflow guard checks passed. Both static builds and offline
+  ranking-only rehearsal agree on 50 current cards, 9 archive pages, 65 unique
+  sitemap URLs, 695 eligible canonical profiles (not a complete market-scope
+  audit), 40 historical aliases and 3 separate numeric holds. All 744 raw profile
+  documents unchanged outside rank fields; 3,712 immutable source/history/event/
+  digest/ledger/cache/traffic files byte-identical. Reindex would update 706 rank
+  records plus index/universe/report; no economic event or freshness advance.
+- The patch alone does not deploy those metadata changes. Once separately
+  authorized, merge after exact-head checks, dispatch daily-refresh on main with
+  `lifecycle_reindex=true` and `lifecycle_reindex_base=<exact current main SHA>`.
+  This mode disables collection and commits only reviewed metadata after both
+  static builds pass. Then verify both public websites and repository data; the
+  ordinary refresh must still be observed succeeding. Previously installed
+  MCP v0.1.7 requires a subsequent approved upgraded release for its code to
+  honor lifecycle filtering. No source recollection, paid API, or deployment was
+  performed in the rehearsal.

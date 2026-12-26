@@ -21,6 +21,7 @@ from pathlib import Path
 import typer
 
 from .. import store
+from ..lifecycle import eligible
 from ..company_identity import canonical_alias_map, resolve_alias
 from ..claim_validation import rejection_reason
 from ..config import load_issuer_aliases, load_metrics, load_public_listings, metric_keys
@@ -29,6 +30,7 @@ from ..paths import data_dir
 from ..reconcile.confidence import base_confidence
 from ..reconcile.derive import derive_claims
 from ..reconcile.engine import reconcile
+from .history_repair import eligible_history_baseline
 from .publish import publish_company, write_digest_for
 from .score import select_universe
 
@@ -119,7 +121,8 @@ def _reconcile_company(meta: dict, claims: list[Claim], *, now: datetime, as_of:
             continue
         rv = reconcile(
             metric, cl, as_of=as_of, tau=md.tau, tolerance=md.cluster_tolerance,
-            unit=md.unit, previous=store.last_history(meta["id"], metric) if read_previous else None,
+            unit=md.unit, previous=eligible_history_baseline(meta["id"], metric, all_claims)
+            if read_previous else None,
             history_ref=f"history/{meta['id']}/{metric}.jsonl",
         )
         if rv:
@@ -217,7 +220,7 @@ def _finalize(pairs: list[tuple[Company, list[Claim]]], *, now: datetime, as_of:
             all_by_id[cid].listing = PublicListing.model_validate(listing)
     # Older seed claims must not overwrite a graduated company's archived profile.
     pairs = [(c, claims) for c, claims in pairs
-             if c.id not in all_by_id or all_by_id[c.id].listing is None]
+             if eligible(c) and (c.id not in all_by_id or eligible(all_by_id[c.id]))]
     for company, _ in pairs:
         if company.id in listings:
             company.listing = PublicListing.model_validate(listings[company.id])
@@ -293,6 +296,7 @@ def run(
     from .llm import get_provider
     from .sources import ADAPTERS
     from .transcribe import transcribe
+    from .runtime import OperationTimeout, bounded_call
 
     def _chunks(seq, n):
         for i in range(0, len(seq), n):
@@ -316,7 +320,7 @@ def run(
     llm = get_provider()
     keys = metric_keys()
     watchlist = load_watchlist()
-    redirects = store.issuer_redirects()
+    redirects = {**store.issuer_redirects(), **load_issuer_aliases()}
     available = {meta["id"] for meta in watchlist}
     # Skip historical aliases for ALL run modes, including explicit --ids; if a
     # reviewed target isn't in the watchlist, do not silently drop the only record.
@@ -341,6 +345,8 @@ def run(
     processed = 0
     extract_failures = 0
     gap_attempts = 0
+    timeouts = 0
+    attempted = []
     gap_state = gap_queue.load() if gap_fill else {}
     # A hosted runner kills a too-long job, and this loop only persists anything in
     # _finalize() at the very end — so an over-budget run used to throw away hours of
@@ -353,6 +359,10 @@ def run(
             typer.echo(f"! runtime budget ({max_runtime_minutes}m) reached — publishing "
                        f"{len(pairs)} of {len(watchlist)} companies; the rest refresh next run.")
             break
+        # A slow issuer cannot consume the remaining global budget.
+        company_deadline = min(deadline, time.monotonic() + 180) if deadline else None
+        attempted.append(meta["id"])
+        timed_out = False
         typer.echo(f"· {meta['id']}")
         company_stub = Company(id=meta["id"], name=meta["name"], last_updated=as_of,
                                aliases=meta.get("aliases", []), website=meta.get("domain"),
@@ -362,7 +372,13 @@ def run(
             if skip_podcasts and adapter.__name__.endswith("podcast_rss"):
                 continue
             try:
-                items.extend(adapter.fetch(company_stub))
+                items.extend(bounded_call(company_deadline, 30, adapter.fetch, company_stub))
+            except OperationTimeout as exc:
+                timed_out = True
+                timeouts += 1
+                typer.echo(f"  ! {meta['id']}/{adapter.__name__}: {exc}")
+                if time.monotonic() >= company_deadline:
+                    break
             except Exception as exc:  # noqa: BLE001
                 typer.echo(f"  ! {meta['id']}/{adapter.__name__}: {exc}")
         # Bound audio transcriptions per company (others fall back to show-notes text).
@@ -370,7 +386,12 @@ def run(
         text_items: list = []
         for it in items:
             if it.needs_transcription and it.audio_url and transcribe_budget > 0:
-                it = transcribe(it)
+                try:
+                    it = bounded_call(company_deadline, 45, transcribe, it)
+                except OperationTimeout as exc:
+                    timed_out = True
+                    timeouts += 1
+                    typer.echo(f"  ! {meta['id']}/transcription: {exc}")
                 transcribe_budget -= 1
             if it.text:
                 text_items.append(it)
@@ -384,17 +405,28 @@ def run(
         failed = False
         for chunk in _chunks(to_extract, 15):
             try:
-                extracted = extract_claims_batch(chunk, company_stub, llm=llm, metric_keys=keys, now=now,
-                                                  include_rejected=True)
+                extracted = bounded_call(company_deadline, 75, extract_claims_batch, chunk, company_stub,
+                                         llm=llm, metric_keys=keys, now=now, include_rejected=True)
                 new_claims.extend(extracted)
                 # Never mark a failed batch as processed with zero claims.
                 extract_cache.record(cache, meta["id"], chunk, extracted)
+            except OperationTimeout as exc:
+                timed_out = failed = True
+                timeouts += 1
+                extract_failures += 1
+                typer.echo(f"  ! extract {meta['id']}: {exc}")
+                break
             except Exception as exc:  # noqa: BLE001
                 failed = True
                 extract_failures += 1
                 typer.echo(f"  ! extract {meta['id']}: {str(exc)[:120]}")
             if extract_sleep > 0:
-                time.sleep(extract_sleep)
+                try:
+                    bounded_call(company_deadline, extract_sleep + 1, time.sleep, extract_sleep)
+                except OperationTimeout:
+                    timed_out = failed = True
+                    timeouts += 1
+                    break
         claims = reused + new_claims
         # Merge previously-stored claims so coverage never regresses when a source
         # ages out of its feed window (publish overwrites claims/<id>.json with this
@@ -406,15 +438,15 @@ def run(
         if not claims:
             continue
         company, all_claims = _reconcile_company(meta, claims, now=now, as_of=as_of)
-        if gap_fill and gap_attempts < max_gap_fills and (not deadline or time.monotonic() < deadline):
+        if gap_fill and not timed_out and gap_attempts < max_gap_fills and (not company_deadline or time.monotonic() < company_deadline):
             target = None
             try:
                 target = _gap_target(company, all_claims, as_of=as_of, gap_state=gap_state)
                 if target:
                     gap_attempts += 1
                     diagnostics = {}
-                    extra = _gap_fill(meta, company_stub, claims, metric=target,
-                                      llm=llm, keys=keys, cache=cache, now=now, diagnostics=diagnostics)
+                    extra = bounded_call(company_deadline, 60, _gap_fill, meta, company_stub, claims, metric=target,
+                                         llm=llm, keys=keys, cache=cache, now=now, diagnostics=diagnostics)
                     if extra:
                         claims += extra
                         company, all_claims = _reconcile_company(meta, claims, now=now, as_of=as_of)
@@ -423,6 +455,12 @@ def run(
                     gap_queue.record(gap_state, company.id, target, as_of,
                                      "verified" if usable else "no_verified_evidence", diagnostics=diagnostics)
                     gap_queue.save(gap_state)
+            except OperationTimeout as exc:
+                timeouts += 1
+                if target:
+                    gap_queue.record(gap_state, company.id, target, as_of, "attempt_failed")
+                    gap_queue.save(gap_state)
+                typer.echo(f"  ! gap-fill {meta['id']}/{target}: {exc}")
             except Exception as exc:  # noqa: BLE001 — gap-fill is best-effort
                 if target:
                     gap_queue.record(gap_state, company.id, target, as_of, "attempt_failed")
@@ -434,10 +472,10 @@ def run(
         # Reusing historical claims after an empty/failed source pass is not
         # evidence of freshness. Keep previous processing date for such profiles.
         previous = store.read_company(meta["id"])
-        if not text_items or failed:
+        if not text_items or failed or timed_out:
             if previous:
                 company.last_updated = previous.last_updated
-            elif failed:
+            elif failed or timed_out:
                 continue
             else:
                 # A profile can be reconstructed from already stored claims.
@@ -457,7 +495,13 @@ def run(
         status["last_nonempty_source_pass"] = {
             "date": as_of.isoformat(), "profiles_processed": processed}
     status["last_attempt"] = {"date": as_of.isoformat(), "profiles_processed": processed,
-                              "extraction_failures": extract_failures}
+                              "extraction_failures": extract_failures,
+                              "operation_timeouts": timeouts, "attempted_ids": attempted}
+    if max_runtime_minutes > 0 and not ids.strip():
+        # Persist scheduling attempts separately from factual freshness.
+        cursor = status.get("collection_attempts", {})
+        cursor.update({cid: now.isoformat() for cid in attempted})
+        status["collection_attempts"] = cursor
     store._write_json(status_path, status)
     typer.echo(f"Run complete: {len(pairs)} companies; {n_events} events; {cached_total} items from cache.")
     if not processed:

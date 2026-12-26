@@ -9,6 +9,7 @@ from __future__ import annotations
 
 import math
 
+from ..lifecycle import eligible, metric_held
 from ..company_identity import canonical_ranking
 from ..config import load_issuer_aliases, load_scoring
 from ..models import Company
@@ -19,7 +20,7 @@ def _signal(company: Company) -> float:
     m = company.metrics
     for key in ("valuation", "total_funding", "round_amount"):
         rv = m.get(key)
-        if rv and isinstance(rv.value, (int, float)) and rv.value > 0:
+        if not metric_held(company, key) and rv and isinstance(rv.value, (int, float)) and rv.value > 0:
             return math.log10(float(rv.value))
     return 0.0
 
@@ -37,7 +38,7 @@ def select_universe(
         c.universe_rank = None
         c.vc_attention_score = None
     issuers = canonical_ranking(companies, load_issuer_aliases(), previous_aliases)
-    scored = sorted((c for c in issuers if c.listing is None), key=_signal, reverse=True)
+    scored = sorted((c for c in issuers if eligible(c)), key=_signal, reverse=True)
     raw = [_signal(c) for c in scored]
     hi = max(raw) if raw else 0.0
     for rank, c in enumerate(scored, start=1):

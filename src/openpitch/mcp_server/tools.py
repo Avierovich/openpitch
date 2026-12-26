@@ -10,6 +10,7 @@ import re
 
 from .. import serving_gate as gate
 from .. import store
+from ..lifecycle import eligible, info as lifecycle_info, metric_held
 from ..company_identity import canonical_ranking, resolve_alias, source_domain
 from ..claim_validation import rejection_reason
 from ..config import load_issuer_aliases, load_metrics, metric_keys
@@ -50,6 +51,9 @@ def _headline(company, verdicts: dict | None = None) -> dict:
         rv = company.metrics.get(k)
         if not rv:
             continue
+        if metric_held(company, k):
+            out[k] = {"value": None, "status": "lifecycle_review", "reason": "Pending transaction; standalone valuation unverified"}
+            continue
         v = verdicts.get(k)
         if v and v.action == gate.WITHHOLD:
             out[k] = gate.cell(v, rv)
@@ -77,7 +81,7 @@ def _redirect(response: dict, asked: str, cid: str) -> dict:
 def list_companies(filter: str | None = None, segment: str = "all",
                    sort_by: str = "universe_rank", limit: int = 50) -> dict:
     aliases = load_issuer_aliases()
-    comps = [c for c in canonical_ranking(store.read_all_companies(), aliases, store.read_index_aliases()) if c.listing is None]
+    comps = [c for c in canonical_ranking(store.read_all_companies(), aliases, store.read_index_aliases()) if eligible(c)]
     if segment in ("global", "mena"):
         comps = [c for c in comps if (c.segment or "global") == segment]
     if filter:
@@ -121,6 +125,17 @@ def get_company(id: str, include_sources: bool = True) -> dict:
         out["company"]["website_status"] = "quarantined_malformed_domain"
     for m, v in _verdicts(c).items():
         out["company"]["metrics"][m] = gate.apply(out["company"]["metrics"][m], v)
+    if lifecycle := lifecycle_info(c):
+        out["company"]["lifecycle"] = lifecycle
+        for metric in c.metrics:
+            if metric_held(c, metric):
+                out["company"]["metrics"][metric] = {"value": None, "status": "lifecycle_review"}
+        if not eligible(c):
+            out["company"]["historical_metrics"] = out["company"].pop("metrics")
+            out["company"]["metrics"] = {}
+            out["company"]["in_universe"] = False
+            out["company"]["universe_rank"] = None
+            out["company"]["vc_attention_score"] = None
     if include_sources:
         out["sources"] = {m: _sources_for(id, m) for m in c.metrics}
     return _redirect(out, asked, id)
@@ -165,6 +180,17 @@ def get_metric(company_id: str, metric: str, with_history: bool = False) -> dict
                            "say a figure exists and why it was withheld, but do not state it "
                            f"as fact. Reason: {v.reason}")
         resp["next"] = f"get_provenance('{company_id}', '{metric}')"
+    if lifecycle := lifecycle_info(c):
+        resp["lifecycle"] = lifecycle
+        if metric_held(c, metric):
+            resp["status"] = "withheld"
+            resp["metric"] = {"metric": metric, "value": None, "status": "lifecycle_review"}
+            resp["message"] = "Pending acquisition; standalone private valuation not verified."
+        if not eligible(c):
+            resp["historical_metric"] = resp["metric"]
+            resp["metric"] = {"metric": metric, "value": None, "status": "historical"}
+            resp["status"] = "historical"
+            resp["message"] = "Issuer is outside the current private market; archived dated estimates only."
     if with_history:
         from ..pipeline.history_repair import served_history
         hist = served_history(company_id, metric)
@@ -212,6 +238,8 @@ def get_provenance(company_id: str, metric: str, follow_aliases: bool = True) ->
         for co in claims_out:
             if co["id"] in flag:
                 co["gate_flag"] = v.rule
+    if lifecycle := lifecycle_info(c):
+        resp["lifecycle"] = lifecycle
     return _redirect(resp, asked, company_id)
 
 
@@ -227,6 +255,10 @@ def compare_companies(ids: list[str], metrics: list[str]) -> dict:
         if not c:
             rows.append({"company_id": cid, "status": "not_found"})
             continue
+        if not eligible(c):
+            rows.append(_redirect({"company_id": cid, "name": c.name, "status": "historical",
+                                   "lifecycle": lifecycle_info(c), "metrics": {}}, asked, cid))
+            continue
         cells = {}
         verdicts = _verdicts(c)
         for m in metrics:
@@ -234,6 +266,8 @@ def compare_companies(ids: list[str], metrics: list[str]) -> dict:
             v = verdicts.get(m)
             if not rv:
                 cells[m] = None                      # None means no data, never "withheld"
+            elif metric_held(c, m):
+                cells[m] = {"value": None, "status": "lifecycle_review"}
             elif v and v.action == gate.WITHHOLD:
                 cells[m] = gate.cell(v, rv)
             else:
@@ -250,6 +284,14 @@ def _slim_event(e: dict) -> dict:
     URLs are one `get_provenance` call away on any specific company/metric."""
     slim = {k: v for k, v in e.items() if k not in ("sources", "schema_version")}
     slim["sources"] = [s.get("name") for s in (e.get("sources") or []) if s.get("name")]
+    from ..lifecycle import excluded, issuer_lifecycle
+    if lifecycle := issuer_lifecycle(e.get("company_id", "")):
+        slim["lifecycle"] = lifecycle
+        if excluded(lifecycle):
+            slim["status"] = "historical"
+        if (e.get("payload") or {}).get("metric") in lifecycle.get("withhold_metrics", ()):
+            slim["payload"] = {"metric": e["payload"]["metric"], "current": None, "previous": None}
+            slim["summary"] = "Archived valuation event under pending transaction review."
     return slim
 
 
@@ -297,6 +339,9 @@ def get_events(since: str | None = None, type: str | None = None,
                company_id: str | None = None, min_confidence: float = 0.0,
                limit: int = 50) -> dict:
     evs = store.read_events(since=since)
+    if not company_id:
+        from ..lifecycle import eligible_candidate
+        evs = [e for e in evs if eligible_candidate(e.get("company_id") or "")]
     if type:
         evs = [e for e in evs if e.get("type") == type]
     if company_id:
@@ -324,7 +369,9 @@ def what_moved(since: str | None = None, min_confidence: float = 0.0,
                include_contradictions: bool = True, limit: int = 50) -> dict:
     # "what moved" means recent: default to a 30-day window so the first call is bounded.
     effective_since = since or _default_since()
-    evs = store.read_events(since=effective_since)
+    from ..lifecycle import eligible_candidate
+    evs = [e for e in store.read_events(since=effective_since)
+           if eligible_candidate(e.get("company_id") or "")]
     evs = [e for e in evs if (e.get("confidence") or 0) >= min_confidence]
     if not include_contradictions:
         evs = [e for e in evs if e.get("type") != "contradiction_flagged"]
@@ -333,7 +380,7 @@ def what_moved(since: str | None = None, min_confidence: float = 0.0,
     uni = store.read_universe() or {}
     return {"status": "ok", "since": effective_since, "events": [_slim_event(e) for e in _gate_events(evs)],
             "total": total, "truncated": truncated,
-            "universe_entries": uni.get("entries", []), "universe_exits": uni.get("exits", [])}
+            "universe_entries": [cid for cid in uni.get("entries", []) if eligible_candidate(cid)], "universe_exits": uni.get("exits", [])}
 
 
 def search(query: str, limit: int = 25) -> dict:
@@ -346,7 +393,7 @@ def search(query: str, limit: int = 25) -> dict:
                         c.segment or "", *(c.aliases or []), *c.metrics.keys()]).lower()
         if (c.id == canonical if exact_alias else any(tok in hay for tok in q.split())):
             hits.append({"id": c.id, "name": c.name, "category": c.category,
-                         "subcategory": c.subcategory})
+                         "subcategory": c.subcategory, "lifecycle": lifecycle_info(c)})
     results, total, truncated = _cap(hits, limit)
     return {"status": "ok", "query": query, "results": results,
             "total": total, "truncated": truncated}

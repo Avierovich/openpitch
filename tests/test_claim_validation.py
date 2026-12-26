@@ -179,3 +179,41 @@ def test_customer_envelope_legacy_reader_and_gate():
     legacy_list["value"] = {"names": ["Apple", 2]}
     malformed = Claim.model_validate(legacy_list)
     assert rejection_reason(malformed) == "customer_names_not_evidenced"
+
+
+def test_reconciliation_never_uses_quarantined_history_baseline(tmp_path, monkeypatch):
+    from openpitch import store
+    from openpitch.models import EstimateType, ResolvedValue
+
+    monkeypatch.setenv("OPENPITCH_DATA_DIR", str(tmp_path / "data"))
+    raw = claims(
+        {"metric": "total_funding", "value": 67_500_000, "raw_text": "raised $67.5M in a Series B"},
+        {"metric": "total_funding", "value": 100_000_000, "raw_text": "total funding of $100M"},
+    )
+    bad, good = raw
+    bad = bad.model_copy(update={"source": bad.source.model_copy(update={"published_at": date(2025, 3, 26)})})
+    rv = ResolvedValue(metric="total_funding", value=67_500_000, as_of=date(2025, 3, 26),
+                       estimate_type=EstimateType.REPORTED, confidence=.5, supporting_claims=[bad.id])
+    store.write_claims("acme", [bad, good])
+    store.append_history("acme", "total_funding", rv)
+    history = store.read_history("acme", "total_funding")
+    company, _ = _reconcile_company({"id": "acme", "name": "Acme"}, [bad, good],
+                                    now=NOW, as_of=NOW.date())
+    assert company.metrics["total_funding"].value == 100_000_000
+    assert company.metrics["total_funding"].delta is None
+    assert store.read_history("acme", "total_funding") == history
+
+
+def test_eligible_history_uses_receipted_earlier_row(tmp_path, monkeypatch):
+    from openpitch import store
+    from openpitch.models import EstimateType, ResolvedValue
+    from openpitch.pipeline.history_repair import eligible_history_baseline
+
+    monkeypatch.setenv("OPENPITCH_DATA_DIR", str(tmp_path / "data"))
+    raw = claims({"metric": "total_funding", "value": 80_000_000, "raw_text": "total funding of $80M"})
+    for support, value in [([raw[0].id], 80_000_000), (["missing-receipt"], 67_500_000)]:
+        store.append_history("acme", "total_funding", ResolvedValue(
+            metric="total_funding", value=value, as_of=NOW.date(), estimate_type=EstimateType.REPORTED,
+            confidence=.5, supporting_claims=support))
+    previous = eligible_history_baseline("acme", "total_funding", raw)
+    assert previous is not None and previous.value == 80_000_000

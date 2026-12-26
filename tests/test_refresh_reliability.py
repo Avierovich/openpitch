@@ -82,3 +82,80 @@ def test_failed_extraction_never_poison_cache_or_advance_freshness(tmp_path, mon
         rendered = (tmp_path / "dist" / filename).read_text()
         assert "Last nonempty live source pass: 2026-12-17" in rendered
         assert "refreshed daily" not in rendered
+
+
+def test_operation_deadline_escapes_provider_retry_handler():
+    import time
+
+    from openpitch.pipeline.runtime import OperationTimeout, bounded_call
+
+    def slow_provider():
+        try:
+            time.sleep(3)
+        except Exception:
+            raise AssertionError("must not enter retry handler")
+
+    started = time.monotonic()
+    with pytest.raises(OperationTimeout):
+        bounded_call(started + 0.05, 10, slow_provider)
+    assert time.monotonic() - started < 1
+    # Timer is restored, and no stale signal can interrupt subsequent operations.
+    assert bounded_call(time.monotonic() + 1, 1, lambda: 42) == 42
+
+
+def test_timed_out_issuer_does_not_starve_next_pass(tmp_path, monkeypatch):
+    from openpitch import paths
+    from openpitch.pipeline import refresh_queue, runtime
+
+    monkeypatch.setenv("OPENPITCH_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("OPENPITCH_CONFIG_DIR", str(tmp_path))
+    monkeypatch.setattr(paths, "resolve_remote", lambda _: None)
+    watchlist = [{"id": "aaa", "name": "Aaa"}, {"id": "bbb", "name": "Bbb"}]
+    monkeypatch.setattr(config, "load_watchlist", lambda: watchlist)
+    monkeypatch.setattr(llm, "get_provider", lambda: llm.MockLLM({"claims": []}))
+    calls = []
+
+    class Adapter:
+        @staticmethod
+        def fetch(company):
+            calls.append(company.id)
+            return []
+
+    def timeout_call(deadline, limit, fn, *args, **kwargs):
+        if fn == Adapter.fetch:
+            calls.append(args[0].id)
+            raise runtime.OperationTimeout("fixture timeout")
+        return fn(*args, **kwargs)
+
+    monkeypatch.setattr(sources, "ADAPTERS", [Adapter])
+    monkeypatch.setattr(runtime, "bounded_call", timeout_call)
+    initial = date(2026, 12, 17)
+    store.write_company(Company(id="aaa", name="Aaa", last_updated=initial))
+    store.write_company(Company(id="bbb", name="Bbb", last_updated=initial))
+    status = tmp_path / "refresh-status.json"
+    status.write_text(json.dumps({"last_nonempty_source_pass": {
+        "date": initial.isoformat(), "profiles_processed": 1}}))
+    result = CliRunner().invoke(app, ["run", "--max-runtime-minutes", "1", "--companies", "1", "--no-gap-fill"])
+    assert result.exit_code == 0, result.output
+    assert calls == ["aaa"]
+    assert store.read_company("aaa").last_updated == initial
+    result_status = json.loads(status.read_text())
+    assert result_status["last_attempt"]["operation_timeouts"] == 1
+    assert result_status["last_nonempty_source_pass"]["date"] == initial.isoformat()
+    assert extract_cache.load() == {}
+    order = refresh_queue.refresh_order(watchlist, as_of=date.today(), load_company=store.read_company)
+    assert [m["id"] for m in order] == ["bbb", "aaa"]
+
+
+def test_local_refresh_never_fetches_missing_data(tmp_path, monkeypatch):
+    from openpitch import paths
+
+    monkeypatch.setenv("OPENPITCH_LOCAL_ONLY", "1")
+    monkeypatch.setenv("OPENPITCH_DATA_DIR", str(tmp_path))
+    monkeypatch.setenv("OPENPITCH_CACHE", str(tmp_path / "remote-cache"))
+    # Even a stale remote cached copy must not leak into a checked-out refresh.
+    cached = paths.cache_root() / "data" / "claims" / "new.json"
+    cached.parent.mkdir(parents=True)
+    cached.write_text("not local data")
+    assert paths.resolve_remote("data/claims/new.json") is None
+    assert store.read_claims("new") == []

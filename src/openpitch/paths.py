@@ -27,6 +27,10 @@ def resolve_remote(relpath: str) -> Path | None:
     cached local Path, or None if unavailable. Falls back to a stale cache on
     network failure (better than nothing).
     """
+    # A checked-out refresh is authoritative as a coherent snapshot. Missing
+    # claims/history are legitimate and must not initiate hundreds of raw reads.
+    if os.environ.get("OPENPITCH_LOCAL_ONLY") == "1":
+        return None
     ttl = int(os.environ.get("OPENPITCH_CACHE_TTL", "3600"))
     cache = cache_root() / relpath
     if cache.exists() and (time.time() - cache.stat().st_mtime) < ttl:

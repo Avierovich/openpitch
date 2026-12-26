@@ -15,6 +15,7 @@ from datetime import date
 from .. import serving_gate as gate
 from ..claim_validation import rejection_reason
 from .. import store
+from ..lifecycle import eligible, eligible_candidate, info as lifecycle_info, metric_held
 from ..company_identity import source_domain, canonical_alias_map, company_host
 from ..config import load_issuer_aliases, load_metrics, load_scoring, load_watchlist
 from ..paths import REPO_ROOT, data_dir
@@ -232,13 +233,13 @@ def _metric_number(c, metric: str, verdicts: dict | None = None) -> float:
     """Numeric value for sorting and aggregation; 0 when absent or withheld, so a
     withheld figure can neither reorder the page nor inflate the market map."""
     rv = c.metrics.get(metric)
-    if verdicts and gate.withheld(verdicts, metric):
+    if metric_held(c, metric) or (verdicts and gate.withheld(verdicts, metric)):
         return 0.0
     return float(rv.value) if rv and isinstance(rv.value, (int, float)) else 0.0
 
 
 def _coverage(c, verdicts=None) -> int:
-    return sum(not gate.withheld(verdicts or {}, metric) for metric in c.metrics)
+    return sum(not metric_held(c, metric) and not gate.withheld(verdicts or {}, metric) for metric in c.metrics)
 
 
 def _card_attrs(*, rank: int, name: str, category: str | None, subcategory: str | None = None,
@@ -277,7 +278,9 @@ def _company_card(c, display_rank: int | None = None, verdicts: dict | None = No
     for m, rv in c.metrics.items():
         v = verdicts.get(m)
         warn = ' <span class="warn" title="public-source discrepancy">⚑</span>' if rv.contradiction else ""
-        if gate.withheld(verdicts, m):
+        if metric_held(c, m):
+            body = '<span class="wh">No verified standalone valuation</span> · pending transaction'
+        elif gate.withheld(verdicts, m):
             body = _gated_html(v, "")
         else:
             val = _display_value(rv)
@@ -392,19 +395,23 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
                     if url.startswith(("http://", "https://")) else sname)
             reason = rejection_reason(cl)
             label = f' <strong>Quarantined ({escape(reason)})</strong>' if reason else ""
-            quote = "" if reason or gate.withheld(verdicts, m) else f' — "{escape(cl.raw_text)}"'
+            quote = "" if reason or metric_held(c, m) or gate.withheld(verdicts, m) else f' — "{escape(cl.raw_text)}"'
             srcs += f'<div class="src">↳ {link} · {cl.source.type.value} · {cl.source.published_at or "n.d."}{label}{quote}</div>'
         warn = ' <span class="warn">⚑ public-source discrepancy</span>' if rv.contradiction else ""
-        if gate.withheld(verdicts, m):
+        if metric_held(c, m):
+            body = '<span class="wh">No verified standalone valuation</span> · pending transaction'
+        elif gate.withheld(verdicts, m):
             # No figure, range or sparkline; the sources stay as the audit trail.
             body = _gated_html(v, "") + f' <span class="conf">{escape(v.reason)}</span>'
         else:
             val = _display_value(rv)
             body = _gated_html(v, f'{val}{_status_html(rv)} <span class="conf">[{rv.estimate_type.value} · conf {rv.confidence}]</span>'
                                   f'{_year_badge(rv.as_of)}{_range_bar(rv)}{_sparkline(c.id, m)}')
-            if c.listing is None and isinstance(rv.value, (int, float)) and by_metric.get(m):
+            if eligible(c) and isinstance(rv.value, (int, float)) and by_metric.get(m):
                 facts.append((m, _metric_label(m), _summary_value(rv),
                               _summary_evidence(rv, by_metric[m])))
+        if not eligible(c):
+            body = f'<span class="conf">Archived source estimate · {rv.as_of}</span> {body}'
         blocks += (f'<div class="card"><div class="m"><span class="k">{_metric_label(m)}{warn}</span>'
                    f'<span class="v">{body}</span></div>{srcs}</div>')
     for m in sorted(c.quarantined_claims):
@@ -429,6 +436,23 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
         f' · rank {_display_rank(rank or 0)} · VC-attention {c.vc_attention_score}'
     )
     archive = ""
+    lifecycle = lifecycle_info(c)
+    if lifecycle:
+        label = (("Public · " + lifecycle.get("exchange", "") + ": " + lifecycle.get("ticker", ""))
+                 if lifecycle["event_type"] == "listing" else lifecycle.get("event_type", "review_required").replace("_", " ").title())
+        if lifecycle.get("effective_date"):
+            label += " · Effective " + lifecycle["effective_date"]
+        elif lifecycle["state"] == "closed":
+            label += " · Exact effective date unverified"
+        receipts = " · ".join(f'<a href="{escape(url, quote=True)}">Lifecycle source</a>' for url in lifecycle["sources"])
+        notice = f'<p>{escape(lifecycle["finding"])} · {receipts}</p>'
+        if c.listing is None and not eligible(c):
+            classification = escape(label)
+            archive = ('<h2>Historical private-company data</h2>'
+                       '<p>Archived figures below are dated source estimates, not current equity value or market cap.</p>'
+                       + notice)
+        elif eligible(c):
+            archive = notice
     if c.listing is not None:
         listing = c.listing
         classification = (
@@ -446,7 +470,7 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
     # Declarative lead sentence: GEO engines extract sourced, stated facts more reliably
     # than they parse tables, so one plain sentence carries the numbers up top.
     name = escape(c.name)
-    if c.listing:
+    if not eligible(c):
         lead = ""
         meta_desc = f"{c.name}: historical private-company data, not market cap."
     elif facts:
@@ -484,11 +508,11 @@ def _company_page(c, display_rank: int | None = None, verdicts: dict | None = No
 
     canonical = _page_url(f"company/{c.id}.html")
     return _html(
-        (f"{c.name} historical company data — OpenPitch" if c.listing else
+        (f"{c.name} historical company data — OpenPitch" if not eligible(c) else
          f"{c.name} valuation, ARR & funding — OpenPitch"),
         f'<a href="../index.html">← all companies</a><h1>{name}</h1>'
         f'<p class="sub">{classification}</p>'
-        f'{archive if c.listing else lead}'
+        f'{archive}{lead}'
         f'<div class="grid">{blocks}</div>{_DISCLAIMER}',
         head=ld, description=meta_desc, canonical=canonical,
     )
@@ -708,14 +732,14 @@ def _llms_full_txt(quality, display_companies, verdicts) -> str:
     figures, so an answer engine can cite numbers without crawling every page."""
     lines = []
     for rank, c in display_companies:
-        if c.listing is not None:
+        if not eligible(c):
             continue  # Historical private figures are not current public-company metrics.
         vd = verdicts.get(c.id, {})
         claims = store.read_claims(c.id)
         cells = []
         for m, lbl in (("valuation", "valuation"), ("arr", "ARR"), ("total_funding", "funding")):
             rv = c.metrics.get(m)
-            if rv and isinstance(rv.value, (int, float)) and not gate.withheld(vd, m):
+            if rv and not metric_held(c, m) and isinstance(rv.value, (int, float)) and not gate.withheld(vd, m):
                 cells.append(f"{lbl} {_summary_value(rv)} ({_summary_evidence(rv, claims)})")
         if cells:
             lines.append(f"- #{rank} {c.name} ({c.category or 'ai'}): " + "; ".join(cells))
@@ -818,7 +842,7 @@ def build() -> str:
     redirects = canonical_alias_map(companies_raw, aliases, store.read_index_aliases())
     issuers = [c for c in companies_raw if c.id not in redirects]
     companies = sorted(
-        (c for c in issuers if c.listing is None),
+        (c for c in issuers if eligible(c)),
         key=lambda c: (-_metric_number(c, "valuation", verdicts.get(c.id)), c.universe_rank or 1e9, c.name),
     )
     universe_size = int(load_scoring().get("universe_size", 50))
@@ -831,6 +855,8 @@ def build() -> str:
         if next_rank > universe_size:
             break
         host = company_host(meta.get("domain"))
+        if not eligible_candidate(meta["id"], meta.get("domain")):
+            continue
         if meta["id"] in sourced_ids or meta["id"] in aliases or meta["id"] in redirects or host in seen_hosts:
             continue
         if host:
@@ -882,13 +908,13 @@ def build() -> str:
     for rank, c in display_companies:
         store.atomic_write_text(DIST / "company" / f"{c.id}.html", _company_page(c, rank, verdicts.get(c.id)))
     for c in issuers:
-        if c.listing is not None:
+        if not eligible(c):
             store.atomic_write_text(DIST / "company" / f"{c.id}.html",
                                     _company_page(c, verdicts=verdicts.get(c.id)))
     # Preserve previously shared URLs for retired aliases, but never index two copies.
     # The raw historical pages and claims are not deleted from the data store.
     published = {c.id for _, c in display_companies} | {
-        c.id for c in issuers if c.listing is not None
+        c.id for c in issuers if not eligible(c)
     }
     for alias, cid in redirects.items():
         if cid in published:
@@ -910,7 +936,7 @@ def build() -> str:
     store.atomic_write_text(DIST / "llms-full.txt", _llms_full_txt(quality, display_companies, verdicts))
     store.atomic_write_text(DIST / "robots.txt", _ROBOTS)
     store.atomic_write_text(DIST / "sitemap.xml",
-                            _sitemap([c.id for _, c in display_companies], extra=[p for p, _ in compare]))
+                            _sitemap(sorted(published), extra=[p for p, _ in compare]))
     quality_page = render_html(quality).replace(
         "</head>", f'<link rel="canonical" href="{_page_url("quality.html")}">\n</head>', 1
     )

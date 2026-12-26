@@ -1,0 +1,40 @@
+# Public aggregate observations only; independent of the prolonged collection job.
+name: analytics-snapshot
+on:
+  schedule:
+    - cron: "15 4 * * *"
+  workflow_dispatch:
+
+# Coordinate pushes with the regular refresh.
+concurrency:
+  group: daily-refresh
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  snapshot:
+    if: github.ref == 'refs/heads/main' && github.repository == 'Avierovich/openpitch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Collect daily aggregates
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OPENPITCH_TRAFFIC_TOKEN: ${{ secrets.OPENPITCH_TRAFFIC_TOKEN }}
+          OPENPITCH_CF_ACCOUNT_ANALYTICS_TOKEN: ${{ secrets.OPENPITCH_CF_ACCOUNT_ANALYTICS_TOKEN }}
+          OPENPITCH_CF_ZONE_ANALYTICS_TOKEN: ${{ secrets.OPENPITCH_CF_ZONE_ANALYTICS_TOKEN }}
+          OPENPITCH_CF_ACCOUNT_ID: ${{ vars.OPENPITCH_CF_ACCOUNT_ID }}
+          OPENPITCH_CF_ZONE_ID: ${{ vars.OPENPITCH_CF_ZONE_ID }}
+          OPENPITCH_CF_RUM_SITE_TAG: ${{ vars.OPENPITCH_CF_RUM_SITE_TAG }}
+        run: python3 scripts/snapshot_analytics.py
+      - name: Commit aggregate snapshots
+        run: |
+          git config user.name "openpitch-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add -- data/traffic/*.jsonl
+          git diff --cached --quiet || git commit -m "data: daily aggregate analytics"
+          git pull --rebase origin main
+          git push origin HEAD:main

@@ -34,7 +34,7 @@ def test_typed_claims_are_reconciled_not_numeric():
                                           now=NOW, as_of=NOW.date(), read_previous=False)
     assert len(archived) == 4
     assert company.metrics["latest_round"].value == "Series B"
-    assert company.metrics["notable_customers"].value == ["Apple", "Google"]
+    assert company.metrics["notable_customers"].value == {"names": ["Apple", "Google"]}
     assert company.quarantined_claims == {"latest_round": 1, "notable_customers": 1}
 
 
@@ -77,7 +77,7 @@ def test_batch_typed_extraction():
         {"item_index": 0, "metric": "notable_customers", "customer_names": ["Apple"],
          "raw_text": "clients include Apple"},
     ]}), metric_keys=["latest_round", "notable_customers"], now=NOW)
-    assert [cl.value for cl in result] == ["Series B", ["Apple"]]
+    assert [cl.value for cl in result] == ["Series B", {"names": ["Apple"]}]
 
 
 def test_multi_amount_scope_binding_and_foreign_currency():
@@ -151,3 +151,31 @@ def test_projection_does_not_write_source_database(tmp_path, monkeypatch):
     after = {p: p.read_bytes() for p in data_dir.rglob("*") if p.is_file()}
     assert before == after
     assert "original_receipts_sha256" in (destination / "evidence/acme.json").read_text()
+
+
+def test_customer_envelope_legacy_reader_and_gate():
+    from pydantic import BaseModel
+    from openpitch import serving_gate as gate
+    from openpitch.pipeline.dashboard import _display_value
+
+    # PyPI v0.1.7's value union: it cannot parse a top-level array.
+    class LegacyValue(BaseModel):
+        value: float | str | dict | None = None
+
+    raw = claims({"metric": "notable_customers", "customer_names": ["Apple", "Google"],
+                  "raw_text": "Acme customers include Apple and Google"})
+    company, archived = _reconcile_company({"id": "acme", "name": "Acme"}, raw,
+                                          now=NOW, as_of=NOW.date(), read_previous=False)
+    rv = company.metrics["notable_customers"]
+    envelope = {"names": ["Apple", "Google"]}
+    assert LegacyValue.model_validate_json(rv.model_dump_json()).value == envelope
+    assert LegacyValue.model_validate_json(raw[0].model_dump_json()).value == envelope
+    assert _display_value(rv) == "Apple, Google"
+    assert not gate.withheld(gate.assess(company, archived), "notable_customers")
+    legacy_list = raw[0].model_dump()
+    legacy_list["value"] = ["Apple", "Google"]
+    from openpitch.models import Claim
+    assert Claim.model_validate(legacy_list).value == envelope
+    legacy_list["value"] = {"names": ["Apple", 2]}
+    malformed = Claim.model_validate(legacy_list)
+    assert rejection_reason(malformed) == "customer_names_not_evidenced"

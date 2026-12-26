@@ -175,7 +175,7 @@ def _typed_value(rc: dict):
     if metric == "latest_round" and rc.get("round_stage") is not None:
         return rc["round_stage"]
     if metric == "notable_customers" and rc.get("customer_names") is not None:
-        return rc["customer_names"]
+        return {"names": rc["customer_names"]}
     value = rc.get("value")
     # Keep bad data as an auditable null candidate rather than allow Pydantic
     # to coerce a boolean or crash the entire extraction batch.

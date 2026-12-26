@@ -16,7 +16,7 @@ from datetime import date, datetime
 from enum import Enum
 from typing import Literal
 
-from pydantic import BaseModel, Field, HttpUrl
+from pydantic import BaseModel, Field, HttpUrl, field_validator, ValidationInfo
 
 SCHEMA_VERSION = "1.0"
 
@@ -86,11 +86,32 @@ class Derivation(BaseModel):
     inputs: list[str] = Field(default_factory=list)   # input claim ids
 
 
+def named_customers(value) -> list[str] | None:
+    """A precise envelope keeps older 0.1.7 MCP clients able to parse the data."""
+    if not isinstance(value, dict) or set(value) != {"names"}:
+        return None
+    names = value["names"]
+    if (not isinstance(names, list) or not 1 <= len(names) <= 20
+            or any(not isinstance(n, str) or not n.strip() or len(n) > 100 for n in names)):
+        return None
+    return names
+
+
+def _legacy_readable_value(value, info: ValidationInfo):
+    # Even imported or cached pre-release list payloads are converted at load time.
+    # Wrong metric list shapes remain auditable dicts and fail validation, not a
+    # parser-level crash in old readers.
+    if isinstance(value, list):
+        return {"names" if info.data.get("metric") == "notable_customers" else "invalid_list": value}
+    return value
+
+
 class Claim(BaseModel):
     id: str
     company_id: str
     metric: str
-    value: float | str | dict | list[str] | None = None
+    value: float | str | dict | None = None
+    _normalize_value = field_validator("value", mode="before")(_legacy_readable_value)
     unit: str | None = None
     raw_text: str
     qualifiers: list[str] = Field(default_factory=list)   # run_rate, rounded, ...
@@ -118,7 +139,8 @@ class Delta(BaseModel):
 
 class ResolvedValue(BaseModel):
     metric: str
-    value: float | str | dict | list[str] | None = None
+    value: float | str | dict | None = None
+    _normalize_value = field_validator("value", mode="before")(_legacy_readable_value)
     unit: str | None = None
     range: Range | None = None
     as_of: date

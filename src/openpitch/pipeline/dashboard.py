@@ -262,9 +262,10 @@ def _display_value(rv) -> str:
         return _money(rv.value)
     if isinstance(rv.value, (int, float)):
         return f"{rv.value:,.0f}"
-    if isinstance(rv.value, list):
-        return escape(", ".join(str(n) for n in rv.value))
     if isinstance(rv.value, dict):
+        from ..models import named_customers
+        if names := named_customers(rv.value):
+            return escape(", ".join(names))
         return escape(str(rv.value.get("stage", rv.value)))
     return escape(str(rv.value))
 

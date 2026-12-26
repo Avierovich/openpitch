@@ -240,7 +240,7 @@ def _reconcile_structured(metric: str, claims: list[Claim], *, as_of: date, tau:
         if unit == "object":
             stage = c.value.get("stage") if isinstance(c.value, dict) else c.value
             return stage.strip()
-        return list(dict.fromkeys(n.strip() for n in c.value))
+        return {"names": list(dict.fromkeys(n.strip() for n in c.value["names"]))}
 
     # Latest round stage is a sequential observation. Select by actual source date
     # first, then confidence. A customer list is also a dated snapshot; no union of
@@ -250,7 +250,7 @@ def _reconcile_structured(metric: str, claims: list[Claim], *, as_of: date, tau:
     if isinstance(v, str):
         same = lambda c: value(c).casefold() == v.casefold()  # noqa: E731
     else:
-        same = lambda c: {n.casefold() for n in value(c)} == {n.casefold() for n in v}  # noqa: E731
+        same = lambda c: {n.casefold() for n in value(c)["names"]} == {n.casefold() for n in v["names"]}  # noqa: E731
     # Do not count repeated observations from the same publisher as independent.
     by_source = {}
     for c in valid:

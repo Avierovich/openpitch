@@ -517,6 +517,15 @@ def rehearse_migration(destination: Path, pilot: Path | None = typer.Option(None
 
 
 @app.command()
+def quality_repair(expected_base: str = typer.Option(..., "--expected-base"),
+                   pilot: Path = typer.Option(..., "--pilot")) -> None:
+    """Validate and stage approved copy-only migration at exact checkout base."""
+    from .quality_release import apply
+
+    typer.echo(json.dumps(apply(expected_base, pilot), indent=2, sort_keys=True))
+
+
+@app.command()
 def discover() -> None:
     """Find AI startups (funding news + per-sector knowledge backfill) and add new ones to
     config/discovered.yaml (needs LLM key)."""

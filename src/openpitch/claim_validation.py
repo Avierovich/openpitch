@@ -10,7 +10,7 @@ import re
 
 from .config import load_metrics
 from .funding_semantics import funding_mislabel
-from .models import Claim
+from .models import Claim, named_customers
 from .serving_gate import _cfg, _close, _quotes, _split_unit, _USD_AMOUNT
 
 _ROUND_STAGE = re.compile(r"\b(?:pre[- ]?seed|seed|series\s+[a-z](?:\d+)?|"
@@ -64,9 +64,8 @@ def rejection_reason(claim: Claim) -> str | None:
             return "unsupported_round_object"
         return None
     if unit == "list":
-        if (not isinstance(value, list) or not value or len(value) > 20
-                or any(not isinstance(n, str) or not n.strip() or len(n) > 100
-                       or n.casefold() not in text.casefold() for n in value)):
+        names = named_customers(value)
+        if not names or any(n.casefold() not in text.casefold() for n in names):
             return "customer_names_not_evidenced"
         # A name appearing in text is not enough. Require customer/contract context.
         if not re.search(r"\b(?:customers?|clients?|uses?|using|deployed|contract(?:ed|s)?|"

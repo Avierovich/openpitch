@@ -16,7 +16,7 @@ from ..models import Claim
 from ..paths import data_dir
 
 # Invalidate old payloads, including empty extractions, without deleting raw receipts.
-EXTRACTION_VERSION = "v3-typed-claims"
+EXTRACTION_VERSION = "v4-legacy-readable-claims"
 
 
 def _path():

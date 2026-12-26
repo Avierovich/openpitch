@@ -234,3 +234,41 @@ metadata date; it is **not counted** in final yield. Final verified live yield i
 1 of 3 issuers, one new candidate receipt (already seen in the reviewed pilot),
 versus zero in the earlier RSS-only test. No production writes, user keys,
 paid API calls, or deployment. The 45/50 completeness target remains unmet.
+
+## Controlled release gate
+
+Manual daily-refresh dispatch now accepts `quality_repair=true` and
+`quality_repair_base=<exact approved main checkout SHA>`, mutually exclusive
+with publish_only. The repair path clears collection credentials and skips
+discovery, classification, and live collection. It validates a separate copy
+before syncing only company/claim/funding-ledger JSON and the named quality
+reports. Existing index, universe and all profile metadata (including rank,
+attention score and processing date) remain preserved byte-for-byte or
+field-for-field; gate-ranked top50 calculations remain diagnostic. The input
+checkout SHA and data fingerprint must agree; the workflow rechecks main
+before committing. It builds both Pages artifacts before committing; a failed
+quality-repair build or upload prevents deploy. No history/events/digest/cache
+archive files are modified. Repeating against the identical validated output
+fingerprint and pilot manifest is an idempotent no-op.
+
+Approval gates: current canonical private corpus exactly 703; no failures;
+source/archive/rank preservation and receipt prefix intact; full snapshot ≥1112
+usable fields, ≥106 profiles with three independent families, ≤3 held fields;
+both fixed and refreshed gate-ranked top50 ≥36 profiles with three independent
+families, ≥186 usable fields, ≤2 held fields. Any deviation below these minimums
+blocks release rather than silently changing the approved data. This is a
+minimum release-regression threshold, not the long-term 45/50 objective.
+
+Compatibility: a notable-customer snapshot is serialized as
+`{"names":["Example"]}`, not a top-level array. The legacy 0.1.7 client can parse
+the envelope with its original numeric/string/dict/null union (older code may
+withhold the unfamiliar structured field, but will not fail the profile read).
+The current extraction cache is versioned; current reconciliation validates
+the exact names and UI renders the names list. The controlled migration checks
+every company/claim value for prohibited top-level arrays.
+
+Actual staged release on a separate copy passed all thresholds, preserved every
+source/archive byte and metadata field, and reproduced the same output fingerprint
+on a second run with the no-op guard. Both GitHub Pages and Cloudflare builds
+generated 65 company pages. No production mutation or deploy was performed by
+the rehearsal.

@@ -1,57 +1,57 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "athena",
+  "name": "Athena",
+  "aliases": [],
+  "website": "athenalegal.ai",
+  "category": "vertical-app",
+  "subcategory": "legal",
+  "specialty": "Legal intelligence and analysis platform",
+  "summary": "Athena develops AI assistant tools tailored for legal research, contract analysis, and case document review.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-11-13",
+  "vc_attention_score": 52.9,
+  "universe_rank": 511,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-11-02",
-      "confidence": 0.509,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/athena/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 2500000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-11-02",
+      "estimate_type": "reported",
+      "confidence": 0.509,
       "supporting_claims": [
         "clm_5083a23a49"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 2500000.0
-    },
-    "subscribers": {
-      "as_of": "2026-11-02",
-      "confidence": 0.488,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/athena/subscribers.jsonl",
+      "history_ref": "history/athena/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "subscribers": {
       "metric": "subscribers",
+      "value": 22.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-11-02",
+      "estimate_type": "reported",
+      "confidence": 0.488,
       "supporting_claims": [
         "clm_4473d30967"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/athena/subscribers.jsonl",
       "unconfirmed": false,
-      "unit": "count",
-      "value": 22.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Athena",
   "quarantined_claims": {
     "latest_round": 4,
     "total_funding": 5
   },
-  "segment": "global",
-  "specialty": "Legal intelligence and analysis platform",
-  "subcategory": "legal",
-  "summary": "Athena develops AI assistant tools tailored for legal research, contract analysis, and case document review.",
-  "universe_rank": 511,
-  "vc_attention_score": 52.9,
-  "website": "athenalegal.ai"
+  "last_updated": "2026-11-13"
 }

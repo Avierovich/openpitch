@@ -1,77 +1,77 @@
 {
-  "aliases": [],
-  "category": "enterprise-ai",
   "id": "intercom",
+  "name": "Intercom",
+  "aliases": [],
+  "website": "intercom.com",
+  "category": "enterprise-ai",
+  "subcategory": "support",
+  "specialty": "AI-powered customer communication and support platform",
+  "summary": "Intercom provides a customer communications platform that uses AI chatbots and messaging tools to engage users and provide support. It aims to improve customer relationships and automate customer service interactions.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-26",
+  "vc_attention_score": 75.3,
+  "universe_rank": 187,
   "metrics": {
     "arr": {
-      "as_of": "2026-05-29",
-      "confidence": 0.138,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/intercom/arr.jsonl",
       "metric": "arr",
+      "value": 60000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-05-29",
+      "estimate_type": "reported",
+      "confidence": 0.138,
       "supporting_claims": [
         "clm_2ebefa739b"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 60000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-05-29",
-      "confidence": 0.048,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/intercom/revenue_multiple.jsonl",
+      "history_ref": "history/intercom/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 21.67,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-05-29",
+      "estimate_type": "reported",
+      "confidence": 0.048,
       "supporting_claims": [
         "drv_e241d1cc52"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 21.67
-    },
-    "valuation": {
-      "as_of": "2018-03-27",
-      "confidence": 0.0,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/intercom/valuation.jsonl",
+      "history_ref": "history/intercom/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1258318119.59,
+      "unit": "USD",
       "range": null,
+      "as_of": "2018-03-27",
+      "estimate_type": "consensus",
+      "confidence": 0.0,
       "supporting_claims": [
         "clm_12820ba507",
         "clm_a54f17ab5e",
         "clm_8b563971da"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/intercom/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1258318119.59
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Intercom",
   "quarantined_claims": {
     "notable_customers": 1,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "AI-powered customer communication and support platform",
-  "subcategory": "support",
-  "summary": "Intercom provides a customer communications platform that uses AI chatbots and messaging tools to engage users and provide support. It aims to improve customer relationships and automate customer service interactions.",
-  "universe_rank": 187,
-  "vc_attention_score": 75.3,
-  "website": "intercom.com"
+  "last_updated": "2026-09-26"
 }

@@ -1,58 +1,62 @@
 {
-  "aliases": [],
-  "category": "robotics",
   "id": "figure",
+  "name": "Figure AI",
+  "aliases": [],
+  "website": "figure.ai",
+  "category": "robotics",
+  "subcategory": "humanoid",
+  "specialty": "AI humanoid robots",
+  "summary": "Figure is a company that uses AI to develop humanoid robots and robotic systems.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 87.6,
+  "universe_rank": 9,
   "metrics": {
     "revenue_multiple": {
-      "as_of": "2025-02-14",
-      "confidence": 0.001,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/figure/revenue_multiple.jsonl",
       "metric": "revenue_multiple",
+      "value": 15.0,
+      "unit": "x",
       "range": null,
+      "as_of": "2025-02-14",
+      "estimate_type": "reported",
+      "confidence": 0.001,
       "supporting_claims": [
         "clm_b3ceb86d88"
       ],
-      "unconfirmed": true,
-      "unit": "x",
-      "value": 15.0
-    },
-    "round_amount": {
-      "as_of": "2026-03-27",
-      "confidence": 0.23,
-      "confirmed_as_of": "2026-05-21",
-      "confirmed_value": 700000000.0,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/figure/round_amount.jsonl",
+      "history_ref": "history/figure/revenue_multiple.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-03-27",
+      "estimate_type": "consensus",
+      "confidence": 0.23,
       "supporting_claims": [
         "clm_b901a06374",
         "clm_830ad3ebc6"
       ],
-      "unconfirmed": true,
-      "unit": "USD",
-      "value": 1000000000.0
-    },
-    "valuation": {
-      "as_of": "2026-07-31",
-      "confidence": 0.846,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/figure/valuation.jsonl",
+      "history_ref": "history/figure/round_amount.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": 700000000.0,
+      "confirmed_as_of": "2026-05-21"
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 39064522382.54,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-07-31",
+      "estimate_type": "consensus",
+      "confidence": 0.846,
       "supporting_claims": [
         "clm_bd4cd2e26e",
         "clm_f1658d437b",
@@ -72,12 +76,14 @@
         "clm_d5c7fed60c",
         "clm_0a03ec170a"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/figure/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 39064522382.54
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Figure AI",
   "quarantined_claims": {
     "arr": 1,
     "headcount": 1,
@@ -85,11 +91,5 @@
     "latest_round": 1,
     "total_funding": 8
   },
-  "segment": "global",
-  "specialty": "AI humanoid robots",
-  "subcategory": "humanoid",
-  "summary": "Figure is a company that uses AI to develop humanoid robots and robotic systems.",
-  "universe_rank": 9,
-  "vc_attention_score": 87.6,
-  "website": "figure.ai"
+  "last_updated": "2026-12-24"
 }

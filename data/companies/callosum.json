@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "callosum",
+  "name": "Callosum",
+  "aliases": [],
+  "website": "callosum.ai",
+  "category": "ai-infra",
+  "subcategory": "orchestration",
+  "specialty": "AI compute orchestration and model infrastructure",
+  "summary": "Callosum develops infrastructure solutions designed to orchestrate and optimize compute workloads for complex AI models.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-23",
+  "vc_attention_score": 66.2,
+  "universe_rank": 309,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-08-21",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/callosum/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": {
-        "high": 100000000.0,
-        "low": 100000000.0
+        "low": 100000000.0,
+        "high": 100000000.0
       },
+      "as_of": "2026-08-21",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_493b5c77c0",
         "clm_d869c6b5fa",
@@ -33,20 +37,16 @@
         "clm_6e59465f06",
         "clm_6b03ffee34"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/callosum/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Callosum",
   "quarantined_claims": {
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "AI compute orchestration and model infrastructure",
-  "subcategory": "orchestration",
-  "summary": "Callosum develops infrastructure solutions designed to orchestrate and optimize compute workloads for complex AI models.",
-  "universe_rank": 309,
-  "vc_attention_score": 66.2,
-  "website": "callosum.ai"
+  "last_updated": "2026-08-23"
 }

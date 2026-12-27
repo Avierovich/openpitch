@@ -1,76 +1,76 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "appzen",
+  "name": "AppZen",
+  "aliases": [],
+  "website": "appzen.com",
+  "category": "vertical-app",
+  "subcategory": "accounting",
+  "specialty": "AI spend audit and finance automation",
+  "summary": "AppZen delivers AI software that automatically audits corporate expenses, invoices, and contracts to prevent fraud and enforce compliance.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-22",
+  "vc_attention_score": 71.6,
+  "universe_rank": 259,
   "metrics": {
     "arr": {
-      "as_of": "2024-12-23",
-      "confidence": 0.003,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/appzen/arr.jsonl",
       "metric": "arr",
+      "value": 95000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-12-23",
+      "estimate_type": "reported",
+      "confidence": 0.003,
       "supporting_claims": [
         "clm_e0e10fc353"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 95000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2024-12-23",
-      "confidence": 0.001,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/appzen/revenue_multiple.jsonl",
+      "history_ref": "history/appzen/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 4.74,
+      "unit": "x",
       "range": null,
+      "as_of": "2024-12-23",
+      "estimate_type": "reported",
+      "confidence": 0.001,
       "supporting_claims": [
         "drv_e059e54507"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 4.74
-    },
-    "valuation": {
-      "as_of": "2024-12-23",
-      "confidence": 0.09,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/appzen/valuation.jsonl",
+      "history_ref": "history/appzen/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 450000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-12-23",
+      "estimate_type": "reported",
+      "confidence": 0.09,
       "supporting_claims": [
         "clm_1cd8406774"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/appzen/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 450000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "AppZen",
   "quarantined_claims": {
     "latest_round": 1,
     "round_amount": 3,
     "total_funding": 7
   },
-  "segment": "global",
-  "specialty": "AI spend audit and finance automation",
-  "subcategory": "accounting",
-  "summary": "AppZen delivers AI software that automatically audits corporate expenses, invoices, and contracts to prevent fraud and enforce compliance.",
-  "universe_rank": 259,
-  "vc_attention_score": 71.6,
-  "website": "appzen.com"
+  "last_updated": "2026-08-22"
 }

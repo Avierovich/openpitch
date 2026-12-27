@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "foundation-model",
   "id": "xai",
+  "name": "xAI",
+  "aliases": [],
+  "website": "x.ai",
+  "category": "foundation-model",
+  "subcategory": "llm",
+  "specialty": "AI to understand the universe.",
+  "summary": "xAI aims to build AI that can understand the universe, focusing on foundational models for scientific discovery and exploration.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-12-23",
+  "vc_attention_score": null,
+  "universe_rank": null,
   "metrics": {
     "open_roles": {
-      "as_of": "2026-12-23",
-      "confidence": 0.9,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/xai/open_roles.jsonl",
       "metric": "open_roles",
+      "value": 385.62,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-12-23",
+      "estimate_type": "reported",
+      "confidence": 0.9,
       "supporting_claims": [
         "clm_82affc8f40",
         "clm_7653b5a1f5",
@@ -26,42 +30,42 @@
         "clm_f16d8ab9cf",
         "clm_1075e65a07"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 385.62
-    },
-    "round_amount": {
-      "as_of": "2025-11-26",
-      "confidence": 0.316,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/xai/round_amount.jsonl",
+      "history_ref": "history/xai/open_roles.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 15000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-26",
+      "estimate_type": "consensus",
+      "confidence": 0.316,
       "supporting_claims": [
         "clm_d980f290aa",
         "clm_0a3041ec94",
         "clm_23b94a7c03",
         "clm_8a6e317854"
       ],
-      "unconfirmed": true,
-      "unit": "USD",
-      "value": 15000000000.0
-    },
-    "valuation": {
-      "as_of": "2026-01-07",
-      "confidence": 0.819,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/xai/valuation.jsonl",
+      "history_ref": "history/xai/round_amount.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 218786028644.12,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-01-07",
+      "estimate_type": "consensus",
+      "confidence": 0.819,
       "supporting_claims": [
         "clm_3769f513df",
         "clm_3086cec304",
@@ -77,23 +81,19 @@
         "clm_9ead6329f9",
         "clm_067fdb3c77"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/xai/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 218786028644.12
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "xAI",
   "quarantined_claims": {
     "arr": 1,
     "latest_round": 3,
     "round_amount": 3,
     "total_funding": 5
   },
-  "segment": "global",
-  "specialty": "AI to understand the universe.",
-  "subcategory": "llm",
-  "summary": "xAI aims to build AI that can understand the universe, focusing on foundational models for scientific discovery and exploration.",
-  "universe_rank": null,
-  "vc_attention_score": null,
-  "website": "x.ai"
+  "last_updated": "2026-12-23"
 }

@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "robotics",
   "id": "fieldai",
+  "name": "FieldAI",
+  "aliases": [],
+  "website": "field.ai",
+  "category": "robotics",
+  "subcategory": "industrial",
+  "specialty": "Autonomous mobility for extreme environments",
+  "summary": "FieldAI develops AI software that enables robots to autonomously navigate and operate in unstructured, harsh, and off-road industrial environments.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-10-04",
+  "vc_attention_score": 82.7,
+  "universe_rank": 44,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-10-03",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/fieldai/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 700000000.0,
+      "unit": "USD",
       "range": {
-        "high": 700000000.0,
-        "low": 700000000.0
+        "low": 700000000.0,
+        "high": 700000000.0
       },
+      "as_of": "2026-10-03",
+      "estimate_type": "consensus",
+      "confidence": 0.926,
       "supporting_claims": [
         "clm_1361917874",
         "clm_7c769bfb59",
@@ -29,24 +33,28 @@
         "clm_8380c43648",
         "clm_ffcaf629b0"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 700000000.0,
+        "change_pct": 0.0,
+        "since": "2026-10-03"
+      },
+      "history_ref": "history/fieldai/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 700000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     },
     "valuation": {
-      "as_of": "2026-10-03",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/fieldai/valuation.jsonl",
       "metric": "valuation",
+      "value": 10000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 10000000000.0,
-        "low": 10000000000.0
+        "low": 10000000000.0,
+        "high": 10000000000.0
       },
+      "as_of": "2026-10-03",
+      "estimate_type": "consensus",
+      "confidence": 0.957,
       "supporting_claims": [
         "clm_3d5365c0bd",
         "clm_ef5515a7de",
@@ -58,20 +66,20 @@
         "clm_d2e6d3dd2f",
         "clm_294d4760aa"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 10000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-10-03"
+      },
+      "history_ref": "history/fieldai/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 10000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "FieldAI",
   "quarantined_claims": {
     "latest_round": 2
   },
-  "segment": "global",
-  "specialty": "Autonomous mobility for extreme environments",
-  "subcategory": "industrial",
-  "summary": "FieldAI develops AI software that enables robots to autonomously navigate and operate in unstructured, harsh, and off-road industrial environments.",
-  "universe_rank": 44,
-  "vc_attention_score": 82.7,
-  "website": "field.ai"
+  "last_updated": "2026-12-27"
 }

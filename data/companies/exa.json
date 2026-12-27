@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "enterprise-ai",
   "id": "exa",
+  "name": "Exa",
+  "aliases": [],
+  "website": "exa.ai",
+  "category": "enterprise-ai",
+  "subcategory": "search",
+  "specialty": "Search engine and API for AI models",
+  "summary": "Exa provides a neural search API that enables AI models and developers to retrieve relevant web content efficiently.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-12-23",
+  "vc_attention_score": 81.5,
+  "universe_rank": 57,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-12-14",
-      "confidence": 0.894,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/exa/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 500000000.0,
+      "unit": "USD",
       "range": {
-        "high": 500000000.0,
-        "low": 500000000.0
+        "low": 500000000.0,
+        "high": 500000000.0
       },
+      "as_of": "2026-12-14",
+      "estimate_type": "consensus",
+      "confidence": 0.894,
       "supporting_claims": [
         "clm_1fdc630629",
         "clm_0dc7b43008",
@@ -26,24 +30,24 @@
         "clm_6acc49979e",
         "clm_60faffe277"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 500000000.0
-    },
-    "valuation": {
-      "as_of": "2026-12-16",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/exa/valuation.jsonl",
+      "history_ref": "history/exa/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 7000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 7000000000.0,
-        "low": 7000000000.0
+        "low": 7000000000.0,
+        "high": 7000000000.0
       },
+      "as_of": "2026-12-16",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_7cf9353a83",
         "clm_3bd667ea4c",
@@ -55,20 +59,16 @@
         "clm_08882bc5f7",
         "clm_a886b7d183"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/exa/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 7000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Exa",
   "quarantined_claims": {
     "latest_round": 3
   },
-  "segment": "global",
-  "specialty": "Search engine and API for AI models",
-  "subcategory": "search",
-  "summary": "Exa provides a neural search API that enables AI models and developers to retrieve relevant web content efficiently.",
-  "universe_rank": 57,
-  "vc_attention_score": 81.5,
-  "website": "exa.ai"
+  "last_updated": "2026-12-23"
 }

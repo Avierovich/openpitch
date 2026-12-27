@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "defense-ai",
   "id": "helsing",
+  "name": "Helsing",
+  "aliases": [],
+  "website": "helsing.ai",
+  "category": "defense-ai",
+  "subcategory": "autonomy",
+  "specialty": "AI autonomous systems",
+  "summary": "Helsing is a company that uses AI to develop autonomous systems for defense and security applications.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 84.8,
+  "universe_rank": 25,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-07-13",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/helsing/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 1800000000.0,
+      "unit": "USD",
       "range": {
-        "high": 1800000000.0,
-        "low": 1800000000.0
+        "low": 1800000000.0,
+        "high": 1800000000.0
       },
+      "as_of": "2026-07-13",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_3e418ceb34",
         "clm_22bcec4f1c",
@@ -34,24 +38,24 @@
         "clm_3ee9144020",
         "clm_9b398a8878"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 1800000000.0
-    },
-    "valuation": {
-      "as_of": "2026-07-14",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/helsing/valuation.jsonl",
+      "history_ref": "history/helsing/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 18000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 18000000000.0,
-        "low": 18000000000.0
+        "low": 18000000000.0,
+        "high": 18000000000.0
       },
+      "as_of": "2026-07-14",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_071e5d69da",
         "clm_fbaf07ce45",
@@ -105,22 +109,18 @@
         "clm_91101d3bef",
         "clm_0c9c02ddc9"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/helsing/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 18000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Helsing",
   "quarantined_claims": {
     "latest_round": 7,
     "round_amount": 6,
     "total_funding": 18
   },
-  "segment": "global",
-  "specialty": "AI autonomous systems",
-  "subcategory": "autonomy",
-  "summary": "Helsing is a company that uses AI to develop autonomous systems for defense and security applications.",
-  "universe_rank": 25,
-  "vc_attention_score": 84.8,
-  "website": "helsing.ai"
+  "last_updated": "2026-12-24"
 }

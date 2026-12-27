@@ -1,60 +1,60 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "hippocratic",
+  "name": "Hippocratic AI",
+  "aliases": [],
+  "website": "hippocraticai.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI medical diagnosis",
+  "summary": "Hippocratic is a company that uses AI to help with medical diagnosis and patient care.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 79.0,
+  "universe_rank": 108,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-11-07",
-      "confidence": 0.191,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/hippocratic/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 126000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-07",
+      "estimate_type": "reported",
+      "confidence": 0.191,
       "supporting_claims": [
         "clm_004c75bb5c"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 126000000.0
-    },
-    "valuation": {
-      "as_of": "2025-11-03",
-      "confidence": 0.458,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/hippocratic/valuation.jsonl",
+      "history_ref": "history/hippocratic/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 3500000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-03",
+      "estimate_type": "consensus",
+      "confidence": 0.458,
       "supporting_claims": [
         "clm_3dc9a66737",
         "clm_be697fed08"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/hippocratic/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 3500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Hippocratic AI",
   "quarantined_claims": {
     "latest_round": 5,
     "notable_customers": 2,
     "round_amount": 1,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "AI medical diagnosis",
-  "subcategory": "healthcare",
-  "summary": "Hippocratic is a company that uses AI to help with medical diagnosis and patient care.",
-  "universe_rank": 108,
-  "vc_attention_score": 79.0,
-  "website": "hippocraticai.com"
+  "last_updated": "2026-07-12"
 }

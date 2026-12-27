@@ -1,74 +1,74 @@
 {
-  "aliases": [],
-  "category": "science",
   "id": "benchling",
+  "name": "Benchling",
+  "aliases": [],
+  "website": "benchling.com",
+  "category": "science",
+  "subcategory": "geospatial",
+  "specialty": "Life Sciences Platform",
+  "summary": "Benchling provides a life sciences platform that helps researchers and scientists accelerate their work, from discovery to development, using AI-powered tools and workflows.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-19",
+  "vc_attention_score": 81.0,
+  "universe_rank": 63,
   "metrics": {
     "arr": {
-      "as_of": "2025-11-28",
-      "confidence": 0.042,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/benchling/arr.jsonl",
       "metric": "arr",
+      "value": 200000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.042,
       "supporting_claims": [
         "clm_7c59fc4223"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 200000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2025-11-28",
-      "confidence": 0.014,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/benchling/revenue_multiple.jsonl",
+      "history_ref": "history/benchling/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 30.5,
+      "unit": "x",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.014,
       "supporting_claims": [
         "drv_f81e518ec8"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 30.5
-    },
-    "valuation": {
-      "as_of": "2025-11-28",
-      "confidence": 0.182,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/benchling/valuation.jsonl",
+      "history_ref": "history/benchling/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 6100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.182,
       "supporting_claims": [
         "clm_b8c186c215"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/benchling/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 6100000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Benchling",
   "quarantined_claims": {
     "latest_round": 2
   },
-  "segment": "global",
-  "specialty": "Life Sciences Platform",
-  "subcategory": "geospatial",
-  "summary": "Benchling provides a life sciences platform that helps researchers and scientists accelerate their work, from discovery to development, using AI-powered tools and workflows.",
-  "universe_rank": 63,
-  "vc_attention_score": 81.0,
-  "website": "benchling.com"
+  "last_updated": "2026-08-19"
 }

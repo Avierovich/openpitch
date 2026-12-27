@@ -1,95 +1,95 @@
 {
-  "aliases": [],
-  "category": "robotics",
   "id": "carbon-robotics",
+  "name": "Carbon Robotics",
+  "aliases": [],
+  "website": "carbonrobotics.com",
+  "category": "robotics",
+  "subcategory": "agriculture",
+  "specialty": "Laser weed eradication agricultural robots",
+  "summary": "Carbon Robotics builds advanced laser-weeding robots that use AI and computer vision to eliminate weeds without chemicals.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-19",
+  "vc_attention_score": 60.4,
+  "universe_rank": 445,
   "metrics": {
     "arr": {
-      "as_of": "2026-03-23",
-      "confidence": 0.498,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/carbon-robotics/arr.jsonl",
       "metric": "arr",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-03-23",
+      "estimate_type": "consensus",
+      "confidence": 0.498,
       "supporting_claims": [
         "clm_70ab788e7f",
         "clm_f462257f25",
         "clm_f462257f25"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
-    },
-    "headcount": {
-      "as_of": "2025-06-10",
-      "confidence": 0.04,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/carbon-robotics/headcount.jsonl",
+      "history_ref": "history/carbon-robotics/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "headcount": {
       "metric": "headcount",
+      "value": 200.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2025-06-10",
+      "estimate_type": "reported",
+      "confidence": 0.04,
       "supporting_claims": [
         "clm_fc929de160"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 200.0
-    },
-    "headcount_growth": {
-      "as_of": "2025-06-10",
-      "confidence": 0.047,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/carbon-robotics/headcount_growth.jsonl",
+      "history_ref": "history/carbon-robotics/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "headcount_growth": {
       "metric": "headcount_growth",
+      "value": 70.0,
+      "unit": "pct",
       "range": null,
+      "as_of": "2025-06-10",
+      "estimate_type": "reported",
+      "confidence": 0.047,
       "supporting_claims": [
         "clm_076076e0a2"
       ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": 70.0
-    },
-    "round_amount": {
-      "as_of": "2025-10-23",
-      "confidence": 0.165,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/carbon-robotics/round_amount.jsonl",
+      "history_ref": "history/carbon-robotics/headcount_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 20000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-10-23",
+      "estimate_type": "reported",
+      "confidence": 0.165,
       "supporting_claims": [
         "clm_1ca77b7ff5"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/carbon-robotics/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 20000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Carbon Robotics",
   "quarantined_claims": {
     "latest_round": 4,
     "total_funding": 5
   },
-  "segment": "global",
-  "specialty": "Laser weed eradication agricultural robots",
-  "subcategory": "agriculture",
-  "summary": "Carbon Robotics builds advanced laser-weeding robots that use AI and computer vision to eliminate weeds without chemicals.",
-  "universe_rank": 445,
-  "vc_attention_score": 60.4,
-  "website": "carbonrobotics.com"
+  "last_updated": "2026-08-19"
 }

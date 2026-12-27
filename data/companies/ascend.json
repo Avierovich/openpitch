@@ -1,54 +1,54 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "ascend",
+  "name": "Ascend",
+  "aliases": [],
+  "website": "useascend.com",
+  "category": "vertical-app",
+  "subcategory": "insurance",
+  "specialty": "Automated insurance payments and financial operations",
+  "summary": "Ascend offers financial infrastructure to automate insurance premium financing, invoicing, and carrier payables.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-20",
+  "vc_attention_score": 0.0,
+  "universe_rank": 554,
   "metrics": {
     "arr": {
-      "as_of": "2026-04-29",
-      "confidence": 0.146,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/ascend/arr.jsonl",
       "metric": "arr",
+      "value": 28000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-04-29",
+      "estimate_type": "reported",
+      "confidence": 0.146,
       "supporting_claims": [
         "clm_2157d851f6"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 28000000.0
-    },
-    "subscribers": {
-      "as_of": "2026-08-20",
-      "confidence": 0.191,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/ascend/subscribers.jsonl",
+      "history_ref": "history/ascend/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "subscribers": {
       "metric": "subscribers",
+      "value": 4000.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-08-20",
+      "estimate_type": "reported",
+      "confidence": 0.191,
       "supporting_claims": [
         "clm_877df03e46"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/ascend/subscribers.jsonl",
       "unconfirmed": false,
-      "unit": "count",
-      "value": 4000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Ascend",
   "quarantined_claims": {},
-  "segment": "global",
-  "specialty": "Automated insurance payments and financial operations",
-  "subcategory": "insurance",
-  "summary": "Ascend offers financial infrastructure to automate insurance premium financing, invoicing, and carrier payables.",
-  "universe_rank": 554,
-  "vc_attention_score": 0.0,
-  "website": "useascend.com"
+  "last_updated": "2026-08-20"
 }

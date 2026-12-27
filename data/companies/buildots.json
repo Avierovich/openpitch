@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "buildots",
+  "name": "Buildots",
+  "aliases": [],
+  "website": "buildots.com",
+  "category": "vertical-app",
+  "subcategory": "construction",
+  "specialty": "AI construction progress tracking",
+  "summary": "Buildots leverages wearable cameras and computer vision to track on-site construction progress automatically against project designs and schedules.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-01",
+  "vc_attention_score": 70.1,
+  "universe_rank": 268,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-06-02",
-      "confidence": 0.621,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/buildots/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 45000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-06-02",
+      "estimate_type": "consensus",
+      "confidence": 0.621,
       "supporting_claims": [
         "clm_d9bc70ee17",
         "clm_dd1c27830c",
@@ -24,39 +28,35 @@
         "clm_2343dea41f",
         "clm_11ddd14497"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 45000000.0
-    },
-    "valuation": {
-      "as_of": "2025-05-29",
-      "confidence": 0.149,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/buildots/valuation.jsonl",
+      "history_ref": "history/buildots/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 300000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-05-29",
+      "estimate_type": "reported",
+      "confidence": 0.149,
       "supporting_claims": [
         "clm_263e3cd6e0"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/buildots/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 300000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Buildots",
   "quarantined_claims": {
     "latest_round": 2,
     "round_amount": 3
   },
-  "segment": "global",
-  "specialty": "AI construction progress tracking",
-  "subcategory": "construction",
-  "summary": "Buildots leverages wearable cameras and computer vision to track on-site construction progress automatically against project designs and schedules.",
-  "universe_rank": 268,
-  "vc_attention_score": 70.1,
-  "website": "buildots.com"
+  "last_updated": "2026-09-01"
 }

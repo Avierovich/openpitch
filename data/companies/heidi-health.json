@@ -1,68 +1,68 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "heidi-health",
+  "name": "Heidi Health",
+  "aliases": [],
+  "website": "heidihealth.com.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI medical scribe and clinical documentation assistant",
+  "summary": "Heidi Health provides an AI-powered assistant that automates clinical note-taking, medical documentation, and administrative workflows for healthcare providers.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-15",
+  "vc_attention_score": 74.2,
+  "universe_rank": 227,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-10-06",
-      "confidence": 0.352,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/heidi-health/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 65000000.0,
+      "unit": "USD",
       "range": {
-        "high": 475000000.0,
-        "low": 340000000.0
+        "low": 340000000.0,
+        "high": 475000000.0
       },
+      "as_of": "2025-10-06",
+      "estimate_type": "consensus",
+      "confidence": 0.352,
       "supporting_claims": [
         "clm_0b668603ce",
         "clm_01592baf05",
         "clm_49bbd846c4"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/heidi-health/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 65000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     },
     "valuation": {
-      "as_of": "2026-09-22",
-      "confidence": 0.715,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": true,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/heidi-health/valuation.jsonl",
       "metric": "valuation",
+      "value": 932653183.62,
+      "unit": "USD",
       "range": {
-        "high": 1260000000.0,
-        "low": 900000000.0
+        "low": 900000000.0,
+        "high": 1260000000.0
       },
+      "as_of": "2026-09-22",
+      "estimate_type": "consensus",
+      "confidence": 0.715,
       "supporting_claims": [
         "clm_346fb1e788",
         "clm_40accb8b66",
         "clm_df282b73b2",
         "clm_5a9045afae"
       ],
+      "contradiction": true,
+      "delta": null,
+      "history_ref": "history/heidi-health/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 932653183.62
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Heidi Health",
   "quarantined_claims": {
     "latest_round": 5,
     "round_amount": 6
   },
-  "segment": "global",
-  "specialty": "AI medical scribe and clinical documentation assistant",
-  "subcategory": "healthcare",
-  "summary": "Heidi Health provides an AI-powered assistant that automates clinical note-taking, medical documentation, and administrative workflows for healthcare providers.",
-  "universe_rank": 227,
-  "vc_attention_score": 74.2,
-  "website": "heidihealth.com.com"
+  "last_updated": "2026-10-15"
 }

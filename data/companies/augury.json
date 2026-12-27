@@ -1,95 +1,99 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "augury",
+  "name": "Augury",
+  "aliases": [],
+  "website": "augury.com machinery manufacturing predictive maintenance internet of things sensors algorithms augury status private category vertical-app subcategory manufacturing specialty Predictive maintenance AI for industrial machinery summary Augury uses AI-driven continuous monitoring and vibration sensors to predict machine failures before they occur in manufacturing plants. status private",
+  "category": "vertical-app",
+  "subcategory": "manufacturing",
+  "specialty": "Predictive maintenance AI for industrial machinery",
+  "summary": "Augury uses AI-driven continuous monitoring and vibration sensors to predict machine failures before they occur in manufacturing plants.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-11-01",
+  "vc_attention_score": 74.5,
+  "universe_rank": 204,
   "metrics": {
     "arr": {
-      "as_of": "2025-11-02",
-      "confidence": 0.018,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/augury/arr.jsonl",
       "metric": "arr",
+      "value": 155000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-02",
+      "estimate_type": "reported",
+      "confidence": 0.018,
       "supporting_claims": [
         "clm_0f396a0265"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 155000000.0
-    },
-    "headcount_growth": {
-      "as_of": "2025-07-10",
-      "confidence": 0.026,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/augury/headcount_growth.jsonl",
+      "history_ref": "history/augury/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "headcount_growth": {
       "metric": "headcount_growth",
+      "value": -18.0,
+      "unit": "pct",
       "range": null,
+      "as_of": "2025-07-10",
+      "estimate_type": "reported",
+      "confidence": 0.026,
       "supporting_claims": [
         "clm_062c6d43a1"
       ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": -18.0
-    },
-    "revenue_multiple": {
-      "as_of": "2025-11-02",
-      "confidence": 0.006,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/augury/revenue_multiple.jsonl",
+      "history_ref": "history/augury/headcount_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 6.45,
+      "unit": "x",
       "range": null,
+      "as_of": "2025-11-02",
+      "estimate_type": "reported",
+      "confidence": 0.006,
       "supporting_claims": [
         "drv_0f653aaaee"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 6.45
-    },
-    "round_amount": {
-      "as_of": "2025-02-19",
-      "confidence": 0.192,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/augury/round_amount.jsonl",
+      "history_ref": "history/augury/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 75000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-02-19",
+      "estimate_type": "consensus",
+      "confidence": 0.192,
       "supporting_claims": [
         "clm_26415ef5e1",
         "clm_59b1244649",
         "clm_0d9318c695"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 75000000.0
-    },
-    "valuation": {
-      "as_of": "2025-11-02",
-      "confidence": 0.322,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/augury/valuation.jsonl",
+      "history_ref": "history/augury/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-02",
+      "estimate_type": "consensus",
+      "confidence": 0.322,
       "supporting_claims": [
         "clm_cfb4060882",
         "clm_2fd1c057c5",
@@ -97,21 +101,17 @@
         "clm_afbaf70997",
         "clm_8b1452b2ff"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/augury/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Augury",
   "quarantined_claims": {
     "latest_round": 2,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "Predictive maintenance AI for industrial machinery",
-  "subcategory": "manufacturing",
-  "summary": "Augury uses AI-driven continuous monitoring and vibration sensors to predict machine failures before they occur in manufacturing plants.",
-  "universe_rank": 204,
-  "vc_attention_score": 74.5,
-  "website": "augury.com machinery manufacturing predictive maintenance internet of things sensors algorithms augury status private category vertical-app subcategory manufacturing specialty Predictive maintenance AI for industrial machinery summary Augury uses AI-driven continuous monitoring and vibration sensors to predict machine failures before they occur in manufacturing plants. status private"
+  "last_updated": "2026-11-01"
 }

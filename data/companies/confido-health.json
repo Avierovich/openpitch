@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "confido-health",
+  "name": "Confido Health",
+  "aliases": [],
+  "website": "confidohealth.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI automation for healthcare revenue cycle management",
+  "summary": "Confido Health builds AI solutions to streamline healthcare administrative and billing workflows for medical providers and revenue cycle teams.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-16",
+  "vc_attention_score": 58.7,
+  "universe_rank": 471,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-10-16",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/confido-health/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 12500000.0,
+      "unit": "USD",
       "range": {
-        "high": 22500000.0,
-        "low": 12500000.0
+        "low": 12500000.0,
+        "high": 22500000.0
       },
+      "as_of": "2026-10-16",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_c8906013f9",
         "clm_c179e5830f",
@@ -32,21 +36,17 @@
         "clm_7754d85cc2",
         "clm_7eb4df02e2"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/confido-health/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 12500000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Confido Health",
   "quarantined_claims": {
     "latest_round": 6,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "AI automation for healthcare revenue cycle management",
-  "subcategory": "healthcare",
-  "summary": "Confido Health builds AI solutions to streamline healthcare administrative and billing workflows for medical providers and revenue cycle teams.",
-  "universe_rank": 471,
-  "vc_attention_score": 58.7,
-  "website": "confidohealth.com"
+  "last_updated": "2026-10-16"
 }

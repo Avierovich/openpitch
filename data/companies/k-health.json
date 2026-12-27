@@ -1,56 +1,56 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "k-health",
+  "name": "K Health",
+  "aliases": [],
+  "website": "khealth.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI-powered virtual health platform",
+  "summary": "K Health provides an AI-powered virtual primary care platform offering medical consultations and treatment.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-17",
+  "vc_attention_score": 73.2,
+  "universe_rank": 236,
   "metrics": {
     "round_amount": {
-      "as_of": "2024-07-16",
-      "confidence": 0.039,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/k-health/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 50000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-07-16",
+      "estimate_type": "reported",
+      "confidence": 0.039,
       "supporting_claims": [
         "clm_e921fc9149"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 50000000.0
-    },
-    "valuation": {
-      "as_of": "2020-11-18",
-      "confidence": 0.001,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/k-health/valuation.jsonl",
+      "history_ref": "history/k-health/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 700000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2020-11-18",
+      "estimate_type": "reported",
+      "confidence": 0.001,
       "supporting_claims": [
         "clm_ee59e3d919"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/k-health/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 700000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "K Health",
   "quarantined_claims": {
     "round_amount": 1
   },
-  "segment": "global",
-  "specialty": "AI-powered virtual health platform",
-  "subcategory": "healthcare",
-  "summary": "K Health provides an AI-powered virtual primary care platform offering medical consultations and treatment.",
-  "universe_rank": 236,
-  "vc_attention_score": 73.2,
-  "website": "khealth.com"
+  "last_updated": "2026-10-17"
 }

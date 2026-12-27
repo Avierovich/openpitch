@@ -1,78 +1,82 @@
 {
-  "aliases": [],
-  "category": "enterprise-ai",
   "id": "afterquery",
+  "name": "AfterQuery",
+  "aliases": [],
+  "website": null,
+  "category": "enterprise-ai",
+  "subcategory": "knowledge",
+  "specialty": "AI financial analysis and querying",
+  "summary": "AfterQuery provides an AI-powered platform for financial analysts to query and extract insights from documents.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-07",
+  "vc_attention_score": 78.6,
+  "universe_rank": 112,
   "metrics": {
     "arr": {
-      "as_of": "2026-04-09",
-      "confidence": 0.096,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/afterquery/arr.jsonl",
       "metric": "arr",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-04-09",
+      "estimate_type": "reported",
+      "confidence": 0.096,
       "supporting_claims": [
         "clm_eb0c41e2a0"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-09-02",
-      "confidence": 0.112,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/afterquery/revenue_multiple.jsonl",
+      "history_ref": "history/afterquery/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 32.0,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-09-02",
+      "estimate_type": "reported",
+      "confidence": 0.112,
       "supporting_claims": [
         "drv_1ce10116b2"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 32.0
-    },
-    "round_amount": {
-      "as_of": "2026-04-09",
-      "confidence": 0.248,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/afterquery/round_amount.jsonl",
+      "history_ref": "history/afterquery/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 30000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-04-09",
+      "estimate_type": "reported",
+      "confidence": 0.248,
       "supporting_claims": [
         "clm_815b408195"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 30000000.0
-    },
-    "valuation": {
-      "as_of": "2026-09-03",
-      "confidence": 0.926,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/afterquery/valuation.jsonl",
+      "history_ref": "history/afterquery/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 3200000000.0,
+      "unit": "USD",
       "range": {
-        "high": 3200000000.0,
-        "low": 3200000000.0
+        "low": 3200000000.0,
+        "high": 3200000000.0
       },
+      "as_of": "2026-09-03",
+      "estimate_type": "consensus",
+      "confidence": 0.926,
       "supporting_claims": [
         "clm_257030d16a",
         "clm_a58c401133",
@@ -82,21 +86,17 @@
         "clm_18993a4a38",
         "clm_61e8cdba48"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/afterquery/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 3200000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "AfterQuery",
   "quarantined_claims": {
     "latest_round": 3,
     "round_amount": 4
   },
-  "segment": "global",
-  "specialty": "AI financial analysis and querying",
-  "subcategory": "knowledge",
-  "summary": "AfterQuery provides an AI-powered platform for financial analysts to query and extract insights from documents.",
-  "universe_rank": 112,
-  "vc_attention_score": 78.6,
-  "website": null
+  "last_updated": "2026-09-07"
 }

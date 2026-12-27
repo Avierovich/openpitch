@@ -1,61 +1,61 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "headway",
+  "name": "Headway",
+  "aliases": [],
+  "website": "headway.co",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "Mental health provider and insurance platform",
+  "summary": "Headway operates a digital platform that connects patients with mental health professionals who accept their insurance. It provides software tools to help therapists manage credentialing, billing, and scheduling.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-24",
+  "vc_attention_score": 77.5,
+  "universe_rank": 143,
   "metrics": {
     "round_amount": {
-      "as_of": "2024-07-24",
-      "confidence": 0.083,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/headway/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-07-24",
+      "estimate_type": "consensus",
+      "confidence": 0.083,
       "supporting_claims": [
         "clm_f8b7d25ed9",
         "clm_18c5ded1d6"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
-    },
-    "valuation": {
-      "as_of": "2024-07-23",
-      "confidence": 0.158,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/headway/valuation.jsonl",
+      "history_ref": "history/headway/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 2300000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-07-23",
+      "estimate_type": "consensus",
+      "confidence": 0.158,
       "supporting_claims": [
         "clm_525366b893",
         "clm_371c517674",
         "clm_1ab9037cad",
         "clm_3a26d6eda5"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/headway/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 2300000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Headway",
   "quarantined_claims": {
     "latest_round": 3,
     "round_amount": 6
   },
-  "segment": "global",
-  "specialty": "Mental health provider and insurance platform",
-  "subcategory": "healthcare",
-  "summary": "Headway operates a digital platform that connects patients with mental health professionals who accept their insurance. It provides software tools to help therapists manage credentialing, billing, and scheduling.",
-  "universe_rank": 143,
-  "vc_attention_score": 77.5,
-  "website": "headway.co"
+  "last_updated": "2026-09-24"
 }

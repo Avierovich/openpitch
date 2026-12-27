@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-agents",
   "id": "evos",
+  "name": "Evos",
+  "aliases": [],
+  "website": "evos.ai",
+  "category": "ai-agents",
+  "subcategory": "general",
+  "specialty": "AI-powered workflow agents",
+  "summary": "Evos builds intelligent agents that automate complex operational workflows for modern enterprises.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-21",
+  "vc_attention_score": 57.5,
+  "universe_rank": 487,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-10-16",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/evos/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 9000000.0,
+      "unit": "USD",
       "range": {
-        "high": 9000000.0,
-        "low": 9000000.0
+        "low": 9000000.0,
+        "high": 9000000.0
       },
+      "as_of": "2026-10-16",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_4db60fc222",
         "clm_40869e155c",
@@ -29,21 +33,17 @@
         "clm_b21e09b6b5",
         "clm_28501799ed"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/evos/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 9000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Evos",
   "quarantined_claims": {
     "latest_round": 1,
     "total_funding": 8
   },
-  "segment": "global",
-  "specialty": "AI-powered workflow agents",
-  "subcategory": "general",
-  "summary": "Evos builds intelligent agents that automate complex operational workflows for modern enterprises.",
-  "universe_rank": 487,
-  "vc_attention_score": 57.5,
-  "website": "evos.ai"
+  "last_updated": "2026-10-21"
 }

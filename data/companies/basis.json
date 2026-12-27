@@ -1,42 +1,46 @@
 {
-  "aliases": [],
-  "category": "enterprise-ai",
   "id": "basis",
+  "name": "Basis",
+  "aliases": [],
+  "website": "basis.net",
+  "category": "enterprise-ai",
+  "subcategory": "productivity",
+  "specialty": "AI automation for enterprise operations",
+  "summary": "Basis builds AI-driven enterprise software solutions that automate complex business workflows and enhance organizational productivity.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-28",
+  "vc_attention_score": 74.9,
+  "universe_rank": 193,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-02-25",
-      "confidence": 0.747,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/basis/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-02-25",
+      "estimate_type": "consensus",
+      "confidence": 0.747,
       "supporting_claims": [
         "clm_c352b939a3",
         "clm_4f19cae471",
         "clm_47cd777de0",
         "clm_781f141f8d"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
-    },
-    "valuation": {
-      "as_of": "2026-04-13",
-      "confidence": 0.898,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/basis/valuation.jsonl",
+      "history_ref": "history/basis/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1138203006.78,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-04-13",
+      "estimate_type": "consensus",
+      "confidence": 0.898,
       "supporting_claims": [
         "clm_4c7583d79e",
         "clm_8d0892827b",
@@ -46,21 +50,17 @@
         "clm_c68b69081e",
         "clm_b5aeb0b6f0"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/basis/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1138203006.78
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Basis",
   "quarantined_claims": {
     "latest_round": 3,
     "round_amount": 2
   },
-  "segment": "global",
-  "specialty": "AI automation for enterprise operations",
-  "subcategory": "productivity",
-  "summary": "Basis builds AI-driven enterprise software solutions that automate complex business workflows and enhance organizational productivity.",
-  "universe_rank": 193,
-  "vc_attention_score": 74.9,
-  "website": "basis.net"
+  "last_updated": "2026-09-28"
 }

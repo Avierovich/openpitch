@@ -1,76 +1,76 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "fourkites",
+  "name": "FourKites",
+  "aliases": [],
+  "website": "logistics",
+  "category": "vertical-app",
+  "subcategory": "logistics",
+  "specialty": "Real-time supply chain visibility platform",
+  "summary": "FourKites provides a real-time transportation visibility platform for shippers and logistics providers worldwide.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-15",
+  "vc_attention_score": 61.9,
+  "universe_rank": 414,
   "metrics": {
     "arr": {
-      "as_of": "2024-12-19",
-      "confidence": 0.003,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fourkites/arr.jsonl",
       "metric": "arr",
+      "value": 114300000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-12-19",
+      "estimate_type": "reported",
+      "confidence": 0.003,
       "supporting_claims": [
         "clm_feed227c76"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 114300000.0
-    },
-    "open_roles": {
-      "as_of": "2019-08-02",
-      "confidence": 0.0,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fourkites/open_roles.jsonl",
+      "history_ref": "history/fourkites/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "open_roles": {
       "metric": "open_roles",
+      "value": 200.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2019-08-02",
+      "estimate_type": "reported",
+      "confidence": 0.0,
       "supporting_claims": [
         "clm_ddc5a9e9f9"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 200.0
-    },
-    "round_amount": {
-      "as_of": "2022-08-25",
-      "confidence": 0.009,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fourkites/round_amount.jsonl",
+      "history_ref": "history/fourkites/open_roles.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 30000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2022-08-25",
+      "estimate_type": "reported",
+      "confidence": 0.009,
       "supporting_claims": [
         "clm_47f24410f1"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/fourkites/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 30000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "FourKites",
   "quarantined_claims": {
     "latest_round": 2,
     "round_amount": 1,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "Real-time supply chain visibility platform",
-  "subcategory": "logistics",
-  "summary": "FourKites provides a real-time transportation visibility platform for shippers and logistics providers worldwide.",
-  "universe_rank": 414,
-  "vc_attention_score": 61.9,
-  "website": "logistics"
+  "last_updated": "2026-09-15"
 }

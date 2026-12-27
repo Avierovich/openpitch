@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "foundation-model",
   "id": "chai-discovery",
+  "name": "Chai Discovery",
+  "aliases": [],
+  "website": "chaidiscovery.com",
+  "category": "foundation-model",
+  "subcategory": "bio",
+  "specialty": "AI foundation models for biology",
+  "summary": "Chai Discovery builds foundational AI models that predict biochemical interactions and design novel molecular structures for drug discovery.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-01",
+  "vc_attention_score": 75.4,
+  "universe_rank": 183,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-07-21",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/chai-discovery/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 400000000.0,
+      "unit": "USD",
       "range": {
-        "high": 400000000.0,
-        "low": 400000000.0
+        "low": 400000000.0,
+        "high": 400000000.0
       },
+      "as_of": "2026-07-21",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_34b1a89ade",
         "clm_bede2549da",
@@ -28,45 +32,41 @@
         "clm_3efc9f9cd0",
         "clm_cf5fef356b"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 400000000.0
-    },
-    "valuation": {
-      "as_of": "2025-12-16",
-      "confidence": 0.557,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/chai-discovery/valuation.jsonl",
+      "history_ref": "history/chai-discovery/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1300000000.0,
+      "unit": "USD",
       "range": {
-        "high": 3800000000.0,
-        "low": 3800000000.0
+        "low": 3800000000.0,
+        "high": 3800000000.0
       },
+      "as_of": "2025-12-16",
+      "estimate_type": "consensus",
+      "confidence": 0.557,
       "supporting_claims": [
         "clm_a86232f4d4",
         "clm_47023ef663",
         "clm_1316bcfc41",
         "clm_8813fa6c69"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/chai-discovery/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1300000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Chai Discovery",
   "quarantined_claims": {
     "latest_round": 7,
     "round_amount": 1
   },
-  "segment": "global",
-  "specialty": "AI foundation models for biology",
-  "subcategory": "bio",
-  "summary": "Chai Discovery builds foundational AI models that predict biochemical interactions and design novel molecular structures for drug discovery.",
-  "universe_rank": 183,
-  "vc_attention_score": 75.4,
-  "website": "chaidiscovery.com"
+  "last_updated": "2026-09-01"
 }

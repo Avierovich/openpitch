@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "healthee",
+  "name": "Healthee",
+  "aliases": [],
+  "website": "healthee.co",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI-powered employee health benefits navigation",
+  "summary": "Healthee uses AI to help employees instantly understand coverage and navigate their healthcare benefits.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-24",
+  "vc_attention_score": 63.7,
+  "universe_rank": 373,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-05-09",
-      "confidence": 0.559,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/healthee/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 50000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-05-09",
+      "estimate_type": "consensus",
+      "confidence": 0.559,
       "supporting_claims": [
         "clm_172c9dc363",
         "clm_b494ba849d",
@@ -24,21 +28,17 @@
         "clm_3e01254ce9",
         "clm_a26c9e9e80"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/healthee/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 50000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Healthee",
   "quarantined_claims": {
     "arr": 1,
     "latest_round": 4
   },
-  "segment": "global",
-  "specialty": "AI-powered employee health benefits navigation",
-  "subcategory": "healthcare",
-  "summary": "Healthee uses AI to help employees instantly understand coverage and navigate their healthcare benefits.",
-  "universe_rank": 373,
-  "vc_attention_score": 63.7,
-  "website": "healthee.co"
+  "last_updated": "2026-09-24"
 }

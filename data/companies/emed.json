@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "emed",
+  "name": "eMed",
+  "aliases": [],
+  "website": "emed.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "Digital telehealth and diagnostic solutions",
+  "summary": "eMed provides at-home testing and digital healthcare services guided by virtual medical professionals and intelligent triage systems.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-23",
+  "vc_attention_score": 77.0,
+  "universe_rank": 156,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-09-21",
-      "confidence": 0.954,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/emed/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 200000000.0,
+      "unit": "USD",
       "range": {
-        "high": 200000000.0,
-        "low": 200000000.0
+        "low": 200000000.0,
+        "high": 200000000.0
       },
+      "as_of": "2026-09-21",
+      "estimate_type": "consensus",
+      "confidence": 0.954,
       "supporting_claims": [
         "clm_5980355b8d",
         "clm_abb7b7df39",
@@ -30,21 +34,21 @@
         "clm_6c445d2a57",
         "clm_7195286be0"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 200000000.0
-    },
-    "valuation": {
-      "as_of": "2026-09-21",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/emed/valuation.jsonl",
+      "history_ref": "history/emed/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 2000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-09-21",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_a9de74e5e1",
         "clm_5bddd27471",
@@ -61,21 +65,17 @@
         "clm_29221fe302",
         "clm_fa68690908"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/emed/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 2000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "eMed",
   "quarantined_claims": {
     "latest_round": 3,
     "round_amount": 1
   },
-  "segment": "global",
-  "specialty": "Digital telehealth and diagnostic solutions",
-  "subcategory": "healthcare",
-  "summary": "eMed provides at-home testing and digital healthcare services guided by virtual medical professionals and intelligent triage systems.",
-  "universe_rank": 156,
-  "vc_attention_score": 77.0,
-  "website": "emed.com"
+  "last_updated": "2026-09-23"
 }

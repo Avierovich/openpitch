@@ -1,82 +1,28 @@
 {
-  "aliases": [],
-  "category": "coding-agent",
   "id": "poolside",
+  "name": "Poolside",
+  "aliases": [],
+  "website": "poolside.ai",
+  "category": "coding-agent",
+  "subcategory": "code-generation",
+  "specialty": "AI for code generation and debugging.",
+  "summary": "Poolside develops AI tools that assist developers in generating, understanding, and debugging code more efficiently.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-23",
+  "vc_attention_score": 83.4,
+  "universe_rank": 39,
   "metrics": {
-    "arr": {
-      "as_of": "2025-11-28",
-      "confidence": 0.015,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/poolside/arr.jsonl",
-      "metric": "arr",
-      "range": null,
-      "supporting_claims": [
-        "clm_8cc327f9d3"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 50000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-08-24",
-      "confidence": 0.066,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/poolside/revenue_multiple.jsonl",
-      "metric": "revenue_multiple",
-      "range": null,
-      "supporting_claims": [
-        "drv_783bd5902c"
-      ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 240.0
-    },
-    "round_amount": {
-      "as_of": "2024-10-02",
-      "confidence": 0.227,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/poolside/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": null,
-      "supporting_claims": [
-        "clm_94244b8903",
-        "clm_0ec174743f",
-        "clm_3aa7a2e318",
-        "clm_feda0c4f4e",
-        "clm_a449ce5ebe"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 500000000.0
-    },
     "valuation": {
-      "as_of": "2026-08-27",
-      "confidence": 0.856,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/poolside/valuation.jsonl",
       "metric": "valuation",
+      "value": 12000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 12000000000.0,
-        "low": 12000000000.0
+        "low": 12000000000.0,
+        "high": 12000000000.0
       },
+      "as_of": "2026-08-27",
+      "estimate_type": "consensus",
+      "confidence": 0.852,
       "supporting_claims": [
         "clm_64d0679833",
         "clm_580c276693",
@@ -86,22 +32,88 @@
         "clm_d0e77da386",
         "clm_0d217fba60"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 12000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-08-27"
+      },
+      "history_ref": "history/poolside/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 500000000.0,
       "unit": "USD",
-      "value": 12000000000.0
+      "range": null,
+      "as_of": "2024-10-02",
+      "estimate_type": "consensus",
+      "confidence": 0.225,
+      "supporting_claims": [
+        "clm_94244b8903",
+        "clm_0ec174743f",
+        "clm_3aa7a2e318",
+        "clm_feda0c4f4e",
+        "clm_a449ce5ebe"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/poolside/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "arr": {
+      "metric": "arr",
+      "value": 50000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.014,
+      "supporting_claims": [
+        "clm_8cc327f9d3"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 50000000.0,
+        "change_pct": 0.0,
+        "since": "2025-11-28"
+      },
+      "history_ref": "history/poolside/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
+      "metric": "revenue_multiple",
+      "value": 240.0,
+      "unit": "x",
+      "range": null,
+      "as_of": "2026-08-24",
+      "estimate_type": "reported",
+      "confidence": 0.064,
+      "supporting_claims": [
+        "drv_783bd5902c"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 240.0,
+        "change_pct": 0.0,
+        "since": "2026-08-24"
+      },
+      "history_ref": "history/poolside/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Poolside",
   "quarantined_claims": {
     "latest_round": 5,
-    "round_amount": 3,
-    "total_funding": 6
+    "total_funding": 6,
+    "round_amount": 3
   },
-  "segment": "global",
-  "specialty": "AI for code generation and debugging.",
-  "subcategory": "code-generation",
-  "summary": "Poolside develops AI tools that assist developers in generating, understanding, and debugging code more efficiently.",
-  "universe_rank": 39,
-  "vc_attention_score": 83.4,
-  "website": "poolside.ai"
+  "last_updated": "2026-12-27"
 }

@@ -1,42 +1,46 @@
 {
-  "aliases": [],
-  "category": "science",
   "id": "isomorphic",
+  "name": "Isomorphic",
+  "aliases": [],
+  "website": "isomorphiclabs.com",
+  "category": "science",
+  "subcategory": "materials",
+  "specialty": "Materials science",
+  "summary": "Isomorphic uses AI and machine learning to design and develop new materials with unique properties and applications.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 88.5,
+  "universe_rank": 6,
   "metrics": {
     "revenue_growth": {
-      "as_of": "2026-11-05",
-      "confidence": 0.349,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/isomorphic/revenue_growth.jsonl",
       "metric": "revenue_growth",
+      "value": 25.0,
+      "unit": "pct",
       "range": null,
+      "as_of": "2026-11-05",
+      "estimate_type": "reported",
+      "confidence": 0.349,
       "supporting_claims": [
         "clm_368ec009ae"
       ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": 25.0
-    },
-    "round_amount": {
-      "as_of": "2026-11-19",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/isomorphic/round_amount.jsonl",
+      "history_ref": "history/isomorphic/revenue_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 5000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 5000000000.0,
-        "low": 5000000000.0
+        "low": 5000000000.0,
+        "high": 5000000000.0
       },
+      "as_of": "2026-11-19",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_dec6a25cf7",
         "clm_0fd7ff747c",
@@ -50,21 +54,21 @@
         "clm_7c5510067f",
         "clm_99bba4e678"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 5000000000.0
-    },
-    "valuation": {
-      "as_of": "2026-11-06",
-      "confidence": 0.876,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/isomorphic/valuation.jsonl",
+      "history_ref": "history/isomorphic/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 50000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-11-06",
+      "estimate_type": "consensus",
+      "confidence": 0.876,
       "supporting_claims": [
         "clm_2d069d1cc1",
         "clm_4733038a81",
@@ -76,22 +80,18 @@
         "clm_d37b13e875",
         "clm_b526f61ace"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/isomorphic/valuation.jsonl",
       "unconfirmed": true,
-      "unit": "USD",
-      "value": 50000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Isomorphic",
   "quarantined_claims": {
     "latest_round": 9,
     "round_amount": 4,
     "total_funding": 5
   },
-  "segment": "global",
-  "specialty": "Materials science",
-  "subcategory": "materials",
-  "summary": "Isomorphic uses AI and machine learning to design and develop new materials with unique properties and applications.",
-  "universe_rank": 6,
-  "vc_attention_score": 88.5,
-  "website": "isomorphiclabs.com"
+  "last_updated": "2026-12-24"
 }

@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "finpilot",
+  "name": "Finpilot",
+  "aliases": [],
+  "website": "finpilot.ai",
+  "category": "vertical-app",
+  "subcategory": "finance",
+  "specialty": "Generative AI copilot for finance professionals",
+  "summary": "Providing an AI-powered assistant that helps financial analysts research, model, and write reports faster.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-11-13",
+  "vc_attention_score": 57.9,
+  "universe_rank": 483,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-11-05",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/finpilot/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 10000000.0,
+      "unit": "USD",
       "range": {
-        "high": 10000000.0,
-        "low": 10000000.0
+        "low": 10000000.0,
+        "high": 10000000.0
       },
+      "as_of": "2026-11-05",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_91fc6d18ea",
         "clm_f0902fcd84",
@@ -28,21 +32,17 @@
         "clm_f244867be6",
         "clm_b93e908ffd"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/finpilot/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 10000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Finpilot",
   "quarantined_claims": {
     "latest_round": 7,
     "total_funding": 4
   },
-  "segment": "global",
-  "specialty": "Generative AI copilot for finance professionals",
-  "subcategory": "finance",
-  "summary": "Providing an AI-powered assistant that helps financial analysts research, model, and write reports faster.",
-  "universe_rank": 483,
-  "vc_attention_score": 57.9,
-  "website": "finpilot.ai"
+  "last_updated": "2026-11-13"
 }

@@ -1,65 +1,65 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "biren-technology",
+  "name": "Biren Technology",
+  "aliases": [],
+  "website": "birentech.com",
+  "category": "ai-infra",
+  "subcategory": "chips",
+  "specialty": "High-performance general-purpose computing GPUs",
+  "summary": "Biren Technology designs high-performance computing chips and semiconductor hardware tailored for large-scale AI training and inference.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-05",
+  "vc_attention_score": 81.9,
+  "universe_rank": 51,
   "metrics": {
     "revenue_growth": {
-      "as_of": "2026-08-31",
-      "confidence": 0.84,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/biren-technology/revenue_growth.jsonl",
       "metric": "revenue_growth",
+      "value": 2082.83,
+      "unit": "pct",
       "range": {
-        "high": 2200.0,
-        "low": 1900.0
+        "low": 1900.0,
+        "high": 2200.0
       },
+      "as_of": "2026-08-31",
+      "estimate_type": "consensus",
+      "confidence": 0.84,
       "supporting_claims": [
         "clm_869bad3358",
         "clm_4188030894",
         "clm_dfb11aadbe",
         "clm_532d5cd338"
       ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": 2082.83
-    },
-    "valuation": {
-      "as_of": "2026-04-28",
-      "confidence": 0.368,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/biren-technology/valuation.jsonl",
+      "history_ref": "history/biren-technology/revenue_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 8000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-04-28",
+      "estimate_type": "reported",
+      "confidence": 0.368,
       "supporting_claims": [
         "clm_5733848ace"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/biren-technology/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 8000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Biren Technology",
   "quarantined_claims": {
     "arr": 1,
     "latest_round": 2,
     "round_amount": 8,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "High-performance general-purpose computing GPUs",
-  "subcategory": "chips",
-  "summary": "Biren Technology designs high-performance computing chips and semiconductor hardware tailored for large-scale AI training and inference.",
-  "universe_rank": 51,
-  "vc_attention_score": 81.9,
-  "website": "birentech.com"
+  "last_updated": "2026-09-05"
 }

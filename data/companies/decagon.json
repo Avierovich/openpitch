@@ -1,80 +1,80 @@
 {
-  "aliases": [],
-  "category": "ai-agents",
   "id": "decagon",
+  "name": "Decagon",
+  "aliases": [],
+  "website": "decagon.ai",
+  "category": "ai-agents",
+  "subcategory": "general",
+  "specialty": "AI agents for business processes.",
+  "summary": "Decagon creates AI agents focused on automating complex business processes and workflows for enterprises.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 79.9,
+  "universe_rank": 85,
   "metrics": {
     "arr": {
-      "as_of": "2025-09-19",
-      "confidence": 0.051,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/decagon/arr.jsonl",
       "metric": "arr",
+      "value": 50000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-09-19",
+      "estimate_type": "reported",
+      "confidence": 0.051,
       "supporting_claims": [
         "clm_8a2441dff9"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 50000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2025-09-19",
-      "confidence": 0.028,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/decagon/revenue_multiple.jsonl",
+      "history_ref": "history/decagon/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 30.0,
+      "unit": "x",
       "range": null,
+      "as_of": "2025-09-19",
+      "estimate_type": "reported",
+      "confidence": 0.028,
       "supporting_claims": [
         "drv_c77657c866"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 30.0
-    },
-    "valuation": {
-      "as_of": "2026-03-04",
-      "confidence": 0.72,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/decagon/valuation.jsonl",
+      "history_ref": "history/decagon/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 4500000000.0,
+      "unit": "USD",
       "range": {
-        "high": 4500000000.0,
-        "low": 4500000000.0
+        "low": 4500000000.0,
+        "high": 4500000000.0
       },
+      "as_of": "2026-03-04",
+      "estimate_type": "consensus",
+      "confidence": 0.72,
       "supporting_claims": [
         "clm_7ee315f185",
         "clm_bb611f5905",
         "clm_2811915f37"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/decagon/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 4500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Decagon",
   "quarantined_claims": {
     "round_amount": 1,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "AI agents for business processes.",
-  "subcategory": "general",
-  "summary": "Decagon creates AI agents focused on automating complex business processes and workflows for enterprises.",
-  "universe_rank": 85,
-  "vc_attention_score": 79.9,
-  "website": "decagon.ai"
+  "last_updated": "2026-07-12"
 }

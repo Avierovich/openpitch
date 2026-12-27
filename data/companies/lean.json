@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "lean",
+  "name": "Lean Technologies",
+  "aliases": [],
+  "website": "leantech.me",
+  "category": "vertical-app",
+  "subcategory": "finance",
+  "specialty": "AI financial platform",
+  "summary": "Lean is a company that uses AI to create a platform for financial services and transactions.",
+  "segment": "mena",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 66.2,
+  "universe_rank": 324,
   "metrics": {
     "latest_round": {
-      "as_of": "2025-03-26",
-      "confidence": 0.437,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/lean/latest_round.jsonl",
       "metric": "latest_round",
+      "value": "Series B",
+      "unit": "object",
       "range": null,
+      "as_of": "2025-03-26",
+      "estimate_type": "consensus",
+      "confidence": 0.437,
       "supporting_claims": [
         "clm_3388edac59",
         "clm_d83a8348ae",
@@ -23,39 +27,39 @@
         "clm_8748077bfe",
         "clm_b9b6b25420"
       ],
-      "unconfirmed": false,
-      "unit": "object",
-      "value": "Series B"
-    },
-    "open_roles": {
-      "as_of": "2026-07-12",
-      "confidence": 0.25,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/lean/open_roles.jsonl",
+      "history_ref": "history/lean/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "open_roles": {
       "metric": "open_roles",
+      "value": 7.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-07-12",
+      "estimate_type": "reported",
+      "confidence": 0.25,
       "supporting_claims": [
         "clm_a628baaa26"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 7.0
-    },
-    "round_amount": {
-      "as_of": "2025-03-26",
-      "confidence": 0.493,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/lean/round_amount.jsonl",
+      "history_ref": "history/lean/open_roles.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 67500000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-03-26",
+      "estimate_type": "consensus",
+      "confidence": 0.493,
       "supporting_claims": [
         "clm_b2a3f43a9d",
         "clm_1eb8ae663f",
@@ -64,39 +68,35 @@
         "clm_2e35a3f357",
         "clm_ddfc8fbd3d"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 67500000.0
-    },
-    "total_funding": {
-      "as_of": "2024-11-13",
-      "confidence": 0.229,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/lean/total_funding.jsonl",
+      "history_ref": "history/lean/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "total_funding": {
       "metric": "total_funding",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-11-13",
+      "estimate_type": "reported",
+      "confidence": 0.229,
       "supporting_claims": [
         "clm_d9a63f185e"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/lean/total_funding.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Lean Technologies",
   "quarantined_claims": {
     "latest_round": 5,
     "total_funding": 4
   },
-  "segment": "mena",
-  "specialty": "AI financial platform",
-  "subcategory": "finance",
-  "summary": "Lean is a company that uses AI to create a platform for financial services and transactions.",
-  "universe_rank": 324,
-  "vc_attention_score": 66.2,
-  "website": "leantech.me"
+  "last_updated": "2026-07-12"
 }

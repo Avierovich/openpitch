@@ -1,42 +1,46 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "hadrian",
+  "name": "Hadrian",
+  "aliases": [],
+  "website": "hadrian.tech",
+  "category": "vertical-app",
+  "subcategory": "other",
+  "specialty": "AI manufacturing",
+  "summary": "Hadrian develops AI-powered manufacturing solutions, improving production efficiency and product quality.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-26",
+  "vc_attention_score": 81.9,
+  "universe_rank": 53,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-06-24",
-      "confidence": 0.189,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/hadrian/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-24",
+      "estimate_type": "reported",
+      "confidence": 0.189,
       "supporting_claims": [
         "clm_ed6f3aa401"
       ],
-      "unconfirmed": true,
-      "unit": "USD",
-      "value": 1000000000.0
-    },
-    "valuation": {
-      "as_of": "2026-08-14",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/hadrian/valuation.jsonl",
+      "history_ref": "history/hadrian/round_amount.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 7873637679.26,
+      "unit": "USD",
       "range": {
-        "high": 8000000000.0,
-        "low": 7870000000.0
+        "low": 7870000000.0,
+        "high": 8000000000.0
       },
+      "as_of": "2026-08-14",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_941135f0b6",
         "clm_2887159408",
@@ -55,22 +59,18 @@
         "clm_1d44ca344e",
         "clm_a0d839a231"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/hadrian/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 7873637679.26
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Hadrian",
   "quarantined_claims": {
     "latest_round": 3,
     "round_amount": 7,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "AI manufacturing",
-  "subcategory": "other",
-  "summary": "Hadrian develops AI-powered manufacturing solutions, improving production efficiency and product quality.",
-  "universe_rank": 53,
-  "vc_attention_score": 81.9,
-  "website": "hadrian.tech"
+  "last_updated": "2026-08-26"
 }

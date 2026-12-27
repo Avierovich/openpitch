@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "science",
   "id": "helion-energy",
+  "name": "Helion Energy",
+  "aliases": [],
+  "website": "helionenergy.com",
+  "category": "science",
+  "subcategory": "climate-energy",
+  "specialty": "Fusion energy technology development",
+  "summary": "Helion Energy develops magneto-inertial fusion technology to generate clean, limitless electricity.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 84.3,
+  "universe_rank": 29,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-12-11",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/helion-energy/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 468650893.68,
+      "unit": "USD",
       "range": {
-        "high": 500000000.0,
-        "low": 225000000.0
+        "low": 225000000.0,
+        "high": 500000000.0
       },
+      "as_of": "2026-12-11",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_1407cd0069",
         "clm_d9b4f60a43",
@@ -43,24 +47,24 @@
         "clm_30aa307cab",
         "clm_8a0ad3b060"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 468650893.68
-    },
-    "valuation": {
-      "as_of": "2026-06-08",
-      "confidence": 0.957,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/helion-energy/valuation.jsonl",
+      "history_ref": "history/helion-energy/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 15500000000.0,
+      "unit": "USD",
       "range": {
-        "high": 15500000000.0,
-        "low": 15500000000.0
+        "low": 15500000000.0,
+        "high": 15500000000.0
       },
+      "as_of": "2026-06-08",
+      "estimate_type": "consensus",
+      "confidence": 0.957,
       "supporting_claims": [
         "clm_fa1ca25dfb",
         "clm_1a9e9ccc7a",
@@ -75,22 +79,18 @@
         "clm_919e7138f1",
         "clm_838761975d"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/helion-energy/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 15500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Helion Energy",
   "quarantined_claims": {
     "latest_round": 4,
     "round_amount": 5,
     "total_funding": 9
   },
-  "segment": "global",
-  "specialty": "Fusion energy technology development",
-  "subcategory": "climate-energy",
-  "summary": "Helion Energy develops magneto-inertial fusion technology to generate clean, limitless electricity.",
-  "universe_rank": 29,
-  "vc_attention_score": 84.3,
-  "website": "helionenergy.com"
+  "last_updated": "2026-12-24"
 }

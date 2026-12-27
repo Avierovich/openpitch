@@ -1,40 +1,44 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "clutch-security",
+  "name": "Clutch Security",
+  "aliases": [],
+  "website": "clutchsecurity.com",
+  "category": "vertical-app",
+  "subcategory": "security",
+  "specialty": "Non-human identity and AI security",
+  "summary": "Clutch Security helps organizations discover and secure AI agents, APIs, and non-human identities.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-11-09",
+  "vc_attention_score": 72.0,
+  "universe_rank": 251,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-01-31",
-      "confidence": 0.123,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/clutch-security/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 20000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-01-31",
+      "estimate_type": "consensus",
+      "confidence": 0.123,
       "supporting_claims": [
         "clm_8feb510ab9",
         "clm_ce40dcb56d"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 20000000.0
-    },
-    "valuation": {
-      "as_of": "2026-11-09",
-      "confidence": 0.781,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/clutch-security/valuation.jsonl",
+      "history_ref": "history/clutch-security/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 500000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-11-09",
+      "estimate_type": "consensus",
+      "confidence": 0.781,
       "supporting_claims": [
         "clm_da11a7b774",
         "clm_2cf0dfae80",
@@ -43,20 +47,16 @@
         "clm_0924b68eff",
         "clm_f226f29034"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/clutch-security/valuation.jsonl",
       "unconfirmed": true,
-      "unit": "USD",
-      "value": 500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Clutch Security",
   "quarantined_claims": {
     "latest_round": 2
   },
-  "segment": "global",
-  "specialty": "Non-human identity and AI security",
-  "subcategory": "security",
-  "summary": "Clutch Security helps organizations discover and secure AI agents, APIs, and non-human identities.",
-  "universe_rank": 250,
-  "vc_attention_score": 72.0,
-  "website": "clutchsecurity.com"
+  "last_updated": "2026-11-09"
 }

@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "go-ai",
+  "name": "Go.AI",
+  "aliases": [],
+  "website": null,
+  "category": "vertical-app",
+  "subcategory": "other",
+  "specialty": "AI-powered application solutions",
+  "summary": "Go.AI builds intelligent software solutions to automate and enhance business processes.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-11-13",
+  "vc_attention_score": 65.8,
+  "universe_rank": 332,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-11-07",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/go-ai/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 85000000.0,
+      "unit": "USD",
       "range": {
-        "high": 85000000.0,
-        "low": 85000000.0
+        "low": 85000000.0,
+        "high": 85000000.0
       },
+      "as_of": "2026-11-07",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_b17bfe5b1a",
         "clm_91f914f14a",
@@ -30,39 +34,35 @@
         "clm_f9ab3dbc02",
         "clm_ae7fde2a61"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 85000000.0
-    },
-    "total_funding": {
-      "as_of": "2026-09-24",
-      "confidence": 0.49,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/go-ai/total_funding.jsonl",
+      "history_ref": "history/go-ai/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "total_funding": {
       "metric": "total_funding",
+      "value": 90000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-09-24",
+      "estimate_type": "reported",
+      "confidence": 0.49,
       "supporting_claims": [
         "clm_6bdd8488dc"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/go-ai/total_funding.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 90000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Go.AI",
   "quarantined_claims": {
     "latest_round": 7,
     "total_funding": 9
   },
-  "segment": "global",
-  "specialty": "AI-powered application solutions",
-  "subcategory": "other",
-  "summary": "Go.AI builds intelligent software solutions to automate and enhance business processes.",
-  "universe_rank": 332,
-  "vc_attention_score": 65.8,
-  "website": null
+  "last_updated": "2026-11-13"
 }

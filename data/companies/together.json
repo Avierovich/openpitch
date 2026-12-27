@@ -1,60 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "together",
+  "name": "Together AI",
+  "aliases": [],
+  "website": "together.ai",
+  "category": "ai-infra",
+  "subcategory": "gpu-cloud",
+  "specialty": "Decentralized GPU cloud for AI.",
+  "summary": "Together AI offers a decentralized cloud platform providing GPU resources optimized for training and deploying large-scale AI models.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-09-05",
+  "vc_attention_score": 82.0,
+  "universe_rank": 50,
   "metrics": {
-    "arr": {
-      "as_of": "2025-11-28",
-      "confidence": 0.036,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/together/arr.jsonl",
-      "metric": "arr",
-      "range": null,
-      "supporting_claims": [
-        "clm_e7ba8ab694"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 44000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-07-01",
-      "confidence": 0.104,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/together/revenue_multiple.jsonl",
-      "metric": "revenue_multiple",
-      "range": null,
-      "supporting_claims": [
-        "drv_6622912d5a"
-      ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 188.64
-    },
     "round_amount": {
-      "as_of": "2026-07-02",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/together/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 800000000.0,
+      "unit": "USD",
       "range": {
-        "high": 800000000.0,
-        "low": 800000000.0
+        "low": 800000000.0,
+        "high": 800000000.0
       },
+      "as_of": "2026-07-02",
+      "estimate_type": "consensus",
+      "confidence": 0.915,
       "supporting_claims": [
         "clm_087d30b382",
         "clm_aa36aba360",
@@ -64,24 +32,28 @@
         "clm_27725d7e9c",
         "clm_3581aedf72"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1000000000.0,
+        "change_pct": -20.0,
+        "since": "2026-07-12"
+      },
+      "history_ref": "history/together/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 800000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     },
     "valuation": {
-      "as_of": "2026-07-30",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/together/valuation.jsonl",
       "metric": "valuation",
+      "value": 8174534197.2,
+      "unit": "USD",
       "range": {
-        "high": 8300000000.0,
-        "low": 8300000000.0
+        "low": 8300000000.0,
+        "high": 8300000000.0
       },
+      "as_of": "2026-07-30",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_c66285a55f",
         "clm_6ff4cf78d4",
@@ -106,21 +78,65 @@
         "clm_f697be49fe",
         "clm_77453f3da1"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 8183291309.93,
+        "change_pct": -0.1,
+        "since": "2026-07-30"
+      },
+      "history_ref": "history/together/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "arr": {
+      "metric": "arr",
+      "value": 44000000.0,
       "unit": "USD",
-      "value": 8183291309.93
+      "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.014,
+      "supporting_claims": [
+        "clm_e7ba8ab694"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 44000000.0,
+        "change_pct": 0.0,
+        "since": "2025-11-28"
+      },
+      "history_ref": "history/together/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
+      "metric": "revenue_multiple",
+      "value": 188.64,
+      "unit": "x",
+      "range": null,
+      "as_of": "2026-07-01",
+      "estimate_type": "reported",
+      "confidence": 0.041,
+      "supporting_claims": [
+        "drv_6622912d5a"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 188.64,
+        "change_pct": 0.0,
+        "since": "2026-07-01"
+      },
+      "history_ref": "history/together/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Together AI",
   "quarantined_claims": {
-    "round_amount": 2,
-    "total_funding": 13
+    "total_funding": 13,
+    "round_amount": 2
   },
-  "segment": "global",
-  "specialty": "Decentralized GPU cloud for AI.",
-  "subcategory": "gpu-cloud",
-  "summary": "Together AI offers a decentralized cloud platform providing GPU resources optimized for training and deploying large-scale AI models.",
-  "universe_rank": 50,
-  "vc_attention_score": 82.0,
-  "website": "together.ai"
+  "last_updated": "2026-12-27"
 }

@@ -1,41 +1,41 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "kargo",
+  "name": "Kargo",
+  "aliases": [],
+  "website": "kargo.com",
+  "category": "vertical-app",
+  "subcategory": "logistics",
+  "specialty": "Freight loading dock computer vision",
+  "summary": "Kargo provides camera-enabled hardware towers and computer vision software to automate freight verification and tracking at warehouse loading docks.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-17",
+  "vc_attention_score": 61.2,
+  "universe_rank": 434,
   "metrics": {
     "round_amount": {
-      "as_of": "2022-03-24",
-      "confidence": 0.012,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/kargo/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 25000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2022-03-24",
+      "estimate_type": "consensus",
+      "confidence": 0.012,
       "supporting_claims": [
         "clm_82831d9e4b",
         "clm_4eea470936",
         "clm_d684336543"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/kargo/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 25000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Kargo",
   "quarantined_claims": {
     "latest_round": 9,
     "total_funding": 3
   },
-  "segment": "global",
-  "specialty": "Freight loading dock computer vision",
-  "subcategory": "logistics",
-  "summary": "Kargo provides camera-enabled hardware towers and computer vision software to automate freight verification and tracking at warehouse loading docks.",
-  "universe_rank": 434,
-  "vc_attention_score": 61.2,
-  "website": "kargo.com"
+  "last_updated": "2026-10-17"
 }

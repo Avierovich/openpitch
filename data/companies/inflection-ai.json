@@ -1,39 +1,43 @@
 {
-  "aliases": [],
-  "category": "consumer-ai",
   "id": "inflection-ai",
+  "name": "Inflection AI",
+  "aliases": [],
+  "website": "inflection.ai",
+  "category": "consumer-ai",
+  "subcategory": "assistant",
+  "specialty": "Empathetic conversational AI assistants",
+  "summary": "Inflection AI builds intuitive and supportive personal AI assistants designed to chat, answer questions, and assist daily tasks. Its conversational interface emphasizes emotional intelligence and personalized utility.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-26",
+  "vc_attention_score": 79.4,
+  "universe_rank": 95,
   "metrics": {
     "arr": {
-      "as_of": "2025-11-22",
-      "confidence": 0.029,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/inflection-ai/arr.jsonl",
       "metric": "arr",
+      "value": 1800000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-22",
+      "estimate_type": "reported",
+      "confidence": 0.029,
       "supporting_claims": [
         "clm_f775d4d3dc"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 1800000.0
-    },
-    "round_amount": {
-      "as_of": "2023-06-30",
-      "confidence": 0.071,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/inflection-ai/round_amount.jsonl",
+      "history_ref": "history/inflection-ai/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 1300000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2023-06-30",
+      "estimate_type": "consensus",
+      "confidence": 0.071,
       "supporting_claims": [
         "clm_f37c78ef6f",
         "clm_1d5920b77b",
@@ -41,39 +45,35 @@
         "clm_9aba25f590",
         "clm_1ca5951728"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 1300000000.0
-    },
-    "valuation": {
-      "as_of": "2025-11-22",
-      "confidence": 0.232,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/inflection-ai/valuation.jsonl",
+      "history_ref": "history/inflection-ai/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 4000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-22",
+      "estimate_type": "consensus",
+      "confidence": 0.232,
       "supporting_claims": [
         "clm_a91531f4ab",
         "clm_729ef6f1b1"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/inflection-ai/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 4000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Inflection AI",
   "quarantined_claims": {
     "total_funding": 6
   },
-  "segment": "global",
-  "specialty": "Empathetic conversational AI assistants",
-  "subcategory": "assistant",
-  "summary": "Inflection AI builds intuitive and supportive personal AI assistants designed to chat, answer questions, and assist daily tasks. Its conversational interface emphasizes emotional intelligence and personalized utility.",
-  "universe_rank": 95,
-  "vc_attention_score": 79.4,
-  "website": "inflection.ai"
+  "last_updated": "2026-09-26"
 }

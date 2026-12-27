@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "karat-financial",
+  "name": "Karat Financial",
+  "aliases": [],
+  "website": "trykarat.com",
+  "category": "vertical-app",
+  "subcategory": "finance",
+  "specialty": "Financial products and cards for creators",
+  "summary": "Karat Financial offers customized business cards and financial services designed around the credit profiles and earnings of digital content creators.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-17",
+  "vc_attention_score": 64.9,
+  "universe_rank": 347,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-06-02",
-      "confidence": 0.254,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/karat-financial/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 70000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-06-02",
+      "estimate_type": "consensus",
+      "confidence": 0.254,
       "supporting_claims": [
         "clm_6ab4d28a16",
         "clm_40f0570f27",
@@ -26,21 +30,17 @@
         "clm_f8f1a903e4",
         "clm_4a60dfcf67"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/karat-financial/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 70000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Karat Financial",
   "quarantined_claims": {
     "latest_round": 3,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "Financial products and cards for creators",
-  "subcategory": "finance",
-  "summary": "Karat Financial offers customized business cards and financial services designed around the credit profiles and earnings of digital content creators.",
-  "universe_rank": 347,
-  "vc_attention_score": 64.9,
-  "website": "trykarat.com"
+  "last_updated": "2026-10-17"
 }

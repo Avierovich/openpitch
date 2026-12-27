@@ -1,39 +1,39 @@
 {
-  "aliases": [],
-  "category": "science",
   "id": "ghgsat",
+  "name": "GHGSat",
+  "aliases": [],
+  "website": "ghgsat.com",
+  "category": "science",
+  "subcategory": "geospatial",
+  "specialty": "Satellite greenhouse gas monitoring",
+  "summary": "GHGSat uses its own satellites to detect and measure greenhouse gas emissions from industrial facilities globally.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-15",
+  "vc_attention_score": 63.3,
+  "universe_rank": 383,
   "metrics": {
     "round_amount": {
-      "as_of": "2021-07-15",
-      "confidence": 0.002,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/ghgsat/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 45000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2021-07-15",
+      "estimate_type": "reported",
+      "confidence": 0.002,
       "supporting_claims": [
         "clm_96aad2ba09"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/ghgsat/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 45000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "GHGSat",
   "quarantined_claims": {
     "latest_round": 3,
     "total_funding": 3
   },
-  "segment": "global",
-  "specialty": "Satellite greenhouse gas monitoring",
-  "subcategory": "geospatial",
-  "summary": "GHGSat uses its own satellites to detect and measure greenhouse gas emissions from industrial facilities globally.",
-  "universe_rank": 383,
-  "vc_attention_score": 63.3,
-  "website": "ghgsat.com"
+  "last_updated": "2026-09-15"
 }

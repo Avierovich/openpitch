@@ -1,94 +1,33 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "baseten",
+  "name": "Baseten",
+  "aliases": [],
+  "website": "baseten.co",
+  "category": "ai-infra",
+  "subcategory": "inference",
+  "specialty": "Serverless GPU platform for AI.",
+  "summary": "Baseten offers a serverless GPU platform that allows developers to easily deploy and scale AI models for inference.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 86.7,
+  "universe_rank": 16,
   "metrics": {
-    "arr": {
-      "as_of": "2026-10-05",
-      "confidence": 0.209,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/baseten/arr.jsonl",
-      "metric": "arr",
-      "range": null,
-      "supporting_claims": [
-        "clm_8e297ef8ed",
-        "clm_669f27e3c9"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 15800000.0
-    },
-    "revenue_growth": {
-      "as_of": "2026-05-01",
-      "confidence": 0.05,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/baseten/revenue_growth.jsonl",
-      "metric": "revenue_growth",
-      "range": null,
-      "supporting_claims": [
-        "clm_2c91a25347"
-      ],
-      "unconfirmed": true,
-      "unit": "pct",
-      "value": 3000.0
-    },
-    "round_amount": {
-      "as_of": "2026-12-22",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/baseten/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": {
-        "high": 3000000000.0,
-        "low": 1500000000.0
-      },
-      "supporting_claims": [
-        "clm_f9ba405073",
-        "clm_7c8358c311",
-        "clm_6007e80a76",
-        "clm_2d967405f2",
-        "clm_2b3fac5d22",
-        "clm_6970fcfe72",
-        "clm_8ef43bacc8",
-        "clm_d6ff533a11"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 3000000000.0
-    },
     "valuation": {
-      "as_of": "2026-12-22",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/baseten/valuation.jsonl",
       "metric": "valuation",
+      "value": 29757833991.89,
+      "unit": "USD",
       "range": {
-        "high": 30000000000.0,
-        "low": 13000000000.0
+        "low": 13000000000.0,
+        "high": 30000000000.0
       },
+      "as_of": "2026-12-22",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
-        "clm_f0795d053e",
         "clm_62ad71ae5b",
-        "clm_8d52f724d0",
+        "clm_f0795d053e",
         "clm_122161e91f",
+        "clm_8d52f724d0",
         "clm_322cb75e04",
         "clm_1cf44047b9",
         "clm_e9912a7f69",
@@ -101,23 +40,100 @@
         "clm_0daeff753c",
         "clm_1d4b43d95b"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 29763302186.64,
+        "change_pct": -0.0,
+        "since": "2026-12-22"
+      },
+      "history_ref": "history/baseten/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 3000000000.0,
       "unit": "USD",
-      "value": 29763302186.64
+      "range": {
+        "low": 1500000000.0,
+        "high": 3000000000.0
+      },
+      "as_of": "2026-12-22",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_f9ba405073",
+        "clm_7c8358c311",
+        "clm_6007e80a76",
+        "clm_2d967405f2",
+        "clm_2b3fac5d22",
+        "clm_6970fcfe72",
+        "clm_8ef43bacc8",
+        "clm_d6ff533a11"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 300000000.0,
+        "change_pct": 900.0,
+        "since": "2026-01-23"
+      },
+      "history_ref": "history/baseten/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "arr": {
+      "metric": "arr",
+      "value": 15800000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-10-05",
+      "estimate_type": "consensus",
+      "confidence": 0.204,
+      "supporting_claims": [
+        "clm_8e297ef8ed",
+        "clm_669f27e3c9"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 15800000.0,
+        "change_pct": 0.0,
+        "since": "2026-10-05"
+      },
+      "history_ref": "history/baseten/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_growth": {
+      "metric": "revenue_growth",
+      "value": 3000.0,
+      "unit": "pct",
+      "range": null,
+      "as_of": "2026-05-01",
+      "estimate_type": "reported",
+      "confidence": 0.049,
+      "supporting_claims": [
+        "clm_2c91a25347"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 3000.0,
+        "change_pct": 0.0,
+        "since": "2026-05-01"
+      },
+      "history_ref": "history/baseten/revenue_growth.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Baseten",
   "quarantined_claims": {
+    "round_amount": 10,
     "latest_round": 10,
     "revenue_growth": 1,
-    "round_amount": 10,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "Serverless GPU platform for AI.",
-  "subcategory": "inference",
-  "summary": "Baseten offers a serverless GPU platform that allows developers to easily deploy and scale AI models for inference.",
-  "universe_rank": 16,
-  "vc_attention_score": 86.7,
-  "website": "baseten.co"
+  "last_updated": "2026-12-27"
 }

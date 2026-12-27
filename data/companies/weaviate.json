@@ -1,39 +1,39 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "weaviate",
+  "name": "Weaviate",
+  "aliases": [],
+  "website": "weaviate.io",
+  "category": "ai-infra",
+  "subcategory": "vector-db",
+  "specialty": "Open-source vector database.",
+  "summary": "Weaviate is an open-source vector database that allows developers to store data objects and semantic search vectors, enabling AI-powered search.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 63.7,
+  "universe_rank": 377,
   "metrics": {
     "round_amount": {
-      "as_of": "2023-04-20",
-      "confidence": 0.015,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/weaviate/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 50000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2023-04-20",
+      "estimate_type": "reported",
+      "confidence": 0.015,
       "supporting_claims": [
         "clm_e4fba9ca6d"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/weaviate/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 50000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Weaviate",
   "quarantined_claims": {
     "latest_round": 2,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "Open-source vector database.",
-  "subcategory": "vector-db",
-  "summary": "Weaviate is an open-source vector database that allows developers to store data objects and semantic search vectors, enabling AI-powered search.",
-  "universe_rank": 377,
-  "vc_attention_score": 63.7,
-  "website": "weaviate.io"
+  "last_updated": "2026-07-12"
 }

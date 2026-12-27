@@ -1,57 +1,61 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "tamara",
+  "name": "Tamara",
+  "aliases": [],
+  "website": "tamara.co",
+  "category": "vertical-app",
+  "subcategory": "finance",
+  "specialty": "AI financial platform",
+  "summary": "Tamara is a company that uses AI to create a platform for financial services and transactions.",
+  "segment": "mena",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 74.5,
+  "universe_rank": 223,
   "metrics": {
     "revenue_growth": {
-      "as_of": "2026-05-13",
-      "confidence": 0.227,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/tamara/revenue_growth.jsonl",
       "metric": "revenue_growth",
+      "value": 378.0,
+      "unit": "pct",
       "range": null,
+      "as_of": "2026-05-13",
+      "estimate_type": "reported",
+      "confidence": 0.227,
       "supporting_claims": [
         "clm_a9bafcb2bb"
       ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": 378.0
-    },
-    "round_amount": {
-      "as_of": "2026-04-27",
-      "confidence": 0.305,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/tamara/round_amount.jsonl",
+      "history_ref": "history/tamara/revenue_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 412000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-04-27",
+      "estimate_type": "reported",
+      "confidence": 0.305,
       "supporting_claims": [
         "clm_51b8368fa4"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 412000000.0
-    },
-    "valuation": {
-      "as_of": "2023-12-19",
-      "confidence": 0.31,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/tamara/valuation.jsonl",
+      "history_ref": "history/tamara/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2023-12-19",
+      "estimate_type": "consensus",
+      "confidence": 0.31,
       "supporting_claims": [
         "clm_ad6c96ae5b",
         "clm_88c2e1677b",
@@ -63,20 +67,16 @@
         "clm_791a2250e8",
         "clm_1ee0ae9008"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/tamara/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Tamara",
   "quarantined_claims": {
     "latest_round": 7
   },
-  "segment": "mena",
-  "specialty": "AI financial platform",
-  "subcategory": "finance",
-  "summary": "Tamara is a company that uses AI to create a platform for financial services and transactions.",
-  "universe_rank": 223,
-  "vc_attention_score": 74.5,
-  "website": "tamara.co"
+  "last_updated": "2026-07-12"
 }

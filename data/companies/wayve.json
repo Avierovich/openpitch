@@ -1,46 +1,25 @@
 {
-  "aliases": [],
-  "category": "robotics",
   "id": "wayve",
+  "name": "Wayve",
+  "aliases": [],
+  "website": "wayve.ai",
+  "category": "robotics",
+  "subcategory": "autonomous-driving",
+  "specialty": "AI autonomous vehicles",
+  "summary": "Wayve is a company that uses AI to develop autonomous vehicles and driving systems.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-09-07",
+  "vc_attention_score": 82.2,
+  "universe_rank": 47,
   "metrics": {
-    "round_amount": {
-      "as_of": "2026-04-15",
-      "confidence": 0.553,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/wayve/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": {
-        "high": 1200000000.0,
-        "low": 1200000000.0
-      },
-      "supporting_claims": [
-        "clm_ebe00b237c",
-        "clm_4df3cf40a3"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 1200000000.0
-    },
     "valuation": {
-      "as_of": "2026-07-01",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/wayve/valuation.jsonl",
       "metric": "valuation",
-      "range": {
-        "high": 8600000000.0,
-        "low": 8500000000.0
-      },
+      "value": 8601301237.31,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-07-01",
+      "estimate_type": "consensus",
+      "confidence": 0.941,
       "supporting_claims": [
         "clm_1e7e6b4e92",
         "clm_5d5b78f601",
@@ -54,21 +33,44 @@
         "clm_1042417d40",
         "clm_9cbc59e18c"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 8601301237.31,
+        "change_pct": -0.0,
+        "since": "2026-07-01"
+      },
+      "history_ref": "history/wayve/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 1200000000.0,
       "unit": "USD",
-      "value": 8601301237.31
+      "range": null,
+      "as_of": "2026-04-15",
+      "estimate_type": "consensus",
+      "confidence": 0.429,
+      "supporting_claims": [
+        "clm_ebe00b237c",
+        "clm_4df3cf40a3"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1200000000.0,
+        "change_pct": -0.0,
+        "since": "2026-04-15"
+      },
+      "history_ref": "history/wayve/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Wayve",
   "quarantined_claims": {
-    "latest_round": 1,
-    "total_funding": 4
+    "total_funding": 4,
+    "latest_round": 1
   },
-  "segment": "global",
-  "specialty": "AI autonomous vehicles",
-  "subcategory": "autonomous-driving",
-  "summary": "Wayve is a company that uses AI to develop autonomous vehicles and driving systems.",
-  "universe_rank": 47,
-  "vc_attention_score": 82.2,
-  "website": "wayve.ai"
+  "last_updated": "2026-09-07"
 }

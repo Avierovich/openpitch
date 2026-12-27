@@ -1,41 +1,41 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "carbon-health",
+  "name": "Carbon Health",
+  "aliases": [],
+  "website": "carbonhealth.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI-powered primary care and EHR workflow automation",
+  "summary": "Carbon Health operates a modern primary care network integrated with proprietary software and AI clinical tools. The platform automates chart notes and administrative workflows for healthcare providers.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-12",
+  "vc_attention_score": 66.2,
+  "universe_rank": 310,
   "metrics": {
     "round_amount": {
-      "as_of": "2023-01-10",
-      "confidence": 0.015,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/carbon-health/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2023-01-10",
+      "estimate_type": "consensus",
+      "confidence": 0.015,
       "supporting_claims": [
         "clm_fea66b89cc",
         "clm_ac2320bbea"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/carbon-health/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Carbon Health",
   "quarantined_claims": {
     "latest_round": 2,
     "round_amount": 6,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "AI-powered primary care and EHR workflow automation",
-  "subcategory": "healthcare",
-  "summary": "Carbon Health operates a modern primary care network integrated with proprietary software and AI clinical tools. The platform automates chart notes and administrative workflows for healthcare providers.",
-  "universe_rank": 310,
-  "vc_attention_score": 66.2,
-  "website": "carbonhealth.com"
+  "last_updated": "2026-09-12"
 }

@@ -1,68 +1,68 @@
 {
-  "aliases": [],
-  "category": "ai-agents",
   "id": "daylight",
+  "name": "Daylight",
+  "aliases": [],
+  "website": "daylightsec.com",
+  "category": "ai-agents",
+  "subcategory": "agent-security",
+  "specialty": "AI runtime security and threat defense",
+  "summary": "Daylight offers security governance and risk management tools to safeguard enterprise deployment of AI agents.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-11-13",
+  "vc_attention_score": 71.2,
+  "universe_rank": 261,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-11-10",
-      "confidence": 0.706,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/daylight/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 80000000.0,
+      "unit": "USD",
       "range": {
-        "high": 80000000.0,
-        "low": 80000000.0
+        "low": 80000000.0,
+        "high": 80000000.0
       },
+      "as_of": "2026-11-10",
+      "estimate_type": "consensus",
+      "confidence": 0.706,
       "supporting_claims": [
         "clm_6eba9821a5",
         "clm_1675cc11f3",
         "clm_0074b07e74"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 80000000.0
-    },
-    "valuation": {
-      "as_of": "2026-11-10",
-      "confidence": 0.706,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/daylight/valuation.jsonl",
+      "history_ref": "history/daylight/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 400000000.0,
+      "unit": "USD",
       "range": {
-        "high": 400000000.0,
-        "low": 400000000.0
+        "low": 400000000.0,
+        "high": 400000000.0
       },
+      "as_of": "2026-11-10",
+      "estimate_type": "consensus",
+      "confidence": 0.706,
       "supporting_claims": [
         "clm_c7ebcd0e65",
         "clm_4ec3ca2910",
         "clm_5d6dd0c77d"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/daylight/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 400000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Daylight",
   "quarantined_claims": {
     "latest_round": 1,
     "revenue_growth": 2,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "AI runtime security and threat defense",
-  "subcategory": "agent-security",
-  "summary": "Daylight offers security governance and risk management tools to safeguard enterprise deployment of AI agents.",
-  "universe_rank": 261,
-  "vc_attention_score": 71.2,
-  "website": "daylightsec.com"
+  "last_updated": "2026-11-13"
 }

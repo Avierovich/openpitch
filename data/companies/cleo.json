@@ -1,95 +1,95 @@
 {
-  "aliases": [],
-  "category": "consumer-ai",
   "id": "cleo",
+  "name": "Cleo",
+  "aliases": [],
+  "website": "meetcleo.com",
+  "category": "consumer-ai",
+  "subcategory": "assistant",
+  "specialty": "AI personal finance assistant",
+  "summary": "Cleo is a consumer financial assistant app that helps users budget, save, and manage their personal finances.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-13",
+  "vc_attention_score": 72.0,
+  "universe_rank": 249,
   "metrics": {
     "arr": {
-      "as_of": "2026-06-14",
-      "confidence": 0.246,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/cleo/arr.jsonl",
       "metric": "arr",
+      "value": 400000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-14",
+      "estimate_type": "reported",
+      "confidence": 0.246,
       "supporting_claims": [
         "clm_7e2d895f76"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 400000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2024-11-10",
-      "confidence": 0.001,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/cleo/revenue_multiple.jsonl",
+      "history_ref": "history/cleo/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 3.33,
+      "unit": "x",
       "range": null,
+      "as_of": "2024-11-10",
+      "estimate_type": "reported",
+      "confidence": 0.001,
       "supporting_claims": [
         "drv_4d17345b1f"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 3.33
-    },
-    "round_amount": {
-      "as_of": "2022-06-21",
-      "confidence": 0.008,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/cleo/round_amount.jsonl",
+      "history_ref": "history/cleo/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 80000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2022-06-21",
+      "estimate_type": "reported",
+      "confidence": 0.008,
       "supporting_claims": [
         "clm_7d579e1f9e"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 80000000.0
-    },
-    "valuation": {
-      "as_of": "2022-06-21",
-      "confidence": 0.015,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/cleo/valuation.jsonl",
+      "history_ref": "history/cleo/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 500000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2022-06-21",
+      "estimate_type": "consensus",
+      "confidence": 0.015,
       "supporting_claims": [
         "clm_5cff45652e",
         "clm_73fb9f93ef"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/cleo/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Cleo",
   "quarantined_claims": {
     "latest_round": 3,
     "round_amount": 1,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "AI personal finance assistant",
-  "subcategory": "assistant",
-  "summary": "Cleo is a consumer financial assistant app that helps users budget, save, and manage their personal finances.",
-  "universe_rank": 249,
-  "vc_attention_score": 72.0,
-  "website": "meetcleo.com"
+  "last_updated": "2026-09-13"
 }

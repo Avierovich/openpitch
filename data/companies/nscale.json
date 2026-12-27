@@ -1,94 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "nscale",
+  "name": "Nscale",
+  "aliases": [],
+  "website": "nscale.com",
+  "category": "ai-infra",
+  "subcategory": "gpu-cloud",
+  "specialty": "AI cloud infrastructure",
+  "summary": "Nscale is a company that uses AI to create a cloud infrastructure for businesses and organizations.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-23",
+  "vc_attention_score": 84.1,
+  "universe_rank": 30,
   "metrics": {
-    "arr": {
-      "as_of": "2026-09-02",
-      "confidence": 0.277,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/nscale/arr.jsonl",
-      "metric": "arr",
-      "range": null,
-      "supporting_claims": [
-        "clm_ccae9f8568",
-        "clm_a773856afb"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 103000000000.0
-    },
-    "revenue_growth": {
-      "as_of": "2026-11-13",
-      "confidence": 0.376,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/nscale/revenue_growth.jsonl",
-      "metric": "revenue_growth",
-      "range": null,
-      "supporting_claims": [
-        "clm_532e80bc95"
-      ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": 1400.0
-    },
-    "round_amount": {
-      "as_of": "2026-09-28",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/nscale/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": {
-        "high": 3360000000.0,
-        "low": 3360000000.0
-      },
-      "supporting_claims": [
-        "clm_d8f34a09a3",
-        "clm_7070204690",
-        "clm_c9216f0e29",
-        "clm_2934b42ed1",
-        "clm_901237c374",
-        "clm_9439b38745",
-        "clm_1ed76beb20",
-        "clm_709109f967",
-        "clm_4d0a926a02",
-        "clm_ae2595dd3a",
-        "clm_0244b68e9f",
-        "clm_671cfc243b",
-        "clm_05b9f07de1"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 3360000000.0
-    },
     "valuation": {
-      "as_of": "2026-09-21",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": true,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/nscale/valuation.jsonl",
       "metric": "valuation",
+      "value": 14600000000.0,
+      "unit": "USD",
       "range": {
-        "high": 106000000000.0,
-        "low": 14600000000.0
+        "low": 14600000000.0,
+        "high": 106000000000.0
       },
+      "as_of": "2026-09-21",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_f5e0eb6eaf",
         "clm_4859071d2b",
@@ -120,23 +54,105 @@
         "clm_a99c98e0a0",
         "clm_134a69db8a"
       ],
+      "contradiction": true,
+      "delta": {
+        "previous": 32776387492.35,
+        "change_pct": -55.5,
+        "since": "2026-12-10"
+      },
+      "history_ref": "history/nscale/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 3360000000.0,
       "unit": "USD",
-      "value": 14600000000.0
+      "range": {
+        "low": 3360000000.0,
+        "high": 3360000000.0
+      },
+      "as_of": "2026-09-28",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_d8f34a09a3",
+        "clm_7070204690",
+        "clm_c9216f0e29",
+        "clm_2934b42ed1",
+        "clm_901237c374",
+        "clm_9439b38745",
+        "clm_1ed76beb20",
+        "clm_709109f967",
+        "clm_4d0a926a02",
+        "clm_ae2595dd3a",
+        "clm_0244b68e9f",
+        "clm_671cfc243b",
+        "clm_05b9f07de1"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 3360000000.0,
+        "change_pct": 0.0,
+        "since": "2026-09-26"
+      },
+      "history_ref": "history/nscale/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_growth": {
+      "metric": "revenue_growth",
+      "value": 1400.0,
+      "unit": "pct",
+      "range": null,
+      "as_of": "2026-11-13",
+      "estimate_type": "reported",
+      "confidence": 0.364,
+      "supporting_claims": [
+        "clm_532e80bc95"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1400.0,
+        "change_pct": 0.0,
+        "since": "2026-11-13"
+      },
+      "history_ref": "history/nscale/revenue_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "arr": {
+      "metric": "arr",
+      "value": 103000000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-09-02",
+      "estimate_type": "consensus",
+      "confidence": 0.268,
+      "supporting_claims": [
+        "clm_ccae9f8568",
+        "clm_a773856afb"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 103000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-09-02"
+      },
+      "history_ref": "history/nscale/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Nscale",
   "quarantined_claims": {
-    "arr": 4,
+    "total_funding": 30,
     "latest_round": 12,
-    "round_amount": 4,
-    "total_funding": 30
+    "round_amount": 5,
+    "arr": 4
   },
-  "segment": "global",
-  "specialty": "AI cloud infrastructure",
-  "subcategory": "gpu-cloud",
-  "summary": "Nscale is a company that uses AI to create a cloud infrastructure for businesses and organizations.",
-  "universe_rank": 30,
-  "vc_attention_score": 84.1,
-  "website": "nscale.com"
+  "last_updated": "2026-12-27"
 }

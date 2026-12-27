@@ -1,51 +1,31 @@
 {
-  "aliases": [],
-  "category": "robotics",
   "id": "physical-intelligence",
+  "name": "Physical Intelligence",
+  "aliases": [],
+  "website": "physicalintelligence.company",
+  "category": "robotics",
+  "subcategory": "industrial",
+  "specialty": "AI robotics platform",
+  "summary": "Physical Intelligence is a company that uses AI to create a platform for industrial robotics and automation.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-23",
+  "vc_attention_score": 85.3,
+  "universe_rank": 22,
   "metrics": {
-    "round_amount": {
-      "as_of": "2026-12-20",
-      "confidence": 0.842,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/physical-intelligence/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": {
-        "high": 2300000000.0,
-        "low": 1500000000.0
-      },
-      "supporting_claims": [
-        "clm_21edf557b6",
-        "clm_f1770d3d8f",
-        "clm_7dfb45d0c0",
-        "clm_1c057ccbc5"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 1500000000.0
-    },
     "valuation": {
-      "as_of": "2026-12-20",
-      "confidence": 0.947,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/physical-intelligence/valuation.jsonl",
       "metric": "valuation",
+      "value": 20444639390.06,
+      "unit": "USD",
       "range": {
-        "high": 32000000000.0,
-        "low": 20000000000.0
+        "low": 20000000000.0,
+        "high": 32000000000.0
       },
+      "as_of": "2026-12-20",
+      "estimate_type": "consensus",
+      "confidence": 0.945,
       "supporting_claims": [
-        "clm_97e9925714",
         "clm_965d740684",
+        "clm_97e9925714",
         "clm_0106926fc4",
         "clm_2d43f031d7",
         "clm_4d6975fe4b",
@@ -53,22 +33,50 @@
         "clm_535871d462",
         "clm_743338bef7"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 20444639390.06,
+        "change_pct": 0.0,
+        "since": "2026-12-20"
+      },
+      "history_ref": "history/physical-intelligence/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 1500000000.0,
       "unit": "USD",
-      "value": 20444639390.06
+      "range": {
+        "low": 1500000000.0,
+        "high": 2300000000.0
+      },
+      "as_of": "2026-12-20",
+      "estimate_type": "consensus",
+      "confidence": 0.838,
+      "supporting_claims": [
+        "clm_21edf557b6",
+        "clm_f1770d3d8f",
+        "clm_7dfb45d0c0",
+        "clm_1c057ccbc5"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1500000000.0,
+        "change_pct": 0.0,
+        "since": "2026-12-20"
+      },
+      "history_ref": "history/physical-intelligence/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Physical Intelligence",
   "quarantined_claims": {
     "latest_round": 3,
     "round_amount": 2,
     "total_funding": 3
   },
-  "segment": "global",
-  "specialty": "AI robotics platform",
-  "subcategory": "industrial",
-  "summary": "Physical Intelligence is a company that uses AI to create a platform for industrial robotics and automation.",
-  "universe_rank": 22,
-  "vc_attention_score": 85.3,
-  "website": "physicalintelligence.company"
+  "last_updated": "2026-12-27"
 }

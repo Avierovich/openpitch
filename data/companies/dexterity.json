@@ -1,41 +1,45 @@
 {
-  "aliases": [],
-  "category": "robotics",
   "id": "dexterity",
+  "name": "Dexterity",
+  "aliases": [],
+  "website": "dexterity.ai",
+  "category": "robotics",
+  "subcategory": "logistics",
+  "specialty": "Full-stack intelligent robotic manipulation for supply chains",
+  "summary": "Dexterity builds robotic automation systems equipped with advanced manipulation capabilities for logistics and warehousing operations.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-08",
+  "vc_attention_score": 76.3,
+  "universe_rank": 166,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-03-14",
-      "confidence": 0.261,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/dexterity/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 95000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-03-14",
+      "estimate_type": "consensus",
+      "confidence": 0.261,
       "supporting_claims": [
         "clm_9e126fac5a",
         "clm_83a162840b",
         "clm_092334632f"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 95000000.0
-    },
-    "valuation": {
-      "as_of": "2025-03-14",
-      "confidence": 0.356,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/dexterity/valuation.jsonl",
+      "history_ref": "history/dexterity/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1650000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-03-14",
+      "estimate_type": "consensus",
+      "confidence": 0.356,
       "supporting_claims": [
         "clm_415248cc2d",
         "clm_d71e531565",
@@ -43,21 +47,17 @@
         "clm_130b110256",
         "clm_aa11a7db83"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/dexterity/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1650000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Dexterity",
   "quarantined_claims": {
     "latest_round": 1,
     "round_amount": 2
   },
-  "segment": "global",
-  "specialty": "Full-stack intelligent robotic manipulation for supply chains",
-  "subcategory": "logistics",
-  "summary": "Dexterity builds robotic automation systems equipped with advanced manipulation capabilities for logistics and warehousing operations.",
-  "universe_rank": 166,
-  "vc_attention_score": 76.3,
-  "website": "dexterity.ai"
+  "last_updated": "2026-09-08"
 }

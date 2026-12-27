@@ -1,56 +1,56 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "abridge",
+  "name": "Abridge",
+  "aliases": [],
+  "website": "abridge.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI medical transcription",
+  "summary": "Abridge is a company that uses AI to help with medical transcription and documentation.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 80.5,
+  "universe_rank": 73,
   "metrics": {
     "headcount": {
-      "as_of": "2026-05-16",
-      "confidence": 0.219,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/abridge/headcount.jsonl",
       "metric": "headcount",
+      "value": 450.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-05-16",
+      "estimate_type": "reported",
+      "confidence": 0.219,
       "supporting_claims": [
         "clm_1f8694cec2"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 450.0
-    },
-    "valuation": {
-      "as_of": "2026-05-16",
-      "confidence": 0.257,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/abridge/valuation.jsonl",
+      "history_ref": "history/abridge/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 5300000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-05-16",
+      "estimate_type": "reported",
+      "confidence": 0.257,
       "supporting_claims": [
         "clm_edfddba58f"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/abridge/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 5300000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Abridge",
   "quarantined_claims": {
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "AI medical transcription",
-  "subcategory": "healthcare",
-  "summary": "Abridge is a company that uses AI to help with medical transcription and documentation.",
-  "universe_rank": 73,
-  "vc_attention_score": 80.5,
-  "website": "abridge.com"
+  "last_updated": "2026-07-12"
 }

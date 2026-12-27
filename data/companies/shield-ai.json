@@ -1,49 +1,28 @@
 {
-  "aliases": [],
-  "category": "defense-ai",
   "id": "shield-ai",
+  "name": "Shield AI",
+  "aliases": [],
+  "website": "shield.ai",
+  "category": "defense-ai",
+  "subcategory": "autonomy",
+  "specialty": "Autonomous defense",
+  "summary": "Shield AI develops autonomous systems for defense applications, focusing on AI-powered decision-making and control.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-23",
+  "vc_attention_score": 83.6,
+  "universe_rank": 36,
   "metrics": {
-    "round_amount": {
-      "as_of": "2026-03-26",
-      "confidence": 0.721,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/shield-ai/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": {
-        "high": 2500000000.0,
-        "low": 1000000000.0
-      },
-      "supporting_claims": [
-        "clm_b6d47590b8",
-        "clm_ecb95e40b8",
-        "clm_b29fa96b01",
-        "clm_764cf9f7d9",
-        "clm_3184593c7e"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 2000000000.0
-    },
     "valuation": {
-      "as_of": "2026-07-30",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": true,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/shield-ai/valuation.jsonl",
       "metric": "valuation",
+      "value": 12639968949.65,
+      "unit": "USD",
       "range": {
-        "high": 28800000000.0,
-        "low": 12700000000.0
+        "low": 12700000000.0,
+        "high": 28800000000.0
       },
+      "as_of": "2026-07-30",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_4d93156081",
         "clm_478880e15c",
@@ -68,23 +47,70 @@
         "clm_43c08c5eca",
         "clm_6f81d5e173"
       ],
+      "contradiction": true,
+      "delta": {
+        "previous": 12639968949.65,
+        "change_pct": -0.0,
+        "since": "2026-07-30"
+      },
+      "history_ref": "history/shield-ai/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "headcount": {
+      "metric": "headcount",
+      "value": 20.0,
+      "unit": "count",
+      "range": null,
+      "as_of": "2025-04-11",
+      "estimate_type": "reported",
+      "confidence": 0.009,
+      "supporting_claims": [
+        "clm_a65224d41a"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/shield-ai/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 2000000000.0,
       "unit": "USD",
-      "value": 12639968949.65
+      "range": {
+        "low": 1000000000.0,
+        "high": 2500000000.0
+      },
+      "as_of": "2026-03-26",
+      "estimate_type": "consensus",
+      "confidence": 0.716,
+      "supporting_claims": [
+        "clm_b6d47590b8",
+        "clm_ecb95e40b8",
+        "clm_b29fa96b01",
+        "clm_764cf9f7d9",
+        "clm_3184593c7e"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 2000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-03-26"
+      },
+      "history_ref": "history/shield-ai/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Shield AI",
   "quarantined_claims": {
-    "arr": 1,
-    "latest_round": 11,
     "round_amount": 3,
-    "total_funding": 1
+    "latest_round": 11,
+    "total_funding": 1,
+    "arr": 1
   },
-  "segment": "global",
-  "specialty": "Autonomous defense",
-  "subcategory": "autonomy",
-  "summary": "Shield AI develops autonomous systems for defense applications, focusing on AI-powered decision-making and control.",
-  "universe_rank": 36,
-  "vc_attention_score": 83.6,
-  "website": "shield.ai"
+  "last_updated": "2026-12-27"
 }

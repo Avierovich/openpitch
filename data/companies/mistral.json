@@ -1,117 +1,121 @@
 {
-  "aliases": [],
-  "category": "foundation-model",
   "id": "mistral",
+  "name": "Mistral AI",
+  "aliases": [],
+  "website": "mistral.ai",
+  "category": "foundation-model",
+  "subcategory": "open-source",
+  "specialty": "Open-source LLMs with strong performance.",
+  "summary": "Mistral AI provides high-performance open-source large language models, enabling broader access and customization for the AI community.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 86.0,
+  "universe_rank": 19,
   "metrics": {
     "arr": {
-      "as_of": "2026-04-01",
-      "confidence": 0.102,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/mistral/arr.jsonl",
       "metric": "arr",
+      "value": 400000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-04-01",
+      "estimate_type": "consensus",
+      "confidence": 0.102,
       "supporting_claims": [
         "clm_f5ac8ef2ee",
         "clm_8f55bb6c00",
         "clm_45f910ac6d"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 400000000.0
-    },
-    "headcount": {
-      "as_of": "2026-12-24",
-      "confidence": 0.203,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/mistral/headcount.jsonl",
+      "history_ref": "history/mistral/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "headcount": {
       "metric": "headcount",
+      "value": 900.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-12-24",
+      "estimate_type": "reported",
+      "confidence": 0.203,
       "supporting_claims": [
         "clm_887f0fb12f"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 900.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-02-11",
-      "confidence": 0.018,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/mistral/revenue_multiple.jsonl",
+      "history_ref": "history/mistral/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 34.25,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-02-11",
+      "estimate_type": "reported",
+      "confidence": 0.018,
       "supporting_claims": [
         "drv_f00eedbe63"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 34.25
-    },
-    "round_amount": {
-      "as_of": "2026-09-08",
-      "confidence": 0.413,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/mistral/round_amount.jsonl",
+      "history_ref": "history/mistral/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 3500000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-09-08",
+      "estimate_type": "consensus",
+      "confidence": 0.413,
       "supporting_claims": [
         "clm_1ee53d499c",
         "clm_bf6ecf9847"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 3500000000.0
-    },
-    "total_funding": {
-      "as_of": "2026-06-01",
-      "confidence": 0.337,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/mistral/total_funding.jsonl",
+      "history_ref": "history/mistral/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "total_funding": {
       "metric": "total_funding",
+      "value": 3050000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-01",
+      "estimate_type": "reported",
+      "confidence": 0.337,
       "supporting_claims": [
         "clm_44b31caabf"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 3050000000.0
-    },
-    "valuation": {
-      "as_of": "2026-09-09",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/mistral/valuation.jsonl",
+      "history_ref": "history/mistral/total_funding.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 24787782606.03,
+      "unit": "USD",
       "range": {
-        "high": 24000000000.0,
-        "low": 24000000000.0
+        "low": 24000000000.0,
+        "high": 24000000000.0
       },
+      "as_of": "2026-09-09",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_1be1653d4c",
         "clm_9b47bde07d",
@@ -144,12 +148,14 @@
         "clm_03cf0e7fca",
         "clm_8358610983"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/mistral/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 24787782606.03
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Mistral AI",
   "quarantined_claims": {
     "headcount": 1,
     "latest_round": 6,
@@ -157,11 +163,5 @@
     "total_funding": 3,
     "valuation": 6
   },
-  "segment": "global",
-  "specialty": "Open-source LLMs with strong performance.",
-  "subcategory": "open-source",
-  "summary": "Mistral AI provides high-performance open-source large language models, enabling broader access and customization for the AI community.",
-  "universe_rank": 19,
-  "vc_attention_score": 86.0,
-  "website": "mistral.ai"
+  "last_updated": "2026-12-24"
 }

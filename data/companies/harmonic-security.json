@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "harmonic-security",
+  "name": "Harmonic Security",
+  "aliases": [],
+  "website": "harmonic.security.security",
+  "category": "vertical-app",
+  "subcategory": "security",
+  "specialty": "Data security and access governance for enterprise AI",
+  "summary": "Harmonic Security provides data loss prevention and security solutions designed to protect sensitive corporate information as employees adopt AI tools.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-15",
+  "vc_attention_score": 63.7,
+  "universe_rank": 372,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-10-15",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/harmonic-security/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 50000000.0,
+      "unit": "USD",
       "range": {
-        "high": 50000000.0,
-        "low": 50000000.0
+        "low": 50000000.0,
+        "high": 50000000.0
       },
+      "as_of": "2026-10-15",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_09d3b16025",
         "clm_6e4f5ef5e2",
@@ -33,20 +37,16 @@
         "clm_d1007d0c09",
         "clm_fe51fef5d6"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/harmonic-security/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 50000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Harmonic Security",
   "quarantined_claims": {
     "latest_round": 6
   },
-  "segment": "global",
-  "specialty": "Data security and access governance for enterprise AI",
-  "subcategory": "security",
-  "summary": "Harmonic Security provides data loss prevention and security solutions designed to protect sensitive corporate information as employees adopt AI tools.",
-  "universe_rank": 372,
-  "vc_attention_score": 63.7,
-  "website": "harmonic.security.security"
+  "last_updated": "2026-10-15"
 }

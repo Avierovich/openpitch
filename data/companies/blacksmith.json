@@ -1,42 +1,46 @@
 {
-  "aliases": [],
-  "category": "coding-agent",
   "id": "blacksmith",
+  "name": "Blacksmith",
+  "aliases": [],
+  "website": "blacksmith.sh",
+  "category": "coding-agent",
+  "subcategory": "dev-environment",
+  "specialty": "High-performance cloud continuous integration infrastructure",
+  "summary": "Blacksmith delivers accelerated cloud infrastructure for running CI/CD pipelines and developer automation workflows faster.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-22",
+  "vc_attention_score": 72.3,
+  "universe_rank": 246,
   "metrics": {
     "headcount": {
-      "as_of": "2026-08-22",
-      "confidence": 0.25,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/blacksmith/headcount.jsonl",
       "metric": "headcount",
+      "value": 29.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-08-22",
+      "estimate_type": "reported",
+      "confidence": 0.25,
       "supporting_claims": [
         "clm_29e24c2389"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 29.0
-    },
-    "round_amount": {
-      "as_of": "2026-08-15",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/blacksmith/round_amount.jsonl",
+      "history_ref": "history/blacksmith/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 45000000.0,
+      "unit": "USD",
       "range": {
-        "high": 45000000.0,
-        "low": 45000000.0
+        "low": 45000000.0,
+        "high": 45000000.0
       },
+      "as_of": "2026-08-15",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_54df627670",
         "clm_d37f694c86",
@@ -45,43 +49,43 @@
         "clm_a4fd3de92c",
         "clm_9f978cc9d3"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 45000000.0
-    },
-    "subscribers": {
-      "as_of": "2026-08-22",
-      "confidence": 0.438,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/blacksmith/subscribers.jsonl",
+      "history_ref": "history/blacksmith/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "subscribers": {
       "metric": "subscribers",
+      "value": 30000.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-08-22",
+      "estimate_type": "reported",
+      "confidence": 0.438,
       "supporting_claims": [
         "clm_43eceff1ac",
         "clm_43eceff1ac"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 30000.0
-    },
-    "valuation": {
-      "as_of": "2026-08-21",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/blacksmith/valuation.jsonl",
+      "history_ref": "history/blacksmith/subscribers.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 550000000.0,
+      "unit": "USD",
       "range": {
-        "high": 550000000.0,
-        "low": 550000000.0
+        "low": 550000000.0,
+        "high": 550000000.0
       },
+      "as_of": "2026-08-21",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_b7bbe735ad",
         "clm_daaf7c1169",
@@ -93,22 +97,18 @@
         "clm_0623ec13e5",
         "clm_839105b27d"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/blacksmith/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 550000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Blacksmith",
   "quarantined_claims": {
     "latest_round": 5,
     "notable_customers": 1,
     "round_amount": 3
   },
-  "segment": "global",
-  "specialty": "High-performance cloud continuous integration infrastructure",
-  "subcategory": "dev-environment",
-  "summary": "Blacksmith delivers accelerated cloud infrastructure for running CI/CD pipelines and developer automation workflows faster.",
-  "universe_rank": 246,
-  "vc_attention_score": 72.3,
-  "website": "blacksmith.sh"
+  "last_updated": "2026-08-22"
 }

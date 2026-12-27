@@ -1,42 +1,46 @@
 {
-  "aliases": [],
-  "category": "coding-agent",
   "id": "daytona",
+  "name": "Daytona",
+  "aliases": [],
+  "website": "daytona.io",
+  "category": "coding-agent",
+  "subcategory": "dev-environment",
+  "specialty": "Standardized development environment management",
+  "summary": "Daytona creates open-source, automated development environment management software to help software engineering teams spin up secure coding workspaces instantly.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-27",
+  "vc_attention_score": 74.5,
+  "universe_rank": 211,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-10-26",
-      "confidence": 0.374,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/daytona/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 60000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-10-26",
+      "estimate_type": "reported",
+      "confidence": 0.374,
       "supporting_claims": [
         "clm_34162c2165"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 60000000.0
-    },
-    "valuation": {
-      "as_of": "2026-10-26",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/daytona/valuation.jsonl",
+      "history_ref": "history/daytona/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 1000000000.0,
-        "low": 1000000000.0
+        "low": 1000000000.0,
+        "high": 1000000000.0
       },
+      "as_of": "2026-10-26",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_ce140f840b",
         "clm_43f0108270",
@@ -48,21 +52,17 @@
         "clm_ffb5e197eb",
         "clm_5c22fb5109"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/daytona/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Daytona",
   "quarantined_claims": {
     "latest_round": 4,
     "round_amount": 6
   },
-  "segment": "global",
-  "specialty": "Standardized development environment management",
-  "subcategory": "dev-environment",
-  "summary": "Daytona creates open-source, automated development environment management software to help software engineering teams spin up secure coding workspaces instantly.",
-  "universe_rank": 211,
-  "vc_attention_score": 74.5,
-  "website": "daytona.io"
+  "last_updated": "2026-10-27"
 }

@@ -1,60 +1,60 @@
 {
-  "aliases": [],
-  "category": "enterprise-ai",
   "id": "hyperscience",
+  "name": "Hyperscience",
+  "aliases": [],
+  "website": "hyperscience.com",
+  "category": "enterprise-ai",
+  "subcategory": "productivity",
+  "specialty": "Document processing and automated business workflow platform",
+  "summary": "Hyperscience delivers an automated document processing platform that transforms unstructured content into actionable data for enterprise workflows.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-24",
+  "vc_attention_score": 65.4,
+  "universe_rank": 338,
   "metrics": {
     "arr": {
-      "as_of": "2026-08-10",
-      "confidence": 0.361,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/hyperscience/arr.jsonl",
       "metric": "arr",
+      "value": 4600000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-08-10",
+      "estimate_type": "reported",
+      "confidence": 0.361,
       "supporting_claims": [
         "clm_864d19e39b"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 4600000.0
-    },
-    "round_amount": {
-      "as_of": "2020-10-19",
-      "confidence": 0.005,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/hyperscience/round_amount.jsonl",
+      "history_ref": "history/hyperscience/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 80000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2020-10-19",
+      "estimate_type": "consensus",
+      "confidence": 0.005,
       "supporting_claims": [
         "clm_14aa582f86",
         "clm_758f7fb789",
         "clm_db63ff0951",
         "clm_c1c18d328b"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/hyperscience/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 80000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Hyperscience",
   "quarantined_claims": {
     "latest_round": 4,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "Document processing and automated business workflow platform",
-  "subcategory": "productivity",
-  "summary": "Hyperscience delivers an automated document processing platform that transforms unstructured content into actionable data for enterprise workflows.",
-  "universe_rank": 338,
-  "vc_attention_score": 65.4,
-  "website": "hyperscience.com"
+  "last_updated": "2026-09-24"
 }

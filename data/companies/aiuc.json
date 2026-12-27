@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-agents",
   "id": "aiuc",
+  "name": "AIUC",
+  "aliases": [],
+  "website": "aiuc.org",
+  "category": "ai-agents",
+  "subcategory": "general",
+  "specialty": "AI agent orchestration and coordination",
+  "summary": "AIUC builds frameworks and platforms for coordinating multi-agent systems and automated workflows.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-01",
+  "vc_attention_score": 62.9,
+  "universe_rank": 391,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-09-16",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/aiuc/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 40000000.0,
+      "unit": "USD",
       "range": {
-        "high": 40000000.0,
-        "low": 40000000.0
+        "low": 40000000.0,
+        "high": 40000000.0
       },
+      "as_of": "2026-09-16",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_7b0d60a5d9",
         "clm_8f2b608e9d",
@@ -29,22 +33,18 @@
         "clm_4653f9248c",
         "clm_b598239489"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/aiuc/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 40000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "AIUC",
   "quarantined_claims": {
     "latest_round": 4,
     "round_amount": 1,
     "total_funding": 3
   },
-  "segment": "global",
-  "specialty": "AI agent orchestration and coordination",
-  "subcategory": "general",
-  "summary": "AIUC builds frameworks and platforms for coordinating multi-agent systems and automated workflows.",
-  "universe_rank": 391,
-  "vc_attention_score": 62.9,
-  "website": "aiuc.org"
+  "last_updated": "2026-10-01"
 }

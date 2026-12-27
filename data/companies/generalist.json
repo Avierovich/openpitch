@@ -1,42 +1,46 @@
 {
-  "aliases": [],
-  "category": "robotics",
   "id": "generalist",
+  "name": "Generalist",
+  "aliases": [],
+  "website": "generalist.ai",
+  "category": "robotics",
+  "subcategory": "manipulation",
+  "specialty": "General-purpose robotic systems and embodied AI",
+  "summary": "Generalist develops AI models and hardware for general-purpose robotic automation.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-15",
+  "vc_attention_score": 78.4,
+  "universe_rank": 126,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-08-26",
-      "confidence": 0.497,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/generalist/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 200000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-08-26",
+      "estimate_type": "reported",
+      "confidence": 0.497,
       "supporting_claims": [
         "clm_70f1380956"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/generalist/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 200000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     },
     "valuation": {
-      "as_of": "2026-08-26",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": true,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/generalist/valuation.jsonl",
       "metric": "valuation",
+      "value": 3000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 3000000000.0,
-        "low": 2000000000.0
+        "low": 2000000000.0,
+        "high": 3000000000.0
       },
+      "as_of": "2026-08-26",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_863019ecaf",
         "clm_5acaab1cbd",
@@ -47,21 +51,17 @@
         "clm_00f782a61c",
         "clm_1ca6da9af1"
       ],
+      "contradiction": true,
+      "delta": null,
+      "history_ref": "history/generalist/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 3000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Generalist",
   "quarantined_claims": {
     "latest_round": 5,
     "total_funding": 4
   },
-  "segment": "global",
-  "specialty": "General-purpose robotic systems and embodied AI",
-  "subcategory": "manipulation",
-  "summary": "Generalist develops AI models and hardware for general-purpose robotic automation.",
-  "universe_rank": 126,
-  "vc_attention_score": 78.4,
-  "website": "generalist.ai"
+  "last_updated": "2026-09-15"
 }

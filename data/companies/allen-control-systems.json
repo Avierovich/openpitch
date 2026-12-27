@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "defense-ai",
   "id": "allen-control-systems",
+  "name": "Allen Control Systems",
+  "aliases": [],
+  "website": "allencontrolsystems.com",
+  "category": "defense-ai",
+  "subcategory": "air",
+  "specialty": "AI-powered counter-drone defense systems",
+  "summary": "Allen Control Systems builds AI-enabled kinetic counter-unmanned aerial systems to defend military infrastructure from drone threats.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-09",
+  "vc_attention_score": 77.3,
+  "universe_rank": 147,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-06-09",
-      "confidence": 0.967,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/allen-control-systems/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 200000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-09",
+      "estimate_type": "consensus",
+      "confidence": 0.967,
       "supporting_claims": [
         "clm_bd4083425e",
         "clm_0e463fc20f",
@@ -28,21 +32,21 @@
         "clm_f495488fd6",
         "clm_ae1db1cf37"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 200000000.0
-    },
-    "valuation": {
-      "as_of": "2026-06-08",
-      "confidence": 0.892,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/allen-control-systems/valuation.jsonl",
+      "history_ref": "history/allen-control-systems/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 2183131930.78,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-08",
+      "estimate_type": "consensus",
+      "confidence": 0.892,
       "supporting_claims": [
         "clm_02fa39d5b2",
         "clm_cc528560e7",
@@ -52,21 +56,17 @@
         "clm_90621bc6f7",
         "clm_1a1fa15210"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/allen-control-systems/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 2183131930.78
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Allen Control Systems",
   "quarantined_claims": {
     "latest_round": 5,
     "round_amount": 1
   },
-  "segment": "global",
-  "specialty": "AI-powered counter-drone defense systems",
-  "subcategory": "air",
-  "summary": "Allen Control Systems builds AI-enabled kinetic counter-unmanned aerial systems to defend military infrastructure from drone threats.",
-  "universe_rank": 147,
-  "vc_attention_score": 77.3,
-  "website": "allencontrolsystems.com"
+  "last_updated": "2026-09-09"
 }

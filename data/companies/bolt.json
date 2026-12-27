@@ -1,59 +1,59 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "bolt",
+  "name": "Bolt",
+  "aliases": [],
+  "website": "bolt.com",
+  "category": "vertical-app",
+  "subcategory": "retail",
+  "specialty": "E-commerce checkout and fraud management",
+  "summary": "Bolt provides a streamlined one-click checkout and fraud protection platform for digital merchants and online retailers.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-19",
+  "vc_attention_score": 70.1,
+  "universe_rank": 267,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-09-01",
-      "confidence": 0.15,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/bolt/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 27000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-09-01",
+      "estimate_type": "reported",
+      "confidence": 0.15,
       "supporting_claims": [
         "clm_19a51bffd5"
       ],
-      "unconfirmed": true,
-      "unit": "USD",
-      "value": 27000000.0
-    },
-    "valuation": {
-      "as_of": "2026-08-31",
-      "confidence": 0.356,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/bolt/valuation.jsonl",
+      "history_ref": "history/bolt/round_amount.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 300000000.0,
+      "unit": "USD",
       "range": {
-        "high": 11000000000.0,
-        "low": 300000000.0
+        "low": 300000000.0,
+        "high": 11000000000.0
       },
+      "as_of": "2026-08-31",
+      "estimate_type": "reported",
+      "confidence": 0.356,
       "supporting_claims": [
         "clm_3231f8537d"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/bolt/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 300000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Bolt",
   "quarantined_claims": {
     "round_amount": 1
   },
-  "segment": "global",
-  "specialty": "E-commerce checkout and fraud management",
-  "subcategory": "retail",
-  "summary": "Bolt provides a streamlined one-click checkout and fraud protection platform for digital merchants and online retailers.",
-  "universe_rank": 267,
-  "vc_attention_score": 70.1,
-  "website": "bolt.com"
+  "last_updated": "2026-09-19"
 }

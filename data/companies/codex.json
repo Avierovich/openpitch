@@ -1,38 +1,38 @@
 {
-  "aliases": [],
-  "category": "coding-agent",
   "id": "codex",
+  "name": "Codex",
+  "aliases": [],
+  "website": "codex.ai",
+  "category": "coding-agent",
+  "subcategory": "code-generation",
+  "specialty": "AI for code generation and understanding",
+  "summary": "Codex is an AI model that generates code from natural language prompts and understands existing code.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-18",
+  "vc_attention_score": 59.6,
+  "universe_rank": 461,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-04-04",
-      "confidence": 0.087,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/codex/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 15800000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-04-04",
+      "estimate_type": "reported",
+      "confidence": 0.087,
       "supporting_claims": [
         "clm_5e61aa4e67"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/codex/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 15800000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Codex",
   "quarantined_claims": {
     "latest_round": 1
   },
-  "segment": "global",
-  "specialty": "AI for code generation and understanding",
-  "subcategory": "code-generation",
-  "summary": "Codex is an AI model that generates code from natural language prompts and understands existing code.",
-  "universe_rank": 461,
-  "vc_attention_score": 59.6,
-  "website": "codex.ai"
+  "last_updated": "2026-09-18"
 }

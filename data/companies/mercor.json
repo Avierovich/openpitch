@@ -1,60 +1,64 @@
 {
-  "aliases": [],
-  "category": "data-eval",
   "id": "mercor",
+  "name": "Mercor",
+  "aliases": [],
+  "website": "mercor.com",
+  "category": "data-eval",
+  "subcategory": "labeling",
+  "specialty": "AI data annotation",
+  "summary": "Mercor is a company that uses AI to help with data annotation and labeling for various applications.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 85.2,
+  "universe_rank": 23,
   "metrics": {
     "arr": {
-      "as_of": "2026-07-25",
-      "confidence": 0.169,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/mercor/arr.jsonl",
       "metric": "arr",
+      "value": 2000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-07-25",
+      "estimate_type": "reported",
+      "confidence": 0.169,
       "supporting_claims": [
         "clm_e47d35c808"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 2000000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-07-25",
-      "confidence": 0.093,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/mercor/revenue_multiple.jsonl",
+      "history_ref": "history/mercor/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 5.0,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-07-25",
+      "estimate_type": "reported",
+      "confidence": 0.093,
       "supporting_claims": [
         "drv_cd507bff2e"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 5.0
-    },
-    "round_amount": {
-      "as_of": "2026-07-25",
-      "confidence": 0.705,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/mercor/round_amount.jsonl",
+      "history_ref": "history/mercor/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 350000000.0,
+      "unit": "USD",
       "range": {
-        "high": 750000000.0,
-        "low": 350000000.0
+        "low": 350000000.0,
+        "high": 750000000.0
       },
+      "as_of": "2026-07-25",
+      "estimate_type": "consensus",
+      "confidence": 0.705,
       "supporting_claims": [
         "clm_74ed32197e",
         "clm_7ebf0a1f24",
@@ -63,24 +67,24 @@
         "clm_cb01f75c9f",
         "clm_5cff99b176"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 350000000.0
-    },
-    "valuation": {
-      "as_of": "2026-12-09",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/mercor/valuation.jsonl",
+      "history_ref": "history/mercor/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 20000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 20000000000.0,
-        "low": 10000000000.0
+        "low": 10000000000.0,
+        "high": 20000000000.0
       },
+      "as_of": "2026-12-09",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_eb282837fd",
         "clm_c392d7e25a",
@@ -113,12 +117,14 @@
         "clm_bccd2712cd",
         "clm_837400b9c5"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/mercor/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 20000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Mercor",
   "quarantined_claims": {
     "arr": 1,
     "headcount": 4,
@@ -127,11 +133,5 @@
     "round_amount": 5,
     "total_funding": 7
   },
-  "segment": "global",
-  "specialty": "AI data annotation",
-  "subcategory": "labeling",
-  "summary": "Mercor is a company that uses AI to help with data annotation and labeling for various applications.",
-  "universe_rank": 23,
-  "vc_attention_score": 85.2,
-  "website": "mercor.com"
+  "last_updated": "2026-12-24"
 }

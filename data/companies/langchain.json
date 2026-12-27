@@ -1,76 +1,76 @@
 {
-  "aliases": [],
-  "category": "ai-agents",
   "id": "langchain",
+  "name": "LangChain",
+  "aliases": [],
+  "website": "langchain.com",
+  "category": "ai-agents",
+  "subcategory": "agent-infra",
+  "specialty": "Framework for LLM-powered applications.",
+  "summary": "LangChain provides a framework for developing applications powered by large language models, including tools for building complex AI agents.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 75.1,
+  "universe_rank": 191,
   "metrics": {
     "arr": {
-      "as_of": "2025-11-28",
-      "confidence": 0.08,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/langchain/arr.jsonl",
       "metric": "arr",
+      "value": 16000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.08,
       "supporting_claims": [
         "clm_64136a1469"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 16000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2025-11-28",
-      "confidence": 0.039,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/langchain/revenue_multiple.jsonl",
+      "history_ref": "history/langchain/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 78.12,
+      "unit": "x",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.039,
       "supporting_claims": [
         "drv_905fd59c0e"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 78.12
-    },
-    "valuation": {
-      "as_of": "2025-11-28",
-      "confidence": 0.601,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/langchain/valuation.jsonl",
+      "history_ref": "history/langchain/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1196424507.65,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "consensus",
+      "confidence": 0.601,
       "supporting_claims": [
         "clm_fa9f711c4a",
         "clm_aff6d8e99a",
         "clm_f81184b9ba"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/langchain/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1196424507.65
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "LangChain",
   "quarantined_claims": {
     "latest_round": 2
   },
-  "segment": "global",
-  "specialty": "Framework for LLM-powered applications.",
-  "subcategory": "agent-infra",
-  "summary": "LangChain provides a framework for developing applications powered by large language models, including tools for building complex AI agents.",
-  "universe_rank": 191,
-  "vc_attention_score": 75.1,
-  "website": "langchain.com"
+  "last_updated": "2026-07-12"
 }

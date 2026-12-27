@@ -1,59 +1,59 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "federato",
+  "name": "Federato",
+  "aliases": [],
+  "website": "federato.ai",
+  "category": "vertical-app",
+  "subcategory": "insurance",
+  "specialty": "AI portfolio management for insurance underwriting",
+  "summary": "Federato provides a risk portfolio management platform that helps insurance carriers and MGAs optimize underwriting decisions.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-12-11",
+  "vc_attention_score": 66.2,
+  "universe_rank": 316,
   "metrics": {
     "open_roles": {
-      "as_of": "2026-12-11",
-      "confidence": 0.25,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/federato/open_roles.jsonl",
       "metric": "open_roles",
+      "value": 9.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-12-11",
+      "estimate_type": "reported",
+      "confidence": 0.25,
       "supporting_claims": [
         "clm_d10cf4bf3f"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 9.0
-    },
-    "round_amount": {
-      "as_of": "2025-11-19",
-      "confidence": 0.341,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/federato/round_amount.jsonl",
+      "history_ref": "history/federato/open_roles.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-19",
+      "estimate_type": "consensus",
+      "confidence": 0.341,
       "supporting_claims": [
         "clm_d5ae815204",
         "clm_cd4d9c88df",
         "clm_98a2526e02"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/federato/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Federato",
   "quarantined_claims": {
     "latest_round": 4,
     "total_funding": 4
   },
-  "segment": "global",
-  "specialty": "AI portfolio management for insurance underwriting",
-  "subcategory": "insurance",
-  "summary": "Federato provides a risk portfolio management platform that helps insurance carriers and MGAs optimize underwriting decisions.",
-  "universe_rank": 316,
-  "vc_attention_score": 66.2,
-  "website": "federato.ai"
+  "last_updated": "2026-12-11"
 }

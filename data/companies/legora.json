@@ -1,79 +1,83 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "legora",
+  "name": "Legora",
+  "aliases": [],
+  "website": "legora.com",
+  "category": "vertical-app",
+  "subcategory": "legal",
+  "specialty": "AI legal platform",
+  "summary": "Legora is a company that uses AI to create a platform for legal services and document review.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 80.6,
+  "universe_rank": 69,
   "metrics": {
     "arr": {
-      "as_of": "2026-06-06",
-      "confidence": 0.361,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/legora/arr.jsonl",
       "metric": "arr",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-06",
+      "estimate_type": "reported",
+      "confidence": 0.361,
       "supporting_claims": [
         "clm_87405bfbf9",
         "clm_5c671c6b93"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-06-06",
-      "confidence": 0.077,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/legora/revenue_multiple.jsonl",
+      "history_ref": "history/legora/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 56.0,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-06-06",
+      "estimate_type": "reported",
+      "confidence": 0.077,
       "supporting_claims": [
         "drv_badf4ee3f8"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 56.0
-    },
-    "total_funding": {
-      "as_of": "2026-06-06",
-      "confidence": 0.286,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/legora/total_funding.jsonl",
+      "history_ref": "history/legora/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "total_funding": {
       "metric": "total_funding",
+      "value": 866000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-06",
+      "estimate_type": "reported",
+      "confidence": 0.286,
       "supporting_claims": [
         "clm_dbb84c6f69"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 866000000.0
-    },
-    "valuation": {
-      "as_of": "2026-06-18",
-      "confidence": 0.821,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/legora/valuation.jsonl",
+      "history_ref": "history/legora/total_funding.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 5480802415.06,
+      "unit": "USD",
       "range": {
-        "high": 5600000000.0,
-        "low": 5600000000.0
+        "low": 5600000000.0,
+        "high": 5600000000.0
       },
+      "as_of": "2026-06-18",
+      "estimate_type": "consensus",
+      "confidence": 0.821,
       "supporting_claims": [
         "clm_58b5fd5263",
         "clm_f547d0fb1d",
@@ -81,20 +85,16 @@
         "clm_45a9476a5a",
         "clm_e41364f49e"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/legora/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 5480802415.06
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Legora",
   "quarantined_claims": {
     "latest_round": 2
   },
-  "segment": "global",
-  "specialty": "AI legal platform",
-  "subcategory": "legal",
-  "summary": "Legora is a company that uses AI to create a platform for legal services and document review.",
-  "universe_rank": 69,
-  "vc_attention_score": 80.6,
-  "website": "legora.com"
+  "last_updated": "2026-07-12"
 }

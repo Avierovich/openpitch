@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "casap",
+  "name": "Casap",
+  "aliases": [],
+  "website": "casap.com",
+  "category": "vertical-app",
+  "subcategory": "finance",
+  "specialty": "AI-driven financial management and property technology",
+  "summary": "Casap provides financial software and AI solutions for property management and tenant services.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-31",
+  "vc_attention_score": 64.1,
+  "universe_rank": 360,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-10-30",
-      "confidence": 0.939,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/casap/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 56000000.0,
+      "unit": "USD",
       "range": {
-        "high": 56000000.0,
-        "low": 56000000.0
+        "low": 56000000.0,
+        "high": 56000000.0
       },
+      "as_of": "2026-10-30",
+      "estimate_type": "consensus",
+      "confidence": 0.939,
       "supporting_claims": [
         "clm_0afb125938",
         "clm_52773dd669",
@@ -27,21 +31,17 @@
         "clm_9747c5423b",
         "clm_42322f9a09"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/casap/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 56000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Casap",
   "quarantined_claims": {
     "latest_round": 8,
     "total_funding": 6
   },
-  "segment": "global",
-  "specialty": "AI-driven financial management and property technology",
-  "subcategory": "finance",
-  "summary": "Casap provides financial software and AI solutions for property management and tenant services.",
-  "universe_rank": 360,
-  "vc_attention_score": 64.1,
-  "website": "casap.com"
+  "last_updated": "2026-10-31"
 }

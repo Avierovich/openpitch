@@ -1,97 +1,101 @@
 {
-  "aliases": [],
-  "category": "foundation-model",
   "id": "cohere",
+  "name": "Cohere",
+  "aliases": [],
+  "website": "cohere.com",
+  "category": "foundation-model",
+  "subcategory": "llm",
+  "specialty": "Enterprise-focused LLMs and NLP tools.",
+  "summary": "Cohere provides large language models and natural language processing tools tailored for enterprise use, focusing on business applications and data privacy.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-21",
+  "vc_attention_score": 81.4,
+  "universe_rank": 59,
   "metrics": {
     "arr": {
-      "as_of": "2026-02-13",
-      "confidence": 0.149,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/cohere/arr.jsonl",
       "metric": "arr",
+      "value": 240000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-02-13",
+      "estimate_type": "consensus",
+      "confidence": 0.149,
       "supporting_claims": [
         "clm_492ab414f1",
         "clm_e1888c6901"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 240000000.0
-    },
-    "revenue_growth": {
-      "as_of": "2025-05-16",
-      "confidence": 0.006,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/cohere/revenue_growth.jsonl",
+      "history_ref": "history/cohere/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_growth": {
       "metric": "revenue_growth",
+      "value": 0.0,
+      "unit": "pct",
       "range": null,
+      "as_of": "2025-05-16",
+      "estimate_type": "reported",
+      "confidence": 0.006,
       "supporting_claims": [
         "clm_c409f3aeea"
       ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": 0.0
-    },
-    "revenue_multiple": {
-      "as_of": "2025-09-01",
-      "confidence": 0.017,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/cohere/revenue_multiple.jsonl",
+      "history_ref": "history/cohere/revenue_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 70.0,
+      "unit": "x",
       "range": null,
+      "as_of": "2025-09-01",
+      "estimate_type": "reported",
+      "confidence": 0.017,
       "supporting_claims": [
         "drv_a7565ef5bb"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 70.0
-    },
-    "round_amount": {
-      "as_of": "2025-08-18",
-      "confidence": 0.491,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/cohere/round_amount.jsonl",
+      "history_ref": "history/cohere/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 496648620.81,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-08-18",
+      "estimate_type": "consensus",
+      "confidence": 0.491,
       "supporting_claims": [
         "clm_2048600edf",
         "clm_33a986d55e",
         "clm_64078688e6",
         "clm_8598491bc0"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 496648620.81
-    },
-    "valuation": {
-      "as_of": "2026-06-12",
-      "confidence": 0.879,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/cohere/valuation.jsonl",
+      "history_ref": "history/cohere/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 6826818363.64,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-12",
+      "estimate_type": "consensus",
+      "confidence": 0.879,
       "supporting_claims": [
         "clm_d57f3f5b82",
         "clm_718f6ec9fc",
@@ -105,22 +109,18 @@
         "clm_93014afeec",
         "clm_896761ebca"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/cohere/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 6826818363.64
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Cohere",
   "quarantined_claims": {
     "notable_customers": 1,
     "round_amount": 4,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "Enterprise-focused LLMs and NLP tools.",
-  "subcategory": "llm",
-  "summary": "Cohere provides large language models and natural language processing tools tailored for enterprise use, focusing on business applications and data privacy.",
-  "universe_rank": 59,
-  "vc_attention_score": 81.4,
-  "website": "cohere.com"
+  "last_updated": "2026-08-21"
 }

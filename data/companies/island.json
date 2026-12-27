@@ -1,48 +1,52 @@
 {
-  "aliases": [],
-  "category": "enterprise-ai",
   "id": "island",
+  "name": "Island",
+  "aliases": [],
+  "website": "island.io",
+  "category": "enterprise-ai",
+  "subcategory": "productivity",
+  "specialty": "Secure enterprise browser for corporate data protection",
+  "summary": "Island develops an enterprise browser that gives organizations complete control and visibility over user interactions, safeguarding sensitive data against modern security threats.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-06",
+  "vc_attention_score": 81.1,
+  "universe_rank": 61,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-09-25",
-      "confidence": 0.942,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/island/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 400000000.0,
+      "unit": "USD",
       "range": {
-        "high": 400000000.0,
-        "low": 400000000.0
+        "low": 400000000.0,
+        "high": 400000000.0
       },
+      "as_of": "2026-09-25",
+      "estimate_type": "consensus",
+      "confidence": 0.942,
       "supporting_claims": [
         "clm_e05a8a5c09",
         "clm_aff49cd85f",
         "clm_52fdb0511c",
         "clm_bd2b28465a"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 400000000.0
-    },
-    "valuation": {
-      "as_of": "2026-10-06",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/island/valuation.jsonl",
+      "history_ref": "history/island/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 6400000000.0,
+      "unit": "USD",
       "range": {
-        "high": 6400000000.0,
-        "low": 6400000000.0
+        "low": 6400000000.0,
+        "high": 6400000000.0
       },
+      "as_of": "2026-10-06",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_fda50d2f66",
         "clm_6b1add92f4",
@@ -53,21 +57,17 @@
         "clm_d256167eef",
         "clm_0049803495"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/island/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 6400000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Island",
   "quarantined_claims": {
     "latest_round": 2,
     "total_funding": 3
   },
-  "segment": "global",
-  "specialty": "Secure enterprise browser for corporate data protection",
-  "subcategory": "productivity",
-  "summary": "Island develops an enterprise browser that gives organizations complete control and visibility over user interactions, safeguarding sensitive data against modern security threats.",
-  "universe_rank": 61,
-  "vc_attention_score": 81.1,
-  "website": "island.io"
+  "last_updated": "2026-10-06"
 }

@@ -1,62 +1,62 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "bringg",
+  "name": "Bringg",
+  "aliases": [],
+  "website": "bringg.com",
+  "category": "vertical-app",
+  "subcategory": "logistics",
+  "specialty": "Delivery management and orchestration platform",
+  "summary": "Bringg offers a delivery orchestration platform that helps enterprises manage last-mile fulfillment, fleets, and logistics operations.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-27",
+  "vc_attention_score": 74.5,
+  "universe_rank": 205,
   "metrics": {
     "round_amount": {
-      "as_of": "2021-06-17",
-      "confidence": 0.008,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/bringg/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2021-06-17",
+      "estimate_type": "consensus",
+      "confidence": 0.008,
       "supporting_claims": [
         "clm_92fade29f0",
         "clm_ffe38d8b52",
         "clm_f38c3760ac"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
-    },
-    "valuation": {
-      "as_of": "2021-06-17",
-      "confidence": 0.008,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/bringg/valuation.jsonl",
+      "history_ref": "history/bringg/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2021-06-17",
+      "estimate_type": "consensus",
+      "confidence": 0.008,
       "supporting_claims": [
         "clm_d9defff911",
         "clm_5e417049e6",
         "clm_301e76e391"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/bringg/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Bringg",
   "quarantined_claims": {
     "latest_round": 4,
     "notable_customers": 1,
     "round_amount": 1
   },
-  "segment": "global",
-  "specialty": "Delivery management and orchestration platform",
-  "subcategory": "logistics",
-  "summary": "Bringg offers a delivery orchestration platform that helps enterprises manage last-mile fulfillment, fleets, and logistics operations.",
-  "universe_rank": 205,
-  "vc_attention_score": 74.5,
-  "website": "bringg.com"
+  "last_updated": "2026-09-27"
 }

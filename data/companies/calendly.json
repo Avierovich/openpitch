@@ -1,39 +1,43 @@
 {
-  "aliases": [],
-  "category": "enterprise-ai",
   "id": "calendly",
+  "name": "Calendly",
+  "aliases": [],
+  "website": "calendly.com",
+  "category": "enterprise-ai",
+  "subcategory": "productivity",
+  "specialty": "Automated scheduling software",
+  "summary": "Calendly offers an automated scheduling tool that simplifies appointment setting for individuals and teams. It integrates with calendars to eliminate back-and-forth communication.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-19",
+  "vc_attention_score": 78.4,
+  "universe_rank": 122,
   "metrics": {
     "round_amount": {
-      "as_of": "2021-01-30",
-      "confidence": 0.002,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/calendly/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 350000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2021-01-30",
+      "estimate_type": "reported",
+      "confidence": 0.002,
       "supporting_claims": [
         "clm_7de65e6951"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 350000000.0
-    },
-    "valuation": {
-      "as_of": "2022-08-08",
-      "confidence": 0.017,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/calendly/valuation.jsonl",
+      "history_ref": "history/calendly/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 3000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2022-08-08",
+      "estimate_type": "consensus",
+      "confidence": 0.017,
       "supporting_claims": [
         "clm_86736ddb9e",
         "clm_eca66a5ba2",
@@ -41,20 +45,16 @@
         "clm_02bebb2845",
         "clm_f21e060361"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/calendly/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 3000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Calendly",
   "quarantined_claims": {
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "Automated scheduling software",
-  "subcategory": "productivity",
-  "summary": "Calendly offers an automated scheduling tool that simplifies appointment setting for individuals and teams. It integrates with calendars to eliminate back-and-forth communication.",
-  "universe_rank": 122,
-  "vc_attention_score": 78.4,
-  "website": "calendly.com"
+  "last_updated": "2026-08-19"
 }

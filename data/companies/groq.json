@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "groq",
+  "name": "Groq",
+  "aliases": [],
+  "website": "groq.com",
+  "category": "ai-infra",
+  "subcategory": "chips",
+  "specialty": "AI inference acceleration hardware.",
+  "summary": "Groq designs and produces specialized processors (LPUs) optimized for high-speed AI inference, enabling near real-time performance.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-20",
+  "vc_attention_score": 79.0,
+  "universe_rank": 107,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-08-18",
-      "confidence": 0.927,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/groq/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 350000000.0,
+      "unit": "USD",
       "range": {
-        "high": 350000000.0,
-        "low": 350000000.0
+        "low": 350000000.0,
+        "high": 350000000.0
       },
+      "as_of": "2026-08-18",
+      "estimate_type": "consensus",
+      "confidence": 0.927,
       "supporting_claims": [
         "clm_537f39a7b3",
         "clm_0be963fae2",
@@ -27,24 +31,24 @@
         "clm_9fc04b1b72",
         "clm_a9e32ef336"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 350000000.0
-    },
-    "valuation": {
-      "as_of": "2026-08-18",
-      "confidence": 0.962,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/groq/valuation.jsonl",
+      "history_ref": "history/groq/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 3500000000.0,
+      "unit": "USD",
       "range": {
-        "high": 3500000000.0,
-        "low": 3500000000.0
+        "low": 3500000000.0,
+        "high": 3500000000.0
       },
+      "as_of": "2026-08-18",
+      "estimate_type": "consensus",
+      "confidence": 0.962,
       "supporting_claims": [
         "clm_6d24091d2c",
         "clm_ebe0a25966",
@@ -54,23 +58,19 @@
         "clm_6b323f6701",
         "clm_2d30068d4c"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/groq/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 3500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Groq",
   "quarantined_claims": {
     "arr": 1,
     "latest_round": 8,
     "notable_customers": 1,
     "total_funding": 5
   },
-  "segment": "global",
-  "specialty": "AI inference acceleration hardware.",
-  "subcategory": "chips",
-  "summary": "Groq designs and produces specialized processors (LPUs) optimized for high-speed AI inference, enabling near real-time performance.",
-  "universe_rank": 107,
-  "vc_attention_score": 79.0,
-  "website": "groq.com"
+  "last_updated": "2026-08-20"
 }

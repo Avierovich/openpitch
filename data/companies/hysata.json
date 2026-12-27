@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "science",
   "id": "hysata",
+  "name": "Hysata",
+  "aliases": [],
+  "website": "hysata.com",
+  "category": "science",
+  "subcategory": "climate-energy",
+  "specialty": "High-efficiency green hydrogen electrolyzer technology",
+  "summary": "Hysata develops innovative electrolyzer technology designed to produce cost-effective green hydrogen at scale for clean energy applications.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-02",
+  "vc_attention_score": 66.6,
+  "universe_rank": 300,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-06-03",
-      "confidence": 0.364,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/hysata/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 111000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-06-03",
+      "estimate_type": "consensus",
+      "confidence": 0.364,
       "supporting_claims": [
         "clm_3d40f2c96f",
         "clm_12d336f887",
@@ -23,22 +27,18 @@
         "clm_b76213d3fe",
         "clm_cae50c20f5"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/hysata/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 111000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Hysata",
   "quarantined_claims": {
     "latest_round": 5,
     "round_amount": 4,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "High-efficiency green hydrogen electrolyzer technology",
-  "subcategory": "climate-energy",
-  "summary": "Hysata develops innovative electrolyzer technology designed to produce cost-effective green hydrogen at scale for clean energy applications.",
-  "universe_rank": 300,
-  "vc_attention_score": 66.6,
-  "website": "hysata.com"
+  "last_updated": "2026-10-02"
 }

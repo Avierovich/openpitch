@@ -1,95 +1,95 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "fivetran",
+  "name": "Fivetran",
+  "aliases": [],
+  "website": "fivetran.com",
+  "category": "ai-infra",
+  "subcategory": "data-platform",
+  "specialty": "Automated data pipeline and ETL platform",
+  "summary": "Fivetran provides automated data integration pipelines that centralize business data from disparate sources into cloud warehouses.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-13",
+  "vc_attention_score": 80.7,
+  "universe_rank": 67,
   "metrics": {
     "arr": {
-      "as_of": "2025-11-28",
-      "confidence": 0.038,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fivetran/arr.jsonl",
       "metric": "arr",
+      "value": 300000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.038,
       "supporting_claims": [
         "clm_ef376762d3"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 300000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2025-11-28",
-      "confidence": 0.017,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fivetran/revenue_multiple.jsonl",
+      "history_ref": "history/fivetran/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 18.67,
+      "unit": "x",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.017,
       "supporting_claims": [
         "drv_d83b59163c"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 18.67
-    },
-    "round_amount": {
-      "as_of": "2024-12-06",
-      "confidence": 0.08,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fivetran/round_amount.jsonl",
+      "history_ref": "history/fivetran/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 100000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-12-06",
+      "estimate_type": "reported",
+      "confidence": 0.08,
       "supporting_claims": [
         "clm_e6d7533426"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 100000000.0
-    },
-    "valuation": {
-      "as_of": "2025-11-28",
-      "confidence": 0.214,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fivetran/valuation.jsonl",
+      "history_ref": "history/fivetran/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 5600000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-11-28",
+      "estimate_type": "reported",
+      "confidence": 0.214,
       "supporting_claims": [
         "clm_7ef4f3e36b"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/fivetran/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 5600000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Fivetran",
   "quarantined_claims": {
     "arr": 1,
     "latest_round": 4,
     "round_amount": 1,
     "total_funding": 4
   },
-  "segment": "global",
-  "specialty": "Automated data pipeline and ETL platform",
-  "subcategory": "data-platform",
-  "summary": "Fivetran provides automated data integration pipelines that centralize business data from disparate sources into cloud warehouses.",
-  "universe_rank": 67,
-  "vc_attention_score": 80.7,
-  "website": "fivetran.com"
+  "last_updated": "2026-09-13"
 }

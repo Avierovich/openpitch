@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "science",
   "id": "chemify",
+  "name": "Chemify",
+  "aliases": [],
+  "website": "chemify.org",
+  "category": "science",
+  "subcategory": "materials",
+  "specialty": "Digitized chemistry and automated molecular synthesis",
+  "summary": "Chemify develops a digital chemical synthesis platform that automates molecular design and production for pharmaceutical and materials applications.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-21",
+  "vc_attention_score": 63.7,
+  "universe_rank": 369,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-10-22",
-      "confidence": 0.76,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/chemify/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 50000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-10-22",
+      "estimate_type": "consensus",
+      "confidence": 0.76,
       "supporting_claims": [
         "clm_177b5b9598",
         "clm_7cf516a75e",
@@ -24,21 +28,17 @@
         "clm_94a111b568",
         "clm_63e9e72a3e"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/chemify/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 50000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Chemify",
   "quarantined_claims": {
     "round_amount": 5,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "Digitized chemistry and automated molecular synthesis",
-  "subcategory": "materials",
-  "summary": "Chemify develops a digital chemical synthesis platform that automates molecular design and production for pharmaceutical and materials applications.",
-  "universe_rank": 369,
-  "vc_attention_score": 63.7,
-  "website": "chemify.org"
+  "last_updated": "2026-08-21"
 }

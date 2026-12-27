@@ -1,56 +1,56 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "atoms",
+  "name": "Atoms",
+  "aliases": [],
+  "website": "atoms.ai",
+  "category": "vertical-app",
+  "subcategory": "other",
+  "specialty": "AI workspace and task automation",
+  "summary": "Atoms provides AI-driven automation and software tools for streamlined organizational workflows.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-13",
+  "vc_attention_score": 76.4,
+  "universe_rank": 164,
   "metrics": {
     "headcount": {
-      "as_of": "2026-03-13",
-      "confidence": 0.206,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/atoms/headcount.jsonl",
       "metric": "headcount",
+      "value": 1000.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-03-13",
+      "estimate_type": "reported",
+      "confidence": 0.206,
       "supporting_claims": [
         "clm_4292278216"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 1000.0
-    },
-    "round_amount": {
-      "as_of": "2026-07-23",
-      "confidence": 0.325,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/atoms/round_amount.jsonl",
+      "history_ref": "history/atoms/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 1700000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-07-23",
+      "estimate_type": "reported",
+      "confidence": 0.325,
       "supporting_claims": [
         "clm_6dd5c5486d"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/atoms/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1700000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Atoms",
   "quarantined_claims": {
     "total_funding": 9
   },
-  "segment": "global",
-  "specialty": "AI workspace and task automation",
-  "subcategory": "other",
-  "summary": "Atoms provides AI-driven automation and software tools for streamlined organizational workflows.",
-  "universe_rank": 164,
-  "vc_attention_score": 76.4,
-  "website": "atoms.ai"
+  "last_updated": "2026-09-13"
 }

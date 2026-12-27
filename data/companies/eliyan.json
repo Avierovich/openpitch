@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "eliyan",
+  "name": "Eliyan",
+  "aliases": [],
+  "website": "eliyan.com",
+  "category": "ai-infra",
+  "subcategory": "chips",
+  "specialty": "High-speed chiplet interconnect technology for AI",
+  "summary": "Eliyan develops advanced chiplet interconnect technologies that boost memory bandwidth and performance for AI processors.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-09",
+  "vc_attention_score": 74.5,
+  "universe_rank": 213,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-07-31",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/eliyan/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 145000000.0,
+      "unit": "USD",
       "range": {
-        "high": 145000000.0,
-        "low": 145000000.0
+        "low": 145000000.0,
+        "high": 145000000.0
       },
+      "as_of": "2026-07-31",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_e417f6c6fa",
         "clm_a73f0a117c",
@@ -32,24 +36,24 @@
         "clm_50d4885434",
         "clm_c528b7af85"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 145000000.0
-    },
-    "valuation": {
-      "as_of": "2026-07-31",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/eliyan/valuation.jsonl",
+      "history_ref": "history/eliyan/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 1000000000.0,
-        "low": 1000000000.0
+        "low": 1000000000.0,
+        "high": 1000000000.0
       },
+      "as_of": "2026-07-31",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_1e1e931dbe",
         "clm_2e81419a87",
@@ -63,22 +67,18 @@
         "clm_fb39fcd0c7",
         "clm_ec515acf13"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/eliyan/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Eliyan",
   "quarantined_claims": {
     "latest_round": 7,
     "round_amount": 1,
     "total_funding": 3
   },
-  "segment": "global",
-  "specialty": "High-speed chiplet interconnect technology for AI",
-  "subcategory": "chips",
-  "summary": "Eliyan develops advanced chiplet interconnect technologies that boost memory bandwidth and performance for AI processors.",
-  "universe_rank": 213,
-  "vc_attention_score": 74.5,
-  "website": "eliyan.com"
+  "last_updated": "2026-09-09"
 }

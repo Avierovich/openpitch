@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "happy-health",
+  "name": "Happy Health",
+  "aliases": [],
+  "website": null,
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI-driven health monitoring and wellness tracking.",
+  "summary": "Happy Health offers smart wearable technology and AI-driven insights to monitor health metrics and improve user wellness.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-20",
+  "vc_attention_score": 65.2,
+  "universe_rank": 345,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-08-25",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/happy-health/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 75000000.0,
+      "unit": "USD",
       "range": {
-        "high": 75000000.0,
-        "low": 75000000.0
+        "low": 75000000.0,
+        "high": 75000000.0
       },
+      "as_of": "2026-08-25",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_1562c1e5f2",
         "clm_a6192ccc01",
@@ -30,21 +34,17 @@
         "clm_96e136a7a9",
         "clm_dfbf91aa43"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/happy-health/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 75000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Happy Health",
   "quarantined_claims": {
     "latest_round": 2,
     "total_funding": 10
   },
-  "segment": "global",
-  "specialty": "AI-driven health monitoring and wellness tracking.",
-  "subcategory": "healthcare",
-  "summary": "Happy Health offers smart wearable technology and AI-driven insights to monitor health metrics and improve user wellness.",
-  "universe_rank": 345,
-  "vc_attention_score": 65.2,
-  "website": null
+  "last_updated": "2026-09-20"
 }

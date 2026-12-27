@@ -1,60 +1,64 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "harvey",
+  "name": "Harvey",
+  "aliases": [],
+  "website": "harvey.ai",
+  "category": "vertical-app",
+  "subcategory": "legal",
+  "specialty": "AI legal assistant",
+  "summary": "Harvey is a company that uses AI to help with legal research and document review.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 84.3,
+  "universe_rank": 28,
   "metrics": {
     "arr": {
-      "as_of": "2026-02-09",
-      "confidence": 0.033,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/harvey/arr.jsonl",
       "metric": "arr",
+      "value": 190000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-02-09",
+      "estimate_type": "reported",
+      "confidence": 0.033,
       "supporting_claims": [
         "clm_1a7ff164fc"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 190000000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-09-11",
-      "confidence": 0.107,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/harvey/revenue_multiple.jsonl",
+      "history_ref": "history/harvey/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 155.0,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-09-11",
+      "estimate_type": "reported",
+      "confidence": 0.107,
       "supporting_claims": [
         "drv_9951985d53"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 155.0
-    },
-    "round_amount": {
-      "as_of": "2026-09-11",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/harvey/round_amount.jsonl",
+      "history_ref": "history/harvey/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 548796655.85,
+      "unit": "USD",
       "range": {
-        "high": 550000000.0,
-        "low": 550000000.0
+        "low": 550000000.0,
+        "high": 550000000.0
       },
+      "as_of": "2026-09-11",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_33d529f676",
         "clm_ba79201266",
@@ -69,24 +73,24 @@
         "clm_6142542301",
         "clm_4fb31c70b1"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/harvey/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 548796655.85
+      "confirmed_value": null,
+      "confirmed_as_of": null
     },
     "valuation": {
-      "as_of": "2026-10-12",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": true,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/harvey/valuation.jsonl",
       "metric": "valuation",
+      "value": 15500000000.0,
+      "unit": "USD",
       "range": {
-        "high": 15500000000.0,
-        "low": 15500000000.0
+        "low": 15500000000.0,
+        "high": 15500000000.0
       },
+      "as_of": "2026-10-12",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_d01754aed2",
         "clm_f302c73dcc",
@@ -123,23 +127,19 @@
         "clm_b8c8e341bf",
         "clm_97b81f417c"
       ],
+      "contradiction": true,
+      "delta": null,
+      "history_ref": "history/harvey/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 15500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Harvey",
   "quarantined_claims": {
     "arr": 1,
     "latest_round": 5,
     "round_amount": 2,
     "total_funding": 14
   },
-  "segment": "global",
-  "specialty": "AI legal assistant",
-  "subcategory": "legal",
-  "summary": "Harvey is a company that uses AI to help with legal research and document review.",
-  "universe_rank": 28,
-  "vc_attention_score": 84.3,
-  "website": "harvey.ai"
+  "last_updated": "2026-12-24"
 }

@@ -1,57 +1,57 @@
 {
-  "aliases": [],
-  "category": "coding-agent",
   "id": "axiom",
+  "name": "Axiom",
+  "aliases": [],
+  "website": "axiom.ai",
+  "category": "coding-agent",
+  "subcategory": "code-generation",
+  "specialty": "Code generation",
+  "summary": "Axiom uses AI and machine learning to generate high-quality code for software development projects.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-05",
+  "vc_attention_score": 70.1,
+  "universe_rank": 266,
   "metrics": {
     "round_amount": {
-      "as_of": "2024-01-26",
-      "confidence": 0.028,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/axiom/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 20000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-01-26",
+      "estimate_type": "reported",
+      "confidence": 0.028,
       "supporting_claims": [
         "clm_6acc468e8b"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 20000000.0
-    },
-    "valuation": {
-      "as_of": "2025-10-02",
-      "confidence": 0.149,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/axiom/valuation.jsonl",
+      "history_ref": "history/axiom/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 300000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-10-02",
+      "estimate_type": "reported",
+      "confidence": 0.149,
       "supporting_claims": [
         "clm_ae34ef05f1"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/axiom/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 300000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Axiom",
   "quarantined_claims": {
     "latest_round": 1,
     "total_funding": 2
   },
-  "segment": "global",
-  "specialty": "Code generation",
-  "subcategory": "code-generation",
-  "summary": "Axiom uses AI and machine learning to generate high-quality code for software development projects.",
-  "universe_rank": 266,
-  "vc_attention_score": 70.1,
-  "website": "axiom.ai"
+  "last_updated": "2026-09-05"
 }

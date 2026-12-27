@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "gojiberry",
+  "name": "Gojiberry",
+  "aliases": [],
+  "website": "gojiberry.ai",
+  "category": "vertical-app",
+  "subcategory": null,
+  "specialty": null,
+  "summary": null,
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-12-23",
+  "vc_attention_score": 54.6,
+  "universe_rank": 508,
   "metrics": {
     "arr": {
-      "as_of": "2026-12-10",
-      "confidence": 0.958,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/gojiberry/arr.jsonl",
       "metric": "arr",
+      "value": 5000000.0,
+      "unit": "USD",
       "range": {
-        "high": 5000000.0,
-        "low": 5000000.0
+        "low": 5000000.0,
+        "high": 5000000.0
       },
+      "as_of": "2026-12-10",
+      "estimate_type": "consensus",
+      "confidence": 0.958,
       "supporting_claims": [
         "clm_a6c2840a36",
         "clm_0f505219e2",
@@ -26,24 +30,24 @@
         "clm_7d61598144",
         "clm_43393fdda8"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 5000000.0
-    },
-    "round_amount": {
-      "as_of": "2026-12-16",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/gojiberry/round_amount.jsonl",
+      "history_ref": "history/gojiberry/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 4000000.0,
+      "unit": "USD",
       "range": {
-        "high": 4000000.0,
-        "low": 4000000.0
+        "low": 4000000.0,
+        "high": 4000000.0
       },
+      "as_of": "2026-12-16",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_413ff6ba5e",
         "clm_c093dc523a",
@@ -56,38 +60,34 @@
         "clm_bf17c98b6f",
         "clm_55d3f7952d"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 4000000.0
-    },
-    "subscribers": {
-      "as_of": "2026-12-10",
-      "confidence": 0.409,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/gojiberry/subscribers.jsonl",
+      "history_ref": "history/gojiberry/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "subscribers": {
       "metric": "subscribers",
+      "value": 4000.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-12-10",
+      "estimate_type": "reported",
+      "confidence": 0.409,
       "supporting_claims": [
         "clm_d5cc1a2e76"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/gojiberry/subscribers.jsonl",
       "unconfirmed": false,
-      "unit": "count",
-      "value": 4000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Gojiberry",
   "quarantined_claims": {
     "notable_customers": 1
   },
-  "segment": "global",
-  "specialty": null,
-  "subcategory": null,
-  "summary": null,
-  "universe_rank": 508,
-  "vc_attention_score": 54.6,
-  "website": "gojiberry.ai"
+  "last_updated": "2026-12-23"
 }

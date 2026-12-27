@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "arintra",
+  "name": "Arintra",
+  "aliases": [],
+  "website": null,
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI-powered medical coding and clinical documentation automation.",
+  "summary": "Arintra automates clinical documentation and medical coding processes for healthcare providers to improve accuracy and revenue cycle management.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-03",
+  "vc_attention_score": 61.2,
+  "universe_rank": 423,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-08-27",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/arintra/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 25000000.0,
+      "unit": "USD",
       "range": {
-        "high": 25000000.0,
-        "low": 25000000.0
+        "low": 25000000.0,
+        "high": 25000000.0
       },
+      "as_of": "2026-08-27",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_d5a9849eec",
         "clm_fa2dd01121",
@@ -27,21 +31,17 @@
         "clm_ef236476b7",
         "clm_935cd6c873"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/arintra/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 25000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Arintra",
   "quarantined_claims": {
     "latest_round": 7,
     "round_amount": 1
   },
-  "segment": "global",
-  "specialty": "AI-powered medical coding and clinical documentation automation.",
-  "subcategory": "healthcare",
-  "summary": "Arintra automates clinical documentation and medical coding processes for healthcare providers to improve accuracy and revenue cycle management.",
-  "universe_rank": 423,
-  "vc_attention_score": 61.2,
-  "website": null
+  "last_updated": "2026-09-03"
 }

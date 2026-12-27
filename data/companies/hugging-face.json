@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "hugging-face",
+  "name": "Hugging Face",
+  "aliases": [],
+  "website": "huggingface.co/docs/inference-endpoints/index.html?from_article=true#what-are-inference-endpoints-and-why-do-you-need-them-for-your-ai-application-or-business-case%3F-inference-endpoints-are-tailored-for-use-cases-requiring-low-latency-inference-at-scale-for-prod-apps-and-ai-businesses.-they-are-managed-api-endpoints-for-deploying-your-models-into-production.-they-are-compatible-with-any-model-from-the-hugging-face-hub-or-any-custom-private-model-built-with-transformers-diffusers-or-text-generation-inference.-they-also-come-with-advanced-features-like-auto-scaling-and-secure-deployment-in-the-cloud-of-your-choice%21-choose-from-a-wide-selection-of-instance-types-and-hardware-accelerators-such-as-nvidia-a10g-a100-h100-t4-and-amd-mi250.-inference-endpoints-have-a-built-in-load-balancer-that-routes-requests-across-multiple-instances-of-your-model-to-minimize-latency-and-maximize-throughput.-this-enables-your-app-to-seamlessly-scale-from-zero-to-millions-of-users.-inference-endpoints-are-a-fully-managed-service-to-deploy-and-scale-machine-learning-models-for-production.-they-offer-low-latency-and-high-throughput-with-auto-scaling-and-built-in-load-balancing.-you-can-deploy-any-model-from-the-hugging-face-hub-or-your-custom-private-models.-they-support-various-instance-types-and-hardware-accelerators-across-multiple-cloud-providers.",
+  "category": "ai-infra",
+  "subcategory": "inference",
+  "specialty": "Managed inference endpoints for deploying AI models",
+  "summary": "Hugging Face provides managed inference endpoints, enabling developers to deploy and scale machine learning models into production with low latency and high throughput. It supports various models and hardware accelerators with features like auto-scaling and load balancing.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 69.3,
+  "universe_rank": 276,
   "metrics": {
     "arr": {
-      "as_of": "2026-08-27",
-      "confidence": 0.75,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/hugging-face/arr.jsonl",
       "metric": "arr",
+      "value": 150000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-08-27",
+      "estimate_type": "consensus",
+      "confidence": 0.75,
       "supporting_claims": [
         "clm_82f978a20b",
         "clm_277167e9bd",
@@ -26,21 +30,21 @@
         "clm_7ddb6c5be9",
         "clm_0422b97aaa"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 150000000.0
-    },
-    "revenue_growth": {
-      "as_of": "2026-08-26",
-      "confidence": 0.653,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/hugging-face/revenue_growth.jsonl",
+      "history_ref": "history/hugging-face/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_growth": {
       "metric": "revenue_growth",
+      "value": 50.0,
+      "unit": "pct",
       "range": null,
+      "as_of": "2026-08-26",
+      "estimate_type": "consensus",
+      "confidence": 0.653,
       "supporting_claims": [
         "clm_96e2e603c3",
         "clm_9647c55ff9",
@@ -48,76 +52,76 @@
         "clm_7ab6b15720",
         "clm_bbea2d4a11"
       ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": 50.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-08-27",
-      "confidence": 0.094,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/hugging-face/revenue_multiple.jsonl",
+      "history_ref": "history/hugging-face/revenue_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 30.0,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-08-27",
+      "estimate_type": "reported",
+      "confidence": 0.094,
       "supporting_claims": [
         "drv_5e45b8a507"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 30.0
-    },
-    "round_amount": {
-      "as_of": "2023-08-25",
-      "confidence": 0.032,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/hugging-face/round_amount.jsonl",
+      "history_ref": "history/hugging-face/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 235000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2023-08-25",
+      "estimate_type": "consensus",
+      "confidence": 0.032,
       "supporting_claims": [
         "clm_2b6338d716",
         "clm_1fa4cfe05b"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 235000000.0
-    },
-    "subscribers": {
-      "as_of": "2026-09-18",
-      "confidence": 0.157,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/hugging-face/subscribers.jsonl",
+      "history_ref": "history/hugging-face/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "subscribers": {
       "metric": "subscribers",
+      "value": 16000.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-09-18",
+      "estimate_type": "reported",
+      "confidence": 0.157,
       "supporting_claims": [
         "clm_6f99945da2"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 16000.0
-    },
-    "valuation": {
-      "as_of": "2026-10-29",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/hugging-face/valuation.jsonl",
+      "history_ref": "history/hugging-face/subscribers.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 12962093324.71,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-10-29",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_3673158f0f",
         "clm_5ee78e8b47",
@@ -153,12 +157,14 @@
         "clm_233d96d1a0",
         "clm_671d6bb0d5"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/hugging-face/valuation.jsonl",
       "unconfirmed": true,
-      "unit": "USD",
-      "value": 12962093324.71
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Hugging Face",
   "quarantined_claims": {
     "headcount": 1,
     "latest_round": 1,
@@ -166,11 +172,5 @@
     "total_funding": 6,
     "valuation": 1
   },
-  "segment": "global",
-  "specialty": "Managed inference endpoints for deploying AI models",
-  "subcategory": "inference",
-  "summary": "Hugging Face provides managed inference endpoints, enabling developers to deploy and scale machine learning models into production with low latency and high throughput. It supports various models and hardware accelerators with features like auto-scaling and load balancing.",
-  "universe_rank": 276,
-  "vc_attention_score": 69.3,
-  "website": "huggingface.co/docs/inference-endpoints/index.html?from_article=true#what-are-inference-endpoints-and-why-do-you-need-them-for-your-ai-application-or-business-case%3F-inference-endpoints-are-tailored-for-use-cases-requiring-low-latency-inference-at-scale-for-prod-apps-and-ai-businesses.-they-are-managed-api-endpoints-for-deploying-your-models-into-production.-they-are-compatible-with-any-model-from-the-hugging-face-hub-or-any-custom-private-model-built-with-transformers-diffusers-or-text-generation-inference.-they-also-come-with-advanced-features-like-auto-scaling-and-secure-deployment-in-the-cloud-of-your-choice%21-choose-from-a-wide-selection-of-instance-types-and-hardware-accelerators-such-as-nvidia-a10g-a100-h100-t4-and-amd-mi250.-inference-endpoints-have-a-built-in-load-balancer-that-routes-requests-across-multiple-instances-of-your-model-to-minimize-latency-and-maximize-throughput.-this-enables-your-app-to-seamlessly-scale-from-zero-to-millions-of-users.-inference-endpoints-are-a-fully-managed-service-to-deploy-and-scale-machine-learning-models-for-production.-they-offer-low-latency-and-high-throughput-with-auto-scaling-and-built-in-load-balancing.-you-can-deploy-any-model-from-the-hugging-face-hub-or-your-custom-private-models.-they-support-various-instance-types-and-hardware-accelerators-across-multiple-cloud-providers."
+  "last_updated": "2026-12-24"
 }

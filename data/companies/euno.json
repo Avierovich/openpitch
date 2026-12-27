@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "euno",
+  "name": "Euno",
+  "aliases": [],
+  "website": "euno.ai",
+  "category": "ai-infra",
+  "subcategory": "data-platform",
+  "specialty": "Data model governance platform",
+  "summary": "Euno offers a data model management platform that helps data engineering teams maintain consistency across data tools.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-13",
+  "vc_attention_score": 60.9,
+  "universe_rank": 442,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-09-12",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/euno/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 23000000.0,
+      "unit": "USD",
       "range": {
-        "high": 23000000.0,
-        "low": 23000000.0
+        "low": 23000000.0,
+        "high": 23000000.0
       },
+      "as_of": "2026-09-12",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_b14c3b48c5",
         "clm_9f96831a73",
@@ -34,21 +38,17 @@
         "clm_75cdc990b4",
         "clm_196ce4fd5f"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/euno/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 23000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Euno",
   "quarantined_claims": {
     "latest_round": 7,
     "total_funding": 13
   },
-  "segment": "global",
-  "specialty": "Data model governance platform",
-  "subcategory": "data-platform",
-  "summary": "Euno offers a data model management platform that helps data engineering teams maintain consistency across data tools.",
-  "universe_rank": 442,
-  "vc_attention_score": 60.9,
-  "website": "euno.ai"
+  "last_updated": "2026-09-13"
 }

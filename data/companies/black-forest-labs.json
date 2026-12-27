@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "generative-media",
   "id": "black-forest-labs",
+  "name": "Black Forest Labs",
+  "aliases": [],
+  "website": "bfl.ai",
+  "category": "generative-media",
+  "subcategory": "image",
+  "specialty": "AI image generation",
+  "summary": "Black Forest Labs is a company that uses AI to generate and manipulate images for various industries.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-07-12",
+  "vc_attention_score": 78.7,
+  "universe_rank": 110,
   "metrics": {
     "round_amount": {
-      "as_of": "2025-12-03",
-      "confidence": 0.813,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/black-forest-labs/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 300000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-12-03",
+      "estimate_type": "consensus",
+      "confidence": 0.813,
       "supporting_claims": [
         "clm_6f04460de2",
         "clm_cec2574190",
@@ -23,37 +27,33 @@
         "clm_9553469121",
         "clm_ecfc206002"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 300000000.0
-    },
-    "valuation": {
-      "as_of": "2025-12-01",
-      "confidence": 0.489,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/black-forest-labs/valuation.jsonl",
+      "history_ref": "history/black-forest-labs/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 3250000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-12-01",
+      "estimate_type": "consensus",
+      "confidence": 0.489,
       "supporting_claims": [
         "clm_f37c307645",
         "clm_279596b6b5"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/black-forest-labs/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 3250000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Black Forest Labs",
   "quarantined_claims": {},
-  "segment": "global",
-  "specialty": "AI image generation",
-  "subcategory": "image",
-  "summary": "Black Forest Labs is a company that uses AI to generate and manipulate images for various industries.",
-  "universe_rank": 110,
-  "vc_attention_score": 78.7,
-  "website": "bfl.ai"
+  "last_updated": "2026-07-12"
 }

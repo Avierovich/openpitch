@@ -1,75 +1,75 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "dify",
+  "name": "Dify",
+  "aliases": [],
+  "website": "dify.ai",
+  "category": "ai-infra",
+  "subcategory": "orchestration",
+  "specialty": "Open-source LLM app development platform",
+  "summary": "Dify is an open-source LLM application development platform that combines workflow orchestration, RAG, and agent management.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-29",
+  "vc_attention_score": 68.3,
+  "universe_rank": 285,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-03-09",
-      "confidence": 0.3,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/dify/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 30000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-03-09",
+      "estimate_type": "reported",
+      "confidence": 0.3,
       "supporting_claims": [
         "clm_0f7d1f85ff"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 30000000.0
-    },
-    "subscribers": {
-      "as_of": "2026-03-09",
-      "confidence": 0.135,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/dify/subscribers.jsonl",
+      "history_ref": "history/dify/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "subscribers": {
       "metric": "subscribers",
+      "value": 2000.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-03-09",
+      "estimate_type": "reported",
+      "confidence": 0.135,
       "supporting_claims": [
         "clm_4c1f460c4f"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 2000.0
-    },
-    "valuation": {
-      "as_of": "2026-03-09",
-      "confidence": 0.3,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/dify/valuation.jsonl",
+      "history_ref": "history/dify/subscribers.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 180000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-03-09",
+      "estimate_type": "reported",
+      "confidence": 0.3,
       "supporting_claims": [
         "clm_03a9454701"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/dify/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 180000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Dify",
   "quarantined_claims": {
     "latest_round": 2,
     "total_funding": 5
   },
-  "segment": "global",
-  "specialty": "Open-source LLM app development platform",
-  "subcategory": "orchestration",
-  "summary": "Dify is an open-source LLM application development platform that combines workflow orchestration, RAG, and agent management.",
-  "universe_rank": 285,
-  "vc_attention_score": 68.3,
-  "website": "dify.ai"
+  "last_updated": "2026-09-29"
 }

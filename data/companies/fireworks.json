@@ -1,57 +1,61 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "fireworks",
+  "name": "Fireworks AI",
+  "aliases": [],
+  "website": "fireworks.ai",
+  "category": "ai-infra",
+  "subcategory": "inference",
+  "specialty": "Optimized LLM inference.",
+  "summary": "Fireworks AI provides a platform for highly optimized inference of large language models, enabling fast and cost-effective AI deployment.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 84.6,
+  "universe_rank": 26,
   "metrics": {
     "arr": {
-      "as_of": "2026-07-20",
-      "confidence": 0.114,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fireworks/arr.jsonl",
       "metric": "arr",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-07-20",
+      "estimate_type": "reported",
+      "confidence": 0.114,
       "supporting_claims": [
         "clm_4a3e2def68"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 1000000000.0
-    },
-    "headcount": {
-      "as_of": "2026-07-20",
-      "confidence": 0.176,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fireworks/headcount.jsonl",
+      "history_ref": "history/fireworks/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "headcount": {
       "metric": "headcount",
+      "value": 200.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-07-20",
+      "estimate_type": "reported",
+      "confidence": 0.176,
       "supporting_claims": [
         "clm_0d1ff77229"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 200.0
-    },
-    "open_roles": {
-      "as_of": "2026-12-24",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fireworks/open_roles.jsonl",
+      "history_ref": "history/fireworks/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "open_roles": {
       "metric": "open_roles",
+      "value": 81.55,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-12-24",
+      "estimate_type": "reported",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_d5731c74f5",
         "clm_16dd08f1fe",
@@ -80,42 +84,42 @@
         "clm_04ccc5150b",
         "clm_73f8813133"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 81.55
-    },
-    "revenue_multiple": {
-      "as_of": "2026-07-21",
-      "confidence": 0.055,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fireworks/revenue_multiple.jsonl",
+      "history_ref": "history/fireworks/open_roles.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 17.5,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-07-21",
+      "estimate_type": "reported",
+      "confidence": 0.055,
       "supporting_claims": [
         "drv_4b2f3cd2ee"
       ],
-      "unconfirmed": false,
-      "unit": "x",
-      "value": 17.5
-    },
-    "round_amount": {
-      "as_of": "2026-07-21",
-      "confidence": 0.913,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/fireworks/round_amount.jsonl",
+      "history_ref": "history/fireworks/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 1500000000.0,
+      "unit": "USD",
       "range": {
-        "high": 1500000000.0,
-        "low": 1500000000.0
+        "low": 1500000000.0,
+        "high": 1500000000.0
       },
+      "as_of": "2026-07-21",
+      "estimate_type": "consensus",
+      "confidence": 0.913,
       "supporting_claims": [
         "clm_21b62cca59",
         "clm_db6464301b",
@@ -125,42 +129,42 @@
         "clm_8d19df115e",
         "clm_31cbeb5136"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 1500000000.0
-    },
-    "subscribers": {
-      "as_of": "2026-12-24",
-      "confidence": 0.25,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fireworks/subscribers.jsonl",
+      "history_ref": "history/fireworks/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "subscribers": {
       "metric": "subscribers",
+      "value": 10000.0,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-12-24",
+      "estimate_type": "reported",
+      "confidence": 0.25,
       "supporting_claims": [
         "clm_a0c39f0fc2"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 10000.0
-    },
-    "valuation": {
-      "as_of": "2026-07-21",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/fireworks/valuation.jsonl",
+      "history_ref": "history/fireworks/subscribers.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 16682673905.54,
+      "unit": "USD",
       "range": {
-        "high": 17500000000.0,
-        "low": 17500000000.0
+        "low": 17500000000.0,
+        "high": 17500000000.0
       },
+      "as_of": "2026-07-21",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_9f83fa2051",
         "clm_6075e9f8c4",
@@ -188,12 +192,14 @@
         "clm_b021dfc009",
         "clm_e05fafcd2b"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/fireworks/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 16682673905.54
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Fireworks AI",
   "quarantined_claims": {
     "arr": 1,
     "latest_round": 10,
@@ -202,11 +208,5 @@
     "round_amount": 4,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "Optimized LLM inference.",
-  "subcategory": "inference",
-  "summary": "Fireworks AI provides a platform for highly optimized inference of large language models, enabling fast and cost-effective AI deployment.",
-  "universe_rank": 26,
-  "vc_attention_score": 84.6,
-  "website": "fireworks.ai"
+  "last_updated": "2026-12-24"
 }

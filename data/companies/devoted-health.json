@@ -1,57 +1,25 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "devoted-health",
+  "name": "Devoted Health",
+  "aliases": [],
+  "website": "devoted.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "Healthcare services",
+  "summary": "Devoted Health provides healthcare services and support for individuals, using AI and machine learning to personalize and optimize treatment plans.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 86.0,
+  "universe_rank": 18,
   "metrics": {
-    "round_amount": {
-      "as_of": "2026-10-01",
-      "confidence": 0.198,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/devoted-health/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": null,
-      "supporting_claims": [
-        "clm_pilot_faa72a834faef65b"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 555000000.0
-    },
-    "subscribers": {
-      "as_of": "2026-10-01",
-      "confidence": 0.141,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/devoted-health/subscribers.jsonl",
-      "metric": "subscribers",
-      "range": null,
-      "supporting_claims": [
-        "clm_pilot_31ffda833e5efed8"
-      ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 538000.0
-    },
     "valuation": {
-      "as_of": "2026-08-22",
-      "confidence": 0.799,
-      "confirmed_as_of": "2021-10-08",
-      "confirmed_value": 12000000000.0,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/devoted-health/valuation.jsonl",
       "metric": "valuation",
+      "value": 25000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-08-22",
+      "estimate_type": "consensus",
+      "confidence": 0.798,
       "supporting_claims": [
         "clm_7525de8d18",
         "clm_cb34b0e0cf",
@@ -62,22 +30,62 @@
         "clm_4538ff9222",
         "clm_5deba44405"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 25000000000.0,
+        "change_pct": -0.0,
+        "since": "2026-08-22"
+      },
+      "history_ref": "history/devoted-health/valuation.jsonl",
       "unconfirmed": true,
+      "confirmed_value": 12000000000.0,
+      "confirmed_as_of": "2021-10-08"
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 555000000.0,
       "unit": "USD",
-      "value": 25000000000.0
+      "range": null,
+      "as_of": "2026-10-01",
+      "estimate_type": "reported",
+      "confidence": 0.197,
+      "supporting_claims": [
+        "clm_pilot_faa72a834faef65b"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 112000000.0,
+        "change_pct": 395.5,
+        "since": "2024-08-02"
+      },
+      "history_ref": "history/devoted-health/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "subscribers": {
+      "metric": "subscribers",
+      "value": 538000.0,
+      "unit": "count",
+      "range": null,
+      "as_of": "2026-10-01",
+      "estimate_type": "reported",
+      "confidence": 0.14,
+      "supporting_claims": [
+        "clm_pilot_31ffda833e5efed8"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/devoted-health/subscribers.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Devoted Health",
   "quarantined_claims": {
-    "latest_round": 2,
+    "total_funding": 6,
     "round_amount": 1,
-    "total_funding": 6
+    "latest_round": 2
   },
-  "segment": "global",
-  "specialty": "Healthcare services",
-  "subcategory": "healthcare",
-  "summary": "Devoted Health provides healthcare services and support for individuals, using AI and machine learning to personalize and optimize treatment plans.",
-  "universe_rank": 18,
-  "vc_attention_score": 86.0,
-  "website": "devoted.com"
+  "last_updated": "2026-12-27"
 }

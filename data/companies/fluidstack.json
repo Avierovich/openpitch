@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "fluidstack",
+  "name": "Fluidstack",
+  "aliases": [],
+  "website": "fluidstack.io",
+  "category": "ai-infra",
+  "subcategory": "gpu-cloud",
+  "specialty": "On-demand cloud GPU compute",
+  "summary": "Fluidstack provides enterprise GPU cloud infrastructure for AI model training and inference.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 84.8,
+  "universe_rank": 24,
   "metrics": {
     "open_roles": {
-      "as_of": "2026-12-24",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/fluidstack/open_roles.jsonl",
       "metric": "open_roles",
+      "value": 247.15,
+      "unit": "count",
       "range": null,
+      "as_of": "2026-12-24",
+      "estimate_type": "reported",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_25cb620277",
         "clm_25cb620277",
@@ -58,21 +62,21 @@
         "clm_4bd52f4801",
         "clm_4bd52f4801"
       ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 247.15
-    },
-    "round_amount": {
-      "as_of": "2026-04-29",
-      "confidence": 0.928,
-      "confirmed_as_of": "2026-09-28",
-      "confirmed_value": 1500000000.0,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/fluidstack/round_amount.jsonl",
+      "history_ref": "history/fluidstack/open_roles.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-04-29",
+      "estimate_type": "consensus",
+      "confidence": 0.928,
       "supporting_claims": [
         "clm_50218adbfb",
         "clm_acab5a73f4",
@@ -92,24 +96,24 @@
         "clm_2737e20bb4",
         "clm_7d75ab761a"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/fluidstack/round_amount.jsonl",
       "unconfirmed": true,
-      "unit": "USD",
-      "value": 1000000000.0
+      "confirmed_value": 1500000000.0,
+      "confirmed_as_of": "2026-09-28"
     },
     "valuation": {
-      "as_of": "2026-09-28",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": true,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/fluidstack/valuation.jsonl",
       "metric": "valuation",
+      "value": 18000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 18000000000.0,
-        "low": 7500000000.0
+        "low": 7500000000.0,
+        "high": 18000000000.0
       },
+      "as_of": "2026-09-28",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_d054f9cf12",
         "clm_d45f039187",
@@ -139,23 +143,19 @@
         "clm_27df503e8f",
         "clm_7fcdad3fba"
       ],
+      "contradiction": true,
+      "delta": null,
+      "history_ref": "history/fluidstack/valuation.jsonl",
       "unconfirmed": true,
-      "unit": "USD",
-      "value": 18000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Fluidstack",
   "quarantined_claims": {
     "latest_round": 2,
     "open_roles": 2,
     "round_amount": 6,
     "total_funding": 6
   },
-  "segment": "global",
-  "specialty": "On-demand cloud GPU compute",
-  "subcategory": "gpu-cloud",
-  "summary": "Fluidstack provides enterprise GPU cloud infrastructure for AI model training and inference.",
-  "universe_rank": 24,
-  "vc_attention_score": 84.8,
-  "website": "fluidstack.io"
+  "last_updated": "2026-12-24"
 }

@@ -1,21 +1,25 @@
 {
-  "aliases": [],
-  "category": "ai-infra",
   "id": "graphcore",
+  "name": "Graphcore",
+  "aliases": [],
+  "website": "graphcore.ai",
+  "category": "ai-infra",
+  "subcategory": "chips",
+  "specialty": "AI processors and systems for machine intelligence",
+  "summary": "Graphcore designs and manufactures specialized AI processors, known as Intelligence Processing Units (IPUs), and systems optimized for machine learning workloads. Their technology aims to accelerate the development and deployment of advanced AI.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-17",
+  "vc_attention_score": 78.4,
+  "universe_rank": 127,
   "metrics": {
     "round_amount": {
-      "as_of": "2021-01-06",
-      "confidence": 0.006,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/graphcore/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 218929028.65,
+      "unit": "USD",
       "range": null,
+      "as_of": "2021-01-06",
+      "estimate_type": "consensus",
+      "confidence": 0.006,
       "supporting_claims": [
         "clm_314ea4e855",
         "clm_38d8615f31",
@@ -24,39 +28,35 @@
         "clm_c163f89c87",
         "clm_caf801a3a5"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 218929028.65
-    },
-    "valuation": {
-      "as_of": "2024-07-11",
-      "confidence": 0.038,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/graphcore/valuation.jsonl",
+      "history_ref": "history/graphcore/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 3000000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-07-11",
+      "estimate_type": "reported",
+      "confidence": 0.038,
       "supporting_claims": [
         "clm_35b88db42e"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/graphcore/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 3000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Graphcore",
   "quarantined_claims": {
     "latest_round": 2,
     "total_funding": 4
   },
-  "segment": "global",
-  "specialty": "AI processors and systems for machine intelligence",
-  "subcategory": "chips",
-  "summary": "Graphcore designs and manufactures specialized AI processors, known as Intelligence Processing Units (IPUs), and systems optimized for machine learning workloads. Their technology aims to accelerate the development and deployment of advanced AI.",
-  "universe_rank": 127,
-  "vc_attention_score": 78.4,
-  "website": "graphcore.ai"
+  "last_updated": "2026-09-17"
 }

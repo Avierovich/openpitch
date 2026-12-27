@@ -1,42 +1,46 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "angle-health",
+  "name": "Angle Health",
+  "aliases": [],
+  "website": "anglehealth.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "AI-driven health insurance platform",
+  "summary": "Angle Health is a technology-enabled health insurance provider that leverages data and AI to streamline care navigation and administrative efficiency.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-22",
+  "vc_attention_score": 78.0,
+  "universe_rank": 131,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-09-18",
-      "confidence": 0.371,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/angle-health/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 600000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-09-18",
+      "estimate_type": "reported",
+      "confidence": 0.371,
       "supporting_claims": [
         "clm_15b7fcf370"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 600000000.0
-    },
-    "valuation": {
-      "as_of": "2026-09-19",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/angle-health/valuation.jsonl",
+      "history_ref": "history/angle-health/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 2700000000.0,
+      "unit": "USD",
       "range": {
-        "high": 2700000000.0,
-        "low": 2700000000.0
+        "low": 2700000000.0,
+        "high": 2700000000.0
       },
+      "as_of": "2026-09-19",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_bfe93707f5",
         "clm_079f818442",
@@ -50,20 +54,16 @@
         "clm_9115bfd077",
         "clm_da95864679"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/angle-health/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 2700000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Angle Health",
   "quarantined_claims": {
     "total_funding": 8
   },
-  "segment": "global",
-  "specialty": "AI-driven health insurance platform",
-  "subcategory": "healthcare",
-  "summary": "Angle Health is a technology-enabled health insurance provider that leverages data and AI to streamline care navigation and administrative efficiency.",
-  "universe_rank": 131,
-  "vc_attention_score": 78.0,
-  "website": "anglehealth.com"
+  "last_updated": "2026-09-22"
 }

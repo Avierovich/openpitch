@@ -1,76 +1,76 @@
 {
-  "aliases": [],
-  "category": "science",
   "id": "aidash",
+  "name": "AiDash",
+  "aliases": [],
+  "website": "aidash.com",
+  "category": "science",
+  "subcategory": "geospatial",
+  "specialty": "Satellite AI vegetation and infrastructure management",
+  "summary": "AiDash uses satellite imagery and AI to help utility companies and landowners manage vegetation risks and climate resilience.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-20",
+  "vc_attention_score": 70.7,
+  "universe_rank": 262,
   "metrics": {
     "arr": {
-      "as_of": "2024-12-23",
-      "confidence": 0.002,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/aidash/arr.jsonl",
       "metric": "arr",
+      "value": 94600000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2024-12-23",
+      "estimate_type": "reported",
+      "confidence": 0.002,
       "supporting_claims": [
         "clm_dcfbd205b4"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 94600000.0
-    },
-    "revenue_multiple": {
-      "as_of": "2026-07-31",
-      "confidence": 0.07,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/aidash/revenue_multiple.jsonl",
+      "history_ref": "history/aidash/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
       "metric": "revenue_multiple",
+      "value": 3.7,
+      "unit": "x",
       "range": null,
+      "as_of": "2026-07-31",
+      "estimate_type": "reported",
+      "confidence": 0.07,
       "supporting_claims": [
         "drv_49ecf87408"
       ],
-      "unconfirmed": true,
-      "unit": "x",
-      "value": 3.7
-    },
-    "valuation": {
-      "as_of": "2026-07-31",
-      "confidence": 0.298,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/aidash/valuation.jsonl",
+      "history_ref": "history/aidash/revenue_multiple.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 350000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-07-31",
+      "estimate_type": "reported",
+      "confidence": 0.298,
       "supporting_claims": [
         "clm_f66d49824a"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/aidash/valuation.jsonl",
       "unconfirmed": true,
-      "unit": "USD",
-      "value": 350000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "AiDash",
   "quarantined_claims": {
     "latest_round": 8,
     "round_amount": 1,
     "total_funding": 1
   },
-  "segment": "global",
-  "specialty": "Satellite AI vegetation and infrastructure management",
-  "subcategory": "geospatial",
-  "summary": "AiDash uses satellite imagery and AI to help utility companies and landowners manage vegetation risks and climate resilience.",
-  "universe_rank": 262,
-  "vc_attention_score": 70.7,
-  "website": "aidash.com"
+  "last_updated": "2026-08-20"
 }

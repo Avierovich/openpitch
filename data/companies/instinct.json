@@ -1,46 +1,50 @@
 {
-  "aliases": [],
-  "category": "consumer-ai",
   "id": "instinct",
+  "name": "Instinct",
+  "aliases": [],
+  "website": null,
+  "category": "consumer-ai",
+  "subcategory": "assistant",
+  "specialty": "Consumer AI personal assistant",
+  "summary": "Instinct offers an intuitive AI-powered assistant designed to help everyday users automate personal tasks and daily workflows.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-26",
+  "vc_attention_score": 77.8,
+  "universe_rank": 137,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-08-28",
-      "confidence": 0.572,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/instinct/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 250000000.0,
+      "unit": "USD",
       "range": {
-        "high": 250000000.0,
-        "low": 250000000.0
+        "low": 250000000.0,
+        "high": 250000000.0
       },
+      "as_of": "2026-08-28",
+      "estimate_type": "consensus",
+      "confidence": 0.572,
       "supporting_claims": [
         "clm_375191adfd",
         "clm_f373631ab4"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 250000000.0
-    },
-    "valuation": {
-      "as_of": "2026-09-03",
-      "confidence": 0.944,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/instinct/valuation.jsonl",
+      "history_ref": "history/instinct/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 2500000000.0,
+      "unit": "USD",
       "range": {
-        "high": 2500000000.0,
-        "low": 2500000000.0
+        "low": 2500000000.0,
+        "high": 2500000000.0
       },
+      "as_of": "2026-09-03",
+      "estimate_type": "consensus",
+      "confidence": 0.944,
       "supporting_claims": [
         "clm_df63eaae82",
         "clm_2811657876",
@@ -50,22 +54,18 @@
         "clm_8bb2730405",
         "clm_bc35c5daa4"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/instinct/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 2500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Instinct",
   "quarantined_claims": {
     "latest_round": 1,
     "round_amount": 2,
     "total_funding": 4
   },
-  "segment": "global",
-  "specialty": "Consumer AI personal assistant",
-  "subcategory": "assistant",
-  "summary": "Instinct offers an intuitive AI-powered assistant designed to help everyday users automate personal tasks and daily workflows.",
-  "universe_rank": 137,
-  "vc_attention_score": 77.8,
-  "website": null
+  "last_updated": "2026-09-26"
 }

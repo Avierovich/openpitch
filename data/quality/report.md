@@ -1,4 +1,4 @@
-# OpenPitch Data Quality Report - 2026-12-26
+# OpenPitch Data Quality Report - 2026-12-27
 
 ## Summary
 
@@ -25,7 +25,6 @@ None.
 - OpenEvidence
 - Checkout.com
 - Cyera
-- Airwallex
 - Chainalysis
 
 ## Curated High-Priority Watchlist Companies Not Profiled (critical)
@@ -224,15 +223,16 @@ Malformed values withheld by the shape rule: none.
 - OpenAI: headcount
 - Databricks: headcount
 - Scale AI: headcount
+- Etched: headcount
 - Fireworks AI: arr
 - Fireworks AI: headcount
 - Lovable: headcount
 - Celonis: arr
 - Celonis: headcount
-- Checkout.com: headcount
+- Shield AI: headcount
 - Poolside: arr
 - Cyera: headcount
-- Airwallex: headcount
+- Airwallex: arr
 - ElevenLabs: headcount
 - Replit: total_funding
 - Agile Robots: headcount

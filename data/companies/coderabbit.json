@@ -1,46 +1,50 @@
 {
-  "aliases": [],
-  "category": "coding-agent",
   "id": "coderabbit",
+  "name": "CodeRabbit",
+  "aliases": [],
+  "website": "coderabbit.ai",
+  "category": "coding-agent",
+  "subcategory": "code-review",
+  "specialty": "AI-powered code review and PR summaries",
+  "summary": "CodeRabbit is an AI-powered coding assistant that performs automated code reviews, generates pull request summaries, and helps development teams ship cleaner code faster.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-09-01",
+  "vc_attention_score": 75.9,
+  "universe_rank": 173,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-08-13",
-      "confidence": 0.748,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/coderabbit/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 143000000.0,
+      "unit": "USD",
       "range": {
-        "high": 143000000.0,
-        "low": 143000000.0
+        "low": 143000000.0,
+        "high": 143000000.0
       },
+      "as_of": "2026-08-13",
+      "estimate_type": "consensus",
+      "confidence": 0.748,
       "supporting_claims": [
         "clm_e85cf87e85",
         "clm_7bc004d9e8"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 143000000.0
-    },
-    "valuation": {
-      "as_of": "2026-08-17",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/coderabbit/valuation.jsonl",
+      "history_ref": "history/coderabbit/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 1500000000.0,
+      "unit": "USD",
       "range": {
-        "high": 1500000000.0,
-        "low": 1500000000.0
+        "low": 1500000000.0,
+        "high": 1500000000.0
       },
+      "as_of": "2026-08-17",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_2e34e56daf",
         "clm_c5bb967236",
@@ -54,22 +58,18 @@
         "clm_3c33e75934",
         "clm_5b04286782"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/coderabbit/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1500000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "CodeRabbit",
   "quarantined_claims": {
     "latest_round": 2,
     "round_amount": 1,
     "total_funding": 10
   },
-  "segment": "global",
-  "specialty": "AI-powered code review and PR summaries",
-  "subcategory": "code-review",
-  "summary": "CodeRabbit is an AI-powered coding assistant that performs automated code reviews, generates pull request summaries, and helps development teams ship cleaner code faster.",
-  "universe_rank": 173,
-  "vc_attention_score": 75.9,
-  "website": "coderabbit.ai"
+  "last_updated": "2026-09-01"
 }

@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "enterprise-ai",
   "id": "flow-engineering",
+  "name": "Flow Engineering",
+  "aliases": [],
+  "website": "flow.engineering",
+  "category": "enterprise-ai",
+  "subcategory": "productivity",
+  "specialty": "Engineering workflow and knowledge management",
+  "summary": "Flow Engineering provides productivity and knowledge tools to help engineering teams streamline their workflows and documentation processes.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-10-02",
+  "vc_attention_score": 73.4,
+  "universe_rank": 233,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-10-01",
-      "confidence": 0.903,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/flow-engineering/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 50000000.0,
+      "unit": "USD",
       "range": {
-        "high": 50000000.0,
-        "low": 50000000.0
+        "low": 50000000.0,
+        "high": 50000000.0
       },
+      "as_of": "2026-10-01",
+      "estimate_type": "consensus",
+      "confidence": 0.903,
       "supporting_claims": [
         "clm_e23cf1e68f",
         "clm_1dbd390a45",
@@ -26,24 +30,24 @@
         "clm_a5ca8b976f",
         "clm_837fb9b94d"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 50000000.0
-    },
-    "valuation": {
-      "as_of": "2026-10-01",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/flow-engineering/valuation.jsonl",
+      "history_ref": "history/flow-engineering/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 750000000.0,
+      "unit": "USD",
       "range": {
-        "high": 750000000.0,
-        "low": 750000000.0
+        "low": 750000000.0,
+        "high": 750000000.0
       },
+      "as_of": "2026-10-01",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_78a7a5b35d",
         "clm_1d8966d435",
@@ -56,21 +60,17 @@
         "clm_4cb999ffd7",
         "clm_aae083d1c0"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/flow-engineering/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 750000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Flow Engineering",
   "quarantined_claims": {
     "latest_round": 7,
     "round_amount": 4
   },
-  "segment": "global",
-  "specialty": "Engineering workflow and knowledge management",
-  "subcategory": "productivity",
-  "summary": "Flow Engineering provides productivity and knowledge tools to help engineering teams streamline their workflows and documentation processes.",
-  "universe_rank": 233,
-  "vc_attention_score": 73.4,
-  "website": "flow.engineering"
+  "last_updated": "2026-10-02"
 }

@@ -1,75 +1,75 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "addi",
+  "name": "Addi",
+  "aliases": [],
+  "website": "addi.com",
+  "category": "vertical-app",
+  "subcategory": "finance",
+  "specialty": "Financial services",
+  "summary": "Addi provides financial services and solutions for businesses, helping them manage their finances and make informed decisions about their operations and strategy.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-08-19",
+  "vc_attention_score": 72.3,
+  "universe_rank": 244,
   "metrics": {
     "arr": {
-      "as_of": "2025-09-29",
-      "confidence": 0.035,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/addi/arr.jsonl",
       "metric": "arr",
+      "value": 150000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-09-29",
+      "estimate_type": "reported",
+      "confidence": 0.035,
       "supporting_claims": [
         "clm_596964ba13"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 150000000.0
-    },
-    "round_amount": {
-      "as_of": "2026-07-01",
-      "confidence": 0.459,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/addi/round_amount.jsonl",
+      "history_ref": "history/addi/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
       "metric": "round_amount",
+      "value": 85000000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2026-07-01",
+      "estimate_type": "reported",
+      "confidence": 0.459,
       "supporting_claims": [
         "clm_a2f55feedc"
       ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 85000000.0
-    },
-    "valuation": {
-      "as_of": "2025-10-22",
-      "confidence": 0.161,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
       "contradiction": false,
       "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/addi/valuation.jsonl",
+      "history_ref": "history/addi/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
       "metric": "valuation",
+      "value": 550800000.0,
+      "unit": "USD",
       "range": null,
+      "as_of": "2025-10-22",
+      "estimate_type": "reported",
+      "confidence": 0.161,
       "supporting_claims": [
         "clm_db1acb8875"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/addi/valuation.jsonl",
       "unconfirmed": true,
-      "unit": "USD",
-      "value": 550800000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Addi",
   "quarantined_claims": {
     "arr": 1,
     "latest_round": 1
   },
-  "segment": "global",
-  "specialty": "Financial services",
-  "subcategory": "finance",
-  "summary": "Addi provides financial services and solutions for businesses, helping them manage their finances and make informed decisions about their operations and strategy.",
-  "universe_rank": 244,
-  "vc_attention_score": 72.3,
-  "website": "addi.com"
+  "last_updated": "2026-08-19"
 }

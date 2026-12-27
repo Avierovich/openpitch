@@ -1,50 +1,30 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "openevidence",
+  "name": "OpenEvidence",
+  "aliases": [],
+  "website": "openevidence.com",
+  "category": "vertical-app",
+  "subcategory": "legal",
+  "specialty": "AI evidence analysis",
+  "summary": "OpenEvidence is a company that uses AI to help with evidence analysis and legal research.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-23",
+  "vc_attention_score": 83.7,
+  "universe_rank": 33,
   "metrics": {
-    "round_amount": {
-      "as_of": "2026-09-26",
-      "confidence": 0.866,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/openevidence/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": null,
-      "supporting_claims": [
-        "clm_ff1c890c6f",
-        "clm_ab95a4612b",
-        "clm_f5e60a8d3d",
-        "clm_f181636643",
-        "clm_c66a594d77",
-        "clm_0cdfd8274c",
-        "clm_8136d48df1",
-        "clm_a966db1573"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 250000000.0
-    },
     "valuation": {
-      "as_of": "2026-09-26",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/openevidence/valuation.jsonl",
       "metric": "valuation",
+      "value": 13143271867.63,
+      "unit": "USD",
       "range": {
-        "high": 15000000000.0,
-        "low": 1000000000.0
+        "low": 15000000000.0,
+        "high": 15000000000.0
       },
+      "as_of": "2026-09-26",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
+        "clm_8eff67f617",
         "clm_c8c2c3c791",
         "clm_19c0bb9306",
         "clm_5721f182b7",
@@ -58,7 +38,6 @@
         "clm_fb140ed2c6",
         "clm_131def4089",
         "clm_a4bc5091ca",
-        "clm_8eff67f617",
         "clm_545750c14f",
         "clm_20adff8755",
         "clm_ff83d88095",
@@ -66,22 +45,51 @@
         "clm_3f41602835",
         "clm_2649feb413"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 13127851461.48,
+        "change_pct": 0.1,
+        "since": "2026-09-26"
+      },
+      "history_ref": "history/openevidence/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 250000000.0,
       "unit": "USD",
-      "value": 13127851461.48
+      "range": null,
+      "as_of": "2026-09-26",
+      "estimate_type": "consensus",
+      "confidence": 0.863,
+      "supporting_claims": [
+        "clm_ff1c890c6f",
+        "clm_ab95a4612b",
+        "clm_f5e60a8d3d",
+        "clm_f181636643",
+        "clm_c66a594d77",
+        "clm_0cdfd8274c",
+        "clm_8136d48df1",
+        "clm_a966db1573"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 250000000.0,
+        "change_pct": -0.0,
+        "since": "2026-01-21"
+      },
+      "history_ref": "history/openevidence/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "OpenEvidence",
   "quarantined_claims": {
+    "total_funding": 4,
     "round_amount": 3,
-    "subscribers": 1,
-    "total_funding": 4
+    "subscribers": 1
   },
-  "segment": "global",
-  "specialty": "AI evidence analysis",
-  "subcategory": "legal",
-  "summary": "OpenEvidence is a company that uses AI to help with evidence analysis and legal research.",
-  "universe_rank": 33,
-  "vc_attention_score": 83.7,
-  "website": "openevidence.com"
+  "last_updated": "2026-12-27"
 }

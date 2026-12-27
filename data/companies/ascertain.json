@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "ascertain",
+  "name": "Ascertain",
+  "aliases": [],
+  "website": "ascertain.com",
+  "category": "vertical-app",
+  "subcategory": "healthcare",
+  "specialty": "Healthcare automation and clinical AI solutions",
+  "summary": "Ascertain creates and deploys AI-powered tools to improve clinical workflows and administrative efficiency in healthcare.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-12-16",
+  "vc_attention_score": 61.1,
+  "universe_rank": 436,
   "metrics": {
     "round_amount": {
-      "as_of": "2026-12-14",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/ascertain/round_amount.jsonl",
       "metric": "round_amount",
+      "value": 24000000.0,
+      "unit": "USD",
       "range": {
-        "high": 24000000.0,
-        "low": 24000000.0
+        "low": 24000000.0,
+        "high": 24000000.0
       },
+      "as_of": "2026-12-14",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_f1be0974d4",
         "clm_88cd3cc158",
@@ -27,21 +31,17 @@
         "clm_4c4bdd9064",
         "clm_e06d3aaa25"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/ascertain/round_amount.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 24000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Ascertain",
   "quarantined_claims": {
     "latest_round": 1,
     "total_funding": 9
   },
-  "segment": "global",
-  "specialty": "Healthcare automation and clinical AI solutions",
-  "subcategory": "healthcare",
-  "summary": "Ascertain creates and deploys AI-powered tools to improve clinical workflows and administrative efficiency in healthcare.",
-  "universe_rank": 436,
-  "vc_attention_score": 61.1,
-  "website": "ascertain.com"
+  "last_updated": "2026-12-16"
 }

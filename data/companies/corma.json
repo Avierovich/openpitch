@@ -1,24 +1,28 @@
 {
-  "aliases": [],
-  "category": "ai-agents",
   "id": "corma",
+  "name": "Corma",
+  "aliases": [],
+  "website": "corma.ai",
+  "category": "ai-agents",
+  "subcategory": "general",
+  "specialty": "AI agents for internal IT governance",
+  "summary": "Corma deploys intelligent agents to automate IT support, license tracking, and employee access management. It simplifies corporate IT operations and enforces access governance.",
+  "segment": "global",
   "in_universe": false,
-  "last_updated": "2026-12-11",
+  "vc_attention_score": 74.5,
+  "universe_rank": 208,
   "metrics": {
     "valuation": {
-      "as_of": "2026-11-17",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/corma/valuation.jsonl",
       "metric": "valuation",
+      "value": 1000000000.0,
+      "unit": "USD",
       "range": {
-        "high": 1000000000.0,
-        "low": 1000000000.0
+        "low": 1000000000.0,
+        "high": 1000000000.0
       },
+      "as_of": "2026-11-17",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_4a1426e804",
         "clm_4e1a26ce94",
@@ -36,22 +40,18 @@
         "clm_57b106954f",
         "clm_9292c277b2"
       ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/corma/valuation.jsonl",
       "unconfirmed": false,
-      "unit": "USD",
-      "value": 1000000000.0
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Corma",
   "quarantined_claims": {
     "latest_round": 2,
     "round_amount": 5,
     "total_funding": 10
   },
-  "segment": "global",
-  "specialty": "AI agents for internal IT governance",
-  "subcategory": "general",
-  "summary": "Corma deploys intelligent agents to automate IT support, license tracking, and employee access management. It simplifies corporate IT operations and enforces access governance.",
-  "universe_rank": 208,
-  "vc_attention_score": 74.5,
-  "website": "corma.ai"
+  "last_updated": "2026-12-11"
 }

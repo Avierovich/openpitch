@@ -1,98 +1,28 @@
 {
-  "aliases": [],
-  "category": "vertical-app",
   "id": "airwallex",
+  "name": "Airwallex",
+  "aliases": [],
+  "website": "airwallex.com",
+  "category": "vertical-app",
+  "subcategory": "finance",
+  "specialty": "Global financial platform for businesses",
+  "summary": "Airwallex is a global fintech platform offering businesses cross-border payment solutions, expense management, and embedded finance. It helps companies operate and grow internationally with integrated financial tools.",
+  "segment": "global",
   "in_universe": true,
-  "last_updated": "2026-12-24",
+  "vc_attention_score": 83.1,
+  "universe_rank": 40,
   "metrics": {
-    "headcount": {
-      "as_of": "2026-12-17",
-      "confidence": 0.238,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/airwallex/headcount.jsonl",
-      "metric": "headcount",
-      "range": null,
-      "supporting_claims": [
-        "clm_pilot_be0758129c78a65f"
-      ],
-      "unconfirmed": false,
-      "unit": "count",
-      "value": 2300.0
-    },
-    "revenue_growth": {
-      "as_of": "2026-06-25",
-      "confidence": 0.054,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "reported",
-      "history_ref": "history/airwallex/revenue_growth.jsonl",
-      "metric": "revenue_growth",
-      "range": null,
-      "supporting_claims": [
-        "clm_pilot_22d949372a696099"
-      ],
-      "unconfirmed": false,
-      "unit": "pct",
-      "value": 74.0
-    },
-    "round_amount": {
-      "as_of": "2026-06-29",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/airwallex/round_amount.jsonl",
-      "metric": "round_amount",
-      "range": {
-        "high": 460000000.0,
-        "low": 320000000.0
-      },
-      "supporting_claims": [
-        "clm_88f13c6330",
-        "clm_79f60bb415",
-        "clm_463a46d718",
-        "clm_e8626e0345",
-        "clm_7960bfbbc4",
-        "clm_5956327adc",
-        "clm_609ec47aa9",
-        "clm_27f3b1f439",
-        "clm_5fab434528",
-        "clm_144d3a921f",
-        "clm_3aa6902581",
-        "clm_df753616b2",
-        "clm_0fa9ce1652",
-        "clm_7c0be7c766",
-        "clm_1f085103e3",
-        "clm_aaea3f339b",
-        "clm_23c44f3aa4",
-        "clm_0d15841ef8"
-      ],
-      "unconfirmed": false,
-      "unit": "USD",
-      "value": 320722469.02
-    },
     "valuation": {
-      "as_of": "2026-06-29",
-      "confidence": 0.97,
-      "confirmed_as_of": null,
-      "confirmed_value": null,
-      "contradiction": false,
-      "delta": null,
-      "estimate_type": "consensus",
-      "history_ref": "history/airwallex/valuation.jsonl",
       "metric": "valuation",
+      "value": 11065963331.83,
+      "unit": "USD",
       "range": {
-        "high": 16000000000.0,
-        "low": 11000000000.0
+        "low": 11000000000.0,
+        "high": 16000000000.0
       },
+      "as_of": "2026-06-29",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_82c0cafbae",
         "clm_ebea985687",
@@ -116,22 +46,136 @@
         "clm_7bef8fc342",
         "clm_c08797ca06"
       ],
+      "contradiction": false,
+      "delta": {
+        "previous": 11065963331.83,
+        "change_pct": 0.0,
+        "since": "2026-06-29"
+      },
+      "history_ref": "history/airwallex/valuation.jsonl",
       "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_growth": {
+      "metric": "revenue_growth",
+      "value": 74.0,
+      "unit": "pct",
+      "range": null,
+      "as_of": "2026-06-25",
+      "estimate_type": "reported",
+      "confidence": 0.054,
+      "supporting_claims": [
+        "clm_pilot_22d949372a696099"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/airwallex/revenue_growth.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "arr": {
+      "metric": "arr",
+      "value": 720000000.0,
       "unit": "USD",
-      "value": 11065963331.83
+      "range": null,
+      "as_of": "2025-05-27",
+      "estimate_type": "reported",
+      "confidence": 0.005,
+      "supporting_claims": [
+        "clm_5c8a919cfb"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/airwallex/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "headcount": {
+      "metric": "headcount",
+      "value": 2300.0,
+      "unit": "count",
+      "range": null,
+      "as_of": "2026-12-17",
+      "estimate_type": "reported",
+      "confidence": 0.236,
+      "supporting_claims": [
+        "clm_pilot_be0758129c78a65f"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/airwallex/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 320722469.02,
+      "unit": "USD",
+      "range": {
+        "low": 320000000.0,
+        "high": 460000000.0
+      },
+      "as_of": "2026-06-29",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_88f13c6330",
+        "clm_79f60bb415",
+        "clm_463a46d718",
+        "clm_e8626e0345",
+        "clm_7960bfbbc4",
+        "clm_5956327adc",
+        "clm_609ec47aa9",
+        "clm_27f3b1f439",
+        "clm_5fab434528",
+        "clm_144d3a921f",
+        "clm_3aa6902581",
+        "clm_df753616b2",
+        "clm_0fa9ce1652",
+        "clm_7c0be7c766",
+        "clm_1f085103e3",
+        "clm_aaea3f339b",
+        "clm_23c44f3aa4",
+        "clm_0d15841ef8"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 321684759.94,
+        "change_pct": -0.3,
+        "since": "2026-06-26"
+      },
+      "history_ref": "history/airwallex/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
+      "metric": "revenue_multiple",
+      "value": 15.28,
+      "unit": "x",
+      "range": null,
+      "as_of": "2026-06-25",
+      "estimate_type": "reported",
+      "confidence": 0.062,
+      "supporting_claims": [
+        "drv_fdc3bc2b9c"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/airwallex/revenue_multiple.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
-  "name": "Airwallex",
   "quarantined_claims": {
-    "latest_round": 3,
-    "round_amount": 6,
-    "total_funding": 1
+    "round_amount": 7,
+    "total_funding": 2,
+    "latest_round": 3
   },
-  "segment": "global",
-  "specialty": "Global financial platform for businesses",
-  "subcategory": "finance",
-  "summary": "Airwallex is a global fintech platform offering businesses cross-border payment solutions, expense management, and embedded finance. It helps companies operate and grow internationally with integrated financial tools.",
-  "universe_rank": 40,
-  "vc_attention_score": 83.1,
-  "website": "airwallex.com"
+  "last_updated": "2026-12-27"
 }

@@ -37,3 +37,13 @@ jobs:
 
       - name: Publish to PyPI
         uses: pypa/gh-action-pypi-publish@release/v1
+
+  # The registry lists metadata for the exact release, never rebuilds or re-uploads PyPI.
+  publish-registry:
+    needs: build-and-publish
+    permissions:
+      contents: read
+      id-token: write
+    uses: ./.github/workflows/registry.yml
+    with:
+      tag: ${{ github.ref_name }}

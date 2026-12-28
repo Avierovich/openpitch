@@ -8,34 +8,57 @@
   "specialty": "SAR satellite imaging for Earth observation",
   "summary": "ICEYE provides rapid and reliable Synthetic Aperture Radar (SAR) imagery and data analytics for environmental monitoring and security.",
   "segment": "global",
-  "in_universe": true,
-  "vc_attention_score": 82.9,
-  "universe_rank": 43,
+  "in_universe": false,
+  "vc_attention_score": 75.1,
+  "universe_rank": 191,
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 10500000000.0,
+      "value": 1200000000.0,
       "unit": "USD",
       "range": null,
-      "as_of": "2026-06-09",
+      "as_of": "2026-08-04",
       "estimate_type": "reported",
-      "confidence": 0.216,
+      "confidence": 0.251,
       "supporting_claims": [
-        "clm_ad3c16c726"
+        "clm_aaa039a7a8"
+      ],
+      "contradiction": true,
+      "delta": {
+        "previous": 10500000000.0,
+        "change_pct": -88.6,
+        "since": "2026-06-09"
+      },
+      "history_ref": "history/iceye/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series F",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-06-09",
+      "estimate_type": "consensus",
+      "confidence": 0.385,
+      "supporting_claims": [
+        "clm_97b5116391",
+        "clm_61c65e11fa"
       ],
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/iceye/valuation.jsonl",
+      "history_ref": "history/iceye/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     }
   },
   "quarantined_claims": {
+    "round_amount": 6,
+    "valuation": 12,
     "total_funding": 3,
-    "latest_round": 2,
-    "valuation": 4,
-    "round_amount": 1
+    "latest_round": 2
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

@@ -26,6 +26,10 @@
       "supporting_claims": [
         "clm_9242abf614",
         "clm_32f7920304",
+        "clm_5e1d2e38fe",
+        "clm_d3d0d716db",
+        "clm_ddb0d5aa30",
+        "clm_6a03989897",
         "clm_0d33bdbfb8",
         "clm_fd616403f2",
         "clm_dcd4b90871",
@@ -60,15 +64,12 @@
     },
     "arr": {
       "metric": "arr",
-      "value": 674559314.72,
+      "value": 676178829.36,
       "unit": "USD",
-      "range": {
-        "low": 600000000.0,
-        "high": 700000000.0
-      },
+      "range": null,
       "as_of": "2026-11-26",
       "estimate_type": "consensus",
-      "confidence": 0.846,
+      "confidence": 0.734,
       "supporting_claims": [
         "clm_6f9a8b7fd8",
         "clm_3de6666ff9",
@@ -78,10 +79,59 @@
       "contradiction": false,
       "delta": {
         "previous": 674559314.72,
-        "change_pct": -0.0,
+        "change_pct": 0.2,
         "since": "2026-11-26"
       },
       "history_ref": "history/elevenlabs/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 500000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-05-05",
+      "estimate_type": "consensus",
+      "confidence": 0.87,
+      "supporting_claims": [
+        "clm_e2b19c4082",
+        "clm_219b57a57a",
+        "clm_c48602c5dd",
+        "clm_52a1e675ab",
+        "clm_da3421c8da",
+        "clm_834f74ca34",
+        "clm_c291b2c9ab",
+        "clm_e45ca86752",
+        "clm_227fd5cc6e",
+        "clm_5b478923ac"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 500000000.0,
+        "change_pct": 0.0,
+        "since": "2026-05-05"
+      },
+      "history_ref": "history/elevenlabs/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series D",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-02-04",
+      "estimate_type": "reported",
+      "confidence": 0.153,
+      "supporting_claims": [
+        "clm_1ff9c4479f"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/elevenlabs/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -91,7 +141,7 @@
       "value": 74.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-27",
+      "as_of": "2026-12-28",
       "estimate_type": "reported",
       "confidence": 0.25,
       "supporting_claims": [
@@ -108,40 +158,12 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 500000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-05-05",
-      "estimate_type": "consensus",
-      "confidence": 0.787,
-      "supporting_claims": [
-        "clm_52a1e675ab",
-        "clm_da3421c8da",
-        "clm_834f74ca34",
-        "clm_c291b2c9ab",
-        "clm_e45ca86752",
-        "clm_227fd5cc6e",
-        "clm_5b478923ac"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 500000000.0,
-        "change_pct": -0.0,
-        "since": "2026-05-05"
-      },
-      "history_ref": "history/elevenlabs/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "headcount": {
       "metric": "headcount",
       "value": 246.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-27",
+      "as_of": "2026-12-28",
       "estimate_type": "reported",
       "confidence": 0.25,
       "supporting_claims": [
@@ -160,20 +182,20 @@
     },
     "revenue_multiple": {
       "metric": "revenue_multiple",
-      "value": 18.33,
+      "value": 22.0,
       "unit": "x",
       "range": null,
-      "as_of": "2026-11-18",
+      "as_of": "2026-05-05",
       "estimate_type": "reported",
-      "confidence": 0.183,
+      "confidence": 0.032,
       "supporting_claims": [
-        "drv_004eb1580a"
+        "drv_f1adb7495d"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 18.33,
+        "previous": 22.0,
         "change_pct": 0.0,
-        "since": "2026-11-18"
+        "since": "2026-05-05"
       },
       "history_ref": "history/elevenlabs/revenue_multiple.jsonl",
       "unconfirmed": false,
@@ -187,5 +209,5 @@
     "total_funding": 2,
     "round_amount": 1
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

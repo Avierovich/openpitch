@@ -10,8 +10,35 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 82.2,
-  "universe_rank": 48,
+  "universe_rank": 47,
   "metrics": {
+    "valuation": {
+      "metric": "valuation",
+      "value": 8600000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2022-05-13",
+      "estimate_type": "consensus",
+      "confidence": 0.027,
+      "supporting_claims": [
+        "clm_e77868db47",
+        "clm_add2d1e6ad",
+        "clm_69567187ec",
+        "clm_1fbc6df56e",
+        "clm_1b906220bd",
+        "clm_b27ab9ead5"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 8600000000.0,
+        "change_pct": 0.0,
+        "since": "2022-05-13"
+      },
+      "history_ref": "history/chainalysis/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "round_amount": {
       "metric": "round_amount",
       "value": 170000000.0,
@@ -29,44 +56,19 @@
       "contradiction": false,
       "delta": {
         "previous": 170000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2025-03-31"
       },
       "history_ref": "history/chainalysis/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
-    },
-    "valuation": {
-      "metric": "valuation",
-      "value": 8600000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2022-05-13",
-      "estimate_type": "consensus",
-      "confidence": 0.024,
-      "supporting_claims": [
-        "clm_add2d1e6ad",
-        "clm_69567187ec",
-        "clm_1fbc6df56e",
-        "clm_1b906220bd",
-        "clm_b27ab9ead5"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 8600000000.0,
-        "change_pct": 0.0,
-        "since": "2022-05-13"
-      },
-      "history_ref": "history/chainalysis/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
     }
   },
   "quarantined_claims": {
+    "round_amount": 2,
     "latest_round": 4,
     "total_funding": 2
   },
-  "last_updated": "2026-09-07"
+  "last_updated": "2026-12-28"
 }

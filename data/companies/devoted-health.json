@@ -19,7 +19,7 @@
       "range": null,
       "as_of": "2026-08-22",
       "estimate_type": "consensus",
-      "confidence": 0.798,
+      "confidence": 0.797,
       "supporting_claims": [
         "clm_7525de8d18",
         "clm_cb34b0e0cf",
@@ -43,20 +43,28 @@
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 555000000.0,
+      "value": 1199538672.2,
       "unit": "USD",
-      "range": null,
+      "range": {
+        "low": 1200000000.0,
+        "high": 1200000000.0
+      },
       "as_of": "2026-10-01",
-      "estimate_type": "reported",
-      "confidence": 0.197,
+      "estimate_type": "consensus",
+      "confidence": 0.658,
       "supporting_claims": [
-        "clm_pilot_faa72a834faef65b"
+        "clm_a4741a2d45",
+        "clm_812fb3a299",
+        "clm_76fb58c6df",
+        "clm_a2d377c491",
+        "clm_ca55c72e03",
+        "clm_a21340bf62"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 112000000.0,
-        "change_pct": 395.5,
-        "since": "2024-08-02"
+        "previous": 555000000.0,
+        "change_pct": 116.1,
+        "since": "2026-10-01"
       },
       "history_ref": "history/devoted-health/round_amount.jsonl",
       "unconfirmed": false,
@@ -70,12 +78,16 @@
       "range": null,
       "as_of": "2026-10-01",
       "estimate_type": "reported",
-      "confidence": 0.14,
+      "confidence": 0.139,
       "supporting_claims": [
         "clm_pilot_31ffda833e5efed8"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 538000.0,
+        "change_pct": 0.0,
+        "since": "2026-10-01"
+      },
       "history_ref": "history/devoted-health/subscribers.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -83,9 +95,10 @@
     }
   },
   "quarantined_claims": {
+    "valuation": 1,
     "total_funding": 6,
     "round_amount": 1,
     "latest_round": 2
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

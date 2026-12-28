@@ -1,15 +1,15 @@
-# OpenPitch Data Quality Report - 2026-12-27
+# OpenPitch Data Quality Report - 2026-12-28
 
 ## Summary
 
-- Profiles generated (canonical private issuers): 695
+- Profiles generated (canonical private issuers): 701
 - Historical alias profiles excluded from totals: 40
-- Watchlist candidates: 1505
+- Watchlist candidates: 1513
 - Top-50 cards: 50
-- Profiles with at least one metric: 566
+- Profiles with at least one metric: 571
 - Critical issues: 99
-- Warnings: 100
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 807
+- Warnings: 105
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 809
 
 ## Top-50 Companies With No Metrics
 
@@ -22,9 +22,9 @@ None.
 ## Top-50 Missing ARR / Revenue
 
 - Devoted Health
+- Cyera
 - OpenEvidence
 - Checkout.com
-- Cyera
 - Chainalysis
 
 ## Curated High-Priority Watchlist Companies Not Profiled (critical)
@@ -217,6 +217,11 @@ Malformed values withheld by the shape rule: none.
 - Instacart: lifecycle closed — SEC report confirms Nasdaq listing (Maplebear Inc.).
 - Mindsay: possible completed lifecycle event, verify issuer and closing (2022-04-18, claim clm_fce646a197, https://news.google.com/rss/articles/CBMirAFBVV95cUxPT1VxV0hudUk4VHRvaFhUQzRiQnFZUnlxS0lKWGdkaENaRDdqUzYzZWloVmNCcThZUEdtMGNTLW9BNFFOQlJZT1dmT1ZlbTNGWFN1UEk3SlZWMFd0NmNDbXdiWTdfVEJrWURVWldSMnEtczB4YUlBN3ljY2ljRGtWanJJUU9Sd0t2UDFWLWlCUnptOGJiNUQ5RGVLNDFHcWFUZmJibVJSaUlXS3Fv?oc=5)
 - xAI: lifecycle closed — Became wholly owned by SpaceX; no independent private valuation.
+- Deferred discovery: color:color.ai — candidates color
+- Deferred discovery: instinct:instinct.ai — candidates instinct
+- Deferred discovery: mentiora:mentiora.com — candidates mentiora
+- Deferred discovery: runlayer:runlayer.com — candidates runlayer
+- Deferred discovery: valkai:valkai.ai — candidates valkai
 
 ## Single-Source Core Metrics
 
@@ -224,19 +229,19 @@ Malformed values withheld by the shape rule: none.
 - Databricks: headcount
 - Scale AI: headcount
 - Etched: headcount
+- Cyera: headcount
 - Fireworks AI: arr
 - Fireworks AI: headcount
-- Lovable: headcount
 - Celonis: arr
 - Celonis: headcount
 - Shield AI: headcount
 - Poolside: arr
-- Cyera: headcount
+- Poolside: headcount
 - Airwallex: arr
 - ElevenLabs: headcount
 - Replit: total_funding
-- Agile Robots: headcount
 - Together AI: arr
+- Flexport: arr
 
 ## Review Rule
 

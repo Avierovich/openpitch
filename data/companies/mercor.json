@@ -10,70 +10,8 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 85.2,
-  "universe_rank": 23,
+  "universe_rank": 24,
   "metrics": {
-    "arr": {
-      "metric": "arr",
-      "value": 2000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-07-25",
-      "estimate_type": "reported",
-      "confidence": 0.169,
-      "supporting_claims": [
-        "clm_e47d35c808"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/mercor/arr.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "revenue_multiple": {
-      "metric": "revenue_multiple",
-      "value": 5.0,
-      "unit": "x",
-      "range": null,
-      "as_of": "2026-07-25",
-      "estimate_type": "reported",
-      "confidence": 0.093,
-      "supporting_claims": [
-        "drv_cd507bff2e"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/mercor/revenue_multiple.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 350000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 350000000.0,
-        "high": 750000000.0
-      },
-      "as_of": "2026-07-25",
-      "estimate_type": "consensus",
-      "confidence": 0.705,
-      "supporting_claims": [
-        "clm_74ed32197e",
-        "clm_7ebf0a1f24",
-        "clm_d86e38b7ea",
-        "clm_e192f35cb7",
-        "clm_cb01f75c9f",
-        "clm_5cff99b176"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/mercor/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
       "metric": "valuation",
       "value": 20000000000.0,
@@ -87,16 +25,16 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_eb282837fd",
+        "clm_3198c745a5",
         "clm_c392d7e25a",
-        "clm_7ff93371f6",
         "clm_e3098a8201",
         "clm_c74eb17484",
+        "clm_7ff93371f6",
         "clm_e809b97edc",
         "clm_e7720b9ec7",
         "clm_62d303ad60",
         "clm_cc9bcc1d9f",
         "clm_dbf1e17b49",
-        "clm_3198c745a5",
         "clm_589040451e",
         "clm_8de3bb96cb",
         "clm_f063a87ed3",
@@ -115,23 +53,120 @@
         "clm_44cf949b56",
         "clm_96fd068bf2",
         "clm_bccd2712cd",
-        "clm_837400b9c5"
+        "clm_837400b9c5",
+        "clm_3719725be3"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 20000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-08-27"
+      },
+      "history_ref": "history/mercor/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series C",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-07-25",
+      "estimate_type": "reported",
+      "confidence": 0.391,
+      "supporting_claims": [
+        "clm_e02f59fccc"
       ],
       "contradiction": false,
       "delta": null,
-      "history_ref": "history/mercor/valuation.jsonl",
+      "history_ref": "history/mercor/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 350000000.0,
+      "unit": "USD",
+      "range": {
+        "low": 350000000.0,
+        "high": 750000000.0
+      },
+      "as_of": "2026-07-25",
+      "estimate_type": "consensus",
+      "confidence": 0.7,
+      "supporting_claims": [
+        "clm_74ed32197e",
+        "clm_7ebf0a1f24",
+        "clm_d86e38b7ea",
+        "clm_e192f35cb7",
+        "clm_cb01f75c9f",
+        "clm_5cff99b176"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 350000000.0,
+        "change_pct": -0.0,
+        "since": "2026-07-25"
+      },
+      "history_ref": "history/mercor/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "arr": {
+      "metric": "arr",
+      "value": 2000000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-07-25",
+      "estimate_type": "reported",
+      "confidence": 0.164,
+      "supporting_claims": [
+        "clm_e47d35c808"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 2000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-07-25"
+      },
+      "history_ref": "history/mercor/arr.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_multiple": {
+      "metric": "revenue_multiple",
+      "value": 5.0,
+      "unit": "x",
+      "range": null,
+      "as_of": "2026-07-25",
+      "estimate_type": "reported",
+      "confidence": 0.09,
+      "supporting_claims": [
+        "drv_cd507bff2e"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 5.0,
+        "change_pct": 0.0,
+        "since": "2026-07-25"
+      },
+      "history_ref": "history/mercor/revenue_multiple.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     }
   },
   "quarantined_claims": {
-    "arr": 1,
-    "headcount": 4,
+    "total_funding": 8,
     "latest_round": 14,
-    "notable_customers": 1,
     "round_amount": 5,
-    "total_funding": 7
+    "notable_customers": 1,
+    "headcount": 4,
+    "arr": 1
   },
   "last_updated": "2026-12-24"
 }

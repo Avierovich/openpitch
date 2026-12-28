@@ -52,11 +52,10 @@
     "company_id": "moonshot",
     "metric": "arr",
     "value": 2000000000.0,
-    "unit": "USD",
-    "raw_text": "Kimi Targets $2B Annual Revenue",
+    "unit": null,
+    "raw_text": "Kimi Targets $2B Annual Revenue & Prepares for $50B Valuation Hong Kong IPO",
     "qualifiers": [
-      "forward_looking",
-      "unconfirmed"
+      "forward_looking"
     ],
     "speaker": {
       "name": null,
@@ -69,9 +68,9 @@
       "locator": null,
       "published_at": "2026-09-11"
     },
-    "extracted_at": "2026-09-14T10:31:29.338960",
+    "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
+    "base_confidence": 0.3675,
     "derivation": null
   },
   {
@@ -79,11 +78,10 @@
     "company_id": "moonshot",
     "metric": "valuation",
     "value": 50000000000.0,
-    "unit": "USD",
-    "raw_text": "$50B Valuation",
+    "unit": null,
+    "raw_text": "Prepares for $50B Valuation",
     "qualifiers": [
-      "forward_looking",
-      "unconfirmed"
+      "forward_looking"
     ],
     "speaker": {
       "name": null,
@@ -96,9 +94,535 @@
       "locator": null,
       "published_at": "2026-09-11"
     },
-    "extracted_at": "2026-09-14T10:31:29.338960",
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3675,
+    "derivation": null
+  },
+  {
+    "id": "clm_10ac803a11",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 12000000000.0,
+    "unit": null,
+    "raw_text": "Moonshot AI targets US$12 billion valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdVF1eUpzTjVWY3VLeTNqUWh5dHQ1aEJtb3FuZkRJNWwteFp5Wnp3cGJnRFA3UmotenlTN1dtcFh1Y0VGbmF1TGk2NkwzV2N0c01TX2JYY2t2c1U2S2JBX3NSbHNNTzdjREJ5aHAxRFRMQy0ySFhHOUhESXNhMlhMQ1NqcmxGSlhlUjQ5V2FtR1BOVHFIVE5yUEZkSmNyU2o1b2NiZkhyTklhTjA2N0FNLUtuRTVIZUo3dlp4TVhhOTVGOWFRSW5HTDcyRnHSAcwBQVVfeXFMTTJrSUdBVkVZQjlIWDJXa1Jjd2RReGJENm1SZ1hMWDlmRkNfMW9mV25uM2NFVVZ3d19mZlFnMnJwem9GaWtyNWhCVjVUWnJ2RThWaE5HMWp1UHdQM3RKS0dUVHhWUmJwdTFXUjd5QWw3WmlIUnNkak5ONDZQRkhxVHg2WU0xVF9uMXgwTEhULWgtM0gyUC02NTJKRld0cjd1Y2pyN09tVXNIV1dXYV9WT2VHTVVqVnhFdHl5VFpfdjhqeHhrSnQyVEUweVRl?oc=5",
+      "locator": null,
+      "published_at": "2026-02-18"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_567e3e4c30",
+    "company_id": "moonshot",
+    "metric": "round_amount",
+    "value": 2000000000.0,
+    "unit": null,
+    "raw_text": "Moonshot AI raises $2B",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHZYS2VaR3pGWm9CVVNnVDZVNV9yaWF3bXphX1lhay1DVEozWXBpcVBMeXRNaG03MUNqdTNMdlR1LXh1dTBqRmhod0FBRHNNVjlOT2hEX3pJUXNaRDFwdWg1Y0poV3BOVTlXWm5yM0FZZ29sYzRRazNPNy1UZ1drT2oxa29iMEdoWmdQQ00xQnh2LWdscEw3VTB4cGhRMlRNZGkzNlVKNFpYWU9zNW4xMy1EaGhScGdyNmNHVg?oc=5",
+      "locator": null,
+      "published_at": "2026-05-07"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_d07158415f",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 20000000000.0,
+    "unit": null,
+    "raw_text": "at $20B valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHZYS2VaR3pGWm9CVVNnVDZVNV9yaWF3bXphX1lhay1DVEozWXBpcVBMeXRNaG03MUNqdTNMdlR1LXh1dTBqRmhod0FBRHNNVjlOT2hEX3pJUXNaRDFwdWg1Y0poV3BOVTlXWm5yM0FZZ29sYzRRazNPNy1UZ1drT2oxa29iMEdoWmdQQ00xQnh2LWdscEw3VTB4cGhRMlRNZGkzNlVKNFpYWU9zNW4xMy1EaGhScGdyNmNHVg?oc=5",
+      "locator": null,
+      "published_at": "2026-05-07"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_c8b51fdd6f",
+    "company_id": "moonshot",
+    "metric": "round_amount",
+    "value": 3500000000.0,
+    "unit": null,
+    "raw_text": "Moonshot AI Raises $3.5B",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjhkYm1fWDR6RFlKR0d6VjRnc21OSHJsZmpOVEhyci1tc1Fob2Z2V1M3WmpHTmNGR2xsd2hqdmYyanNPM0c1LTBxRDNsdnF0d3hzTXh6aG9xRDNqaGZOWmd2NTVNbmQxVU9yS1V1ZUpjdWZfOEtXV2duaHQxbDB4TzBmdENWM1ZLMm5ZUG43VHZUZw?oc=5",
+      "locator": null,
+      "published_at": "2026-07-29"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_f61325f567",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 35000000000.0,
+    "unit": null,
+    "raw_text": "at $35B Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjhkYm1fWDR6RFlKR0d6VjRnc21OSHJsZmpOVEhyci1tc1Fob2Z2V1M3WmpHTmNGR2xsd2hqdmYyanNPM0c1LTBxRDNsdnF0d3hzTXh6aG9xRDNqaGZOWmd2NTVNbmQxVU9yS1V1ZUpjdWZfOEtXV2duaHQxbDB4TzBmdENWM1ZLMm5ZUG43VHZUZw?oc=5",
+      "locator": null,
+      "published_at": "2026-07-29"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_d8401766a5",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": null,
+    "raw_text": "Moonshot chases $50bn valuation",
+    "qualifiers": [
+      "forward_looking",
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Next Web",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fRm5mUWduSEdyTjJYalhmNWF1dkpVMUdnTTlnT2Jmd1NtbWVDTEp5MjJ6dWhWd0tvVFl2WF82cTRYUkFNUTdSY3VELWdxbjRlMGhDNzdQQTVUaVNaSWtaWi1PVEF4bXY4Q0VyNF9Td2xuNTBENlgwaw?oc=5",
+      "locator": null,
+      "published_at": "2026-07-22"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.2205,
+    "derivation": null
+  },
+  {
+    "id": "clm_c3faf6bdb5",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 35000000000.0,
+    "unit": null,
+    "raw_text": "Moonshot AI hits $35B valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1V4WFV1RWJIQ2Y5TGxBeGRRSGdUV2RSS3hYS1IxWHV5MklWc0xheGIwVjhTS3QySkVQd0JGN2k3dC1wZGx1V0Y1QWxkNk0zS1QyZnZXbTZHdWNCRGFlYUlkNmVlMGZBME1zd0ZrVlVXVmgzNm0zbWExZ0RmMkRaX2MwQk5KdU1KbkVLRnQwbGx0RE1kakVOcVhKQWZIakZfdVE?oc=5",
+      "locator": null,
+      "published_at": "2026-07-30"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_0cc06da7e3",
+    "company_id": "moonshot",
+    "metric": "round_amount",
+    "value": 3500000000.0,
+    "unit": null,
+    "raw_text": "on $3.5B raise",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1V4WFV1RWJIQ2Y5TGxBeGRRSGdUV2RSS3hYS1IxWHV5MklWc0xheGIwVjhTS3QySkVQd0JGN2k3dC1wZGx1V0Y1QWxkNk0zS1QyZnZXbTZHdWNCRGFlYUlkNmVlMGZBME1zd0ZrVlVXVmgzNm0zbWExZ0RmMkRaX2MwQk5KdU1KbkVLRnQwbGx0RE1kakVOcVhKQWZIakZfdVE?oc=5",
+      "locator": null,
+      "published_at": "2026-07-30"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_4d7718a4b9",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": null,
+    "raw_text": "eyes $50B ahead of IPO",
+    "qualifiers": [
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Dealroom",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1V4WFV1RWJIQ2Y5TGxBeGRRSGdUV2RSS3hYS1IxWHV5MklWc0xheGIwVjhTS3QySkVQd0JGN2k3dC1wZGx1V0Y1QWxkNk0zS1QyZnZXbTZHdWNCRGFlYUlkNmVlMGZBME1zd0ZrVlVXVmgzNm0zbWExZ0RmMkRaX2MwQk5KdU1KbkVLRnQwbGx0RE1kakVOcVhKQWZIakZfdVE?oc=5",
+      "locator": null,
+      "published_at": "2026-07-30"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3675,
+    "derivation": null
+  },
+  {
+    "id": "clm_11f18bfd54",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 35000000000.0,
+    "unit": null,
+    "raw_text": "Moonshot AI Hits $35B Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeU5BRWsxSmVsdExjUXI5R2NIQmVrZThRTWpYR0ZGOFVIWmZTUTNKdkp1REUxTFZFMEloUFJ0VWIzcTlUSWlkTE1vTXZlVDYtR2ZySU1JWXFhZ3dWWG12MFEyNHFzQ2xMSlhxUkwzaGVzXzFUTTRlMkpKTWhWSElVY0FZczNoUGhmNmVLOTJuYU9uaXhGYWFXaDB6anZ4aGR1VUg1VWxuUTIzOG1Z?oc=5",
+      "locator": null,
+      "published_at": "2026-07-29"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_6cdee436b0",
+    "company_id": "moonshot",
+    "metric": "round_amount",
+    "value": 3500000000.0,
+    "unit": null,
+    "raw_text": "After $3.5B Funding Round",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "AI Insider",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeU5BRWsxSmVsdExjUXI5R2NIQmVrZThRTWpYR0ZGOFVIWmZTUTNKdkp1REUxTFZFMEloUFJ0VWIzcTlUSWlkTE1vTXZlVDYtR2ZySU1JWXFhZ3dWWG12MFEyNHFzQ2xMSlhxUkwzaGVzXzFUTTRlMkpKTWhWSElVY0FZczNoUGhmNmVLOTJuYU9uaXhGYWFXaDB6anZ4aGR1VUg1VWxuUTIzOG1Z?oc=5",
+      "locator": null,
+      "published_at": "2026-07-29"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_9c5058ac8e",
+    "company_id": "moonshot",
+    "metric": "round_amount",
+    "value": 3500000000.0,
+    "unit": null,
+    "raw_text": "Moonshot AI closes $3.5 billion funding round",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMlYyUGhlQW9HdUdRNHB2WGsxV0F3dDlRU0pWaVZTUHU0VkZFakpTSzFuWjU3TWpQSFJoRDZudC1lZV9JQ1F6djhWa3NoVWNVYzhkZ1AxcDJISm1keEY5a1F1YzJ0dl9Kd01FT1NfZUgyd3YwOFZ0Q1JNaWRzV2dXdTd3dE9CUmVfVmUtcDRfekY5Ykgwa01NcUZnTGxDTmlVSDNjVFBqbG9HT011TUdYT2JLc1FKRkV0Q3pUVVlSYnJPdklGd2sxMUpBUVdfc2FBVEhKaWl3alp1Ul9sUW0yV1RhX1pWWjBVXy1N0gHwAUFVX3lxTE10cmgtRktGeWI1VkM4eXpfNWoxNWc3dnlQUmpvYVg4cjQwV1FDUEIzODRWUnhjUU9mTUNuWVZLNlZQaGFOc3VPRUVOMlVTcWN5azdLWHQwUU1IRld6eU1PN0ZJQWI1ckpaZWV6QVNocDV1YTRTSHdBZENLbjR5NnRia1JpcFJGM05PS1dFaWdDSHR6d2xjdlh3YXNDRTFNeGJKcUoxZVBHeF94UV9LZXNWT0g0UDFBbFFJSGtFdzBHblJsR1JGdGdzemMwaV9nNUkzY1ZBZjd3SlVwUjBhSlpYVWpqaU9GUEF3NnVhRmNEXw?oc=5",
+      "locator": null,
+      "published_at": "2026-07-29"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_ac6fd5f4fc",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 35000000000.0,
+    "unit": null,
+    "raw_text": "to hit $35 billion valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Economic Times",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMlYyUGhlQW9HdUdRNHB2WGsxV0F3dDlRU0pWaVZTUHU0VkZFakpTSzFuWjU3TWpQSFJoRDZudC1lZV9JQ1F6djhWa3NoVWNVYzhkZ1AxcDJISm1keEY5a1F1YzJ0dl9Kd01FT1NfZUgyd3YwOFZ0Q1JNaWRzV2dXdTd3dE9CUmVfVmUtcDRfekY5Ykgwa01NcUZnTGxDTmlVSDNjVFBqbG9HT011TUdYT2JLc1FKRkV0Q3pUVVlSYnJPdklGd2sxMUpBUVdfc2FBVEhKaWl3alp1Ul9sUW0yV1RhX1pWWjBVXy1N0gHwAUFVX3lxTE10cmgtRktGeWI1VkM4eXpfNWoxNWc3dnlQUmpvYVg4cjQwV1FDUEIzODRWUnhjUU9mTUNuWVZLNlZQaGFOc3VPRUVOMlVTcWN5azdLWHQwUU1IRld6eU1PN0ZJQWI1ckpaZWV6QVNocDV1YTRTSHdBZENLbjR5NnRia1JpcFJGM05PS1dFaWdDSHR6d2xjdlh3YXNDRTFNeGJKcUoxZVBHeF94UV9LZXNWT0g0UDFBbFFJSGtFdzBHblJsR1JGdGdzemMwaV9nNUkzY1ZBZjd3SlVwUjBhSlpYVWpqaU9GUEF3NnVhRmNEXw?oc=5",
+      "locator": null,
+      "published_at": "2026-07-29"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_1cfebb751e",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": null,
+    "raw_text": "after a $50bn valuation",
+    "qualifiers": [
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Euronews.com",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT1RranZCbmdUYnRyUEoweGZvVVFqTkYxOVc0QlI1TTJOSzRiM3hYdm9GTEhFem5YNkdTNzlqQkdyQUJXNlcxTmlkWnRjWGhheTJHdmZWZkt2U3lWUE9IUHA5MzVJZmp3ekJKSTJIRXRkSms3MjVkUkNtUW15UklJd0JtWW1nUFI4VW9uNElQUjBySmFUYlduOEhKaEc0NzVWN1VtcUw5SHBnMkhJdms5VTFGQTJKdHBkQmYxNw?oc=5",
+      "locator": null,
+      "published_at": "2026-10-06"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3675,
+    "derivation": null
+  },
+  {
+    "id": "clm_e248a02b0f",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": null,
+    "raw_text": "Moonshot AI hits $50 billion valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "CTech",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4WnZ4RmxlTUx3NnFXZTNNR3pETnZpQUJEVm4yYmYtQnVtQktYOUNiQ1Njdk1ITEFDMnJmTHlRbnJXOVZ5T2Fzc3pvZ2JXTlFlR2VNMmF2SEs0VGdrRXJ4N3UxY0h5bTBq?oc=5",
+      "locator": null,
+      "published_at": "2026-10-06"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_107d297a33",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": "USD",
+    "raw_text": "Moonshot AI eyes $50 billion valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS1VaExPMEhKbFJud3lZanAyNnYzY215aExHS3FzX3o5bWRxanU2NFU1eVl3d0xXRkdJc1JaSkJ6Q2phWUVGeVdBVE44Ry0tMUk0RDFLV2p6NWlud3hrUlFybmVIRjdUQldQT0NCVmwzeUtwOEdaelk2RHktMi10VmM2dGVmbUJaTWFRMW5yR01hZk4tM1E?oc=5",
+      "locator": null,
+      "published_at": "2026-07-21"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_7be716e5b8",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 30000000000.0,
+    "unit": "USD",
+    "raw_text": "Moonshot AI eyes US$30 billion valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "South China Morning Post",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVJ0cTc4Wk9TMUprT2lCSEdIN0tYYXloa0hVTThmZkxMMUdCQnR2LWNiZG1KUDZyVTBSYVNZVzJ2Q0xNbDNYYVc5YTlwWXl2S2MwVnM4OFdhaUNzd2RtMTBhYVJmUXpQdFZ5bE9mNkVySFhtMW1GcEpJakt2STlkRWNiUW9wY01JTjZBV1hUVTJSV1JuWGhhaFV3M3NZYURiNW93dWlvdnMwWmct0gGsAUFVX3lxTE1ibDBkQ0JRRW9vaWtuLVQ3S0F6R2RnYVJWdV9oZjNtSXlqUzdyXzhEMm5BTWswQTBhX2dkU1Y1c05KOTVwRnA3V0VtSXlZYVFvTG5Uc0x2SnREQTlmV0tYQ3Z1SUpkWlBUS2pZMUpBdVFtcndVZ2loS1dkUDVuZ3dVb2s4S2ZoN1pseDFVY0dlNHZGWkRKbGxhNlJHNHB6eEJFQXROZzZ0MkhmUmc?oc=5",
+      "locator": null,
+      "published_at": "2026-06-08"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_71f001a27f",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": "USD",
+    "raw_text": "China's Moonshot AI targets Q1 2027 IPO at $50B valuation",
+    "qualifiers": [
+      "unconfirmed",
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdERSc2dtaFZiaEx5WWFDYmMwUTc4OWswVExvZmdDaWx5Zk9nU0V0Zjh3cnpNbWUwSmgzeldweXdrcjNWb2I3SHIwTnJ6X0E3MTV6VGt6amJGR1R5dkJBM1FfQzg2bTlweVd3RjJSdUJ1a3BIS18wTXlTV0RMOEJkYUlQUl9BVDlwODl4ZmpxT3hPd3RJWE00cmlqSXlfUGJSVFBBcg?oc=5",
+      "locator": null,
+      "published_at": "2026-10-06"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2205,
+    "derivation": null
+  },
+  {
+    "id": "clm_d6e55f64de",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": "USD",
+    "raw_text": "Moonshot AI seeks $50 billion valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScEY1eG5BS2tja281dzA4al9aRHZOaGdORURDZlZoYmJuTkZ5aF9GLVNGM0k4WUlEeGtRM3NXX2lBcENxTkw0Q2VpakJqYTQ4a0FKTlVhRHJvSFJHTkhLUzFKS3prYXgzM1FZbmtMRkxSRVZyWThwTGp3?oc=5",
+      "locator": null,
+      "published_at": "2026-07-21"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_433d5f12ec",
+    "company_id": "moonshot",
+    "metric": "latest_round",
+    "value": "pre-IPO round",
+    "unit": null,
+    "raw_text": "pre-IPO round",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Quartz",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScEY1eG5BS2tja281dzA4al9aRHZOaGdORURDZlZoYmJuTkZ5aF9GLVNGM0k4WUlEeGtRM3NXX2lBcENxTkw0Q2VpakJqYTQ4a0FKTlVhRHJvSFJHTkhLUzFKS3prYXgzM1FZbmtMRkxSRVZyWThwTGp3?oc=5",
+      "locator": null,
+      "published_at": "2026-07-21"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_570dbad761",
+    "company_id": "moonshot",
+    "metric": "valuation",
+    "value": 50000000000.0,
+    "unit": "USD",
+    "raw_text": "Valued at $50B",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9KRDF2d0hvcGFVQVQxLVRiTFdsYmVEQWZqQVlkNjRyc29oQ2RyQ0FJeTg2NDJ3dU5vbFhUVXdUM0licFVNMU5UYWdPZERZYzNyUVlZ?oc=5",
+      "locator": null,
+      "published_at": "2026-11-15"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
     "derivation": null
   },
   {
@@ -436,54 +960,6 @@
     "derivation": null
   },
   {
-    "id": "clm_c3faf6bdb5",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 35000000000.0,
-    "unit": "USD",
-    "raw_text": "$35B valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1V4WFV1RWJIQ2Y5TGxBeGRRSGdUV2RSS3hYS1IxWHV5MklWc0xheGIwVjhTS3QySkVQd0JGN2k3dC1wZGx1V0Y1QWxkNk0zS1QyZnZXbTZHdWNCRGFlYUlkNmVlMGZBME1zd0ZrVlVXVmgzNm0zbWExZ0RmMkRaX2MwQk5KdU1KbkVLRnQwbGx0RE1kakVOcVhKQWZIakZfdVE?oc=5",
-      "locator": null,
-      "published_at": "2026-07-30"
-    },
-    "extracted_at": "2026-09-08T09:45:47.974558",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_0cc06da7e3",
-    "company_id": "moonshot",
-    "metric": "round_amount",
-    "value": 3500000000.0,
-    "unit": "USD",
-    "raw_text": "$3.5B raise",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOM1V4WFV1RWJIQ2Y5TGxBeGRRSGdUV2RSS3hYS1IxWHV5MklWc0xheGIwVjhTS3QySkVQd0JGN2k3dC1wZGx1V0Y1QWxkNk0zS1QyZnZXbTZHdWNCRGFlYUlkNmVlMGZBME1zd0ZrVlVXVmgzNm0zbWExZ0RmMkRaX2MwQk5KdU1KbkVLRnQwbGx0RE1kakVOcVhKQWZIakZfdVE?oc=5",
-      "locator": null,
-      "published_at": "2026-07-30"
-    },
-    "extracted_at": "2026-09-08T09:45:47.974558",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_68e4bf89e4",
     "company_id": "moonshot",
     "metric": "valuation",
@@ -634,83 +1110,6 @@
     "derivation": null
   },
   {
-    "id": "clm_e248a02b0f",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 50000000000.0,
-    "unit": "USD",
-    "raw_text": "$50 billion valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "CTech",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB4WnZ4RmxlTUx3NnFXZTNNR3pETnZpQUJEVm4yYmYtQnVtQktYOUNiQ1Njdk1ITEFDMnJmTHlRbnJXOVZ5T2Fzc3pvZ2JXTlFlR2VNMmF2SEs0VGdrRXJ4N3UxY0h5bTBq?oc=5",
-      "locator": null,
-      "published_at": "2026-10-06"
-    },
-    "extracted_at": "2026-10-07T11:44:32.066946",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_7be716e5b8",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 30000000000.0,
-    "unit": "USD",
-    "raw_text": "US$30 billion valuation",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "South China Morning Post",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZVJ0cTc4Wk9TMUprT2lCSEdIN0tYYXloa0hVTThmZkxMMUdCQnR2LWNiZG1KUDZyVTBSYVNZVzJ2Q0xNbDNYYVc5YTlwWXl2S2MwVnM4OFdhaUNzd2RtMTBhYVJmUXpQdFZ5bE9mNkVySFhtMW1GcEpJakt2STlkRWNiUW9wY01JTjZBV1hUVTJSV1JuWGhhaFV3M3NZYURiNW93dWlvdnMwWmct0gGsAUFVX3lxTE1ibDBkQ0JRRW9vaWtuLVQ3S0F6R2RnYVJWdV9oZjNtSXlqUzdyXzhEMm5BTWswQTBhX2dkU1Y1c05KOTVwRnA3V0VtSXlZYVFvTG5Uc0x2SnREQTlmV0tYQ3Z1SUpkWlBUS2pZMUpBdVFtcndVZ2loS1dkUDVuZ3dVb2s4S2ZoN1pseDFVY0dlNHZGWkRKbGxhNlJHNHB6eEJFQXROZzZ0MkhmUmc?oc=5",
-      "locator": null,
-      "published_at": "2026-06-08"
-    },
-    "extracted_at": "2026-08-23T05:59:54.335804",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
-    "id": "clm_71f001a27f",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 50000000000.0,
-    "unit": "USD",
-    "raw_text": "$50B valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Seeking Alpha",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNdERSc2dtaFZiaEx5WWFDYmMwUTc4OWswVExvZmdDaWx5Zk9nU0V0Zjh3cnpNbWUwSmgzeldweXdrcjNWb2I3SHIwTnJ6X0E3MTV6VGt6amJGR1R5dkJBM1FfQzg2bTlweVd3RjJSdUJ1a3BIS18wTXlTV0RMOEJkYUlQUl9BVDlwODl4ZmpxT3hPd3RJWE00cmlqSXlfUGJSVFBBcg?oc=5",
-      "locator": null,
-      "published_at": "2026-10-06"
-    },
-    "extracted_at": "2026-10-06T12:25:15.330748",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
     "id": "clm_d785154228",
     "company_id": "moonshot",
     "metric": "valuation",
@@ -838,32 +1237,6 @@
     "derivation": null
   },
   {
-    "id": "clm_1cfebb751e",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 50000000000.0,
-    "unit": "USD",
-    "raw_text": "$50bn valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Euronews.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT1RranZCbmdUYnRyUEoweGZvVVFqTkYxOVc0QlI1TTJOSzRiM3hYdm9GTEhFem5YNkdTNzlqQkdyQUJXNlcxTmlkWnRjWGhheTJHdmZWZkt2U3lWUE9IUHA5MzVJZmp3ekJKSTJIRXRkSms3MjVkUkNtUW15UklJd0JtWW1nUFI4VW9uNElQUjBySmFUYlduOEhKaEc0NzVWN1VtcUw5SHBnMkhJdms5VTFGQTJKdHBkQmYxNw?oc=5",
-      "locator": null,
-      "published_at": "2026-10-06"
-    },
-    "extracted_at": "2026-10-06T12:25:15.330748",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
     "id": "clm_a3cd724515",
     "company_id": "moonshot",
     "metric": "valuation",
@@ -944,63 +1317,12 @@
     "derivation": null
   },
   {
-    "id": "clm_107d297a33",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 50000000000.0,
-    "unit": null,
-    "raw_text": "$50 billion valuation",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOVS1VaExPMEhKbFJud3lZanAyNnYzY215aExHS3FzX3o5bWRxanU2NFU1eVl3d0xXRkdJc1JaSkJ6Q2phWUVGeVdBVE44Ry0tMUk0RDFLV2p6NWlud3hrUlFybmVIRjdUQldQT0NCVmwzeUtwOEdaelk2RHktMi10VmM2dGVmbUJaTWFRMW5yR01hZk4tM1E?oc=5",
-      "locator": null,
-      "published_at": "2026-07-21"
-    },
-    "extracted_at": "2026-09-26T09:51:51.353222",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
     "id": "clm_da056e95ee",
     "company_id": "moonshot",
     "metric": "total_funding",
     "value": 3500000000.0,
     "unit": "USD",
     "raw_text": "Moonshot AI Raises $3.5B",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQTjhkYm1fWDR6RFlKR0d6VjRnc21OSHJsZmpOVEhyci1tc1Fob2Z2V1M3WmpHTmNGR2xsd2hqdmYyanNPM0c1LTBxRDNsdnF0d3hzTXh6aG9xRDNqaGZOWmd2NTVNbmQxVU9yS1V1ZUpjdWZfOEtXV2duaHQxbDB4TzBmdENWM1ZLMm5ZUG43VHZUZw?oc=5",
-      "locator": null,
-      "published_at": "2026-07-29"
-    },
-    "extracted_at": "2026-08-21T05:50:03.226228",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_f61325f567",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 35000000000.0,
-    "unit": "USD",
-    "raw_text": "$35B Valuation",
     "qualifiers": [],
     "speaker": {
       "name": null,
@@ -1067,30 +1389,6 @@
     "derivation": null
   },
   {
-    "id": "clm_ac6fd5f4fc",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 35000000000.0,
-    "unit": "USD",
-    "raw_text": "$35 billion valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "The Economic Times",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPMlYyUGhlQW9HdUdRNHB2WGsxV0F3dDlRU0pWaVZTUHU0VkZFakpTSzFuWjU3TWpQSFJoRDZudC1lZV9JQ1F6djhWa3NoVWNVYzhkZ1AxcDJISm1keEY5a1F1YzJ0dl9Kd01FT1NfZUgyd3YwOFZ0Q1JNaWRzV2dXdTd3dE9CUmVfVmUtcDRfekY5Ykgwa01NcUZnTGxDTmlVSDNjVFBqbG9HT011TUdYT2JLc1FKRkV0Q3pUVVlSYnJPdklGd2sxMUpBUVdfc2FBVEhKaWl3alp1Ul9sUW0yV1RhX1pWWjBVXy1N0gHwAUFVX3lxTE10cmgtRktGeWI1VkM4eXpfNWoxNWc3dnlQUmpvYVg4cjQwV1FDUEIzODRWUnhjUU9mTUNuWVZLNlZQaGFOc3VPRUVOMlVTcWN5azdLWHQwUU1IRld6eU1PN0ZJQWI1ckpaZWV6QVNocDV1YTRTSHdBZENLbjR5NnRia1JpcFJGM05PS1dFaWdDSHR6d2xjdlh3YXNDRTFNeGJKcUoxZVBHeF94UV9LZXNWT0g0UDFBbFFJSGtFdzBHblJsR1JGdGdzemMwaV9nNUkzY1ZBZjd3SlVwUjBhSlpYVWpqaU9GUEF3NnVhRmNEXw?oc=5",
-      "locator": null,
-      "published_at": "2026-07-29"
-    },
-    "extracted_at": "2026-08-21T05:50:03.226228",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_10755bbab2",
     "company_id": "moonshot",
     "metric": "valuation",
@@ -1118,57 +1416,6 @@
     "derivation": null
   },
   {
-    "id": "clm_d6e55f64de",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 50000000000.0,
-    "unit": null,
-    "raw_text": "$50 billion valuation",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Quartz",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5ScEY1eG5BS2tja281dzA4al9aRHZOaGdORURDZlZoYmJuTkZ5aF9GLVNGM0k4WUlEeGtRM3NXX2lBcENxTkw0Q2VpakJqYTQ4a0FKTlVhRHJvSFJHTkhLUzFKS3prYXgzM1FZbmtMRkxSRVZyWThwTGp3?oc=5",
-      "locator": null,
-      "published_at": "2026-07-21"
-    },
-    "extracted_at": "2026-12-10T21:06:43.108960",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
-    "derivation": null
-  },
-  {
-    "id": "clm_11f18bfd54",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 35000000000.0,
-    "unit": "USD",
-    "raw_text": "Hits $35B Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "AI Insider",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeU5BRWsxSmVsdExjUXI5R2NIQmVrZThRTWpYR0ZGOFVIWmZTUTNKdkp1REUxTFZFMEloUFJ0VWIzcTlUSWlkTE1vTXZlVDYtR2ZySU1JWXFhZ3dWWG12MFEyNHFzQ2xMSlhxUkwzaGVzXzFUTTRlMkpKTWhWSElVY0FZczNoUGhmNmVLOTJuYU9uaXhGYWFXaDB6anZ4aGR1VUg1VWxuUTIzOG1Z?oc=5",
-      "locator": null,
-      "published_at": "2026-07-29"
-    },
-    "extracted_at": "2026-08-20T05:29:24.095297",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_0424231d23",
     "company_id": "moonshot",
     "metric": "latest_round",
@@ -1190,33 +1437,6 @@
     "extracted_at": "2026-08-20T05:29:24.095297",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_d8401766a5",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 50000000000.0,
-    "unit": "USD",
-    "raw_text": "Moonshot chases $50bn valuation",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "The Next Web",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1fRm5mUWduSEdyTjJYalhmNWF1dkpVMUdnTTlnT2Jmd1NtbWVDTEp5MjJ6dWhWd0tvVFl2WF82cTRYUkFNUTdSY3VELWdxbjRlMGhDNzdQQTVUaVNaSWtaWi1PVEF4bXY4Q0VyNF9Td2xuNTBENlgwaw?oc=5",
-      "locator": null,
-      "published_at": "2026-07-22"
-    },
-    "extracted_at": "2026-08-22T05:47:44.406970",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2205,
     "derivation": null
   },
   {
@@ -3287,54 +3507,6 @@
     "derivation": null
   },
   {
-    "id": "clm_567e3e4c30",
-    "company_id": "moonshot",
-    "metric": "round_amount",
-    "value": 2000000000.0,
-    "unit": "USD",
-    "raw_text": "China’s Moonshot AI raises $2B",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHZYS2VaR3pGWm9CVVNnVDZVNV9yaWF3bXphX1lhay1DVEozWXBpcVBMeXRNaG03MUNqdTNMdlR1LXh1dTBqRmhod0FBRHNNVjlOT2hEX3pJUXNaRDFwdWg1Y0poV3BOVTlXWm5yM0FZZ29sYzRRazNPNy1UZ1drT2oxa29iMEdoWmdQQ00xQnh2LWdscEw3VTB4cGhRMlRNZGkzNlVKNFpYWU9zNW4xMy1EaGhScGdyNmNHVg?oc=5",
-      "locator": null,
-      "published_at": "2026-05-07"
-    },
-    "extracted_at": "2026-06-22T18:58:39.955256",
-    "extractor_model": "gemini-2.5-flash",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_d07158415f",
-    "company_id": "moonshot",
-    "metric": "valuation",
-    "value": 20000000000.0,
-    "unit": "USD",
-    "raw_text": "at $20B valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZHZYS2VaR3pGWm9CVVNnVDZVNV9yaWF3bXphX1lhay1DVEozWXBpcVBMeXRNaG03MUNqdTNMdlR1LXh1dTBqRmhod0FBRHNNVjlOT2hEX3pJUXNaRDFwdWg1Y0poV3BOVTlXWm5yM0FZZ29sYzRRazNPNy1UZ1drT2oxa29iMEdoWmdQQ00xQnh2LWdscEw3VTB4cGhRMlRNZGkzNlVKNFpYWU9zNW4xMy1EaGhScGdyNmNHVg?oc=5",
-      "locator": null,
-      "published_at": "2026-05-07"
-    },
-    "extracted_at": "2026-06-22T18:58:39.955256",
-    "extractor_model": "gemini-2.5-flash",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_85f223da3c",
     "company_id": "moonshot",
     "metric": "valuation",
@@ -3638,7 +3810,7 @@
     "derivation": null
   },
   {
-    "id": "drv_ea7a958eac",
+    "id": "drv_0f783752b0",
     "company_id": "moonshot",
     "metric": "revenue_multiple",
     "value": 100.0,
@@ -3656,14 +3828,14 @@
       "locator": null,
       "published_at": "2026-05-07"
     },
-    "extracted_at": "2026-12-27T11:42:55.644121",
+    "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {
       "kind": "identity",
       "formula": "revenue_multiple = valuation ÷ ARR",
       "inputs": [
-        "clm_ca6c1afc5b",
+        "clm_d07158415f",
         "clm_348cf6bfec"
       ]
     }

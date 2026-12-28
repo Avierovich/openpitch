@@ -1,0 +1,34 @@
+{
+  "company_id": "birdstop",
+  "observations": [
+    {
+      "id": "fin_831a29355f4e5d46",
+      "company_id": "birdstop",
+      "stage": null,
+      "event_date": null,
+      "reported_first": "2023-08-08",
+      "reported_last": "2023-08-08",
+      "scope": "unknown",
+      "status": "unclear",
+      "amount_usd": null,
+      "receipts": [
+        {
+          "claim_id": "clm_9d6d84385b",
+          "source": {
+            "type": "news",
+            "name": "DroneDJ",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2U1JadWJ2czBNWGoxV2lFN0diNFV3cFgtaUp6aEl0Y0F0TmpyZlJqbDdZdDZSVmNsZHN2R3hiZTJzbWx3T0dRcWhHMnIzV1Zta1JxUGhHcS11eDgxZ1IzOXFGcUtWa3cwa0FBeU5rYjRqME9COWh5SnJpZ1Y?oc=5",
+            "locator": null,
+            "published_at": "2023-08-08"
+          },
+          "quote": "Drone network operator Birdstop raises $2.3M funding",
+          "amount_usd": null
+        }
+      ],
+      "overlap_uncertain": true
+    }
+  ],
+  "lower_bound_usd": null,
+  "lower_bound_receipts": [],
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations"
+}

@@ -10,40 +10,8 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 82.7,
-  "universe_rank": 44,
+  "universe_rank": 43,
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 700000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 700000000.0,
-        "high": 700000000.0
-      },
-      "as_of": "2026-10-03",
-      "estimate_type": "consensus",
-      "confidence": 0.926,
-      "supporting_claims": [
-        "clm_1361917874",
-        "clm_7c769bfb59",
-        "clm_c8602fbcd2",
-        "clm_7fbf451403",
-        "clm_c37fb93a42",
-        "clm_9ea19bbccc",
-        "clm_8380c43648",
-        "clm_ffcaf629b0"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 700000000.0,
-        "change_pct": 0.0,
-        "since": "2026-10-03"
-      },
-      "history_ref": "history/fieldai/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
       "metric": "valuation",
       "value": 10000000000.0,
@@ -52,19 +20,23 @@
         "low": 10000000000.0,
         "high": 10000000000.0
       },
-      "as_of": "2026-10-03",
+      "as_of": "2026-10-06",
       "estimate_type": "consensus",
-      "confidence": 0.957,
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_3d5365c0bd",
+        "clm_050a3904e7",
+        "clm_1b826079cc",
+        "clm_f93e74d8cf",
+        "clm_34a864fee6",
+        "clm_a7b3f4edc1",
+        "clm_6625dfe969",
+        "clm_294d4760aa",
+        "clm_29984f613c",
         "clm_ef5515a7de",
         "clm_dea7e6abbe",
-        "clm_050a3904e7",
-        "clm_34a864fee6",
-        "clm_29984f613c",
         "clm_916c35c995",
-        "clm_d2e6d3dd2f",
-        "clm_294d4760aa"
+        "clm_d2e6d3dd2f"
       ],
       "contradiction": false,
       "delta": {
@@ -76,10 +48,38 @@
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 700000000.0,
+      "unit": "USD",
+      "range": {
+        "low": 700000000.0,
+        "high": 700000000.0
+      },
+      "as_of": "2026-10-05",
+      "estimate_type": "consensus",
+      "confidence": 0.895,
+      "supporting_claims": [
+        "clm_59c1fd2400",
+        "clm_9ea19bbccc",
+        "clm_1361917874",
+        "clm_7c769bfb59",
+        "clm_c8602fbcd2",
+        "clm_8380c43648",
+        "clm_ffcaf629b0"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/fieldai/round_amount.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
   "quarantined_claims": {
+    "round_amount": 6,
     "latest_round": 2
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

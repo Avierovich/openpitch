@@ -14,20 +14,25 @@
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 11065963331.83,
+      "value": 11059720563.48,
       "unit": "USD",
       "range": {
         "low": 11000000000.0,
-        "high": 16000000000.0
+        "high": 11000000000.0
       },
       "as_of": "2026-06-29",
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
+        "clm_2e51071398",
+        "clm_9c78fd16a3",
         "clm_82c0cafbae",
+        "clm_f4444756db",
+        "clm_30f4680bb8",
         "clm_ebea985687",
-        "clm_fc5d1afda1",
+        "clm_db1900fb30",
         "clm_3002d0f2bd",
+        "clm_fc5d1afda1",
         "clm_06596b6a66",
         "clm_6a9ad45bea",
         "clm_8c4870c17e",
@@ -41,7 +46,6 @@
         "clm_6a91a9b7d0",
         "clm_3cba5a8a41",
         "clm_7224a6897f",
-        "clm_f4444756db",
         "clm_03f0f91d4d",
         "clm_7bef8fc342",
         "clm_c08797ca06"
@@ -49,7 +53,7 @@
       "contradiction": false,
       "delta": {
         "previous": 11065963331.83,
-        "change_pct": 0.0,
+        "change_pct": -0.1,
         "since": "2026-06-29"
       },
       "history_ref": "history/airwallex/valuation.jsonl",
@@ -64,12 +68,16 @@
       "range": null,
       "as_of": "2026-06-25",
       "estimate_type": "reported",
-      "confidence": 0.054,
+      "confidence": 0.053,
       "supporting_claims": [
         "clm_pilot_22d949372a696099"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 74.0,
+        "change_pct": 0.0,
+        "since": "2026-06-25"
+      },
       "history_ref": "history/airwallex/revenue_growth.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -87,7 +95,11 @@
         "clm_5c8a919cfb"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 720000000.0,
+        "change_pct": 0.0,
+        "since": "2025-05-27"
+      },
       "history_ref": "history/airwallex/arr.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -100,12 +112,16 @@
       "range": null,
       "as_of": "2026-12-17",
       "estimate_type": "reported",
-      "confidence": 0.236,
+      "confidence": 0.235,
       "supporting_claims": [
         "clm_pilot_be0758129c78a65f"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 2300.0,
+        "change_pct": 0.0,
+        "since": "2026-12-17"
+      },
       "history_ref": "history/airwallex/headcount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -113,20 +129,25 @@
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 320722469.02,
+      "value": 320642326.15,
       "unit": "USD",
       "range": {
         "low": 320000000.0,
-        "high": 460000000.0
+        "high": 320000000.0
       },
       "as_of": "2026-06-29",
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
+        "clm_65dd87e1d9",
+        "clm_c3488f49f1",
         "clm_88f13c6330",
+        "clm_1f085103e3",
+        "clm_4bef9d125f",
         "clm_79f60bb415",
-        "clm_463a46d718",
+        "clm_45eeffcffd",
         "clm_e8626e0345",
+        "clm_463a46d718",
         "clm_7960bfbbc4",
         "clm_5956327adc",
         "clm_609ec47aa9",
@@ -137,32 +158,54 @@
         "clm_df753616b2",
         "clm_0fa9ce1652",
         "clm_7c0be7c766",
-        "clm_1f085103e3",
         "clm_aaea3f339b",
         "clm_23c44f3aa4",
         "clm_0d15841ef8"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 321684759.94,
-        "change_pct": -0.3,
-        "since": "2026-06-26"
+        "previous": 320722469.02,
+        "change_pct": -0.0,
+        "since": "2026-06-29"
       },
       "history_ref": "history/airwallex/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series H",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-06-29",
+      "estimate_type": "consensus",
+      "confidence": 0.785,
+      "supporting_claims": [
+        "clm_9e02046c00",
+        "clm_d0bed22323",
+        "clm_ad12a21b10",
+        "clm_4608db9e0d",
+        "clm_fb3d3eb8d0",
+        "clm_ac4f1ab3fa"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/airwallex/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "revenue_multiple": {
       "metric": "revenue_multiple",
-      "value": 15.28,
+      "value": 16.67,
       "unit": "x",
       "range": null,
-      "as_of": "2026-06-25",
+      "as_of": "2026-05-28",
       "estimate_type": "reported",
-      "confidence": 0.062,
+      "confidence": 0.049,
       "supporting_claims": [
-        "drv_fdc3bc2b9c"
+        "drv_0efa5273a6"
       ],
       "contradiction": false,
       "delta": null,
@@ -173,9 +216,9 @@
     }
   },
   "quarantined_claims": {
-    "round_amount": 7,
+    "round_amount": 9,
     "total_funding": 2,
     "latest_round": 3
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

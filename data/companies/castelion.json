@@ -10,7 +10,7 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 83.7,
-  "universe_rank": 35,
+  "universe_rank": 36,
   "metrics": {
     "round_amount": {
       "metric": "round_amount",
@@ -47,24 +47,23 @@
     },
     "valuation": {
       "metric": "valuation",
-      "value": 12973318288.29,
+      "value": 12945324932.25,
       "unit": "USD",
-      "range": {
-        "low": 13000000000.0,
-        "high": 13000000000.0
-      },
+      "range": null,
       "as_of": "2026-08-21",
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
         "clm_6bd5139b09",
+        "clm_f6767f96d9",
         "clm_ec36b9c6d1",
-        "clm_ed417cdb45",
         "clm_07803811d0",
+        "clm_ed417cdb45",
         "clm_0e8c1d3310",
         "clm_9752bbd8e4",
         "clm_5705ef1e7c",
         "clm_12c552ba0b",
+        "clm_3591a71353",
         "clm_85fb6d9b22",
         "clm_594d12def3",
         "clm_8ff6c7d239",
@@ -73,10 +72,29 @@
       "contradiction": false,
       "delta": {
         "previous": 12973318288.29,
-        "change_pct": 0.0,
+        "change_pct": -0.2,
         "since": "2026-08-21"
       },
       "history_ref": "history/castelion/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series C",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-08-21",
+      "estimate_type": "consensus",
+      "confidence": 0.457,
+      "supporting_claims": [
+        "clm_1d2eff612c",
+        "clm_8a0271c1bf"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/castelion/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -85,5 +103,5 @@
   "quarantined_claims": {
     "latest_round": 6
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

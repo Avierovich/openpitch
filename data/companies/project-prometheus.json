@@ -12,9 +12,44 @@
   "vc_attention_score": 87.6,
   "universe_rank": 10,
   "metrics": {
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 10000000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-04-27",
+      "estimate_type": "consensus",
+      "confidence": 0.87,
+      "supporting_claims": [
+        "clm_391ccc5880",
+        "clm_0fd2f038d7",
+        "clm_de986f3d2f",
+        "clm_3ad01abbbb",
+        "clm_a449137312",
+        "clm_f00fff32ec",
+        "clm_78598bb8bb",
+        "clm_ff78d08741",
+        "clm_5c4ecd6783",
+        "clm_9ba3a44ab9",
+        "clm_d16d4957eb",
+        "clm_02244a5d41",
+        "clm_27eaa3016a",
+        "clm_714de21e2e"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 10000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-04-22"
+      },
+      "history_ref": "history/project-prometheus/round_amount.jsonl",
+      "unconfirmed": true,
+      "confirmed_value": 12000000000.0,
+      "confirmed_as_of": "2026-06-11"
+    },
     "valuation": {
       "metric": "valuation",
-      "value": 38829885980.53,
+      "value": 38859219039.93,
       "unit": "USD",
       "range": {
         "low": 41000000000.0,
@@ -25,6 +60,10 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_6c7333dd3f",
+        "clm_4bb3df2464",
+        "clm_d279ee53ce",
+        "clm_efe447d791",
+        "clm_c029e9d199",
         "clm_d9f2dbebdb",
         "clm_1d7419d5df",
         "clm_c290864eef",
@@ -55,6 +94,7 @@
         "clm_2fc818701c",
         "clm_cfe6796b5b",
         "clm_f4829a142b",
+        "clm_9a969bfd5c",
         "clm_fa4956ab8b",
         "clm_9fe9666a15",
         "clm_c44b997922",
@@ -66,46 +106,19 @@
       "contradiction": false,
       "delta": {
         "previous": 38829885980.53,
-        "change_pct": 0.0,
+        "change_pct": 0.1,
         "since": "2026-08-18"
       },
       "history_ref": "history/project-prometheus/valuation.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
-    },
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 10000000000.0,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-04-22",
-      "estimate_type": "consensus",
-      "confidence": 0.772,
-      "supporting_claims": [
-        "clm_de986f3d2f",
-        "clm_78598bb8bb",
-        "clm_ff78d08741",
-        "clm_5c4ecd6783",
-        "clm_3ad01abbbb",
-        "clm_9ba3a44ab9",
-        "clm_d16d4957eb",
-        "clm_02244a5d41",
-        "clm_27eaa3016a",
-        "clm_714de21e2e"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/project-prometheus/round_amount.jsonl",
-      "unconfirmed": true,
-      "confirmed_value": null,
-      "confirmed_as_of": null
     }
   },
   "quarantined_claims": {
+    "round_amount": 4,
     "total_funding": 19,
-    "latest_round": 2,
-    "round_amount": 3
+    "latest_round": 2
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

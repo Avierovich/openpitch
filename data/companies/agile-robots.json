@@ -10,24 +10,24 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 82.2,
-  "universe_rank": 49,
+  "universe_rank": 48,
   "metrics": {
     "headcount": {
       "metric": "headcount",
-      "value": 2000.0,
+      "value": 3500.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-27",
+      "as_of": "2026-11-12",
       "estimate_type": "reported",
-      "confidence": 0.213,
+      "confidence": 0.247,
       "supporting_claims": [
-        "clm_6487e53e6d"
+        "clm_a61c98d917"
       ],
-      "contradiction": false,
+      "contradiction": true,
       "delta": {
         "previous": 2000.0,
-        "change_pct": 0.0,
-        "since": "2026-11-16"
+        "change_pct": 75.0,
+        "since": "2026-12-27"
       },
       "history_ref": "history/agile-robots/headcount.jsonl",
       "unconfirmed": false,
@@ -42,40 +42,116 @@
         "low": 8500000000.0,
         "high": 8500000000.0
       },
-      "as_of": "2026-11-15",
+      "as_of": "2026-11-17",
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
         "clm_0d4b0e1891",
         "clm_6516f27919",
-        "clm_c2b67e838e",
+        "clm_1273207251",
         "clm_0e06a27de1",
-        "clm_9ed22e84c3",
-        "clm_bd2ab8bdc7",
         "clm_cfa929a68f",
+        "clm_23dde42e7c",
+        "clm_c2b67e838e",
+        "clm_09b65cefa1",
+        "clm_9ed22e84c3",
+        "clm_5b37bdde48",
+        "clm_bd2ab8bdc7",
         "clm_4090b954db",
+        "clm_8286353cf3",
+        "clm_eb378d4d65",
+        "clm_8edef59c4a",
         "clm_3b4e715b4b",
         "clm_ac06ac1027",
         "clm_7cf93932e6",
-        "clm_8286353cf3",
-        "clm_8edef59c4a",
-        "clm_eb378d4d65"
+        "clm_33da2ff87a",
+        "clm_965df49c5f"
       ],
       "contradiction": false,
       "delta": {
         "previous": 8500000000.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2026-11-15"
       },
       "history_ref": "history/agile-robots/valuation.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 500000000.0,
+      "unit": "USD",
+      "range": {
+        "low": 500000000.0,
+        "high": 500000000.0
+      },
+      "as_of": "2026-11-17",
+      "estimate_type": "consensus",
+      "confidence": 0.941,
+      "supporting_claims": [
+        "clm_a4c3c27f1d",
+        "clm_b289804e35",
+        "clm_ebcd1f25a1",
+        "clm_28380a7b80",
+        "clm_d3e389f962",
+        "clm_731ae06864",
+        "clm_64cd890642"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/agile-robots/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series F",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-11-17",
+      "estimate_type": "consensus",
+      "confidence": 0.941,
+      "supporting_claims": [
+        "clm_50016b9d30",
+        "clm_d8694e3fe1",
+        "clm_427d5455e1",
+        "clm_808ca8c4e0",
+        "clm_bf50093ff9",
+        "clm_369e60bcdb",
+        "clm_bd55e18d08"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/agile-robots/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "total_funding": {
+      "metric": "total_funding",
+      "value": 2000000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-11-12",
+      "estimate_type": "reported",
+      "confidence": 0.299,
+      "supporting_claims": [
+        "clm_d298366157"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/agile-robots/total_funding.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
   "quarantined_claims": {
-    "total_funding": 12,
+    "round_amount": 8,
+    "total_funding": 13,
     "latest_round": 4
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

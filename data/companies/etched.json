@@ -17,7 +17,7 @@
       "value": 400.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-27",
+      "as_of": "2026-12-28",
       "estimate_type": "reported",
       "confidence": 0.213,
       "supporting_claims": [
@@ -27,7 +27,7 @@
       "delta": {
         "previous": 400.0,
         "change_pct": 0.0,
-        "since": "2026-12-23"
+        "since": "2026-12-27"
       },
       "history_ref": "history/etched/headcount.jsonl",
       "unconfirmed": false,
@@ -36,24 +36,22 @@
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 700000000.0,
+      "value": 300000000.0,
       "unit": "USD",
-      "range": {
-        "low": 300000000.0,
-        "high": 700000000.0
-      },
-      "as_of": "2026-08-18",
+      "range": null,
+      "as_of": "2026-07-30",
       "estimate_type": "consensus",
-      "confidence": 0.599,
+      "confidence": 0.602,
       "supporting_claims": [
-        "clm_5f1a240ac9",
-        "clm_3f52320569"
+        "clm_2f17cf6221",
+        "clm_73e36d90fb",
+        "clm_2959e6111d"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 700000000.0,
-        "change_pct": 0.0,
-        "since": "2026-08-18"
+        "previous": 500000000.0,
+        "change_pct": -40.0,
+        "since": "2026-01-19"
       },
       "history_ref": "history/etched/round_amount.jsonl",
       "unconfirmed": false,
@@ -66,11 +64,11 @@
       "unit": "USD",
       "range": {
         "low": 5000000000.0,
-        "high": 21000000000.0
+        "high": 10300000000.0
       },
       "as_of": "2026-08-19",
       "estimate_type": "consensus",
-      "confidence": 0.898,
+      "confidence": 0.78,
       "supporting_claims": [
         "clm_1919326f1d",
         "clm_f48f9e840a",
@@ -88,11 +86,52 @@
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series D",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-08-18",
+      "estimate_type": "reported",
+      "confidence": 0.261,
+      "supporting_claims": [
+        "clm_10fd21a024"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/etched/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "notable_customers": {
+      "metric": "notable_customers",
+      "value": {
+        "names": [
+          "Jane Street"
+        ]
+      },
+      "unit": "list",
+      "range": null,
+      "as_of": "2026-08-18",
+      "estimate_type": "reported",
+      "confidence": 0.261,
+      "supporting_claims": [
+        "clm_51bce26236"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/etched/notable_customers.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
     }
   },
   "quarantined_claims": {
     "total_funding": 2,
+    "round_amount": 5,
     "latest_round": 7
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-28"
 }

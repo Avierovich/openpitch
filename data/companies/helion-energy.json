@@ -14,7 +14,7 @@
   "metrics": {
     "round_amount": {
       "metric": "round_amount",
-      "value": 468461698.91,
+      "value": 467449916.22,
       "unit": "USD",
       "range": {
         "low": 225000000.0,
@@ -24,6 +24,8 @@
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
+        "clm_9a24a0d9b3",
+        "clm_bc73d753ed",
         "clm_1407cd0069",
         "clm_d9b4f60a43",
         "clm_7a6ea93bc7",
@@ -34,8 +36,9 @@
         "clm_13dc1498b7",
         "clm_f38d0bb7e9",
         "clm_9069891d0b",
-        "clm_2dfbfd2d94",
         "clm_a3a8512859",
+        "clm_dc1b161c54",
+        "clm_2dfbfd2d94",
         "clm_98c992635b",
         "clm_d99325df6f",
         "clm_a67458754d",
@@ -48,7 +51,11 @@
         "clm_8a0ad3b060"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 468461698.91,
+        "change_pct": -0.2,
+        "since": "2026-12-11"
+      },
       "history_ref": "history/helion-energy/round_amount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -61,11 +68,12 @@
       "range": null,
       "as_of": "2026-12-11",
       "estimate_type": "consensus",
-      "confidence": 0.603,
+      "confidence": 0.686,
       "supporting_claims": [
         "clm_191f1cba67",
         "clm_9dd02c0681",
-        "clm_89e8959c4c"
+        "clm_89e8959c4c",
+        "clm_11f47875de"
       ],
       "contradiction": false,
       "delta": null,
@@ -99,7 +107,7 @@
       "contradiction": false,
       "delta": {
         "previous": 15500000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-06-08"
       },
       "history_ref": "history/helion-energy/valuation.jsonl",
@@ -110,9 +118,9 @@
   },
   "quarantined_claims": {
     "notable_customers": 2,
-    "round_amount": 5,
+    "round_amount": 3,
     "total_funding": 9,
     "latest_round": 4
   },
-  "last_updated": "2026-12-28"
+  "last_updated": "2026-12-29"
 }

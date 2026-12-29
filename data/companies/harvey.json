@@ -84,7 +84,7 @@
       "contradiction": true,
       "delta": {
         "previous": 15500000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-09-10"
       },
       "history_ref": "history/harvey/valuation.jsonl",
@@ -99,12 +99,16 @@
       "range": null,
       "as_of": "2026-09-27",
       "estimate_type": "reported",
-      "confidence": 0.36,
+      "confidence": 0.358,
       "supporting_claims": [
         "clm_ea357f3d7c"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 1000.0,
+        "change_pct": -0.0,
+        "since": "2026-09-27"
+      },
       "history_ref": "history/harvey/headcount_growth.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -112,7 +116,7 @@
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 548801027.33,
+      "value": 548802122.7,
       "unit": "USD",
       "range": {
         "low": 550000000.0,
@@ -137,8 +141,8 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 547687923.76,
-        "change_pct": 0.2,
+        "previous": 548801027.33,
+        "change_pct": 0.0,
         "since": "2026-09-11"
       },
       "history_ref": "history/harvey/round_amount.jsonl",
@@ -148,21 +152,17 @@
     },
     "revenue_multiple": {
       "metric": "revenue_multiple",
-      "value": 155.0,
+      "value": 110.0,
       "unit": "x",
       "range": null,
-      "as_of": "2026-09-11",
+      "as_of": "2026-03-25",
       "estimate_type": "reported",
-      "confidence": 0.103,
+      "confidence": 0.025,
       "supporting_claims": [
-        "drv_9951985d53"
+        "drv_4f4074eba1"
       ],
       "contradiction": false,
-      "delta": {
-        "previous": 155.0,
-        "change_pct": 0.0,
-        "since": "2026-09-11"
-      },
+      "delta": null,
       "history_ref": "history/harvey/revenue_multiple.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -175,5 +175,5 @@
     "latest_round": 5,
     "arr": 1
   },
-  "last_updated": "2026-12-24"
+  "last_updated": "2026-12-29"
 }

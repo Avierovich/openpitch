@@ -1,29 +1,5 @@
 [
   {
-    "id": "clm_ea947c49df",
-    "company_id": "databricks",
-    "metric": "headcount",
-    "value": 12000.0,
-    "unit": null,
-    "raw_text": "Speaking at the TomorrowX Summit, Ali explains how Databricks is using AI across its 12,000-person organization and why the biggest constraint on enterprise AI isn’t model intelligence, but context.",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "founder"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "The a16z Show",
-      "url": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
-      "locator": null,
-      "published_at": "2026-12-07"
-    },
-    "extracted_at": "2026-12-27T11:42:55.644121",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.6,
-    "derivation": null
-  },
-  {
     "id": "clm_541a58754b",
     "company_id": "databricks",
     "metric": "round_amount",
@@ -143,6 +119,30 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_ea947c49df",
+    "company_id": "databricks",
+    "metric": "headcount",
+    "value": 12000.0,
+    "unit": null,
+    "raw_text": "Speaking at the TomorrowX Summit, Ali explains how Databricks is using AI across its 12,000-person organization and why the biggest constraint on enterprise AI isn’t model intelligence, but context.",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "founder"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "The a16z Show",
+      "url": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
+      "locator": null,
+      "published_at": "2026-12-07"
+    },
+    "extracted_at": "2026-12-27T11:42:55.644121",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.6,
     "derivation": null
   },
   {
@@ -368,80 +368,6 @@
     "derivation": null
   },
   {
-    "id": "clm_eb3ad68ccd",
-    "company_id": "databricks",
-    "metric": "arr",
-    "value": 8000000000.0,
-    "unit": null,
-    "raw_text": "Hits $8 Bn Revenue Run-Rate",
-    "qualifiers": [
-      "run_rate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Analytics India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHpHNWRfcjVnMHVkMjQ2aEhTeDdCMkU1YjJlTGxsNUVFV2YwVVU5eWtieWpNYURISlpVSU5uSlA2bGU1RWt4MDVicEptbGplaUNlS1laUkNwdE1CNmhLOG9RdEVsOG9rbkMwM1dqamxxcTRTSzVfVlp4c0VHZTlqWE8tbGRwMzFLLXBva0RwR1ROdWpxN2RzOEN5RHJFVXpncWstTlVGOWZDbjA?oc=5",
-      "locator": null,
-      "published_at": "2026-12-17"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.4725,
-    "derivation": null
-  },
-  {
-    "id": "clm_2775d459d0",
-    "company_id": "databricks",
-    "metric": "round_amount",
-    "value": 4000000000.0,
-    "unit": null,
-    "raw_text": "Raises $4 Bn",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Analytics India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHpHNWRfcjVnMHVkMjQ2aEhTeDdCMkU1YjJlTGxsNUVFV2YwVVU5eWtieWpNYURISlpVSU5uSlA2bGU1RWt4MDVicEptbGplaUNlS1laUkNwdE1CNmhLOG9RdEVsOG9rbkMwM1dqamxxcTRTSzVfVlp4c0VHZTlqWE8tbGRwMzFLLXBva0RwR1ROdWpxN2RzOEN5RHJFVXpncWstTlVGOWZDbjA?oc=5",
-      "locator": null,
-      "published_at": "2026-12-17"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_592621d1d5",
-    "company_id": "databricks",
-    "metric": "valuation",
-    "value": 236000000000.0,
-    "unit": null,
-    "raw_text": "$236 Bn Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Analytics India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHpHNWRfcjVnMHVkMjQ2aEhTeDdCMkU1YjJlTGxsNUVFV2YwVVU5eWtieWpNYURISlpVSU5uSlA2bGU1RWt4MDVicEptbGplaUNlS1laUkNwdE1CNmhLOG9RdEVsOG9rbkMwM1dqamxxcTRTSzVfVlp4c0VHZTlqWE8tbGRwMzFLLXBva0RwR1ROdWpxN2RzOEN5RHJFVXpncWstTlVGOWZDbjA?oc=5",
-      "locator": null,
-      "published_at": "2026-12-17"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_99ae6f1c39",
     "company_id": "databricks",
     "metric": "arr",
@@ -507,6 +433,178 @@
       "type": "news",
       "name": "IT Voice Media",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNS3BUeUhCSDljWlY3bGhtTXdVbm1lUzZsM3FCTG1IalF1R251dXU1OTYzOUxKcHM5Rk9Td0NRdnFUTHlnQU9jdnZYWHpvWUtxU1VPQkt3WG0zd1VUNWRENjdFU3ZQY29NN3c4M1BoejVmbmFGSVRkbVZIZ2NnNG1FVlpQYkZhWW5uclZkaEFIREF1ZHdiVjh3WWNRYVI?oc=5",
+      "locator": null,
+      "published_at": "2026-12-17"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_448ec1ab9f",
+    "company_id": "databricks",
+    "metric": "total_funding",
+    "value": 5000000000.0,
+    "unit": null,
+    "raw_text": "Databricks Raises $5 Bn",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE1fTW5DSVdoakU5WHRYZmtqZjlYYVlOeVNrNEdhSnBNa1gzUjJvUTNQdmhIOG1Cd0dKUGtfYTNQTzVQdk85b1M3NkY0NXdqcjlyY1Znc0xvcjBBMnhfTGIxUy1xaFNtZU84MmNhd002MkZuUlhkeG9rX2M1SENqRnlRT2RFRWprRmhZZFhvNlpORlIwZXlDanNXSzZMRTZGRmJ0YlcwZGczcTlhcWF3?oc=5",
+      "locator": null,
+      "published_at": "2026-08-14"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_986aebf2a0",
+    "company_id": "databricks",
+    "metric": "round_amount",
+    "value": 5000000000.0,
+    "unit": null,
+    "raw_text": "Raises $5 Bn",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE1fTW5DSVdoakU5WHRYZmtqZjlYYVlOeVNrNEdhSnBNa1gzUjJvUTNQdmhIOG1Cd0dKUGtfYTNQTzVQdk85b1M3NkY0NXdqcjlyY1Znc0xvcjBBMnhfTGIxUy1xaFNtZU84MmNhd002MkZuUlhkeG9rX2M1SENqRnlRT2RFRWprRmhZZFhvNlpORlIwZXlDanNXSzZMRTZGRmJ0YlcwZGczcTlhcWF3?oc=5",
+      "locator": null,
+      "published_at": "2026-08-14"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_11263aea82",
+    "company_id": "databricks",
+    "metric": "valuation",
+    "value": 190000000000.0,
+    "unit": null,
+    "raw_text": "$190 Bn Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE1fTW5DSVdoakU5WHRYZmtqZjlYYVlOeVNrNEdhSnBNa1gzUjJvUTNQdmhIOG1Cd0dKUGtfYTNQTzVQdk85b1M3NkY0NXdqcjlyY1Znc0xvcjBBMnhfTGIxUy1xaFNtZU84MmNhd002MkZuUlhkeG9rX2M1SENqRnlRT2RFRWprRmhZZFhvNlpORlIwZXlDanNXSzZMRTZGRmJ0YlcwZGczcTlhcWF3?oc=5",
+      "locator": null,
+      "published_at": "2026-08-14"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_6009a03fe3",
+    "company_id": "databricks",
+    "metric": "arr",
+    "value": 7000000000.0,
+    "unit": null,
+    "raw_text": "Revenue Run Rate Tops $7 Bn",
+    "qualifiers": [
+      "run_rate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE1fTW5DSVdoakU5WHRYZmtqZjlYYVlOeVNrNEdhSnBNa1gzUjJvUTNQdmhIOG1Cd0dKUGtfYTNQTzVQdk85b1M3NkY0NXdqcjlyY1Znc0xvcjBBMnhfTGIxUy1xaFNtZU84MmNhd002MkZuUlhkeG9rX2M1SENqRnlRT2RFRWprRmhZZFhvNlpORlIwZXlDanNXSzZMRTZGRmJ0YlcwZGczcTlhcWF3?oc=5",
+      "locator": null,
+      "published_at": "2026-08-14"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3375,
+    "derivation": null
+  },
+  {
+    "id": "clm_eb3ad68ccd",
+    "company_id": "databricks",
+    "metric": "arr",
+    "value": 8000000000.0,
+    "unit": null,
+    "raw_text": "Hits $8 Bn Revenue Run-Rate",
+    "qualifiers": [
+      "run_rate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHpHNWRfcjVnMHVkMjQ2aEhTeDdCMkU1YjJlTGxsNUVFV2YwVVU5eWtieWpNYURISlpVSU5uSlA2bGU1RWt4MDVicEptbGplaUNlS1laUkNwdE1CNmhLOG9RdEVsOG9rbkMwM1dqamxxcTRTSzVfVlp4c0VHZTlqWE8tbGRwMzFLLXBva0RwR1ROdWpxN2RzOEN5RHJFVXpncWstTlVGOWZDbjA?oc=5",
+      "locator": null,
+      "published_at": "2026-12-17"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.4725,
+    "derivation": null
+  },
+  {
+    "id": "clm_2775d459d0",
+    "company_id": "databricks",
+    "metric": "round_amount",
+    "value": 4000000000.0,
+    "unit": null,
+    "raw_text": "Raises $4 Bn",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHpHNWRfcjVnMHVkMjQ2aEhTeDdCMkU1YjJlTGxsNUVFV2YwVVU5eWtieWpNYURISlpVSU5uSlA2bGU1RWt4MDVicEptbGplaUNlS1laUkNwdE1CNmhLOG9RdEVsOG9rbkMwM1dqamxxcTRTSzVfVlp4c0VHZTlqWE8tbGRwMzFLLXBva0RwR1ROdWpxN2RzOEN5RHJFVXpncWstTlVGOWZDbjA?oc=5",
+      "locator": null,
+      "published_at": "2026-12-17"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_592621d1d5",
+    "company_id": "databricks",
+    "metric": "valuation",
+    "value": 236000000000.0,
+    "unit": null,
+    "raw_text": "$236 Bn Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Analytics India Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNOHpHNWRfcjVnMHVkMjQ2aEhTeDdCMkU1YjJlTGxsNUVFV2YwVVU5eWtieWpNYURISlpVSU5uSlA2bGU1RWt4MDVicEptbGplaUNlS1laUkNwdE1CNmhLOG9RdEVsOG9rbkMwM1dqamxxcTRTSzVfVlp4c0VHZTlqWE8tbGRwMzFLLXBva0RwR1ROdWpxN2RzOEN5RHJFVXpncWstTlVGOWZDbjA?oc=5",
       "locator": null,
       "published_at": "2026-12-17"
     },
@@ -1197,56 +1295,6 @@
     "extracted_at": "2026-10-07T11:44:32.066946",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_11263aea82",
-    "company_id": "databricks",
-    "metric": "valuation",
-    "value": 190000000000.0,
-    "unit": "USD",
-    "raw_text": "$190 Bn Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Analytics India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE1fTW5DSVdoakU5WHRYZmtqZjlYYVlOeVNrNEdhSnBNa1gzUjJvUTNQdmhIOG1Cd0dKUGtfYTNQTzVQdk85b1M3NkY0NXdqcjlyY1Znc0xvcjBBMnhfTGIxUy1xaFNtZU84MmNhd002MkZuUlhkeG9rX2M1SENqRnlRT2RFRWprRmhZZFhvNlpORlIwZXlDanNXSzZMRTZGRmJ0YlcwZGczcTlhcWF3?oc=5",
-      "locator": null,
-      "published_at": "2026-08-14"
-    },
-    "extracted_at": "2026-10-07T11:44:32.066946",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_6009a03fe3",
-    "company_id": "databricks",
-    "metric": "arr",
-    "value": 7000000000.0,
-    "unit": "USD",
-    "raw_text": "Revenue Run Rate Tops $7 Bn",
-    "qualifiers": [
-      "run_rate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Analytics India Magazine",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRE1fTW5DSVdoakU5WHRYZmtqZjlYYVlOeVNrNEdhSnBNa1gzUjJvUTNQdmhIOG1Cd0dKUGtfYTNQTzVQdk85b1M3NkY0NXdqcjlyY1Znc0xvcjBBMnhfTGIxUy1xaFNtZU84MmNhd002MkZuUlhkeG9rX2M1SENqRnlRT2RFRWprRmhZZFhvNlpORlIwZXlDanNXSzZMRTZGRmJ0YlcwZGczcTlhcWF3?oc=5",
-      "locator": null,
-      "published_at": "2026-08-14"
-    },
-    "extracted_at": "2026-10-07T11:44:32.066946",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.4725,
     "derivation": null
   },
   {
@@ -2631,7 +2679,7 @@
       "locator": null,
       "published_at": "2026-12-16"
     },
-    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extracted_at": "2026-12-29T13:26:38.136663",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

@@ -10,7 +10,7 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 86.0,
-  "universe_rank": 20,
+  "universe_rank": 19,
   "metrics": {
     "valuation": {
       "metric": "valuation",
@@ -73,7 +73,7 @@
       "range": null,
       "as_of": "2026-03-27",
       "estimate_type": "consensus",
-      "confidence": 0.387,
+      "confidence": 0.385,
       "supporting_claims": [
         "clm_8881ca7ca1",
         "clm_5fb6673f1f",
@@ -81,7 +81,11 @@
         "clm_66a27bffbb"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 2500000000.0,
+        "change_pct": 0.0,
+        "since": "2026-03-27"
+      },
       "history_ref": "history/reflection-ai/round_amount.jsonl",
       "unconfirmed": true,
       "confirmed_value": 2000000000.0,

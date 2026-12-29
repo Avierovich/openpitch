@@ -12,30 +12,6 @@
   "vc_attention_score": 81.9,
   "universe_rank": 50,
   "metrics": {
-    "revenue_growth": {
-      "metric": "revenue_growth",
-      "value": 2082.83,
-      "unit": "pct",
-      "range": {
-        "low": 1900.0,
-        "high": 2200.0
-      },
-      "as_of": "2026-08-31",
-      "estimate_type": "consensus",
-      "confidence": 0.84,
-      "supporting_claims": [
-        "clm_869bad3358",
-        "clm_4188030894",
-        "clm_dfb11aadbe",
-        "clm_532d5cd338"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/biren-technology/revenue_growth.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
       "metric": "valuation",
       "value": 8000000000.0,
@@ -43,23 +19,72 @@
       "range": null,
       "as_of": "2026-04-28",
       "estimate_type": "reported",
-      "confidence": 0.368,
+      "confidence": 0.268,
       "supporting_claims": [
         "clm_5733848ace"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 8000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-04-28"
+      },
       "history_ref": "history/biren-technology/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 515000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-10-15",
+      "estimate_type": "reported",
+      "confidence": 0.363,
+      "supporting_claims": [
+        "clm_a52c8e5aed"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/biren-technology/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "revenue_growth": {
+      "metric": "revenue_growth",
+      "value": 2049.0,
+      "unit": "pct",
+      "range": null,
+      "as_of": "2026-09-10",
+      "estimate_type": "consensus",
+      "confidence": 0.645,
+      "supporting_claims": [
+        "clm_869bad3358",
+        "clm_4a7d8e5395",
+        "clm_4ef33774ab",
+        "clm_4188030894",
+        "clm_dfb11aadbe",
+        "clm_532d5cd338"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 2082.83,
+        "change_pct": -1.6,
+        "since": "2026-08-31"
+      },
+      "history_ref": "history/biren-technology/revenue_growth.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     }
   },
   "quarantined_claims": {
-    "arr": 1,
+    "round_amount": 10,
+    "total_funding": 1,
     "latest_round": 2,
-    "round_amount": 8,
-    "total_funding": 1
+    "arr": 1
   },
-  "last_updated": "2026-09-05"
+  "last_updated": "2026-12-29"
 }

@@ -1,15 +1,15 @@
-# OpenPitch Data Quality Report - 2026-12-28
+# OpenPitch Data Quality Report - 2026-12-29
 
 ## Summary
 
-- Profiles generated (canonical private issuers): 701
+- Profiles generated (canonical private issuers): 704
 - Historical alias profiles excluded from totals: 40
-- Watchlist candidates: 1513
+- Watchlist candidates: 1514
 - Top-50 cards: 50
-- Profiles with at least one metric: 571
-- Critical issues: 99
-- Warnings: 105
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 809
+- Profiles with at least one metric: 574
+- Critical issues: 100
+- Warnings: 104
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 807
 
 ## Top-50 Companies With No Metrics
 
@@ -88,6 +88,7 @@ None.
 - Deep Genomics
 - DeepInfra
 - Defense Unicorns
+- Delos Data
 - Descript
 - EnCharge AI
 - Esperanto Technologies
@@ -240,7 +241,6 @@ Malformed values withheld by the shape rule: none.
 - Airwallex: arr
 - ElevenLabs: headcount
 - Replit: total_funding
-- Together AI: arr
 - Flexport: arr
 
 ## Review Rule

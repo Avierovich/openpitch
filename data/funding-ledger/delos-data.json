@@ -1,0 +1,120 @@
+{
+  "company_id": "delos-data",
+  "observations": [
+    {
+      "id": "fin_a0d8bc11061cc2c3",
+      "company_id": "delos-data",
+      "stage": null,
+      "event_date": null,
+      "reported_first": "2026-09-16",
+      "reported_last": "2026-09-17",
+      "scope": "cumulative",
+      "status": "reported_closed",
+      "amount_usd": null,
+      "receipts": [
+        {
+          "claim_id": "clm_1a227f77e9",
+          "source": {
+            "type": "web",
+            "name": "delosdata.com",
+            "url": "https://delosdata.com",
+            "locator": null,
+            "published_at": null
+          },
+          "quote": "Closes over $100 Million",
+          "amount_usd": null
+        },
+        {
+          "claim_id": "clm_1a227f77e9",
+          "source": {
+            "type": "web",
+            "name": "delosdata.com",
+            "url": "https://delosdata.com/careers",
+            "locator": null,
+            "published_at": null
+          },
+          "quote": "Closes over $100 Million",
+          "amount_usd": null
+        },
+        {
+          "claim_id": "clm_1a227f77e9",
+          "source": {
+            "type": "web",
+            "name": "delosdata.com",
+            "url": "https://delosdata.com/about",
+            "locator": null,
+            "published_at": null
+          },
+          "quote": "Closes over $100 Million",
+          "amount_usd": null
+        },
+        {
+          "claim_id": "clm_20638eabb5",
+          "source": {
+            "type": "news",
+            "name": "HPCwire",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnFKdXROZzF4dFcyRUsycHJnUmxWUTAzaHh3XzlZY3R1czR0SlBvbTc4bzEybWJpdTVEXzlhb0RERklhUzczcEdUMlZzd3RCWUs5WUFXcmVKQVNBdVhjU19wenVTTXdjNG5naEtFZGltQm9nbUhYTFprVjdhWllXblhRMTZKaUxjVVJRNHdCaFlXWkRyajJBRGJRMW1nTGFTUjY1UEgwOGYxR01kZnBiOG5aUEg5R3JfY3c?oc=5",
+            "locator": null,
+            "published_at": "2026-09-17"
+          },
+          "quote": "More Than $100M in Funding",
+          "amount_usd": null
+        },
+        {
+          "claim_id": "clm_69e8dff4cb",
+          "source": {
+            "type": "news",
+            "name": "SiliconANGLE",
+            "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRW51bHhVaEljaUY0SGlqMVQzNDNIczg3RHlnVGhyeUVVbjM0aC1VTDFySmt1SXY1MHNvbUI0Q3I4d0pLaWtwUkF5UVBPc0sxVEhRdm42d05YV05ILWZWRnNlbFdrdjM0Rm5IN0J0UnBoUDNWa3puLVlzdF9ickFzUU9VczVoQnBtazhLSnZOU2ZKM0pMU1ZUMGJELVkwQQ?oc=5",
+            "locator": null,
+            "published_at": "2026-09-16"
+          },
+          "quote": "raises $100M+",
+          "amount_usd": null
+        }
+      ],
+      "overlap_uncertain": true
+    },
+    {
+      "id": "fin_cba71d1a160eff99",
+      "company_id": "delos-data",
+      "stage": "seriesa",
+      "event_date": null,
+      "reported_first": "2026-11-25",
+      "reported_last": "2026-11-25",
+      "scope": "unknown",
+      "status": "unclear",
+      "amount_usd": null,
+      "receipts": [
+        {
+          "claim_id": "clm_c7e4e44c1e",
+          "source": {
+            "type": "news",
+            "name": "36Kr",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qa2tNeVRkVnJ1ZXJkOGotT2VIYmFpVXBqSVVITXQtRTdyejI4TEw2RXMxMW5UdmxwYnVDWEFtZHUwMXpSZXhBaTNKdFF1bWpFdHJz?oc=5",
+            "locator": null,
+            "published_at": "2026-11-25"
+          },
+          "quote": "Series A Financing",
+          "amount_usd": null
+        },
+        {
+          "claim_id": "clm_cb22c7d83e",
+          "source": {
+            "type": "news",
+            "name": "36Kr",
+            "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qa2tNeVRkVnJ1ZXJkOGotT2VIYmFpVXBqSVVITXQtRTdyejI4TEw2RXMxMW5UdmxwYnVDWEFtZHUwMXpSZXhBaTNKdFF1bWpFdHJz?oc=5",
+            "locator": null,
+            "published_at": "2026-11-25"
+          },
+          "quote": "Over $100M Series A Financing",
+          "amount_usd": null
+        }
+      ],
+      "overlap_uncertain": true
+    }
+  ],
+  "lower_bound_usd": null,
+  "lower_bound_receipts": [],
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations"
+}

@@ -74,6 +74,54 @@
     "derivation": null
   },
   {
+    "id": "clm_4b87624dc6",
+    "company_id": "scale",
+    "metric": "round_amount",
+    "value": 1000000000.0,
+    "unit": "USD",
+    "raw_text": "Scale AI secures $1B funding",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkRYeHZiSEE2UmQ1VHNOSFo1dDRvWjQ0UGRCYkdaRmxBSEdsRXd6VzQzTXRxNDEzYy1rbEVFUGl5NWVxZURoWTIxaEdPSGlqNkJtbWVnYjZWeDFUSDM0S2ctTjdVaWgzS1kyazlZdXpkckVxbjlvcmRoUkQ5YkdsVm1YWjhYNUVtZ2R0dDhnalVUUnRv?oc=5",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_828ff7f0ee",
+    "company_id": "scale",
+    "metric": "valuation",
+    "value": 14000000000.0,
+    "unit": "USD",
+    "raw_text": "$14B valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRkRYeHZiSEE2UmQ1VHNOSFo1dDRvWjQ0UGRCYkdaRmxBSEdsRXd6VzQzTXRxNDEzYy1rbEVFUGl5NWVxZURoWTIxaEdPSGlqNkJtbWVnYjZWeDFUSDM0S2ctTjdVaWgzS1kyazlZdXpkckVxbjlvcmRoUkQ5YkdsVm1YWjhYNUVtZ2R0dDhnalVUUnRv?oc=5",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
     "id": "clm_34b1d678cf",
     "company_id": "scale",
     "metric": "notable_customers",
@@ -428,10 +476,256 @@
     "derivation": null
   },
   {
-    "id": "drv_4e24b9bd86",
+    "id": "clm_8fc293b121",
+    "company_id": "scale",
+    "metric": "round_amount",
+    "value": 1000000000.0,
+    "unit": null,
+    "raw_text": "Scale AI has landed $1 billion in new funding",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/exclusive-scale-ai-secures-1b-100000173.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_60045022e6",
+    "company_id": "scale",
+    "metric": "latest_round",
+    "value": "Series F",
+    "unit": null,
+    "raw_text": "Series F round",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/exclusive-scale-ai-secures-1b-100000173.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_7d4a261fcb",
+    "company_id": "scale",
+    "metric": "valuation",
+    "value": 14000000000.0,
+    "unit": null,
+    "raw_text": "values the buzzy six-year-old startup at $14 billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/exclusive-scale-ai-secures-1b-100000173.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_7819ee4d88",
+    "company_id": "scale",
+    "metric": "arr",
+    "value": 1400000000.0,
+    "unit": null,
+    "raw_text": "expected to reach $1.4 billion by the end of 2024",
+    "qualifiers": [
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "founder"
+    },
+    "source": {
+      "type": "news",
+      "name": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/exclusive-scale-ai-secures-1b-100000173.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_1d017cce29",
+    "company_id": "scale",
+    "metric": "revenue_growth",
+    "value": 200.0,
+    "unit": null,
+    "raw_text": "revenue growing 200% year on year",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "founder"
+    },
+    "source": {
+      "type": "news",
+      "name": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/exclusive-scale-ai-secures-1b-100000173.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.75,
+    "derivation": null
+  },
+  {
+    "id": "clm_aafde8789c",
+    "company_id": "scale",
+    "metric": "latest_round",
+    "value": "Series F",
+    "unit": null,
+    "raw_text": "Series F funding round",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "cnbc.com",
+      "url": "https://www.cnbc.com/2024/05/21/amazon-meta-back-scale-ai-in-1-billion-funding-deal.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_8df472c6fa",
+    "company_id": "scale",
+    "metric": "round_amount",
+    "value": 1000000000.0,
+    "unit": null,
+    "raw_text": "raised $1 billion in a Series F funding round",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "cnbc.com",
+      "url": "https://www.cnbc.com/2024/05/21/amazon-meta-back-scale-ai-in-1-billion-funding-deal.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_be82c84e61",
+    "company_id": "scale",
+    "metric": "valuation",
+    "value": 13800000000.0,
+    "unit": null,
+    "raw_text": "values the enterprise tech company at $13.8 billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "cnbc.com",
+      "url": "https://www.cnbc.com/2024/05/21/amazon-meta-back-scale-ai-in-1-billion-funding-deal.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_896e3aac5f",
+    "company_id": "scale",
+    "metric": "total_funding",
+    "value": 1600000000.0,
+    "unit": null,
+    "raw_text": "has now raised $1.6 billion to date",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "cnbc.com",
+      "url": "https://www.cnbc.com/2024/05/21/amazon-meta-back-scale-ai-in-1-billion-funding-deal.html",
+      "locator": null,
+      "published_at": "2024-05-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_a420a306a6",
+    "company_id": "scale",
+    "metric": "notable_customers",
+    "value": {
+      "names": [
+        "OpenAI"
+      ]
+    },
+    "unit": null,
+    "raw_text": "major customers like OpenAI",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "businessinsider.com",
+      "url": "https://www.businessinsider.com/scale-ai-makes-cuts-to-key-team-after-meta-investment-2025-9",
+      "locator": null,
+      "published_at": "2025-09-08"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.6-flash",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "drv_9c0be580e0",
     "company_id": "scale",
     "metric": "revenue_multiple",
-    "value": 6.9,
+    "value": 7.0,
     "unit": "x",
     "raw_text": "revenue_multiple = valuation ÷ ARR",
     "qualifiers": [],
@@ -446,14 +740,14 @@
       "locator": null,
       "published_at": "2026-04-15"
     },
-    "extracted_at": "2026-12-27T11:42:55.644121",
+    "extracted_at": "2026-12-29T13:26:38.136663",
     "extractor_model": "derive-engine",
     "base_confidence": 0.194,
     "derivation": {
       "kind": "identity",
       "formula": "revenue_multiple = valuation ÷ ARR",
       "inputs": [
-        "clm_bb322e998f",
+        "clm_828ff7f0ee",
         "clm_72dcfd9473"
       ]
     }

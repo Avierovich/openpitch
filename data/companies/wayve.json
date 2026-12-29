@@ -10,36 +10,64 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 82.2,
-  "universe_rank": 46,
+  "universe_rank": 47,
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 8601301237.31,
+      "value": 8574637153.23,
       "unit": "USD",
       "range": null,
       "as_of": "2026-07-01",
       "estimate_type": "consensus",
-      "confidence": 0.941,
+      "confidence": 0.97,
       "supporting_claims": [
+        "clm_89ca94f5ad",
+        "clm_db03b9b347",
+        "clm_7aec0d5875",
         "clm_1e7e6b4e92",
         "clm_5d5b78f601",
+        "clm_413ebd9692",
+        "clm_122f79fb41",
+        "clm_3641105e1f",
+        "clm_1042417d40",
+        "clm_993dfab4d1",
+        "clm_aaa766a554",
+        "clm_a4a7f053c2",
+        "clm_3543344214",
         "clm_e2b3e394d6",
         "clm_e44595f136",
         "clm_8c5a959e04",
         "clm_90d3d04450",
-        "clm_a4a7f053c2",
-        "clm_3543344214",
         "clm_a19557916e",
-        "clm_1042417d40",
         "clm_9cbc59e18c"
       ],
       "contradiction": false,
       "delta": {
         "previous": 8601301237.31,
-        "change_pct": -0.0,
+        "change_pct": -0.3,
         "since": "2026-07-01"
       },
       "history_ref": "history/wayve/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series D",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-02-25",
+      "estimate_type": "consensus",
+      "confidence": 0.411,
+      "supporting_claims": [
+        "clm_0e357e8724",
+        "clm_7a79b9d30e",
+        "clm_2bc9e9b234"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/wayve/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -51,7 +79,7 @@
       "range": null,
       "as_of": "2026-04-15",
       "estimate_type": "consensus",
-      "confidence": 0.429,
+      "confidence": 0.427,
       "supporting_claims": [
         "clm_ebe00b237c",
         "clm_4df3cf40a3"
@@ -59,7 +87,7 @@
       "contradiction": false,
       "delta": {
         "previous": 1200000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-04-15"
       },
       "history_ref": "history/wayve/round_amount.jsonl",
@@ -69,8 +97,11 @@
     }
   },
   "quarantined_claims": {
-    "total_funding": 4,
+    "total_funding": 6,
+    "notable_customers": 1,
+    "valuation": 1,
+    "round_amount": 1,
     "latest_round": 1
   },
-  "last_updated": "2026-09-07"
+  "last_updated": "2026-12-29"
 }

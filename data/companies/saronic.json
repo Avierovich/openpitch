@@ -12,34 +12,22 @@
   "vc_attention_score": 82.4,
   "universe_rank": 44,
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 9201461250.94,
-      "unit": "USD",
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series D",
+      "unit": "object",
       "range": null,
-      "as_of": "2026-04-14",
+      "as_of": "2026-03-31",
       "estimate_type": "consensus",
-      "confidence": 0.938,
+      "confidence": 0.576,
       "supporting_claims": [
-        "clm_e989310a8e",
-        "clm_8d4ea07e6d",
-        "clm_710774e431",
-        "clm_f9544a669d",
-        "clm_aa33e5b834",
-        "clm_8f1a1a184b",
-        "clm_fd27b8b3de",
-        "clm_08431f8a5e",
-        "clm_744069206b",
-        "clm_dde8491b88",
-        "clm_7e3abcb8f3"
+        "clm_0fa6d8aa9a",
+        "clm_cb0aaaa454",
+        "clm_dfb1aaa1e3"
       ],
       "contradiction": false,
-      "delta": {
-        "previous": 9201461250.94,
-        "change_pct": -0.0,
-        "since": "2026-04-14"
-      },
-      "history_ref": "history/saronic/valuation.jsonl",
+      "delta": null,
+      "history_ref": "history/saronic/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -49,17 +37,63 @@
       "value": 1750000000.0,
       "unit": "USD",
       "range": null,
-      "as_of": "2026-04-01",
+      "as_of": "2026-04-14",
       "estimate_type": "consensus",
-      "confidence": 0.494,
+      "confidence": 0.91,
       "supporting_claims": [
+        "clm_fdebeb588f",
+        "clm_3d47fe03d5",
+        "clm_db9e6a7238",
+        "clm_e5a2ff476d",
+        "clm_4fe57b1f10",
+        "clm_49dc794396",
         "clm_13e697bc82",
         "clm_381067244a",
         "clm_a016200df2"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 1750000000.0,
+        "change_pct": 0.0,
+        "since": "2026-04-01"
+      },
       "history_ref": "history/saronic/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
+      "metric": "valuation",
+      "value": 9215531765.54,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-04-14",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_e989310a8e",
+        "clm_8d4ea07e6d",
+        "clm_767143aa74",
+        "clm_df7fd0bb54",
+        "clm_744069206b",
+        "clm_751f64bbcd",
+        "clm_710774e431",
+        "clm_ec0a848d74",
+        "clm_f9544a669d",
+        "clm_aa33e5b834",
+        "clm_8f1a1a184b",
+        "clm_fd27b8b3de",
+        "clm_08431f8a5e",
+        "clm_dde8491b88",
+        "clm_7e3abcb8f3"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 9201461250.94,
+        "change_pct": 0.2,
+        "since": "2026-04-14"
+      },
+      "history_ref": "history/saronic/valuation.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -67,8 +101,8 @@
   },
   "quarantined_claims": {
     "total_funding": 5,
-    "round_amount": 2,
-    "latest_round": 3
+    "latest_round": 3,
+    "round_amount": 1
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-29"
 }

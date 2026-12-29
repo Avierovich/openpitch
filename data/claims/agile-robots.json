@@ -1,31 +1,5 @@
 [
   {
-    "id": "clm_6487e53e6d",
-    "company_id": "agile-robots",
-    "metric": "headcount",
-    "value": 2000.0,
-    "unit": null,
-    "raw_text": "Our 2,000+ R&D experts are constantly developing cutting edge-products",
-    "qualifiers": [
-      "approximate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "web",
-      "name": "agile-robots.com",
-      "url": "https://agile-robots.com",
-      "locator": null,
-      "published_at": null
-    },
-    "extracted_at": "2026-12-27T11:42:55.644121",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.2125,
-    "derivation": null
-  },
-  {
     "id": "clm_0ef2407f51",
     "company_id": "agile-robots",
     "metric": "round_amount",
@@ -71,6 +45,32 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_6487e53e6d",
+    "company_id": "agile-robots",
+    "metric": "headcount",
+    "value": 2000.0,
+    "unit": null,
+    "raw_text": "Our 2,000+ R&D experts are constantly developing cutting edge-products",
+    "qualifiers": [
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "agile-robots.com",
+      "url": "https://agile-robots.com",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-27T11:42:55.644121",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.2125,
     "derivation": null
   },
   {
@@ -170,78 +170,6 @@
     "derivation": null
   },
   {
-    "id": "clm_a4c3c27f1d",
-    "company_id": "agile-robots",
-    "metric": "round_amount",
-    "value": 500000000.0,
-    "unit": null,
-    "raw_text": "Agile Robots Raises $500M Series F at $8.5B Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkxtZEFtdkZBRmp5dXgtaTBPVmMzNkU5MDlGbVdlT3p6TGhpcTBNbGJhOXVqUk5nbmJNX215MVJhVkxldkx1OXo2UFBieXZOVkJFYzEtemQ5Q2lUeXZwV21QSTRVN0gwTUVRcnR4bnRoTUNXMHFncVliV2txUVN5ZWtEbkdWb2hMTS1mREpjdGwwYW82TGl6WnB3?oc=5",
-      "locator": null,
-      "published_at": "2026-11-12"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_50016b9d30",
-    "company_id": "agile-robots",
-    "metric": "latest_round",
-    "value": "Series F",
-    "unit": null,
-    "raw_text": "Agile Robots Raises $500M Series F at $8.5B Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkxtZEFtdkZBRmp5dXgtaTBPVmMzNkU5MDlGbVdlT3p6TGhpcTBNbGJhOXVqUk5nbmJNX215MVJhVkxldkx1OXo2UFBieXZOVkJFYzEtemQ5Q2lUeXZwV21QSTRVN0gwTUVRcnR4bnRoTUNXMHFncVliV2txUVN5ZWtEbkdWb2hMTS1mREpjdGwwYW82TGl6WnB3?oc=5",
-      "locator": null,
-      "published_at": "2026-11-12"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_0e06a27de1",
-    "company_id": "agile-robots",
-    "metric": "valuation",
-    "value": 8500000000.0,
-    "unit": null,
-    "raw_text": "Agile Robots Raises $500M Series F at $8.5B Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Unite.AI",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkxtZEFtdkZBRmp5dXgtaTBPVmMzNkU5MDlGbVdlT3p6TGhpcTBNbGJhOXVqUk5nbmJNX215MVJhVkxldkx1OXo2UFBieXZOVkJFYzEtemQ5Q2lUeXZwV21QSTRVN0gwTUVRcnR4bnRoTUNXMHFncVliV2txUVN5ZWtEbkdWb2hMTS1mREpjdGwwYW82TGl6WnB3?oc=5",
-      "locator": null,
-      "published_at": "2026-11-12"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
     "id": "clm_b289804e35",
     "company_id": "agile-robots",
     "metric": "round_amount",
@@ -307,6 +235,78 @@
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOQ1BXNFlIRVRHeENEOHNhWTNjWnYyTnZKTEpia25iTjYwTkgyOWFFc1l3aGpPRGUyTEdoLWtDNGxGUFVRbWhyVWlJazlnM1lOeVFBaDFnc3padnlLRXEtV1Iyc0N4bGdnbzBJNUgySVFNdURQYlVteElfM1pSVU01M0VfS0VvYlR3WjVpSElTcnMxUE5nVm1fQnRYY0I4TUExVVBHT2tn?oc=5",
       "locator": null,
       "published_at": "2026-11-13"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_a4c3c27f1d",
+    "company_id": "agile-robots",
+    "metric": "round_amount",
+    "value": 500000000.0,
+    "unit": null,
+    "raw_text": "Agile Robots Raises $500M Series F at $8.5B Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkxtZEFtdkZBRmp5dXgtaTBPVmMzNkU5MDlGbVdlT3p6TGhpcTBNbGJhOXVqUk5nbmJNX215MVJhVkxldkx1OXo2UFBieXZOVkJFYzEtemQ5Q2lUeXZwV21QSTRVN0gwTUVRcnR4bnRoTUNXMHFncVliV2txUVN5ZWtEbkdWb2hMTS1mREpjdGwwYW82TGl6WnB3?oc=5",
+      "locator": null,
+      "published_at": "2026-11-12"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_50016b9d30",
+    "company_id": "agile-robots",
+    "metric": "latest_round",
+    "value": "Series F",
+    "unit": null,
+    "raw_text": "Agile Robots Raises $500M Series F at $8.5B Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkxtZEFtdkZBRmp5dXgtaTBPVmMzNkU5MDlGbVdlT3p6TGhpcTBNbGJhOXVqUk5nbmJNX215MVJhVkxldkx1OXo2UFBieXZOVkJFYzEtemQ5Q2lUeXZwV21QSTRVN0gwTUVRcnR4bnRoTUNXMHFncVliV2txUVN5ZWtEbkdWb2hMTS1mREpjdGwwYW82TGl6WnB3?oc=5",
+      "locator": null,
+      "published_at": "2026-11-12"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_0e06a27de1",
+    "company_id": "agile-robots",
+    "metric": "valuation",
+    "value": 8500000000.0,
+    "unit": null,
+    "raw_text": "Agile Robots Raises $500M Series F at $8.5B Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Unite.AI",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNTkxtZEFtdkZBRmp5dXgtaTBPVmMzNkU5MDlGbVdlT3p6TGhpcTBNbGJhOXVqUk5nbmJNX215MVJhVkxldkx1OXo2UFBieXZOVkJFYzEtemQ5Q2lUeXZwV21QSTRVN0gwTUVRcnR4bnRoTUNXMHFncVliV2txUVN5ZWtEbkdWb2hMTS1mREpjdGwwYW82TGl6WnB3?oc=5",
+      "locator": null,
+      "published_at": "2026-11-12"
     },
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
@@ -554,54 +554,6 @@
     "derivation": null
   },
   {
-    "id": "clm_ac834372c8",
-    "company_id": "agile-robots",
-    "metric": "round_amount",
-    "value": 500000000.0,
-    "unit": null,
-    "raw_text": "Agile Robots Raises $500M Led by SoftBank, Valued at $8.5 Billion",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblJIMTlMel9fdmxCLWUxOXZtMHF2em1INzdKd3p1R0h5UGp5TEZRTldqdjZGRno5UExESEpmSl91WjBySzY2SVBBRlJsUEpxblRiRkdMZ2JHejBzOW5aMnBSWXFVTzJ0SUpVUGoxc3RLMjMtZlVsMlNlNFBOVFlWZUd1clQ1aGZ4VC1oVXh1Y19tU1c3cmJZSlZ2OA?oc=5",
-      "locator": null,
-      "published_at": "2026-11-12"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_5b37bdde48",
-    "company_id": "agile-robots",
-    "metric": "valuation",
-    "value": 8500000000.0,
-    "unit": null,
-    "raw_text": "Agile Robots Raises $500M Led by SoftBank, Valued at $8.5 Billion",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblJIMTlMel9fdmxCLWUxOXZtMHF2em1INzdKd3p1R0h5UGp5TEZRTldqdjZGRno5UExESEpmSl91WjBySzY2SVBBRlJsUEpxblRiRkdMZ2JHejBzOW5aMnBSWXFVTzJ0SUpVUGoxc3RLMjMtZlVsMlNlNFBOVFlWZUd1clQ1aGZ4VC1oVXh1Y19tU1c3cmJZSlZ2OA?oc=5",
-      "locator": null,
-      "published_at": "2026-11-12"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
     "id": "clm_53d9d770bf",
     "company_id": "agile-robots",
     "metric": "round_amount",
@@ -746,6 +698,30 @@
     "derivation": null
   },
   {
+    "id": "clm_8edef59c4a",
+    "company_id": "agile-robots",
+    "metric": "valuation",
+    "value": 8500000000.0,
+    "unit": null,
+    "raw_text": "Tech Giants Invest in German Robotics Start-Up at $8.5 Billion Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcDBwNTBVZzdhQjlkVDRaQXRiM2dsVUJYdmx3c3NLeC1ZeUJfNDd3ZHdoOFZhdXh0S3FZdEk3dEVfXzA4UE80ckVLYnktSDFfbHRQRW94ZndRWndBV3B1SEFOaUNFbmhhbGZSS1BwelA4ZDB4MzRCQndMcDJfakNFSkQtZw?oc=5",
+      "locator": null,
+      "published_at": "2026-11-12"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
     "id": "clm_df2df371df",
     "company_id": "agile-robots",
     "metric": "round_amount",
@@ -794,12 +770,12 @@
     "derivation": null
   },
   {
-    "id": "clm_8edef59c4a",
+    "id": "clm_330b4a8a27",
     "company_id": "agile-robots",
     "metric": "valuation",
     "value": 8500000000.0,
     "unit": null,
-    "raw_text": "Tech Giants Invest in German Robotics Start-Up at $8.5 Billion Valuation",
+    "raw_text": "Agile Robots hits $8.5B valuation",
     "qualifiers": [],
     "speaker": {
       "name": null,
@@ -807,8 +783,56 @@
     },
     "source": {
       "type": "news",
-      "name": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcDBwNTBVZzdhQjlkVDRaQXRiM2dsVUJYdmx3c3NLeC1ZeUJfNDd3ZHdoOFZhdXh0S3FZdEk3dEVfXzA4UE80ckVLYnktSDFfbHRQRW94ZndRWndBV3B1SEFOaUNFbmhhbGZSS1BwelA4ZDB4MzRCQndMcDJfakNFSkQtZw?oc=5",
+      "name": "Tech Funding News",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQVHhSQl9iaFNaM2FsRmFQVVM4Q2FSbGgyWU1mTTRsR0t1di1nbXpjT0J1OU5PS2N6ZElrVjJuakNoajd2b3dGU2xwN0JhQWxrZXZRUXRUQ1I2bk5MVlpkVFhGbThBbzJDZllCaTBDbHpXX2tpbWJfSEdFWW9CbGJJUTE5eFVtUQ?oc=5",
+      "locator": null,
+      "published_at": "2026-11-12"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_ac834372c8",
+    "company_id": "agile-robots",
+    "metric": "round_amount",
+    "value": 500000000.0,
+    "unit": null,
+    "raw_text": "Agile Robots Raises $500M Led by SoftBank, Valued at $8.5 Billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblJIMTlMel9fdmxCLWUxOXZtMHF2em1INzdKd3p1R0h5UGp5TEZRTldqdjZGRno5UExESEpmSl91WjBySzY2SVBBRlJsUEpxblRiRkdMZ2JHejBzOW5aMnBSWXFVTzJ0SUpVUGoxc3RLMjMtZlVsMlNlNFBOVFlWZUd1clQ1aGZ4VC1oVXh1Y19tU1c3cmJZSlZ2OA?oc=5",
+      "locator": null,
+      "published_at": "2026-11-12"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_5b37bdde48",
+    "company_id": "agile-robots",
+    "metric": "valuation",
+    "value": 8500000000.0,
+    "unit": null,
+    "raw_text": "Agile Robots Raises $500M Led by SoftBank, Valued at $8.5 Billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Global Banking & Finance Review",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPblJIMTlMel9fdmxCLWUxOXZtMHF2em1INzdKd3p1R0h5UGp5TEZRTldqdjZGRno5UExESEpmSl91WjBySzY2SVBBRlJsUEpxblRiRkdMZ2JHejBzOW5aMnBSWXFVTzJ0SUpVUGoxc3RLMjMtZlVsMlNlNFBOVFlWZUd1clQ1aGZ4VC1oVXh1Y19tU1c3cmJZSlZ2OA?oc=5",
       "locator": null,
       "published_at": "2026-11-12"
     },

@@ -12,45 +12,6 @@
   "vc_attention_score": 89.2,
   "universe_rank": 5,
   "metrics": {
-    "valuation": {
-      "metric": "valuation",
-      "value": 60931324303.85,
-      "unit": "USD",
-      "range": null,
-      "as_of": "2026-05-15",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_ff1bc5b56b",
-        "clm_cfae0a4b2c",
-        "clm_9576f6e0de",
-        "clm_d2a6750efd",
-        "clm_52b76bafbc",
-        "clm_ed7adb182b",
-        "clm_dc6f9ae4af",
-        "clm_44dc46b5ee",
-        "clm_fdbc2df7aa",
-        "clm_5875ba9604",
-        "clm_45d41131fb",
-        "clm_4328bbac92",
-        "clm_d3099ab43c",
-        "clm_fc9d5fcc5d",
-        "clm_cd86f727ab",
-        "clm_e4f5b93406",
-        "clm_7b516d38cf",
-        "clm_71cd2b1b65"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 60938701079.99,
-        "change_pct": -0.0,
-        "since": "2026-05-15"
-      },
-      "history_ref": "history/anduril-industries/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "latest_round": {
       "metric": "latest_round",
       "value": "Series H",
@@ -76,7 +37,7 @@
       "range": null,
       "as_of": "2026-05-15",
       "estimate_type": "consensus",
-      "confidence": 0.889,
+      "confidence": 0.888,
       "supporting_claims": [
         "clm_3982b78f93",
         "clm_b3044b72e5",
@@ -87,8 +48,51 @@
         "clm_b8496c4ca1"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 5000000000.0,
+        "change_pct": 0.0,
+        "since": "2026-05-15"
+      },
       "history_ref": "history/anduril-industries/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "valuation": {
+      "metric": "valuation",
+      "value": 60931324303.85,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-05-15",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_ff1bc5b56b",
+        "clm_cfae0a4b2c",
+        "clm_9576f6e0de",
+        "clm_52b76bafbc",
+        "clm_ed7adb182b",
+        "clm_d2a6750efd",
+        "clm_dc6f9ae4af",
+        "clm_44dc46b5ee",
+        "clm_fdbc2df7aa",
+        "clm_5875ba9604",
+        "clm_45d41131fb",
+        "clm_4328bbac92",
+        "clm_d3099ab43c",
+        "clm_fc9d5fcc5d",
+        "clm_cd86f727ab",
+        "clm_e4f5b93406",
+        "clm_7b516d38cf",
+        "clm_71cd2b1b65"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 60931324303.85,
+        "change_pct": 0.0,
+        "since": "2026-05-15"
+      },
+      "history_ref": "history/anduril-industries/valuation.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -99,5 +103,5 @@
     "round_amount": 3,
     "latest_round": 5
   },
-  "last_updated": "2026-12-28"
+  "last_updated": "2026-12-29"
 }

@@ -14,12 +14,12 @@
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 12015881472.04,
+      "value": 12014610423.56,
       "unit": "USD",
       "range": null,
       "as_of": "2025-09-26",
       "estimate_type": "consensus",
-      "confidence": 0.843,
+      "confidence": 0.865,
       "supporting_claims": [
         "clm_74eed648c9",
         "clm_668f66a9ae",
@@ -28,6 +28,7 @@
         "clm_3c320b4782",
         "clm_22d59e9dde",
         "clm_2a1f293d01",
+        "clm_e1cc79b440",
         "clm_1ae124c7d1",
         "clm_d97a8da844",
         "clm_929a4e937d",
@@ -48,33 +49,11 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 12017114713.14,
+        "previous": 12015881472.04,
         "change_pct": -0.0,
         "since": "2025-09-26"
       },
       "history_ref": "history/checkout-com/valuation.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
-    "headcount": {
-      "metric": "headcount",
-      "value": 2300.0,
-      "unit": "count",
-      "range": null,
-      "as_of": "2026-09-29",
-      "estimate_type": "reported",
-      "confidence": 0.152,
-      "supporting_claims": [
-        "clm_pilot_758e8eebe660f60b"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 2300.0,
-        "change_pct": 0.0,
-        "since": "2026-09-29"
-      },
-      "history_ref": "history/checkout-com/headcount.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -98,7 +77,7 @@
       "contradiction": false,
       "delta": {
         "previous": 1000000000.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2022-01-12"
       },
       "history_ref": "history/checkout-com/round_amount.jsonl",
@@ -124,6 +103,28 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "headcount": {
+      "metric": "headcount",
+      "value": 2300.0,
+      "unit": "count",
+      "range": null,
+      "as_of": "2026-09-29",
+      "estimate_type": "reported",
+      "confidence": 0.151,
+      "supporting_claims": [
+        "clm_pilot_758e8eebe660f60b"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 2300.0,
+        "change_pct": 0.0,
+        "since": "2026-09-29"
+      },
+      "history_ref": "history/checkout-com/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "revenue_growth": {
       "metric": "revenue_growth",
       "value": 28.0,
@@ -131,7 +132,7 @@
       "range": null,
       "as_of": "2026-09-29",
       "estimate_type": "reported",
-      "confidence": 0.118,
+      "confidence": 0.117,
       "supporting_claims": [
         "clm_pilot_325f5c367893f3b3"
       ],
@@ -152,5 +153,5 @@
     "round_amount": 2,
     "latest_round": 3
   },
-  "last_updated": "2026-12-28"
+  "last_updated": "2026-12-29"
 }

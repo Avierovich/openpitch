@@ -1,0 +1,87 @@
+{
+  "company_id": "formal",
+  "observations": [
+    {
+      "id": "fin_3d3031b27267f869",
+      "company_id": "formal",
+      "stage": "seriesa",
+      "event_date": null,
+      "reported_first": null,
+      "reported_last": null,
+      "scope": "primary",
+      "status": "reported_closed",
+      "amount_usd": 35000000.0,
+      "receipts": [
+        {
+          "claim_id": "clm_a42c088df0",
+          "source": {
+            "type": "web",
+            "name": "joinformal.com",
+            "url": "https://joinformal.com",
+            "locator": null,
+            "published_at": null
+          },
+          "quote": "Formal raised a $35M Series A led by a16z.",
+          "amount_usd": 35000000.0
+        },
+        {
+          "claim_id": "clm_a42c088df0",
+          "source": {
+            "type": "web",
+            "name": "joinformal.com",
+            "url": "https://joinformal.com/about",
+            "locator": null,
+            "published_at": null
+          },
+          "quote": "Formal raised a $35M Series A led by a16z.",
+          "amount_usd": 35000000.0
+        }
+      ],
+      "overlap_uncertain": true
+    },
+    {
+      "id": "fin_d4931a0c764923e0",
+      "company_id": "formal",
+      "stage": "seriesa",
+      "event_date": null,
+      "reported_first": null,
+      "reported_last": null,
+      "scope": "primary",
+      "status": "reported_closed",
+      "amount_usd": null,
+      "receipts": [
+        {
+          "claim_id": "clm_bd4e5eac23",
+          "source": {
+            "type": "web",
+            "name": "joinformal.com",
+            "url": "https://joinformal.com",
+            "locator": null,
+            "published_at": null
+          },
+          "quote": "Formal raised a $35M Series A led by a16z.",
+          "amount_usd": null
+        },
+        {
+          "claim_id": "clm_bd4e5eac23",
+          "source": {
+            "type": "web",
+            "name": "joinformal.com",
+            "url": "https://joinformal.com/about",
+            "locator": null,
+            "published_at": null
+          },
+          "quote": "Formal raised a $35M Series A led by a16z.",
+          "amount_usd": null
+        }
+      ],
+      "overlap_uncertain": true
+    }
+  ],
+  "lower_bound_usd": 35000000.0,
+  "lower_bound_receipts": [
+    "clm_a42c088df0",
+    "clm_a42c088df0"
+  ],
+  "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations"
+}

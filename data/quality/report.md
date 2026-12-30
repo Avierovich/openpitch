@@ -1,15 +1,15 @@
-# OpenPitch Data Quality Report - 2026-12-29
+# OpenPitch Data Quality Report - 2026-12-30
 
 ## Summary
 
-- Profiles generated (canonical private issuers): 704
-- Historical alias profiles excluded from totals: 40
-- Watchlist candidates: 1514
+- Profiles generated (canonical private issuers): 707
+- Historical alias profiles excluded from totals: 41
+- Watchlist candidates: 1513
 - Top-50 cards: 50
-- Profiles with at least one metric: 574
-- Critical issues: 100
-- Warnings: 104
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 807
+- Profiles with at least one metric: 577
+- Critical issues: 101
+- Warnings: 102
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 803
 
 ## Top-50 Companies With No Metrics
 
@@ -22,7 +22,6 @@ None.
 ## Top-50 Missing ARR / Revenue
 
 - Devoted Health
-- Cyera
 - OpenEvidence
 - Checkout.com
 - Chainalysis
@@ -92,9 +91,10 @@ None.
 - Descript
 - EnCharge AI
 - Esperanto Technologies
-- EvolutionaryScale
+- Evolutionary Scale
 - Exscientia
 - Federato
+- Firestorm
 - Flex Logix
 - Form Energy
 - FuriosaAI
@@ -184,7 +184,6 @@ Malformed values withheld by the shape rule: none.
 - DeepInfra: malformed/non-dedicated issuer website quarantined from collection and links.
 - Earth AI: malformed/non-dedicated issuer website quarantined from collection and links.
 - Evari: malformed/non-dedicated issuer website quarantined from collection and links.
-- EvolutionaryScale: malformed/non-dedicated issuer website quarantined from collection and links.
 - Fieldin: malformed/non-dedicated issuer website quarantined from collection and links.
 - Fleek: malformed/non-dedicated issuer website quarantined from collection and links.
 - Foresight: malformed/non-dedicated issuer website quarantined from collection and links.
@@ -230,12 +229,12 @@ Malformed values withheld by the shape rule: none.
 - Databricks: headcount
 - Scale AI: headcount
 - Etched: headcount
-- Cyera: headcount
 - Fireworks AI: arr
 - Fireworks AI: headcount
 - Celonis: arr
 - Celonis: headcount
 - Shield AI: headcount
+- Cyera: headcount
 - Poolside: arr
 - Poolside: headcount
 - Airwallex: arr

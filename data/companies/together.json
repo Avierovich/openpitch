@@ -14,7 +14,7 @@
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 8192952940.66,
+      "value": 8195774265.7,
       "unit": "USD",
       "range": {
         "low": 8300000000.0,
@@ -41,8 +41,9 @@
         "clm_9829bc769c",
         "clm_add11fa497",
         "clm_1bf28df472",
-        "clm_d00af9045f",
         "clm_e4d602d9cb",
+        "clm_dcbfece2cc",
+        "clm_d00af9045f",
         "clm_2d13a742dc",
         "clm_b9837b9745",
         "clm_b9837b9745",
@@ -59,8 +60,8 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 8174534197.2,
-        "change_pct": 0.2,
+        "previous": 8192952940.66,
+        "change_pct": 0.0,
         "since": "2026-07-30"
       },
       "history_ref": "history/together/valuation.jsonl",
@@ -78,7 +79,7 @@
       },
       "as_of": "2026-07-03",
       "estimate_type": "consensus",
-      "confidence": 0.914,
+      "confidence": 0.913,
       "supporting_claims": [
         "clm_f7b1b0fb42",
         "clm_087d30b382",
@@ -90,9 +91,9 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 1000000000.0,
-        "change_pct": -20.0,
-        "since": "2026-07-12"
+        "previous": 800000000.0,
+        "change_pct": -0.0,
+        "since": "2026-07-03"
       },
       "history_ref": "history/together/round_amount.jsonl",
       "unconfirmed": false,
@@ -106,7 +107,7 @@
       "range": null,
       "as_of": "2026-07-03",
       "estimate_type": "consensus",
-      "confidence": 0.689,
+      "confidence": 0.688,
       "supporting_claims": [
         "clm_e1376e7dd3",
         "clm_291450e619",
@@ -178,7 +179,11 @@
         "drv_a7cc5cc429"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 188.64,
+        "change_pct": 0.0,
+        "since": "2026-07-01"
+      },
       "history_ref": "history/together/revenue_multiple.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -186,10 +191,10 @@
     }
   },
   "quarantined_claims": {
-    "round_amount": 18,
+    "round_amount": 19,
     "total_funding": 13,
     "notable_customers": 1,
     "arr": 3
   },
-  "last_updated": "2026-12-29"
+  "last_updated": "2026-12-30"
 }

@@ -122,30 +122,6 @@
     "derivation": null
   },
   {
-    "id": "clm_3aeb8677d6",
-    "company_id": "openevidence",
-    "metric": "round_amount",
-    "value": 250000000.0,
-    "unit": null,
-    "raw_text": "raises $250 million",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "STAT",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3U3LXlUUndyUG1vd2ZqT3dkazNDaXM4MjlGVDJ4Q3ltTmt1QlVneFpWWFJMd0xOWFNUdkRaYVRyYjVwOHpkaEYtMHJLRjlhN2tadTdYLVJwVTk1c0hKcldrX1VqSEN0T3JwNG1vNmVnMFdBakRwSXJUcHNhRHdDa29SNzBwYV94SF91N29SSko?oc=5",
-      "locator": null,
-      "published_at": "2026-01-21"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_100de0e9b9",
     "company_id": "openevidence",
     "metric": "round_amount",
@@ -185,6 +161,30 @@
       "type": "news",
       "name": "SiliconANGLE",
       "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdXlSWE9ObGNIVUxJRGpMQ3BlUlVvc2dFdndzekV6d19GeHJyVE84UWp0bkxFRUc0c1QteVVEX3VmSUljYk9RQ09iVkZrOGtFeXNfSE5DMVRhd0x4MWNodWFPbmtvZ1dyelQ3ZEZRRmc5bEtsZi1pNzBnVGN5YUVnT2hENDhZOGk0QzVvZUxaaUxQUVBKcFJ4Q2FiRjB0QQ?oc=5",
+      "locator": null,
+      "published_at": "2026-01-21"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_3aeb8677d6",
+    "company_id": "openevidence",
+    "metric": "round_amount",
+    "value": 250000000.0,
+    "unit": null,
+    "raw_text": "raises $250 million",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "STAT",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQb3U3LXlUUndyUG1vd2ZqT3dkazNDaXM4MjlGVDJ4Q3ltTmt1QlVneFpWWFJMd0xOWFNUdkRaYVRyYjVwOHpkaEYtMHJLRjlhN2tadTdYLVJwVTk1c0hKcldrX1VqSEN0T3JwNG1vNmVnMFdBakRwSXJUcHNhRHdDa29SNzBwYV94SF91N29SSko?oc=5",
       "locator": null,
       "published_at": "2026-01-21"
     },
@@ -579,6 +579,58 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_3c0ea6d4b4",
+    "company_id": "openevidence",
+    "metric": "round_amount",
+    "value": 200000000.0,
+    "unit": null,
+    "raw_text": "OpenEvidence reportedly eyes $200M raise at $20B valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02RU0yY1RJLUlYMlRGMDZQcDNYd3o0V3hWUTQzTWMwck5TenJwSE5jMzFSa1FOeTdmX0FIa1hrc1l5QnVkY0dIZ0RqN0podkZ0UnVhQ3B4TXJGNElqZ05tcE9USS10a2k3VmY3SDJrcHlWU1k?oc=5",
+      "locator": null,
+      "published_at": "2026-07-18"
+    },
+    "extracted_at": "2026-12-30T12:38:51.255388",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.225,
+    "derivation": null
+  },
+  {
+    "id": "clm_f0e738270a",
+    "company_id": "openevidence",
+    "metric": "valuation",
+    "value": 20000000000.0,
+    "unit": null,
+    "raw_text": "OpenEvidence reportedly eyes $200M raise at $20B valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02RU0yY1RJLUlYMlRGMDZQcDNYd3o0V3hWUTQzTWMwck5TenJwSE5jMzFSa1FOeTdmX0FIa1hrc1l5QnVkY0dIZ0RqN0podkZ0UnVhQ3B4TXJGNElqZ05tcE9USS10a2k3VmY3SDJrcHlWU1k?oc=5",
+      "locator": null,
+      "published_at": "2026-07-18"
+    },
+    "extracted_at": "2026-12-30T12:38:51.255388",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.225,
     "derivation": null
   },
   {
@@ -1509,60 +1561,6 @@
     "extracted_at": "2026-09-04T09:41:05.539009",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_3c0ea6d4b4",
-    "company_id": "openevidence",
-    "metric": "round_amount",
-    "value": 200000000.0,
-    "unit": null,
-    "raw_text": "$200M raise",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02RU0yY1RJLUlYMlRGMDZQcDNYd3o0V3hWUTQzTWMwck5TenJwSE5jMzFSa1FOeTdmX0FIa1hrc1l5QnVkY0dIZ0RqN0podkZ0UnVhQ3B4TXJGNElqZ05tcE9USS10a2k3VmY3SDJrcHlWU1k?oc=5",
-      "locator": null,
-      "published_at": "2026-07-18"
-    },
-    "extracted_at": "2026-09-03T09:52:38.790034",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.1575,
-    "derivation": null
-  },
-  {
-    "id": "clm_f0e738270a",
-    "company_id": "openevidence",
-    "metric": "valuation",
-    "value": 20000000000.0,
-    "unit": null,
-    "raw_text": "$20B valuation",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02RU0yY1RJLUlYMlRGMDZQcDNYd3o0V3hWUTQzTWMwck5TenJwSE5jMzFSa1FOeTdmX0FIa1hrc1l5QnVkY0dIZ0RqN0podkZ0UnVhQ3B4TXJGNElqZ05tcE9USS10a2k3VmY3SDJrcHlWU1k?oc=5",
-      "locator": null,
-      "published_at": "2026-07-18"
-    },
-    "extracted_at": "2026-09-03T09:52:38.790034",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.1575,
     "derivation": null
   },
   {

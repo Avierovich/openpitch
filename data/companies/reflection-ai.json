@@ -10,11 +10,11 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 86.0,
-  "universe_rank": 19,
+  "universe_rank": 20,
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 24746534379.08,
+      "value": 24520750333.17,
       "unit": "USD",
       "range": {
         "low": 25000000000.0,
@@ -24,11 +24,17 @@
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
+        "clm_4b9a02b717",
         "clm_51059079c9",
         "clm_97e42542c7",
         "clm_a0256d0d1e",
-        "clm_50d8832bbd",
+        "clm_5c60522562",
+        "clm_119d27bd8b",
+        "clm_b89eb9da2f",
+        "clm_0895cfa651",
+        "clm_5860913bbe",
         "clm_f0aba26aef",
+        "clm_50d8832bbd",
         "clm_1775f644c6",
         "clm_30393a5b66",
         "clm_429213ea05",
@@ -49,16 +55,12 @@
         "clm_c3409a7a54",
         "clm_231d6bda5c",
         "clm_692a7fab1c",
-        "clm_2b945af5c8",
-        "clm_b89eb9da2f",
-        "clm_0895cfa651",
-        "clm_5860913bbe",
-        "clm_5c60522562"
+        "clm_2b945af5c8"
       ],
       "contradiction": false,
       "delta": {
         "previous": 24746534379.08,
-        "change_pct": -0.0,
+        "change_pct": -0.9,
         "since": "2026-10-11"
       },
       "history_ref": "history/reflection-ai/valuation.jsonl",
@@ -73,7 +75,7 @@
       "range": null,
       "as_of": "2026-03-27",
       "estimate_type": "consensus",
-      "confidence": 0.385,
+      "confidence": 0.384,
       "supporting_claims": [
         "clm_8881ca7ca1",
         "clm_5fb6673f1f",
@@ -93,9 +95,9 @@
     }
   },
   "quarantined_claims": {
-    "total_funding": 10,
     "round_amount": 4,
+    "total_funding": 10,
     "latest_round": 2
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-30"
 }

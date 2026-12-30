@@ -17,9 +17,9 @@
       "value": 10000000000.0,
       "unit": "USD",
       "range": null,
-      "as_of": "2026-04-27",
+      "as_of": "2026-06-09",
       "estimate_type": "consensus",
-      "confidence": 0.87,
+      "confidence": 0.905,
       "supporting_claims": [
         "clm_391ccc5880",
         "clm_0fd2f038d7",
@@ -34,13 +34,15 @@
         "clm_d16d4957eb",
         "clm_02244a5d41",
         "clm_27eaa3016a",
-        "clm_714de21e2e"
+        "clm_714de21e2e",
+        "clm_1b876d222e",
+        "clm_d1317086e4"
       ],
       "contradiction": false,
       "delta": {
         "previous": 10000000000.0,
-        "change_pct": 0.0,
-        "since": "2026-04-22"
+        "change_pct": -0.0,
+        "since": "2026-04-27"
       },
       "history_ref": "history/project-prometheus/round_amount.jsonl",
       "unconfirmed": true,
@@ -49,7 +51,7 @@
     },
     "valuation": {
       "metric": "valuation",
-      "value": 38859219039.93,
+      "value": 38828692840.12,
       "unit": "USD",
       "range": {
         "low": 41000000000.0,
@@ -94,6 +96,8 @@
         "clm_2fc818701c",
         "clm_cfe6796b5b",
         "clm_f4829a142b",
+        "clm_c26e387c97",
+        "clm_b19d1d9d3e",
         "clm_9a969bfd5c",
         "clm_fa4956ab8b",
         "clm_9fe9666a15",
@@ -105,11 +109,29 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 38829885980.53,
-        "change_pct": 0.1,
+        "previous": 38859219039.93,
+        "change_pct": -0.1,
         "since": "2026-08-18"
       },
       "history_ref": "history/project-prometheus/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "total_funding": {
+      "metric": "total_funding",
+      "value": 16200000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2026-06-09",
+      "estimate_type": "reported",
+      "confidence": 0.255,
+      "supporting_claims": [
+        "clm_240ec09047"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/project-prometheus/total_funding.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -120,5 +142,5 @@
     "total_funding": 19,
     "latest_round": 2
   },
-  "last_updated": "2026-12-28"
+  "last_updated": "2026-12-30"
 }

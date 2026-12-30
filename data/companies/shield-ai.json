@@ -10,11 +10,11 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 83.6,
-  "universe_rank": 37,
+  "universe_rank": 36,
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 12639968949.65,
+      "value": 12647426504.98,
       "unit": "USD",
       "range": {
         "low": 12700000000.0,
@@ -24,9 +24,13 @@
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
-        "clm_4d93156081",
         "clm_478880e15c",
+        "clm_4d93156081",
         "clm_c7b1e7567a",
+        "clm_43c08c5eca",
+        "clm_be0a91e0db",
+        "clm_49a58041e1",
+        "clm_01da36bee8",
         "clm_01da36bee8",
         "clm_f88e0f22bf",
         "clm_a722565a80",
@@ -44,13 +48,12 @@
         "clm_37478a9dd6",
         "clm_7dce082913",
         "clm_7e0469fd95",
-        "clm_43c08c5eca",
         "clm_6f81d5e173"
       ],
       "contradiction": true,
       "delta": {
         "previous": 12639968949.65,
-        "change_pct": -0.0,
+        "change_pct": 0.1,
         "since": "2026-07-30"
       },
       "history_ref": "history/shield-ai/valuation.jsonl",
@@ -82,29 +85,47 @@
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 2000000000.0,
+      "value": 2500000000.0,
       "unit": "USD",
       "range": {
         "low": 1000000000.0,
         "high": 2500000000.0
       },
-      "as_of": "2026-03-26",
+      "as_of": "2026-11-09",
       "estimate_type": "consensus",
-      "confidence": 0.714,
+      "confidence": 0.873,
       "supporting_claims": [
-        "clm_b6d47590b8",
-        "clm_ecb95e40b8",
-        "clm_b29fa96b01",
-        "clm_764cf9f7d9",
-        "clm_3184593c7e"
+        "clm_28f09b39e8",
+        "clm_4736220c04",
+        "clm_23fbbc594e",
+        "clm_ab3d9e0e4e",
+        "clm_9b8f0a45c4"
       ],
       "contradiction": false,
       "delta": {
         "previous": 2000000000.0,
-        "change_pct": 0.0,
+        "change_pct": 25.0,
         "since": "2026-03-26"
       },
       "history_ref": "history/shield-ai/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series H",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-11-07",
+      "estimate_type": "reported",
+      "confidence": 0.454,
+      "supporting_claims": [
+        "clm_f0510d3f27"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/shield-ai/latest_round.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -112,9 +133,9 @@
   },
   "quarantined_claims": {
     "round_amount": 3,
-    "latest_round": 11,
+    "latest_round": 12,
     "total_funding": 1,
     "arr": 1
   },
-  "last_updated": "2026-12-27"
+  "last_updated": "2026-12-30"
 }

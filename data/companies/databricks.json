@@ -9,7 +9,7 @@
   "summary": "Databricks is a company that uses AI to create a data platform for businesses and organizations.",
   "segment": "global",
   "in_universe": true,
-  "vc_attention_score": 93.7,
+  "vc_attention_score": 93.8,
   "universe_rank": 2,
   "metrics": {
     "round_amount": {
@@ -37,7 +37,8 @@
         "clm_c9993e3a02",
         "clm_bdf783ec59",
         "clm_36b69ae42f",
-        "clm_84543000a5"
+        "clm_84543000a5",
+        "clm_c243ab061a"
       ],
       "contradiction": false,
       "delta": {
@@ -52,7 +53,7 @@
     },
     "valuation": {
       "metric": "valuation",
-      "value": 213970435421.76,
+      "value": 215412960403.05,
       "unit": "USD",
       "range": {
         "low": 134000000000.0,
@@ -65,8 +66,8 @@
         "clm_d535a779c1",
         "clm_aa49621cbe",
         "clm_11263aea82",
-        "clm_5d811b752c",
         "clm_2201682ef3",
+        "clm_5d811b752c",
         "clm_0e305357ff",
         "clm_1cca8f8bbf",
         "clm_3fa9b9b4b8",
@@ -94,12 +95,13 @@
         "clm_6db276ffdd",
         "clm_2e84207d2e",
         "clm_fa49db95f2",
-        "clm_c596afc325"
+        "clm_c596afc325",
+        "clm_8c9c5105ae"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 213769121726.9,
-        "change_pct": 0.1,
+        "previous": 213970435421.76,
+        "change_pct": 0.7,
         "since": "2026-12-20"
       },
       "history_ref": "history/databricks/valuation.jsonl",
@@ -109,7 +111,7 @@
     },
     "arr": {
       "metric": "arr",
-      "value": 7603436249.77,
+      "value": 7644378474.53,
       "unit": "USD",
       "range": {
         "low": 8000000000.0,
@@ -121,8 +123,8 @@
       "supporting_claims": [
         "clm_6eb11d243d",
         "clm_6009a03fe3",
-        "clm_6e5df8955c",
         "clm_45e6e79641",
+        "clm_6e5df8955c",
         "clm_d2fca435ff",
         "clm_1fa279d24f",
         "clm_c8b1cad372",
@@ -145,12 +147,13 @@
         "clm_6321aa95b0",
         "clm_5cb798a7f6",
         "clm_41e40e5beb",
-        "clm_3bc540ce72"
+        "clm_3bc540ce72",
+        "clm_e6fe025c2c"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 7599116272.62,
-        "change_pct": 0.1,
+        "previous": 7603436249.77,
+        "change_pct": 0.5,
         "since": "2026-12-20"
       },
       "history_ref": "history/databricks/arr.jsonl",
@@ -165,7 +168,7 @@
       "range": null,
       "as_of": "2026-12-07",
       "estimate_type": "reported",
-      "confidence": 0.531,
+      "confidence": 0.528,
       "supporting_claims": [
         "clm_ea947c49df"
       ],
@@ -182,20 +185,21 @@
     },
     "revenue_growth": {
       "metric": "revenue_growth",
-      "value": 80.0,
+      "value": 72.1,
       "unit": "pct",
       "range": null,
-      "as_of": "2026-08-13",
+      "as_of": "2026-12-17",
       "estimate_type": "consensus",
-      "confidence": 0.173,
+      "confidence": 0.729,
       "supporting_claims": [
+        "clm_388484a66e",
         "clm_5ddcbd568a",
         "clm_45db87797a"
       ],
       "contradiction": false,
       "delta": {
         "previous": 80.0,
-        "change_pct": 0.0,
+        "change_pct": -9.9,
         "since": "2026-08-13"
       },
       "history_ref": "history/databricks/revenue_growth.jsonl",
@@ -205,21 +209,17 @@
     },
     "revenue_multiple": {
       "metric": "revenue_multiple",
-      "value": 43.7,
+      "value": 29.5,
       "unit": "x",
       "range": null,
-      "as_of": "2026-12-16",
+      "as_of": "2026-12-17",
       "estimate_type": "reported",
-      "confidence": 0.228,
+      "confidence": 0.418,
       "supporting_claims": [
-        "drv_d00f20ece3"
+        "drv_55b3c6c16c"
       ],
       "contradiction": false,
-      "delta": {
-        "previous": 43.7,
-        "change_pct": 0.0,
-        "since": "2026-12-16"
-      },
+      "delta": null,
       "history_ref": "history/databricks/revenue_multiple.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -230,5 +230,5 @@
     "total_funding": 7,
     "latest_round": 4
   },
-  "last_updated": "2026-12-29"
+  "last_updated": "2026-12-30"
 }

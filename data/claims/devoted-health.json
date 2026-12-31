@@ -295,30 +295,6 @@
     "derivation": null
   },
   {
-    "id": "clm_fe8676802a",
-    "company_id": "devoted-health",
-    "metric": "round_amount",
-    "value": 300000000.0,
-    "unit": null,
-    "raw_text": "Raises $300 Million",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJ3Z1lrOGRxYkVPaWU3aFVrN1hQQm5seU85NlZMMWw1NUlRYzJIWjVYMVl1MHpJX3VvaG8wU3RreHF5bk8yeFFOZEw4VVJPX2s4SjRVdklmWGF4b19FZ1lLQ0E3Y1ZldUJXWXhLZWNsOGExOEZMUkxDdjMyYnA1Wm1zQkZ4NGNfYnMtc1FrU182bUxLSnRpMEozdDAxbTllMEZCTjJOMUtIUGFyZlpwVWhTMTZYT005MzVnOFpn?oc=5",
-      "locator": null,
-      "published_at": "2018-10-16"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_a21340bf62",
     "company_id": "devoted-health",
     "metric": "round_amount",
@@ -336,6 +312,30 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxObE12clNubTZaWEdiSVRmelVsaU1NbDlHdGdkZVNkUmVfLTZ5OXNHVXgya0drcEg2SnNuUVdadkpxaFlRTXBvbEZpM1cwQk4xUFNPbUYzZHFHdjd0UXNySkhsLTJYN0hWS1FwcTJ0SVpyeEpXYzNRY0VGS2E5SlVOc0NRTks?oc=5",
       "locator": null,
       "published_at": "2021-10-08"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_fe8676802a",
+    "company_id": "devoted-health",
+    "metric": "round_amount",
+    "value": 300000000.0,
+    "unit": null,
+    "raw_text": "Raises $300 Million",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPODJ3Z1lrOGRxYkVPaWU3aFVrN1hQQm5seU85NlZMMWw1NUlRYzJIWjVYMVl1MHpJX3VvaG8wU3RreHF5bk8yeFFOZEw4VVJPX2s4SjRVdklmWGF4b19FZ1lLQ0E3Y1ZldUJXWXhLZWNsOGExOEZMUkxDdjMyYnA1Wm1zQkZ4NGNfYnMtc1FrU182bUxLSnRpMEozdDAxbTllMEZCTjJOMUtIUGFyZlpwVWhTMTZYT005MzVnOFpn?oc=5",
+      "locator": null,
+      "published_at": "2018-10-16"
     },
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
@@ -1030,6 +1030,54 @@
     "extracted_at": "2026-12-26T00:00:00",
     "extractor_model": "official-source-reviewed-pilot-v1",
     "base_confidence": 0.25,
+    "derivation": null
+  },
+  {
+    "id": "clm_7c39f62325",
+    "company_id": "devoted-health",
+    "metric": "valuation",
+    "value": 16000000000.0,
+    "unit": null,
+    "raw_text": "That's a jump from the company's $16 billion valuation in a funding round raised earlier this year, according to sources.",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "businessinsider.com",
+      "url": "https://www.businessinsider.com/healthcare-startup-devoted-health-could-be-valued-at-25-billion-2026-8",
+      "locator": null,
+      "published_at": "2026-08-21"
+    },
+    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_2f1a67caad",
+    "company_id": "devoted-health",
+    "metric": "subscribers",
+    "value": 466000.0,
+    "unit": null,
+    "raw_text": "The company had 466,000 members as of January 2026",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "businessinsider.com",
+      "url": "https://www.businessinsider.com/healthcare-startup-devoted-health-could-be-valued-at-25-billion-2026-8",
+      "locator": null,
+      "published_at": "2026-08-21"
+    },
+    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
     "derivation": null
   }
 ]

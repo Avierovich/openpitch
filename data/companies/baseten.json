@@ -14,7 +14,7 @@
   "metrics": {
     "valuation": {
       "metric": "valuation",
-      "value": 29682466424.96,
+      "value": 29704838043.33,
       "unit": "USD",
       "range": {
         "low": 13000000000.0,
@@ -29,8 +29,8 @@
         "clm_f0795d053e",
         "clm_8d52f724d0",
         "clm_122161e91f",
-        "clm_322cb75e04",
         "clm_1cf44047b9",
+        "clm_322cb75e04",
         "clm_e9912a7f69",
         "clm_53ec43f425",
         "clm_4c924a2efa",
@@ -38,6 +38,7 @@
         "clm_6f923b405b",
         "clm_4fb4b41e80",
         "clm_1d4b43d95b",
+        "clm_fe7efa2d85",
         "clm_3ce270a67d",
         "clm_1dd6983e90",
         "clm_0daeff753c"
@@ -45,7 +46,7 @@
       "contradiction": false,
       "delta": {
         "previous": 29682466424.96,
-        "change_pct": -0.0,
+        "change_pct": 0.1,
         "since": "2026-12-22"
       },
       "history_ref": "history/baseten/valuation.jsonl",
@@ -60,13 +61,14 @@
       "range": null,
       "as_of": "2026-12-08",
       "estimate_type": "consensus",
-      "confidence": 0.965,
+      "confidence": 0.97,
       "supporting_claims": [
         "clm_1b255ab9fe",
         "clm_6e65c20bdb",
         "clm_f99ce56263",
         "clm_86d931c289",
-        "clm_bacb2dee83"
+        "clm_bacb2dee83",
+        "clm_29c0fa3831"
       ],
       "contradiction": false,
       "delta": null,
@@ -92,6 +94,7 @@
         "clm_2d967405f2",
         "clm_8ef43bacc8",
         "clm_6970fcfe72",
+        "clm_fbaf641700",
         "clm_2b3fac5d22"
       ],
       "contradiction": false,
@@ -105,6 +108,28 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "notable_customers": {
+      "metric": "notable_customers",
+      "value": {
+        "names": [
+          "OpenEvidence"
+        ]
+      },
+      "unit": "list",
+      "range": null,
+      "as_of": "2026-12-31",
+      "estimate_type": "reported",
+      "confidence": 0.25,
+      "supporting_claims": [
+        "clm_30ca1bf60b"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/baseten/notable_customers.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "arr": {
       "metric": "arr",
       "value": 15800000.0,
@@ -112,7 +137,7 @@
       "range": null,
       "as_of": "2026-10-05",
       "estimate_type": "consensus",
-      "confidence": 0.199,
+      "confidence": 0.197,
       "supporting_claims": [
         "clm_8e297ef8ed",
         "clm_669f27e3c9"
@@ -135,7 +160,7 @@
       "range": null,
       "as_of": "2026-05-01",
       "estimate_type": "reported",
-      "confidence": 0.048,
+      "confidence": 0.047,
       "supporting_claims": [
         "clm_2c91a25347"
       ],
@@ -157,5 +182,5 @@
     "revenue_growth": 1,
     "total_funding": 2
   },
-  "last_updated": "2026-12-30"
+  "last_updated": "2026-12-31"
 }

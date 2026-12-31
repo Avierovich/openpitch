@@ -1,15 +1,15 @@
-# OpenPitch Data Quality Report - 2026-12-30
+# OpenPitch Data Quality Report - 2026-12-31
 
 ## Summary
 
-- Profiles generated (canonical private issuers): 707
+- Profiles generated (canonical private issuers): 715
 - Historical alias profiles excluded from totals: 41
-- Watchlist candidates: 1513
+- Watchlist candidates: 1519
 - Top-50 cards: 50
-- Profiles with at least one metric: 577
-- Critical issues: 101
-- Warnings: 102
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 803
+- Profiles with at least one metric: 585
+- Critical issues: 103
+- Warnings: 109
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 801
 
 ## Top-50 Companies With No Metrics
 
@@ -101,6 +101,7 @@ None.
 - Félix
 - Go.AI
 - Happy Health
+- Harbinger
 - Harmonic Security
 - HavocAI
 - HealthJoy
@@ -134,12 +135,15 @@ None.
 
 - Mistral AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Nscale: arr (cross_metric): revenue exceeds 2x the valuation; arr is the less reliable side
+- Granola: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Augment Code: valuation (cross_metric): revenue exceeds 2x the valuation; valuation is the less reliable side
 
 Malformed values withheld by the shape rule: none.
 
 ## Unresolved Company Identity Matches (review, not merged)
 
+- Halter: halter, halter-haltercompany-com
+- Higgsfield: higgsfield, higgsfield-higgsfield-ai
 - Castelion: malformed/non-dedicated issuer website quarantined from collection and links.
 - Checkout.com: malformed/non-dedicated issuer website quarantined from collection and links.
 - Clay: malformed/non-dedicated issuer website quarantined from collection and links.
@@ -148,6 +152,7 @@ Malformed values withheld by the shape rule: none.
 - Gong: malformed/non-dedicated issuer website quarantined from collection and links.
 - Innovaccer: malformed/non-dedicated issuer website quarantined from collection and links.
 - Clover Health: malformed/non-dedicated issuer website quarantined from collection and links.
+- Granola: malformed/non-dedicated issuer website quarantined from collection and links.
 - Clementia Pharmaceuticals: malformed/non-dedicated issuer website quarantined from collection and links.
 - Augury: malformed/non-dedicated issuer website quarantined from collection and links.
 - Govini: malformed/non-dedicated issuer website quarantined from collection and links.
@@ -219,22 +224,26 @@ Malformed values withheld by the shape rule: none.
 - xAI: lifecycle closed — Became wholly owned by SpaceX; no independent private valuation.
 - Deferred discovery: color:color.ai — candidates color
 - Deferred discovery: instinct:instinct.ai — candidates instinct
+- Deferred discovery: irregular:irregular.security — candidates irregular
 - Deferred discovery: mentiora:mentiora.com — candidates mentiora
+- Deferred discovery: netranks:netranks.ai — candidates netranks
 - Deferred discovery: runlayer:runlayer.com — candidates runlayer
+- Deferred discovery: taalas:taalas.com — candidates taalas
 - Deferred discovery: valkai:valkai.ai — candidates valkai
 
 ## Single-Source Core Metrics
 
 - OpenAI: headcount
 - Databricks: headcount
+- Applied Intuition: headcount
 - Scale AI: headcount
 - Etched: headcount
+- Cyera: headcount
 - Fireworks AI: arr
 - Fireworks AI: headcount
 - Celonis: arr
 - Celonis: headcount
 - Shield AI: headcount
-- Cyera: headcount
 - Poolside: arr
 - Poolside: headcount
 - Airwallex: arr

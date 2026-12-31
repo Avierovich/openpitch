@@ -360,32 +360,6 @@
     "derivation": null
   },
   {
-    "id": "clm_9c140060fa",
-    "company_id": "mistral",
-    "metric": "round_amount",
-    "value": 100000000.0,
-    "unit": "USD",
-    "raw_text": "$100M+ seed financing",
-    "qualifiers": [
-      "approximate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "No Priors",
-      "url": null,
-      "locator": null,
-      "published_at": "2023-11-09"
-    },
-    "extracted_at": "2026-12-30T12:38:51.255388",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.357,
-    "derivation": null
-  },
-  {
     "id": "clm_108a8e923c",
     "company_id": "mistral",
     "metric": "valuation",
@@ -410,6 +384,56 @@
     "derivation": null
   },
   {
+    "id": "clm_4695b7ec81",
+    "company_id": "mistral",
+    "metric": "latest_round",
+    "value": "Seed",
+    "unit": null,
+    "raw_text": "their $100M+ seed financing",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "No Priors",
+      "url": null,
+      "locator": null,
+      "published_at": "2023-11-09"
+    },
+    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.42,
+    "derivation": null
+  },
+  {
+    "id": "clm_9c140060fa",
+    "company_id": "mistral",
+    "metric": "round_amount",
+    "value": 100000000.0,
+    "unit": null,
+    "raw_text": "$100M+",
+    "qualifiers": [
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "No Priors",
+      "url": null,
+      "locator": null,
+      "published_at": "2023-11-09"
+    },
+    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.357,
+    "derivation": null
+  },
+  {
     "id": "clm_67ad4d76d8",
     "company_id": "mistral",
     "metric": "valuation",
@@ -431,30 +455,6 @@
     "extracted_at": "2026-12-29T13:26:38.136663",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_4695b7ec81",
-    "company_id": "mistral",
-    "metric": "latest_round",
-    "value": "Seed",
-    "unit": null,
-    "raw_text": "$100M+ seed financing",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "No Priors",
-      "url": null,
-      "locator": null,
-      "published_at": "2023-11-09"
-    },
-    "extracted_at": "2026-12-29T13:26:38.136663",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.3,
     "derivation": null
   },
   {
@@ -2440,7 +2440,7 @@
       "locator": null,
       "published_at": "2026-02-11"
     },
-    "extracted_at": "2026-12-30T12:38:51.255388",
+    "extracted_at": "2026-12-31T13:03:03.771609",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2898,
     "derivation": {

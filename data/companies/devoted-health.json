@@ -19,7 +19,7 @@
       "range": null,
       "as_of": "2026-08-22",
       "estimate_type": "consensus",
-      "confidence": 0.795,
+      "confidence": 0.794,
       "supporting_claims": [
         "clm_7525de8d18",
         "clm_cb34b0e0cf",
@@ -38,8 +38,8 @@
       },
       "history_ref": "history/devoted-health/valuation.jsonl",
       "unconfirmed": true,
-      "confirmed_value": 12000000000.0,
-      "confirmed_as_of": "2021-10-08"
+      "confirmed_value": 16000000000.0,
+      "confirmed_as_of": "2026-08-21"
     },
     "round_amount": {
       "metric": "round_amount",
@@ -51,7 +51,7 @@
       },
       "as_of": "2026-10-01",
       "estimate_type": "consensus",
-      "confidence": 0.657,
+      "confidence": 0.655,
       "supporting_claims": [
         "clm_93589c37ff",
         "clm_a4741a2d45",
@@ -74,19 +74,20 @@
     },
     "subscribers": {
       "metric": "subscribers",
-      "value": 538000.0,
+      "value": 493716.16,
       "unit": "count",
       "range": null,
       "as_of": "2026-10-01",
-      "estimate_type": "reported",
-      "confidence": 0.137,
+      "estimate_type": "consensus",
+      "confidence": 0.324,
       "supporting_claims": [
+        "clm_2f1a67caad",
         "clm_pilot_31ffda833e5efed8"
       ],
       "contradiction": false,
       "delta": {
         "previous": 538000.0,
-        "change_pct": 0.0,
+        "change_pct": -8.2,
         "since": "2026-10-01"
       },
       "history_ref": "history/devoted-health/subscribers.jsonl",
@@ -101,5 +102,5 @@
     "round_amount": 1,
     "latest_round": 2
   },
-  "last_updated": "2026-12-30"
+  "last_updated": "2026-12-31"
 }

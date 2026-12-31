@@ -25,10 +25,10 @@
       "confidence": 0.97,
       "supporting_claims": [
         "clm_541a58754b",
-        "clm_aabbe43712",
         "clm_2a7b0f3f24",
-        "clm_a219044c7b",
+        "clm_aabbe43712",
         "clm_119c251f23",
+        "clm_a219044c7b",
         "clm_2775d459d0",
         "clm_bb5161db06",
         "clm_cb7716f22a",
@@ -43,7 +43,7 @@
       "contradiction": false,
       "delta": {
         "previous": 4000000000.0,
-        "change_pct": -0.0,
+        "change_pct": 0.0,
         "since": "2026-12-20"
       },
       "history_ref": "history/databricks/round_amount.jsonl",
@@ -53,7 +53,7 @@
     },
     "valuation": {
       "metric": "valuation",
-      "value": 215412960403.05,
+      "value": 214809402069.95,
       "unit": "USD",
       "range": {
         "low": 134000000000.0,
@@ -82,11 +82,13 @@
         "clm_f1ea18fb03",
         "clm_4306adb73d",
         "clm_b2209219ed",
+        "clm_cd8228278a",
+        "clm_3d4be7dc76",
         "clm_067757d0cb",
-        "clm_e36d09bfbd",
         "clm_a25f4d5d07",
-        "clm_63b33a55b6",
+        "clm_e36d09bfbd",
         "clm_6cfbfdb558",
+        "clm_63b33a55b6",
         "clm_592621d1d5",
         "clm_812e4b012d",
         "clm_5b82fbed1d",
@@ -100,8 +102,8 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 213970435421.76,
-        "change_pct": 0.7,
+        "previous": 215412960403.05,
+        "change_pct": -0.3,
         "since": "2026-12-20"
       },
       "history_ref": "history/databricks/valuation.jsonl",
@@ -111,7 +113,7 @@
     },
     "arr": {
       "metric": "arr",
-      "value": 7644378474.53,
+      "value": 7624004010.81,
       "unit": "USD",
       "range": {
         "low": 8000000000.0,
@@ -139,10 +141,11 @@
         "clm_334e1f70b4",
         "clm_fd6eabef29",
         "clm_05cacbaeff",
+        "clm_94f79619e4",
         "clm_fd8a1eb188",
         "clm_88dc222b9a",
-        "clm_cd4dfb9179",
         "clm_99ae6f1c39",
+        "clm_cd4dfb9179",
         "clm_eb3ad68ccd",
         "clm_6321aa95b0",
         "clm_5cb798a7f6",
@@ -152,8 +155,8 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 7603436249.77,
-        "change_pct": 0.5,
+        "previous": 7644378474.53,
+        "change_pct": -0.3,
         "since": "2026-12-20"
       },
       "history_ref": "history/databricks/arr.jsonl",
@@ -168,7 +171,7 @@
       "range": null,
       "as_of": "2026-12-07",
       "estimate_type": "reported",
-      "confidence": 0.528,
+      "confidence": 0.525,
       "supporting_claims": [
         "clm_ea947c49df"
       ],
@@ -185,22 +188,23 @@
     },
     "revenue_growth": {
       "metric": "revenue_growth",
-      "value": 72.1,
+      "value": 73.81,
       "unit": "pct",
       "range": null,
       "as_of": "2026-12-17",
       "estimate_type": "consensus",
-      "confidence": 0.729,
+      "confidence": 0.788,
       "supporting_claims": [
         "clm_388484a66e",
         "clm_5ddcbd568a",
-        "clm_45db87797a"
+        "clm_45db87797a",
+        "clm_c3ac15f5a9"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 80.0,
-        "change_pct": -9.9,
-        "since": "2026-08-13"
+        "previous": 72.1,
+        "change_pct": 2.4,
+        "since": "2026-12-17"
       },
       "history_ref": "history/databricks/revenue_growth.jsonl",
       "unconfirmed": false,
@@ -214,12 +218,16 @@
       "range": null,
       "as_of": "2026-12-17",
       "estimate_type": "reported",
-      "confidence": 0.418,
+      "confidence": 0.415,
       "supporting_claims": [
         "drv_55b3c6c16c"
       ],
       "contradiction": false,
-      "delta": null,
+      "delta": {
+        "previous": 29.5,
+        "change_pct": 0.0,
+        "since": "2026-12-17"
+      },
       "history_ref": "history/databricks/revenue_multiple.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
@@ -227,8 +235,8 @@
     }
   },
   "quarantined_claims": {
-    "total_funding": 7,
+    "total_funding": 8,
     "latest_round": 4
   },
-  "last_updated": "2026-12-30"
+  "last_updated": "2026-12-31"
 }

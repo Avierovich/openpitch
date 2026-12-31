@@ -64,6 +64,32 @@
       "overlap_uncertain": true
     },
     {
+      "id": "fin_42add37462e1c1df",
+      "company_id": "castelion",
+      "stage": "seriesc",
+      "event_date": null,
+      "reported_first": "2026-08-20",
+      "reported_last": "2026-08-20",
+      "scope": "primary",
+      "status": "reported_closed",
+      "amount_usd": 1000000000.0,
+      "receipts": [
+        {
+          "claim_id": "clm_94365e7373",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2026/08/20/castelion-hits-13b-valuation-to-mass-produce-hypersonic-missiles/",
+            "locator": null,
+            "published_at": "2026-08-20"
+          },
+          "quote": "raised a $1 billion Series C at a $13 billion valuation",
+          "amount_usd": 1000000000.0
+        }
+      ],
+      "overlap_uncertain": true
+    },
+    {
       "id": "fin_827cd7ae9e5d174a",
       "company_id": "castelion",
       "stage": "seriesc",
@@ -108,6 +134,18 @@
             "published_at": "2026-08-19"
           },
           "quote": "Series C",
+          "amount_usd": null
+        },
+        {
+          "claim_id": "clm_54b21bf38b",
+          "source": {
+            "type": "news",
+            "name": "Orrick",
+            "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPQ1d3U3Q1cDFZd0NlRlRHWDYtZ0tOWF9ONnFYbmh2UFJ6cGlid2xYWW1VMDUxLWV4OGRPM0ZpT1lpRks1bkJVNFpFVTNiN21NVHlDbnk5M2NwV3BlWmlHRnFsYW5sV0kxdERwRWgtMDBZcjR3YlR4Qm1qcGJDQmdxZVMwSkpLRXg0dTJ6UVpraDRrc1U0ZkxVOW1XMC1SdzE4cjFXSzdrQ19YVUVLa2Q1dDg0b0ZwdmlNOVE?oc=5",
+            "locator": null,
+            "published_at": "2026-08-21"
+          },
+          "quote": "Castelion Raises $1B Series C to Scale Production of Low-Cost Hypersonic Weapons",
           "amount_usd": null
         },
         {
@@ -191,7 +229,7 @@
             "locator": null,
             "published_at": "2026-08-21"
           },
-          "quote": "Raises $1B Series C",
+          "quote": "Castelion Raises $1B Series C",
           "amount_usd": null
         },
         {
@@ -246,9 +284,37 @@
         }
       ],
       "overlap_uncertain": true
+    },
+    {
+      "id": "fin_eeebf4d3a4099e76",
+      "company_id": "castelion",
+      "stage": "seriesc",
+      "event_date": null,
+      "reported_first": "2026-08-20",
+      "reported_last": "2026-08-20",
+      "scope": "primary",
+      "status": "reported_closed",
+      "amount_usd": null,
+      "receipts": [
+        {
+          "claim_id": "clm_978d0f1c1f",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2026/08/20/castelion-hits-13b-valuation-to-mass-produce-hypersonic-missiles/",
+            "locator": null,
+            "published_at": "2026-08-20"
+          },
+          "quote": "raised a $1 billion Series C at a $13 billion valuation",
+          "amount_usd": null
+        }
+      ],
+      "overlap_uncertain": true
     }
   ],
-  "lower_bound_usd": null,
-  "lower_bound_receipts": [],
+  "lower_bound_usd": 1000000000.0,
+  "lower_bound_receipts": [
+    "clm_94365e7373"
+  ],
   "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations"
 }

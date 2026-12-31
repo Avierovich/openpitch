@@ -10,47 +10,8 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 84.8,
-  "universe_rank": 25,
+  "universe_rank": 26,
   "metrics": {
-    "round_amount": {
-      "metric": "round_amount",
-      "value": 1800000000.0,
-      "unit": "USD",
-      "range": {
-        "low": 1800000000.0,
-        "high": 1800000000.0
-      },
-      "as_of": "2026-07-13",
-      "estimate_type": "consensus",
-      "confidence": 0.97,
-      "supporting_claims": [
-        "clm_668619c841",
-        "clm_6911e7ade1",
-        "clm_2507691fe5",
-        "clm_3e418ceb34",
-        "clm_22bcec4f1c",
-        "clm_6f01bec325",
-        "clm_623b3b1df3",
-        "clm_ee4c79c5d6",
-        "clm_77c45f7ea1",
-        "clm_b7ddff36e6",
-        "clm_e3582a4da8",
-        "clm_b8778d7747",
-        "clm_ac3e675922",
-        "clm_3ee9144020",
-        "clm_9b398a8878"
-      ],
-      "contradiction": false,
-      "delta": {
-        "previous": 1200000000.0,
-        "change_pct": 50.0,
-        "since": "2026-05-19"
-      },
-      "history_ref": "history/helsing/round_amount.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "valuation": {
       "metric": "valuation",
       "value": 18000000000.0,
@@ -63,13 +24,13 @@
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
+        "clm_103bf46f15",
         "clm_071e5d69da",
         "clm_fbaf07ce45",
         "clm_91101d3bef",
         "clm_71d4e52a19",
         "clm_e06243f729",
         "clm_ab578673d7",
-        "clm_103bf46f15",
         "clm_0c9c02ddc9",
         "clm_79e31246b1",
         "clm_112a06951a",
@@ -126,6 +87,45 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
+    "round_amount": {
+      "metric": "round_amount",
+      "value": 1800000000.0,
+      "unit": "USD",
+      "range": {
+        "low": 1800000000.0,
+        "high": 1800000000.0
+      },
+      "as_of": "2026-07-13",
+      "estimate_type": "consensus",
+      "confidence": 0.97,
+      "supporting_claims": [
+        "clm_22bcec4f1c",
+        "clm_668619c841",
+        "clm_6911e7ade1",
+        "clm_2507691fe5",
+        "clm_3e418ceb34",
+        "clm_6f01bec325",
+        "clm_623b3b1df3",
+        "clm_ee4c79c5d6",
+        "clm_77c45f7ea1",
+        "clm_b7ddff36e6",
+        "clm_e3582a4da8",
+        "clm_b8778d7747",
+        "clm_ac3e675922",
+        "clm_3ee9144020",
+        "clm_9b398a8878"
+      ],
+      "contradiction": false,
+      "delta": {
+        "previous": 1200000000.0,
+        "change_pct": 50.0,
+        "since": "2026-05-19"
+      },
+      "history_ref": "history/helsing/round_amount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "latest_round": {
       "metric": "latest_round",
       "value": "Series E",
@@ -147,9 +147,9 @@
   },
   "quarantined_claims": {
     "total_funding": 19,
-    "round_amount": 7,
+    "round_amount": 9,
     "valuation": 1,
     "latest_round": 7
   },
-  "last_updated": "2026-12-30"
+  "last_updated": "2026-12-31"
 }

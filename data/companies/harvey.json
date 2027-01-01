@@ -12,24 +12,24 @@
   "vc_attention_score": 84.3,
   "universe_rank": 29,
   "metrics": {
-    "arr": {
-      "metric": "arr",
-      "value": 190000000.0,
-      "unit": "USD",
+    "headcount_growth": {
+      "metric": "headcount_growth",
+      "value": 1000.0,
+      "unit": "pct",
       "range": null,
-      "as_of": "2026-02-09",
+      "as_of": "2026-09-27",
       "estimate_type": "reported",
-      "confidence": 0.031,
+      "confidence": 0.352,
       "supporting_claims": [
-        "clm_1a7ff164fc"
+        "clm_ea357f3d7c"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 190000000.0,
-        "change_pct": 0.0,
-        "since": "2026-02-09"
+        "previous": 1000.0,
+        "change_pct": -0.0,
+        "since": "2026-09-27"
       },
-      "history_ref": "history/harvey/arr.jsonl",
+      "history_ref": "history/harvey/headcount_growth.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -92,31 +92,31 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "headcount_growth": {
-      "metric": "headcount_growth",
-      "value": 1000.0,
-      "unit": "pct",
+    "arr": {
+      "metric": "arr",
+      "value": 190000000.0,
+      "unit": "USD",
       "range": null,
-      "as_of": "2026-09-27",
+      "as_of": "2026-02-09",
       "estimate_type": "reported",
-      "confidence": 0.354,
+      "confidence": 0.031,
       "supporting_claims": [
-        "clm_ea357f3d7c"
+        "clm_1a7ff164fc"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 1000.0,
+        "previous": 190000000.0,
         "change_pct": 0.0,
-        "since": "2026-09-27"
+        "since": "2026-02-09"
       },
-      "history_ref": "history/harvey/headcount_growth.jsonl",
+      "history_ref": "history/harvey/arr.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 548804316.45,
+      "value": 548805414.81,
       "unit": "USD",
       "range": {
         "low": 550000000.0,
@@ -141,7 +141,7 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 548803219.08,
+        "previous": 548804316.45,
         "change_pct": 0.0,
         "since": "2026-09-11"
       },
@@ -179,5 +179,5 @@
     "latest_round": 5,
     "arr": 1
   },
-  "last_updated": "2026-12-31"
+  "last_updated": "2027-01-01"
 }

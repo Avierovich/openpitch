@@ -31,25 +31,47 @@
         "clm_122161e91f",
         "clm_1cf44047b9",
         "clm_322cb75e04",
-        "clm_e9912a7f69",
         "clm_53ec43f425",
+        "clm_e9912a7f69",
         "clm_4c924a2efa",
         "clm_38f99b87fb",
-        "clm_6f923b405b",
-        "clm_4fb4b41e80",
-        "clm_1d4b43d95b",
         "clm_fe7efa2d85",
+        "clm_6f923b405b",
+        "clm_1d4b43d95b",
+        "clm_4fb4b41e80",
         "clm_3ce270a67d",
         "clm_1dd6983e90",
         "clm_0daeff753c"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 29682466424.96,
-        "change_pct": 0.1,
+        "previous": 29704838043.33,
+        "change_pct": 0.0,
         "since": "2026-12-22"
       },
       "history_ref": "history/baseten/valuation.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "notable_customers": {
+      "metric": "notable_customers",
+      "value": {
+        "names": [
+          "OpenEvidence"
+        ]
+      },
+      "unit": "list",
+      "range": null,
+      "as_of": "2027-01-01",
+      "estimate_type": "reported",
+      "confidence": 0.25,
+      "supporting_claims": [
+        "clm_30ca1bf60b"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/baseten/notable_customers.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -67,8 +89,8 @@
         "clm_6e65c20bdb",
         "clm_f99ce56263",
         "clm_86d931c289",
-        "clm_bacb2dee83",
-        "clm_29c0fa3831"
+        "clm_29c0fa3831",
+        "clm_bacb2dee83"
       ],
       "contradiction": false,
       "delta": null,
@@ -93,8 +115,8 @@
         "clm_d6ff533a11",
         "clm_2d967405f2",
         "clm_8ef43bacc8",
-        "clm_6970fcfe72",
         "clm_fbaf641700",
+        "clm_6970fcfe72",
         "clm_2b3fac5d22"
       ],
       "contradiction": false,
@@ -108,28 +130,6 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "notable_customers": {
-      "metric": "notable_customers",
-      "value": {
-        "names": [
-          "OpenEvidence"
-        ]
-      },
-      "unit": "list",
-      "range": null,
-      "as_of": "2026-12-31",
-      "estimate_type": "reported",
-      "confidence": 0.25,
-      "supporting_claims": [
-        "clm_30ca1bf60b"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/baseten/notable_customers.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "arr": {
       "metric": "arr",
       "value": 15800000.0,
@@ -137,7 +137,7 @@
       "range": null,
       "as_of": "2026-10-05",
       "estimate_type": "consensus",
-      "confidence": 0.197,
+      "confidence": 0.196,
       "supporting_claims": [
         "clm_8e297ef8ed",
         "clm_669f27e3c9"
@@ -182,5 +182,5 @@
     "revenue_growth": 1,
     "total_funding": 2
   },
-  "last_updated": "2026-12-31"
+  "last_updated": "2027-01-01"
 }

@@ -384,6 +384,32 @@
     "derivation": null
   },
   {
+    "id": "clm_9c140060fa",
+    "company_id": "mistral",
+    "metric": "round_amount",
+    "value": 100000000.0,
+    "unit": "USD",
+    "raw_text": "$100M+",
+    "qualifiers": [
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "No Priors",
+      "url": null,
+      "locator": null,
+      "published_at": "2023-11-09"
+    },
+    "extracted_at": "2027-01-01T13:31:07.081239",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.357,
+    "derivation": null
+  },
+  {
     "id": "clm_4695b7ec81",
     "company_id": "mistral",
     "metric": "latest_round",
@@ -405,32 +431,6 @@
     "extracted_at": "2026-12-31T13:03:03.771609",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.42,
-    "derivation": null
-  },
-  {
-    "id": "clm_9c140060fa",
-    "company_id": "mistral",
-    "metric": "round_amount",
-    "value": 100000000.0,
-    "unit": null,
-    "raw_text": "$100M+",
-    "qualifiers": [
-      "approximate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "No Priors",
-      "url": null,
-      "locator": null,
-      "published_at": "2023-11-09"
-    },
-    "extracted_at": "2026-12-31T13:03:03.771609",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.357,
     "derivation": null
   },
   {
@@ -2440,7 +2440,7 @@
       "locator": null,
       "published_at": "2026-02-11"
     },
-    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extracted_at": "2027-01-01T13:31:07.081239",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2898,
     "derivation": {

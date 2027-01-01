@@ -98,6 +98,34 @@
     "derivation": null
   },
   {
+    "id": "clm_30ca1bf60b",
+    "company_id": "baseten",
+    "metric": "notable_customers",
+    "value": {
+      "names": [
+        "OpenEvidence"
+      ]
+    },
+    "unit": null,
+    "raw_text": "Featured Customer How OpenEvidence cut latency by 78%",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "web",
+      "name": "baseten.co",
+      "url": "https://baseten.co/careers",
+      "locator": null,
+      "published_at": null
+    },
+    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.25,
+    "derivation": null
+  },
+  {
     "id": "clm_1b255ab9fe",
     "company_id": "baseten",
     "metric": "latest_round",
@@ -245,56 +273,6 @@
     "derivation": null
   },
   {
-    "id": "clm_106e0eb025",
-    "company_id": "baseten",
-    "metric": "round_amount",
-    "value": 3000000000.0,
-    "unit": null,
-    "raw_text": "Baseten Raises $3 Billion at Up to $30 Billion Valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1c5RWtBQnBZbmRkMERwNGcwUnNYNkRZY3ByZ1FZVWNiTnFJWnphRU9WQ3Mteks5V0lBUTRSSXBRYUlXUFNNVFVHa21zWU1FXzJvMEd6MkJUeDJHaW5vYVkyXy1RMDFnNndLSmJ2LU1QNUFLdUpYaUNRdGk3cHVoRDFHTklmbVlYY25lVmVDeGhWUQ?oc=5",
-      "locator": null,
-      "published_at": "2026-12-03"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_e9912a7f69",
-    "company_id": "baseten",
-    "metric": "valuation",
-    "value": 30000000000.0,
-    "unit": null,
-    "raw_text": "Baseten Raises $3 Billion at Up to $30 Billion Valuation",
-    "qualifiers": [
-      "approximate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1c5RWtBQnBZbmRkMERwNGcwUnNYNkRZY3ByZ1FZVWNiTnFJWnphRU9WQ3Mteks5V0lBUTRSSXBRYUlXUFNNVFVHa21zWU1FXzJvMEd6MkJUeDJHaW5vYVkyXy1RMDFnNndLSmJ2LU1QNUFLdUpYaUNRdGk3cHVoRDFHTklmbVlYY25lVmVDeGhWUQ?oc=5",
-      "locator": null,
-      "published_at": "2026-12-03"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.4462,
-    "derivation": null
-  },
-  {
     "id": "clm_6e65c20bdb",
     "company_id": "baseten",
     "metric": "latest_round",
@@ -364,6 +342,56 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_106e0eb025",
+    "company_id": "baseten",
+    "metric": "round_amount",
+    "value": 3000000000.0,
+    "unit": null,
+    "raw_text": "Baseten Raises $3 Billion at Up to $30 Billion Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1c5RWtBQnBZbmRkMERwNGcwUnNYNkRZY3ByZ1FZVWNiTnFJWnphRU9WQ3Mteks5V0lBUTRSSXBRYUlXUFNNVFVHa21zWU1FXzJvMEd6MkJUeDJHaW5vYVkyXy1RMDFnNndLSmJ2LU1QNUFLdUpYaUNRdGk3cHVoRDFHTklmbVlYY25lVmVDeGhWUQ?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_e9912a7f69",
+    "company_id": "baseten",
+    "metric": "valuation",
+    "value": 30000000000.0,
+    "unit": null,
+    "raw_text": "Baseten Raises $3 Billion at Up to $30 Billion Valuation",
+    "qualifiers": [
+      "approximate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQ1c5RWtBQnBZbmRkMERwNGcwUnNYNkRZY3ByZ1FZVWNiTnFJWnphRU9WQ3Mteks5V0lBUTRSSXBRYUlXUFNNVFVHa21zWU1FXzJvMEd6MkJUeDJHaW5vYVkyXy1RMDFnNndLSmJ2LU1QNUFLdUpYaUNRdGk3cHVoRDFHTklmbVlYY25lVmVDeGhWUQ?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.4462,
     "derivation": null
   },
   {
@@ -439,6 +467,32 @@
     "derivation": null
   },
   {
+    "id": "clm_73319e6879",
+    "company_id": "baseten",
+    "metric": "valuation",
+    "value": 11000000000.0,
+    "unit": null,
+    "raw_text": "Inference Firm Baseten Eyes Funding Round at $11 Billion Valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "PYMNTS.com",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc2JuLVRJdXZ3VlBlMDVfa2Ywazg2cVRTSXA0YmpkUGhtbE5TYy12QzF1b09pS0x4LWtfS1MxQ1NGb2h0ZU5UWFoyZlpsQTFyY0llYVdTZUJLLVRHdHJEN3ROQk1vcjNSVWxaRE9sYV9PR3U2b05rNnBhanlLZWszcXdMTHdOSnBPQnlCV3R1T3BuRGpKN2xaT2dJRnVReEozX1FGM24xcXBOSE85cHZlNGZwNDROaXlISEE?oc=5",
+      "locator": null,
+      "published_at": "2026-05-27"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
     "id": "clm_86d931c289",
     "company_id": "baseten",
     "metric": "latest_round",
@@ -511,32 +565,6 @@
     "derivation": null
   },
   {
-    "id": "clm_73319e6879",
-    "company_id": "baseten",
-    "metric": "valuation",
-    "value": 11000000000.0,
-    "unit": null,
-    "raw_text": "Inference Firm Baseten Eyes Funding Round at $11 Billion Valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPc2JuLVRJdXZ3VlBlMDVfa2Ywazg2cVRTSXA0YmpkUGhtbE5TYy12QzF1b09pS0x4LWtfS1MxQ1NGb2h0ZU5UWFoyZlpsQTFyY0llYVdTZUJLLVRHdHJEN3ROQk1vcjNSVWxaRE9sYV9PR3U2b05rNnBhanlLZWszcXdMTHdOSnBPQnlCV3R1T3BuRGpKN2xaT2dJRnVReEozX1FGM24xcXBOSE85cHZlNGZwNDROaXlISEE?oc=5",
-      "locator": null,
-      "published_at": "2026-05-27"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
     "id": "clm_4eb8e6a8e6",
     "company_id": "baseten",
     "metric": "round_amount",
@@ -586,6 +614,78 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.315,
+    "derivation": null
+  },
+  {
+    "id": "clm_fbaf641700",
+    "company_id": "baseten",
+    "metric": "round_amount",
+    "value": 3000000000.0,
+    "unit": "USD",
+    "raw_text": "Baseten Raises $3 Billion Series G",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Securities.io",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEZMVjNCQzlmR3RYaEd3TXlrRG9ScUFIU3BxUnN0Rm9vNFVBNXQ2MnVrMk54Qm1yZWhveFBjMUZwd2N5eGhabFhYWTZTQmJHSzlVZU9DMlpMS1VPQ2trRkZRQ2VfcUVzTXhjZVVaYnBQanhCdW4wU3BSdmNza2ltbEhTYVhqSWlaeVFBUnVOWQ?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_29c0fa3831",
+    "company_id": "baseten",
+    "metric": "latest_round",
+    "value": "Series G",
+    "unit": null,
+    "raw_text": "Series G",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Securities.io",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEZMVjNCQzlmR3RYaEd3TXlrRG9ScUFIU3BxUnN0Rm9vNFVBNXQ2MnVrMk54Qm1yZWhveFBjMUZwd2N5eGhabFhYWTZTQmJHSzlVZU9DMlpMS1VPQ2trRkZRQ2VfcUVzTXhjZVVaYnBQanhCdW4wU3BSdmNza2ltbEhTYVhqSWlaeVFBUnVOWQ?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_fe7efa2d85",
+    "company_id": "baseten",
+    "metric": "valuation",
+    "value": 30000000000.0,
+    "unit": "USD",
+    "raw_text": "at a $30 Billion Valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "Securities.io",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEZMVjNCQzlmR3RYaEd3TXlrRG9ScUFIU3BxUnN0Rm9vNFVBNXQ2MnVrMk54Qm1yZWhveFBjMUZwd2N5eGhabFhYWTZTQmJHSzlVZU9DMlpMS1VPQ2trRkZRQ2VfcUVzTXhjZVVaYnBQanhCdW4wU3BSdmNza2ltbEhTYVhqSWlaeVFBUnVOWQ?oc=5",
+      "locator": null,
+      "published_at": "2026-12-03"
+    },
+    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.525,
     "derivation": null
   },
   {
@@ -661,54 +761,6 @@
     "derivation": null
   },
   {
-    "id": "clm_2b2a2d1ed0",
-    "company_id": "baseten",
-    "metric": "round_amount",
-    "value": 3000000000.0,
-    "unit": null,
-    "raw_text": "Baseten raises $3 billion at $30 billion valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlEzUmNGY1pyYVlHWXhCZ254VF9CU2dDU0FsLW0yTFViSTdyRVZOc1lrSW81NHUtcVRoUnF1UERHNEstZXVkU3d4aGhVYkdhSEp3NVFtTEpTdm9qdEs2RWV6eFNTWmRSN0IxdDhkWUJtLXMwdnVhWkV1M09jNjFDaWt5NzMzSzlTZTVlNGxETlk5VVQ0Tmk0bjJ6NkJDeUlSRFBYUTVSZGZtdVhBUUotUkwyVm5IZ2xpMHVmM1hOcDNvbDROUDBOb08zMWgwWTZJeGxJLWlKNXRLZUE?oc=5",
-      "locator": null,
-      "published_at": "2026-12-03"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_4fb4b41e80",
-    "company_id": "baseten",
-    "metric": "valuation",
-    "value": 30000000000.0,
-    "unit": null,
-    "raw_text": "Baseten raises $3 billion at $30 billion valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Investing.com",
-      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlEzUmNGY1pyYVlHWXhCZ254VF9CU2dDU0FsLW0yTFViSTdyRVZOc1lrSW81NHUtcVRoUnF1UERHNEstZXVkU3d4aGhVYkdhSEp3NVFtTEpTdm9qdEs2RWV6eFNTWmRSN0IxdDhkWUJtLXMwdnVhWkV1M09jNjFDaWt5NzMzSzlTZTVlNGxETlk5VVQ0Tmk0bjJ6NkJDeUlSRFBYUTVSZGZtdVhBUUotUkwyVm5IZ2xpMHVmM1hOcDNvbDROUDBOb08zMWgwWTZJeGxJLWlKNXRLZUE?oc=5",
-      "locator": null,
-      "published_at": "2026-12-03"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
     "id": "clm_5de08ea5b5",
     "company_id": "baseten",
     "metric": "round_amount",
@@ -763,64 +815,12 @@
     "derivation": null
   },
   {
-    "id": "clm_30ca1bf60b",
-    "company_id": "baseten",
-    "metric": "notable_customers",
-    "value": {
-      "names": [
-        "OpenEvidence"
-      ]
-    },
-    "unit": null,
-    "raw_text": "Featured Customer How OpenEvidence cut latency by 78%",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "web",
-      "name": "baseten.co",
-      "url": "https://baseten.co/careers",
-      "locator": null,
-      "published_at": null
-    },
-    "extracted_at": "2026-12-31T13:03:03.771609",
-    "extractor_model": "gemini-3.7-flash",
-    "base_confidence": 0.25,
-    "derivation": null
-  },
-  {
-    "id": "clm_fbaf641700",
+    "id": "clm_2b2a2d1ed0",
     "company_id": "baseten",
     "metric": "round_amount",
     "value": 3000000000.0,
-    "unit": "USD",
-    "raw_text": "Baseten Raises $3 Billion Series G",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Securities.io",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEZMVjNCQzlmR3RYaEd3TXlrRG9ScUFIU3BxUnN0Rm9vNFVBNXQ2MnVrMk54Qm1yZWhveFBjMUZwd2N5eGhabFhYWTZTQmJHSzlVZU9DMlpMS1VPQ2trRkZRQ2VfcUVzTXhjZVVaYnBQanhCdW4wU3BSdmNza2ltbEhTYVhqSWlaeVFBUnVOWQ?oc=5",
-      "locator": null,
-      "published_at": "2026-12-03"
-    },
-    "extracted_at": "2026-12-31T13:03:03.771609",
-    "extractor_model": "gemini-3.7-flash",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_29c0fa3831",
-    "company_id": "baseten",
-    "metric": "latest_round",
-    "value": "Series G",
     "unit": null,
-    "raw_text": "Series G",
+    "raw_text": "Baseten raises $3 billion at $30 billion valuation",
     "qualifiers": [],
     "speaker": {
       "name": null,
@@ -828,23 +828,23 @@
     },
     "source": {
       "type": "news",
-      "name": "Securities.io",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEZMVjNCQzlmR3RYaEd3TXlrRG9ScUFIU3BxUnN0Rm9vNFVBNXQ2MnVrMk54Qm1yZWhveFBjMUZwd2N5eGhabFhYWTZTQmJHSzlVZU9DMlpMS1VPQ2trRkZRQ2VfcUVzTXhjZVVaYnBQanhCdW4wU3BSdmNza2ltbEhTYVhqSWlaeVFBUnVOWQ?oc=5",
+      "name": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlEzUmNGY1pyYVlHWXhCZ254VF9CU2dDU0FsLW0yTFViSTdyRVZOc1lrSW81NHUtcVRoUnF1UERHNEstZXVkU3d4aGhVYkdhSEp3NVFtTEpTdm9qdEs2RWV6eFNTWmRSN0IxdDhkWUJtLXMwdnVhWkV1M09jNjFDaWt5NzMzSzlTZTVlNGxETlk5VVQ0Tmk0bjJ6NkJDeUlSRFBYUTVSZGZtdVhBUUotUkwyVm5IZ2xpMHVmM1hOcDNvbDROUDBOb08zMWgwWTZJeGxJLWlKNXRLZUE?oc=5",
       "locator": null,
       "published_at": "2026-12-03"
     },
-    "extracted_at": "2026-12-31T13:03:03.771609",
-    "extractor_model": "gemini-3.7-flash",
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
     "derivation": null
   },
   {
-    "id": "clm_fe7efa2d85",
+    "id": "clm_4fb4b41e80",
     "company_id": "baseten",
     "metric": "valuation",
     "value": 30000000000.0,
-    "unit": "USD",
-    "raw_text": "at a $30 Billion Valuation",
+    "unit": null,
+    "raw_text": "Baseten raises $3 billion at $30 billion valuation",
     "qualifiers": [],
     "speaker": {
       "name": null,
@@ -852,13 +852,13 @@
     },
     "source": {
       "type": "news",
-      "name": "Securities.io",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQaEZMVjNCQzlmR3RYaEd3TXlrRG9ScUFIU3BxUnN0Rm9vNFVBNXQ2MnVrMk54Qm1yZWhveFBjMUZwd2N5eGhabFhYWTZTQmJHSzlVZU9DMlpMS1VPQ2trRkZRQ2VfcUVzTXhjZVVaYnBQanhCdW4wU3BSdmNza2ltbEhTYVhqSWlaeVFBUnVOWQ?oc=5",
+      "name": "Investing.com",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOYlEzUmNGY1pyYVlHWXhCZ254VF9CU2dDU0FsLW0yTFViSTdyRVZOc1lrSW81NHUtcVRoUnF1UERHNEstZXVkU3d4aGhVYkdhSEp3NVFtTEpTdm9qdEs2RWV6eFNTWmRSN0IxdDhkWUJtLXMwdnVhWkV1M09jNjFDaWt5NzMzSzlTZTVlNGxETlk5VVQ0Tmk0bjJ6NkJDeUlSRFBYUTVSZGZtdVhBUUotUkwyVm5IZ2xpMHVmM1hOcDNvbDROUDBOb08zMWgwWTZJeGxJLWlKNXRLZUE?oc=5",
       "locator": null,
       "published_at": "2026-12-03"
     },
-    "extracted_at": "2026-12-31T13:03:03.771609",
-    "extractor_model": "gemini-3.7-flash",
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
     "derivation": null
   },
@@ -3270,7 +3270,7 @@
       "locator": null,
       "published_at": "2026-12-03"
     },
-    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extracted_at": "2027-01-01T13:31:07.081239",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

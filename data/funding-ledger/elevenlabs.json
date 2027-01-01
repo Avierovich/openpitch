@@ -171,6 +171,56 @@
           },
           "quote": "$180M in Series C funding",
           "amount_usd": null
+        },
+        {
+          "claim_id": "clm_ecfa7edbcd",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2025/01/30/elevenlabs-raises-180-million-in-series-c-funding-at-3-3-billion-valuation/",
+            "locator": null,
+            "published_at": "2025-01-30"
+          },
+          "quote": "ElevenLabs, the hot AI audio startup, confirms $180M in Series C funding at a $3.3B valuation",
+          "amount_usd": null
+        }
+      ],
+      "overlap_uncertain": true
+    },
+    {
+      "id": "fin_8a113d00799f47a5",
+      "company_id": "elevenlabs",
+      "stage": null,
+      "event_date": null,
+      "reported_first": "2025-01-30",
+      "reported_last": "2025-02-05",
+      "scope": "cumulative",
+      "status": "reported_closed",
+      "amount_usd": 281000000.0,
+      "receipts": [
+        {
+          "claim_id": "clm_92f85ead99",
+          "source": {
+            "type": "news",
+            "name": "pulse2.com",
+            "url": "https://pulse2.com/elevenlabs-ai-audio-company-raises-180-million-series-c-at-3-3-billion-valuation/",
+            "locator": null,
+            "published_at": "2025-02-05"
+          },
+          "quote": "bringing the total funding to $281 million across four rounds since its founding in 2022",
+          "amount_usd": 281000000.0
+        },
+        {
+          "claim_id": "clm_cc3289f9b0",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2025/01/30/elevenlabs-raises-180-million-in-series-c-funding-at-3-3-billion-valuation/",
+            "locator": null,
+            "published_at": "2025-01-30"
+          },
+          "quote": "ElevenLabs has raised a total of $281 million to date.",
+          "amount_usd": 281000000.0
         }
       ],
       "overlap_uncertain": true
@@ -374,7 +424,10 @@
       "overlap_uncertain": true
     }
   ],
-  "lower_bound_usd": null,
-  "lower_bound_receipts": [],
+  "lower_bound_usd": 281000000.0,
+  "lower_bound_receipts": [
+    "clm_92f85ead99",
+    "clm_cc3289f9b0"
+  ],
   "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations"
 }

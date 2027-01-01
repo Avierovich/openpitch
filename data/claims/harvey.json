@@ -1,5 +1,53 @@
 [
   {
+    "id": "clm_ea357f3d7c",
+    "company_id": "harvey",
+    "metric": "headcount_growth",
+    "value": 1000.0,
+    "unit": null,
+    "raw_text": "adding more than 1,000 employees in a year",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "exec"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "The a16z Show",
+      "url": "https://a16z.simplecast.com/episodes/building-a-team-at-ai-speed-harveys-maggie-landers-1mxeFqtp",
+      "locator": null,
+      "published_at": "2026-09-27"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.7-flash",
+    "base_confidence": 0.6,
+    "derivation": null
+  },
+  {
+    "id": "clm_38e8650db4",
+    "company_id": "harvey",
+    "metric": "valuation",
+    "value": 11000000000.0,
+    "unit": null,
+    "raw_text": "$11B legal AI company Harvey",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "This Week in Startups",
+      "url": "https://4a885955-6823-4b22-a3e1-a526c25516a5.libsyn.com/open-source-is-going-to-win-it-all-harvey-proves-it-e2328",
+      "locator": null,
+      "published_at": "2026-08-21"
+    },
+    "extracted_at": "2026-12-29T13:26:38.136663",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.42,
+    "derivation": null
+  },
+  {
     "id": "clm_f015378401",
     "company_id": "harvey",
     "metric": "arr",
@@ -45,30 +93,6 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.7-flash",
     "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_ea357f3d7c",
-    "company_id": "harvey",
-    "metric": "headcount_growth",
-    "value": 1000.0,
-    "unit": null,
-    "raw_text": "adding more than 1,000 employees in a year",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "exec"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "The a16z Show",
-      "url": "https://a16z.simplecast.com/episodes/building-a-team-at-ai-speed-harveys-maggie-landers-1mxeFqtp",
-      "locator": null,
-      "published_at": "2026-09-27"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.7-flash",
-    "base_confidence": 0.6,
     "derivation": null
   },
   {
@@ -167,30 +191,6 @@
     "extracted_at": "2026-12-29T13:26:38.136663",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.315,
-    "derivation": null
-  },
-  {
-    "id": "clm_38e8650db4",
-    "company_id": "harvey",
-    "metric": "valuation",
-    "value": 11000000000.0,
-    "unit": null,
-    "raw_text": "$11B legal AI company Harvey",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "This Week in Startups",
-      "url": "https://4a885955-6823-4b22-a3e1-a526c25516a5.libsyn.com/open-source-is-going-to-win-it-all-harvey-proves-it-e2328",
-      "locator": null,
-      "published_at": "2026-08-21"
-    },
-    "extracted_at": "2026-12-29T13:26:38.136663",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.42,
     "derivation": null
   },
   {
@@ -2387,7 +2387,7 @@
       "locator": null,
       "published_at": "2026-03-25"
     },
-    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extracted_at": "2027-01-01T13:31:07.081239",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2536,
     "derivation": {

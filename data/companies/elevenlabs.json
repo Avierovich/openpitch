@@ -28,8 +28,8 @@
         "clm_32f7920304",
         "clm_5e1d2e38fe",
         "clm_d3d0d716db",
-        "clm_ddb0d5aa30",
         "clm_6a03989897",
+        "clm_ddb0d5aa30",
         "clm_0d33bdbfb8",
         "clm_fd616403f2",
         "clm_dcd4b90871",
@@ -69,7 +69,7 @@
       "range": null,
       "as_of": "2026-11-26",
       "estimate_type": "consensus",
-      "confidence": 0.724,
+      "confidence": 0.72,
       "supporting_claims": [
         "clm_6f9a8b7fd8",
         "clm_3de6666ff9",
@@ -94,11 +94,11 @@
       "range": null,
       "as_of": "2026-05-05",
       "estimate_type": "consensus",
-      "confidence": 0.868,
+      "confidence": 0.867,
       "supporting_claims": [
         "clm_e2b19c4082",
-        "clm_219b57a57a",
         "clm_c48602c5dd",
+        "clm_219b57a57a",
         "clm_52a1e675ab",
         "clm_da3421c8da",
         "clm_834f74ca34",
@@ -125,7 +125,7 @@
       "range": null,
       "as_of": "2026-02-04",
       "estimate_type": "reported",
-      "confidence": 0.152,
+      "confidence": 0.151,
       "supporting_claims": [
         "clm_1ff9c4479f"
       ],
@@ -141,7 +141,7 @@
       "value": 74.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "estimate_type": "reported",
       "confidence": 0.25,
       "supporting_claims": [
@@ -163,7 +163,7 @@
       "value": 246.0,
       "unit": "count",
       "range": null,
-      "as_of": "2026-12-31",
+      "as_of": "2027-01-01",
       "estimate_type": "reported",
       "confidence": 0.25,
       "supporting_claims": [
@@ -176,6 +176,25 @@
         "since": "2026-08-26"
       },
       "history_ref": "history/elevenlabs/headcount.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
+    "total_funding": {
+      "metric": "total_funding",
+      "value": 281000000.0,
+      "unit": "USD",
+      "range": null,
+      "as_of": "2025-02-05",
+      "estimate_type": "consensus",
+      "confidence": 0.363,
+      "supporting_claims": [
+        "clm_cc3289f9b0",
+        "clm_92f85ead99"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/elevenlabs/total_funding.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -204,10 +223,10 @@
     }
   },
   "quarantined_claims": {
-    "notable_customers": 1,
+    "notable_customers": 2,
     "latest_round": 8,
     "total_funding": 2,
     "round_amount": 1
   },
-  "last_updated": "2026-12-31"
+  "last_updated": "2027-01-01"
 }

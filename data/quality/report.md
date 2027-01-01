@@ -1,15 +1,15 @@
-# OpenPitch Data Quality Report - 2026-12-31
+# OpenPitch Data Quality Report - 2027-01-01
 
 ## Summary
 
-- Profiles generated (canonical private issuers): 715
+- Profiles generated (canonical private issuers): 721
 - Historical alias profiles excluded from totals: 41
 - Watchlist candidates: 1519
 - Top-50 cards: 50
-- Profiles with at least one metric: 585
-- Critical issues: 103
-- Warnings: 109
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 801
+- Profiles with at least one metric: 591
+- Critical issues: 105
+- Warnings: 108
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 795
 
 ## Top-50 Companies With No Metrics
 
@@ -116,6 +116,7 @@ None.
 - Iron Ox
 - Kabbage
 - Kairos
+- Kairos Materials
 - Kallyope
 - Karat Financial
 - Krea
@@ -135,6 +136,7 @@ None.
 
 - Mistral AI: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Nscale: arr (cross_metric): revenue exceeds 2x the valuation; arr is the less reliable side
+- ElevenLabs: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Granola: total_funding (cross_metric): total raised is below a single round; total_funding is the less reliable side
 - Augment Code: valuation (cross_metric): revenue exceeds 2x the valuation; valuation is the less reliable side
 
@@ -235,7 +237,6 @@ Malformed values withheld by the shape rule: none.
 
 - OpenAI: headcount
 - Databricks: headcount
-- Applied Intuition: headcount
 - Scale AI: headcount
 - Etched: headcount
 - Cyera: headcount

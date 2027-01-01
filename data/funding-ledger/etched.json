@@ -87,6 +87,18 @@
           "amount_usd": null
         },
         {
+          "claim_id": "clm_83fcc4c5be",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2026/06/30/nvidia-competitor-etched-hits-5b-valuation-1b-in-sales-for-ai-chip/",
+            "locator": null,
+            "published_at": "2026-06-30"
+          },
+          "quote": "raised more than $125 million",
+          "amount_usd": null
+        },
+        {
           "claim_id": "clm_f584371944",
           "source": {
             "type": "news",
@@ -162,6 +174,18 @@
       "status": "unclear",
       "amount_usd": null,
       "receipts": [
+        {
+          "claim_id": "clm_159de4896b",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2026/06/30/nvidia-competitor-etched-hits-5b-valuation-1b-in-sales-for-ai-chip/",
+            "locator": null,
+            "published_at": "2026-06-30"
+          },
+          "quote": "unannounced $500 million round",
+          "amount_usd": null
+        },
         {
           "claim_id": "clm_225cdef9e3",
           "source": {
@@ -295,6 +319,18 @@
           "amount_usd": null
         },
         {
+          "claim_id": "clm_a02390bc00",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2026/06/30/nvidia-competitor-etched-hits-5b-valuation-1b-in-sales-for-ai-chip/",
+            "locator": null,
+            "published_at": "2026-06-30"
+          },
+          "quote": "$500 million round",
+          "amount_usd": null
+        },
+        {
           "claim_id": "clm_ab31110485",
           "source": {
             "type": "news",
@@ -346,6 +382,32 @@
       "overlap_uncertain": true
     },
     {
+      "id": "fin_834bd644912b4188",
+      "company_id": "etched",
+      "stage": null,
+      "event_date": null,
+      "reported_first": "2026-06-30",
+      "reported_last": "2026-06-30",
+      "scope": "cumulative",
+      "status": "reported_closed",
+      "amount_usd": 800000000.0,
+      "receipts": [
+        {
+          "claim_id": "clm_3e0f5d7bf1",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2026/06/30/nvidia-competitor-etched-hits-5b-valuation-1b-in-sales-for-ai-chip/",
+            "locator": null,
+            "published_at": "2026-06-30"
+          },
+          "quote": "raised a total of $800 million to date",
+          "amount_usd": 800000000.0
+        }
+      ],
+      "overlap_uncertain": true
+    },
+    {
       "id": "fin_9dcc1e2978683967",
       "company_id": "etched",
       "stage": null,
@@ -384,7 +446,9 @@
       "overlap_uncertain": true
     }
   ],
-  "lower_bound_usd": null,
-  "lower_bound_receipts": [],
+  "lower_bound_usd": 800000000.0,
+  "lower_bound_receipts": [
+    "clm_3e0f5d7bf1"
+  ],
   "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations"
 }

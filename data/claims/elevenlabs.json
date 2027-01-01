@@ -507,54 +507,6 @@
     "derivation": null
   },
   {
-    "id": "clm_219b57a57a",
-    "company_id": "elevenlabs",
-    "metric": "round_amount",
-    "value": 500000000.0,
-    "unit": null,
-    "raw_text": "raises $500m",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Music Business Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemstalc3SGVlcGVQdVJHeHZ6NGxOX3NVNGo5VWtSSTlTOXNETGpxNGplX2Z6YnNVUy1jaE15dWVRbGJQY2FaNGR3Y1FRZTJIVEJkc3VfWmFORFhtWkprV2gwVG1FTVltZlloZnJNNm9PSXM0bFVDNjY5V0FQMmtxSk9zZlRWQWs0ZVFWMnpvRllNV19fbGhXbjQ1Y2pWOTVoU0lINXdhU2p2LVJHUUJGMzR5dmZWQQ?oc=5",
-      "locator": null,
-      "published_at": "2026-02-05"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_ddb0d5aa30",
-    "company_id": "elevenlabs",
-    "metric": "valuation",
-    "value": 11000000000.0,
-    "unit": null,
-    "raw_text": "$11bn valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Music Business Worldwide",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemstalc3SGVlcGVQdVJHeHZ6NGxOX3NVNGo5VWtSSTlTOXNETGpxNGplX2Z6YnNVUy1jaE15dWVRbGJQY2FaNGR3Y1FRZTJIVEJkc3VfWmFORFhtWkprV2gwVG1FTVltZlloZnJNNm9PSXM0bFVDNjY5V0FQMmtxSk9zZlRWQWs0ZVFWMnpvRllNV19fbGhXbjQ1Y2pWOTVoU0lINXdhU2p2LVJHUUJGMzR5dmZWQQ?oc=5",
-      "locator": null,
-      "published_at": "2026-02-05"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
     "id": "clm_c48602c5dd",
     "company_id": "elevenlabs",
     "metric": "round_amount",
@@ -631,14 +583,15 @@
     "company_id": "elevenlabs",
     "metric": "valuation",
     "value": 33000000000.0,
-    "unit": "USD",
-    "raw_text": "Elevenlabs targets $33bn valuation in new funding round",
+    "unit": null,
+    "raw_text": "Sources: Elevenlabs targets $33bn valuation in new funding round",
     "qualifiers": [
+      "forward_looking",
       "unconfirmed"
     ],
     "speaker": {
       "name": null,
-      "role": "journalist"
+      "role": "unknown"
     },
     "source": {
       "type": "news",
@@ -647,9 +600,57 @@
       "locator": null,
       "published_at": "2026-11-26"
     },
-    "extracted_at": "2026-12-23T12:16:18.568516",
-    "extractor_model": "gemini-3.7-flash",
-    "base_confidence": 0.315,
+    "extracted_at": "2027-01-01T13:31:07.081239",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.1575,
+    "derivation": null
+  },
+  {
+    "id": "clm_219b57a57a",
+    "company_id": "elevenlabs",
+    "metric": "round_amount",
+    "value": 500000000.0,
+    "unit": null,
+    "raw_text": "raises $500m",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Music Business Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemstalc3SGVlcGVQdVJHeHZ6NGxOX3NVNGo5VWtSSTlTOXNETGpxNGplX2Z6YnNVUy1jaE15dWVRbGJQY2FaNGR3Y1FRZTJIVEJkc3VfWmFORFhtWkprV2gwVG1FTVltZlloZnJNNm9PSXM0bFVDNjY5V0FQMmtxSk9zZlRWQWs0ZVFWMnpvRllNV19fbGhXbjQ1Y2pWOTVoU0lINXdhU2p2LVJHUUJGMzR5dmZWQQ?oc=5",
+      "locator": null,
+      "published_at": "2026-02-05"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_ddb0d5aa30",
+    "company_id": "elevenlabs",
+    "metric": "valuation",
+    "value": 11000000000.0,
+    "unit": null,
+    "raw_text": "$11bn valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Music Business Worldwide",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPemstalc3SGVlcGVQdVJHeHZ6NGxOX3NVNGo5VWtSSTlTOXNETGpxNGplX2Z6YnNVUy1jaE15dWVRbGJQY2FaNGR3Y1FRZTJIVEJkc3VfWmFORFhtWkprV2gwVG1FTVltZlloZnJNNm9PSXM0bFVDNjY5V0FQMmtxSk9zZlRWQWs0ZVFWMnpvRllNV19fbGhXbjQ1Y2pWOTVoU0lINXdhU2p2LVJHUUJGMzR5dmZWQQ?oc=5",
+      "locator": null,
+      "published_at": "2026-02-05"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -1861,6 +1862,106 @@
     "derivation": null
   },
   {
+    "id": "clm_ecfa7edbcd",
+    "company_id": "elevenlabs",
+    "metric": "latest_round",
+    "value": "Series C",
+    "unit": null,
+    "raw_text": "ElevenLabs, the hot AI audio startup, confirms $180M in Series C funding at a $3.3B valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "techcrunch.com",
+      "url": "https://techcrunch.com/2025/01/30/elevenlabs-raises-180-million-in-series-c-funding-at-3-3-billion-valuation/",
+      "locator": null,
+      "published_at": "2025-01-30"
+    },
+    "extracted_at": "2027-01-01T13:31:07.081239",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_cc3289f9b0",
+    "company_id": "elevenlabs",
+    "metric": "total_funding",
+    "value": 281000000.0,
+    "unit": null,
+    "raw_text": "ElevenLabs has raised a total of $281 million to date.",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "techcrunch.com",
+      "url": "https://techcrunch.com/2025/01/30/elevenlabs-raises-180-million-in-series-c-funding-at-3-3-billion-valuation/",
+      "locator": null,
+      "published_at": "2025-01-30"
+    },
+    "extracted_at": "2027-01-01T13:31:07.081239",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_92f85ead99",
+    "company_id": "elevenlabs",
+    "metric": "total_funding",
+    "value": 281000000.0,
+    "unit": null,
+    "raw_text": "bringing the total funding to $281 million across four rounds since its founding in 2022",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "pulse2.com",
+      "url": "https://pulse2.com/elevenlabs-ai-audio-company-raises-180-million-series-c-at-3-3-billion-valuation/",
+      "locator": null,
+      "published_at": "2025-02-05"
+    },
+    "extracted_at": "2027-01-01T13:31:07.081239",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_fb7e7a4948",
+    "company_id": "elevenlabs",
+    "metric": "notable_customers",
+    "value": {
+      "names": [
+        "TIME"
+      ]
+    },
+    "unit": null,
+    "raw_text": "Last year, ElevenLabs partnered with TIME publication to deploy a conversational bot for users to ask questions about TIME Person of the Year.",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "journalist"
+    },
+    "source": {
+      "type": "news",
+      "name": "techcrunch.com",
+      "url": "https://techcrunch.com/2025/01/30/elevenlabs-raises-180-million-in-series-c-funding-at-3-3-billion-valuation/",
+      "locator": null,
+      "published_at": "2025-01-30"
+    },
+    "extracted_at": "2027-01-01T13:31:07.081239",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
     "id": "drv_f1adb7495d",
     "company_id": "elevenlabs",
     "metric": "revenue_multiple",
@@ -1879,7 +1980,7 @@
       "locator": null,
       "published_at": "2026-05-05"
     },
-    "extracted_at": "2026-12-31T13:03:03.771609",
+    "extracted_at": "2027-01-01T13:31:07.081239",
     "extractor_model": "derive-engine",
     "base_confidence": 0.2282,
     "derivation": {

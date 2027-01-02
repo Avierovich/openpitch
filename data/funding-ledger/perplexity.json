@@ -7,11 +7,23 @@
       "stage": null,
       "event_date": null,
       "reported_first": "2025-08-13",
-      "reported_last": "2025-08-13",
+      "reported_last": "2025-09-10",
       "scope": "cumulative",
       "status": "reported_closed",
       "amount_usd": null,
       "receipts": [
+        {
+          "claim_id": "clm_52f608a05c",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2025/09/10/perplexity-reportedly-raised-200m-at-20b-valuation/",
+            "locator": null,
+            "published_at": "2025-09-10"
+          },
+          "quote": "raised $1.5 billion in total funding, according to PitchBook data",
+          "amount_usd": null
+        },
         {
           "claim_id": "clm_e9f158c099",
           "source": {
@@ -274,6 +286,32 @@
       "overlap_uncertain": true
     },
     {
+      "id": "fin_6840e9a48b1cc69d",
+      "company_id": "perplexity",
+      "stage": null,
+      "event_date": null,
+      "reported_first": "2025-09-10",
+      "reported_last": "2025-09-10",
+      "scope": "primary",
+      "status": "reported_closed",
+      "amount_usd": 500000000.0,
+      "receipts": [
+        {
+          "claim_id": "clm_f2815cb768",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2025/09/10/perplexity-reportedly-raised-200m-at-20b-valuation/",
+            "locator": null,
+            "published_at": "2025-09-10"
+          },
+          "quote": "previous $500 million round completed earlier this year",
+          "amount_usd": 500000000.0
+        }
+      ],
+      "overlap_uncertain": true
+    },
+    {
       "id": "fin_8d8cf44a9c0462b1",
       "company_id": "perplexity",
       "stage": null,
@@ -336,12 +374,89 @@
         }
       ],
       "overlap_uncertain": true
+    },
+    {
+      "id": "fin_c1ef41156e325ba1",
+      "company_id": "perplexity",
+      "stage": null,
+      "event_date": null,
+      "reported_first": "2024-04-23",
+      "reported_last": "2024-04-23",
+      "scope": "primary",
+      "status": "reported_closed",
+      "amount_usd": 62700000.0,
+      "receipts": [
+        {
+          "claim_id": "clm_6ebdb1580a",
+          "source": {
+            "type": "news",
+            "name": "siliconangle.com",
+            "url": "https://siliconangle.com/2024/04/23/perplexity-ai-lands-63m-funding-generative-ai-search-1b-valuation/",
+            "locator": null,
+            "published_at": "2024-04-23"
+          },
+          "quote": "raised $62.7 million in new funding",
+          "amount_usd": 62700000.0
+        }
+      ],
+      "overlap_uncertain": true
+    },
+    {
+      "id": "fin_e27eff7ec1db220d",
+      "company_id": "perplexity",
+      "stage": null,
+      "event_date": null,
+      "reported_first": "2024-04-23",
+      "reported_last": "2024-04-23",
+      "scope": "cumulative",
+      "status": "reported_closed",
+      "amount_usd": 165000000.0,
+      "receipts": [
+        {
+          "claim_id": "clm_1a4a00b40b",
+          "source": {
+            "type": "news",
+            "name": "siliconangle.com",
+            "url": "https://siliconangle.com/2024/04/23/perplexity-ai-lands-63m-funding-generative-ai-search-1b-valuation/",
+            "locator": null,
+            "published_at": "2024-04-23"
+          },
+          "quote": "brings the company&#8217;s total funding to $165 million",
+          "amount_usd": 165000000.0
+        }
+      ],
+      "overlap_uncertain": true
+    },
+    {
+      "id": "fin_fd27dca5d2b44cfd",
+      "company_id": "perplexity",
+      "stage": null,
+      "event_date": null,
+      "reported_first": "2025-09-10",
+      "reported_last": "2025-09-10",
+      "scope": "primary",
+      "status": "reported_closed",
+      "amount_usd": 100000000.0,
+      "receipts": [
+        {
+          "claim_id": "clm_75caaab006",
+          "source": {
+            "type": "news",
+            "name": "techcrunch.com",
+            "url": "https://techcrunch.com/2025/09/10/perplexity-reportedly-raised-200m-at-20b-valuation/",
+            "locator": null,
+            "published_at": "2025-09-10"
+          },
+          "quote": "raised $100 million at an $18 billion valuation, according to a July report in Bloomberg",
+          "amount_usd": 100000000.0
+        }
+      ],
+      "overlap_uncertain": true
     }
   ],
-  "lower_bound_usd": 200000000.0,
+  "lower_bound_usd": 500000000.0,
   "lower_bound_receipts": [
-    "clm_28d6aae497",
-    "clm_b3599dba96"
+    "clm_f2815cb768"
   ],
   "method": "max_supported_closed_primary_or_explicit_cumulative; never sum overlapping observations"
 }

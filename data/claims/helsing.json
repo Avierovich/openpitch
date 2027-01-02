@@ -1,5 +1,29 @@
 [
   {
+    "id": "clm_52bcd53b84",
+    "company_id": "helsing",
+    "metric": "valuation",
+    "value": 18000000000.0,
+    "unit": null,
+    "raw_text": "Helsing’s $18bn valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Traders Union",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXlwY2dtZjFJTkg0Zmh5OUNGY3ZKcG9yNWVKcE1XaUxTLS1JRlZRMFRBb0hMYzl1b2hvTF9iMVZPeXlrZWR4QlAxWExsc2VoaEp1WWN5b1ZNaDRaZldZSkxQVWZiaFBQYlpEZDBVTWFocHRuNV9scDFhcmwxZUFZdndNXy1BTnp4c1d6T3ZIbw?oc=5",
+      "locator": null,
+      "published_at": "2027-01-01"
+    },
+    "extracted_at": "2027-01-01T13:31:07.081239",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
     "id": "clm_668619c841",
     "company_id": "helsing",
     "metric": "round_amount",
@@ -48,30 +72,6 @@
     "derivation": null
   },
   {
-    "id": "clm_9372475de5",
-    "company_id": "helsing",
-    "metric": "total_funding",
-    "value": 825000000.0,
-    "unit": null,
-    "raw_text": "raised over $825M",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "founder"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "20VC (Harry Stebbings)",
-      "url": "https://thetwentyminutevc.libsyn.com/20vc-the-future-of-war-are-we-ready-what-needs-to-be-done-china-russia-and-trump-what-happens-now-raising-828m-to-build-the-defence-champion-of-europe-torsten-reil-co-founder-helsing",
-      "locator": null,
-      "published_at": "2024-12-11"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.6,
-    "derivation": null
-  },
-  {
     "id": "clm_6911e7ade1",
     "company_id": "helsing",
     "metric": "round_amount",
@@ -117,6 +117,59 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_14de5b4295",
+    "company_id": "helsing",
+    "metric": "round_amount",
+    "value": 1200000000.0,
+    "unit": null,
+    "raw_text": "to raise $1.2B",
+    "qualifiers": [
+      "unconfirmed",
+      "forward_looking"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXV0aHhyTHZ4YklicGRHbUYwRV93SnJxRGNKOWF0LWwwcWVrdkZ3V1BQczFTRV9uMmphQl9uTktBZFdScnI1R2lKQ3g4VlA4SndnUkVrbS15cWljSDQzZDNHS1NrcjdESnY5M292cjJIRVVUVWd2TG11STlhNzNkWHpfUE9iakhUNEpXVngzb1dlak94a1ViRUJ5WTl0a0g3OXVid0Z3?oc=5",
+      "locator": null,
+      "published_at": "2026-05-11"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.1575,
+    "derivation": null
+  },
+  {
+    "id": "clm_91101d3bef",
+    "company_id": "helsing",
+    "metric": "valuation",
+    "value": 18000000000.0,
+    "unit": null,
+    "raw_text": "$18B valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXV0aHhyTHZ4YklicGRHbUYwRV93SnJxRGNKOWF0LWwwcWVrdkZ3V1BQczFTRV9uMmphQl9uTktBZFdScnI1R2lKQ3g4VlA4SndnUkVrbS15cWljSDQzZDNHS1NrcjdESnY5M292cjJIRVVUVWd2TG11STlhNzNkWHpfUE9iakhUNEpXVngzb1dlak94a1ViRUJ5WTl0a0g3OXVid0Z3?oc=5",
+      "locator": null,
+      "published_at": "2026-05-11"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.225,
     "derivation": null
   },
   {
@@ -237,59 +290,6 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_14de5b4295",
-    "company_id": "helsing",
-    "metric": "round_amount",
-    "value": 1200000000.0,
-    "unit": null,
-    "raw_text": "to raise $1.2B",
-    "qualifiers": [
-      "unconfirmed",
-      "forward_looking"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXV0aHhyTHZ4YklicGRHbUYwRV93SnJxRGNKOWF0LWwwcWVrdkZ3V1BQczFTRV9uMmphQl9uTktBZFdScnI1R2lKQ3g4VlA4SndnUkVrbS15cWljSDQzZDNHS1NrcjdESnY5M292cjJIRVVUVWd2TG11STlhNzNkWHpfUE9iakhUNEpXVngzb1dlak94a1ViRUJ5WTl0a0g3OXVid0Z3?oc=5",
-      "locator": null,
-      "published_at": "2026-05-11"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.1575,
-    "derivation": null
-  },
-  {
-    "id": "clm_91101d3bef",
-    "company_id": "helsing",
-    "metric": "valuation",
-    "value": 18000000000.0,
-    "unit": null,
-    "raw_text": "$18B valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "TechCrunch",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWXV0aHhyTHZ4YklicGRHbUYwRV93SnJxRGNKOWF0LWwwcWVrdkZ3V1BQczFTRV9uMmphQl9uTktBZFdScnI1R2lKQ3g4VlA4SndnUkVrbS15cWljSDQzZDNHS1NrcjdESnY5M292cjJIRVVUVWd2TG11STlhNzNkWHpfUE9iakhUNEpXVngzb1dlak94a1ViRUJ5WTl0a0g3OXVid0Z3?oc=5",
-      "locator": null,
-      "published_at": "2026-05-11"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.225,
     "derivation": null
   },
   {
@@ -421,32 +421,6 @@
     "derivation": null
   },
   {
-    "id": "clm_0c9c02ddc9",
-    "company_id": "helsing",
-    "metric": "valuation",
-    "value": 18000000000.0,
-    "unit": null,
-    "raw_text": "set for $18bn valuation",
-    "qualifiers": [
-      "unconfirmed"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Financial Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVpPRzBBX1czVjdFalRnaG1Bc01USUxVUm9BZXdSQUlweTdjNXgzaERNNzhnTXo2aUN5eEd5S3ZlQnVRS1lrQWgyTUZFMWdDQ3kwajRabzJJcmFyX2p5Qm5zV2tRcnRKUlV4WXM5dnlZWnJqa19tNXFhRG5tbWtIcHpNNG0?oc=5",
-      "locator": null,
-      "published_at": "2026-05-09"
-    },
-    "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.225,
-    "derivation": null
-  },
-  {
     "id": "clm_103bf46f15",
     "company_id": "helsing",
     "metric": "valuation",
@@ -490,30 +464,6 @@
       "published_at": "2026-07-13"
     },
     "extracted_at": "2026-12-28T14:04:52.266842",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_52bcd53b84",
-    "company_id": "helsing",
-    "metric": "valuation",
-    "value": 18000000000.0,
-    "unit": null,
-    "raw_text": "Helsing’s $18bn valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRXlwY2dtZjFJTkg0Zmh5OUNGY3ZKcG9yNWVKcE1XaUxTLS1JRlZRMFRBb0hMYzl1b2hvTF9iMVZPeXlrZWR4QlAxWExsc2VoaEp1WWN5b1ZNaDRaZldZSkxQVWZiaFBQYlpEZDBVTWFocHRuNV9scDFhcmwxZUFZdndNXy1BTnp4c1d6T3ZIbw?oc=5",
-      "locator": null,
-      "published_at": "2027-01-01"
-    },
-    "extracted_at": "2027-01-01T13:31:07.081239",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
     "derivation": null
@@ -564,6 +514,56 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_9372475de5",
+    "company_id": "helsing",
+    "metric": "total_funding",
+    "value": 825000000.0,
+    "unit": null,
+    "raw_text": "raised over $825M",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "founder"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "20VC (Harry Stebbings)",
+      "url": "https://thetwentyminutevc.libsyn.com/20vc-the-future-of-war-are-we-ready-what-needs-to-be-done-china-russia-and-trump-what-happens-now-raising-828m-to-build-the-defence-champion-of-europe-torsten-reil-co-founder-helsing",
+      "locator": null,
+      "published_at": "2024-12-11"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.6,
+    "derivation": null
+  },
+  {
+    "id": "clm_0c9c02ddc9",
+    "company_id": "helsing",
+    "metric": "valuation",
+    "value": 18000000000.0,
+    "unit": null,
+    "raw_text": "set for $18bn valuation",
+    "qualifiers": [
+      "unconfirmed"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Financial Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeVpPRzBBX1czVjdFalRnaG1Bc01USUxVUm9BZXdSQUlweTdjNXgzaERNNzhnTXo2aUN5eEd5S3ZlQnVRS1lrQWgyTUZFMWdDQ3kwajRabzJJcmFyX2p5Qm5zV2tRcnRKUlV4WXM5dnlZWnJqa19tNXFhRG5tbWtIcHpNNG0?oc=5",
+      "locator": null,
+      "published_at": "2026-05-09"
+    },
+    "extracted_at": "2026-12-28T14:04:52.266842",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.225,
     "derivation": null
   },
   {

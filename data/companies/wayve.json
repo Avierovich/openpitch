@@ -10,8 +10,28 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 82.2,
-  "universe_rank": 47,
+  "universe_rank": 48,
   "metrics": {
+    "latest_round": {
+      "metric": "latest_round",
+      "value": "Series D",
+      "unit": "object",
+      "range": null,
+      "as_of": "2026-02-25",
+      "estimate_type": "consensus",
+      "confidence": 0.407,
+      "supporting_claims": [
+        "clm_0e357e8724",
+        "clm_7a79b9d30e",
+        "clm_2bc9e9b234"
+      ],
+      "contradiction": false,
+      "delta": null,
+      "history_ref": "history/wayve/latest_round.jsonl",
+      "unconfirmed": false,
+      "confirmed_value": null,
+      "confirmed_as_of": null
+    },
     "valuation": {
       "metric": "valuation",
       "value": 8574637153.23,
@@ -26,13 +46,13 @@
         "clm_7aec0d5875",
         "clm_1e7e6b4e92",
         "clm_5d5b78f601",
-        "clm_413ebd9692",
         "clm_122f79fb41",
         "clm_3641105e1f",
         "clm_1042417d40",
         "clm_993dfab4d1",
         "clm_aaa766a554",
         "clm_a4a7f053c2",
+        "clm_413ebd9692",
         "clm_3543344214",
         "clm_e2b3e394d6",
         "clm_e44595f136",
@@ -52,26 +72,6 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "latest_round": {
-      "metric": "latest_round",
-      "value": "Series D",
-      "unit": "object",
-      "range": null,
-      "as_of": "2026-02-25",
-      "estimate_type": "consensus",
-      "confidence": 0.409,
-      "supporting_claims": [
-        "clm_0e357e8724",
-        "clm_7a79b9d30e",
-        "clm_2bc9e9b234"
-      ],
-      "contradiction": false,
-      "delta": null,
-      "history_ref": "history/wayve/latest_round.jsonl",
-      "unconfirmed": false,
-      "confirmed_value": null,
-      "confirmed_as_of": null
-    },
     "round_amount": {
       "metric": "round_amount",
       "value": 1200000000.0,
@@ -79,7 +79,7 @@
       "range": null,
       "as_of": "2026-04-15",
       "estimate_type": "consensus",
-      "confidence": 0.425,
+      "confidence": 0.423,
       "supporting_claims": [
         "clm_ebe00b237c",
         "clm_4df3cf40a3"
@@ -97,8 +97,8 @@
     }
   },
   "quarantined_claims": {
-    "total_funding": 6,
     "notable_customers": 1,
+    "total_funding": 6,
     "valuation": 1,
     "round_amount": 1,
     "latest_round": 1

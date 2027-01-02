@@ -74,6 +74,30 @@
     "derivation": null
   },
   {
+    "id": "clm_ea947c49df",
+    "company_id": "databricks",
+    "metric": "headcount",
+    "value": 12000.0,
+    "unit": null,
+    "raw_text": "Speaking at the TomorrowX Summit, Ali explains how Databricks is using AI across its 12,000-person organization and why the biggest constraint on enterprise AI isn’t model intelligence, but context.",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "founder"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "The a16z Show",
+      "url": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
+      "locator": null,
+      "published_at": "2026-12-07"
+    },
+    "extracted_at": "2026-12-27T11:42:55.644121",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.6,
+    "derivation": null
+  },
+  {
     "id": "clm_2a7b0f3f24",
     "company_id": "databricks",
     "metric": "round_amount",
@@ -148,30 +172,6 @@
     "derivation": null
   },
   {
-    "id": "clm_ea947c49df",
-    "company_id": "databricks",
-    "metric": "headcount",
-    "value": 12000.0,
-    "unit": null,
-    "raw_text": "Speaking at the TomorrowX Summit, Ali explains how Databricks is using AI across its 12,000-person organization and why the biggest constraint on enterprise AI isn’t model intelligence, but context.",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "founder"
-    },
-    "source": {
-      "type": "podcast",
-      "name": "The a16z Show",
-      "url": "https://a16z.simplecast.com/episodes/databricks-ceo-ali-ghodsi-ai-kind-of-manages-me-o5W5mP0W",
-      "locator": null,
-      "published_at": "2026-12-07"
-    },
-    "extracted_at": "2026-12-27T11:42:55.644121",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.6,
-    "derivation": null
-  },
-  {
     "id": "clm_aabbe43712",
     "company_id": "databricks",
     "metric": "round_amount",
@@ -217,6 +217,324 @@
     "extracted_at": "2026-12-28T14:04:52.266842",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.525,
+    "derivation": null
+  },
+  {
+    "id": "clm_c9993e3a02",
+    "company_id": "databricks",
+    "metric": "round_amount",
+    "value": 4000000000.0,
+    "unit": null,
+    "raw_text": "Databricks raises $4 billion at a $236 billion valuation as revenue run-rate hits $8 billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck8zd1ZTLVBfVE5jTDk4M3RHVVh3SkVwNnIzX2lobk5pb1Rfd3JmMVRRbDdSVlFqaEtHbk81dmw2cVpveFJUaTU5UUJUTnF2UHkyMmN2cmJhV2pVNTRXa3pNNXBRWkxmM1ZxcHZLeXZfZkY2ZmhiVmVVbjkweE10bENIa3hKYzJlekg0Yms4RGY0dlRKeXJtaTZPM3BUenptVU9rRTQzdHVxTGNQWlc2X1k5alNRYjlzb1ByTHlaLXE?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_6db276ffdd",
+    "company_id": "databricks",
+    "metric": "valuation",
+    "value": 236000000000.0,
+    "unit": null,
+    "raw_text": "Databricks raises $4 billion at a $236 billion valuation as revenue run-rate hits $8 billion",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck8zd1ZTLVBfVE5jTDk4M3RHVVh3SkVwNnIzX2lobk5pb1Rfd3JmMVRRbDdSVlFqaEtHbk81dmw2cVpveFJUaTU5UUJUTnF2UHkyMmN2cmJhV2pVNTRXa3pNNXBRWkxmM1ZxcHZLeXZfZkY2ZmhiVmVVbjkweE10bENIa3hKYzJlekg0Yms4RGY0dlRKeXJtaTZPM3BUenptVU9rRTQzdHVxTGNQWlc2X1k5alNRYjlzb1ByTHlaLXE?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_41e40e5beb",
+    "company_id": "databricks",
+    "metric": "arr",
+    "value": 8000000000.0,
+    "unit": null,
+    "raw_text": "Databricks raises $4 billion at a $236 billion valuation as revenue run-rate hits $8 billion",
+    "qualifiers": [
+      "run_rate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck8zd1ZTLVBfVE5jTDk4M3RHVVh3SkVwNnIzX2lobk5pb1Rfd3JmMVRRbDdSVlFqaEtHbk81dmw2cVpveFJUaTU5UUJUTnF2UHkyMmN2cmJhV2pVNTRXa3pNNXBRWkxmM1ZxcHZLeXZfZkY2ZmhiVmVVbjkweE10bENIa3hKYzJlekg0Yms4RGY0dlRKeXJtaTZPM3BUenptVU9rRTQzdHVxTGNQWlc2X1k5alNRYjlzb1ByTHlaLXE?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3375,
+    "derivation": null
+  },
+  {
+    "id": "clm_2e819ca76d",
+    "company_id": "databricks",
+    "metric": "arr",
+    "value": 7000000000.0,
+    "unit": null,
+    "raw_text": "Ron Gabrisko is the Chief Revenue Officer of Databricks, where he has scaled ARR from $0 to over $7BN.",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "exec"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "20VC (Harry Stebbings)",
+      "url": "https://thetwentyminutevc.libsyn.com/20vc-sales-playbook-scaling-databricks-to-7bn-in-arr-do-you-have-to-have-fdes-to-sell-to-enterprise-how-has-what-enterprise-buyers-changed-signing-databricks-first-1bn-deal-lessons-learned-with-ron-gabrisko",
+      "locator": null,
+      "published_at": "2027-01-02"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.6,
+    "derivation": null
+  },
+  {
+    "id": "clm_fd75c52d4a",
+    "company_id": "databricks",
+    "metric": "headcount",
+    "value": 6000.0,
+    "unit": null,
+    "raw_text": "He now oversees a global field organisation of 6,000 people",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "exec"
+    },
+    "source": {
+      "type": "podcast",
+      "name": "20VC (Harry Stebbings)",
+      "url": "https://thetwentyminutevc.libsyn.com/20vc-sales-playbook-scaling-databricks-to-7bn-in-arr-do-you-have-to-have-fdes-to-sell-to-enterprise-how-has-what-enterprise-buyers-changed-signing-databricks-first-1bn-deal-lessons-learned-with-ron-gabrisko",
+      "locator": null,
+      "published_at": "2027-01-02"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.6,
+    "derivation": null
+  },
+  {
+    "id": "clm_7344abee87",
+    "company_id": "databricks",
+    "metric": "round_amount",
+    "value": 4000000000.0,
+    "unit": null,
+    "raw_text": "Databricks Raises $4B at $236B Valuation as Revenue Run Rate Tops $8B",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYllhQWtsWHFhTEYzeWdCLTRwRVVzRG5vV2NqQ1NjV0dwYXZqdm5PelVubUhKWHR2eVBMNmZpeGM4MWplSDlTcV85R1FNSXQ5N0xvZzVGUlJKNEh4cmdONHp0RFhKNkFJYy0wMHQ0NUZwTkN2WEVQemUwdFlXcWltbTNMR25IZTgwNzU5SDdCajdzTEtuTE5ibzFkdWkwUjhRbWU4aTJsYml1Z1VaSkE?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_47e8fe9eb9",
+    "company_id": "databricks",
+    "metric": "valuation",
+    "value": 236000000000.0,
+    "unit": null,
+    "raw_text": "Databricks Raises $4B at $236B Valuation as Revenue Run Rate Tops $8B",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYllhQWtsWHFhTEYzeWdCLTRwRVVzRG5vV2NqQ1NjV0dwYXZqdm5PelVubUhKWHR2eVBMNmZpeGM4MWplSDlTcV85R1FNSXQ5N0xvZzVGUlJKNEh4cmdONHp0RFhKNkFJYy0wMHQ0NUZwTkN2WEVQemUwdFlXcWltbTNMR25IZTgwNzU5SDdCajdzTEtuTE5ibzFkdWkwUjhRbWU4aTJsYml1Z1VaSkE?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_e77d7dee1d",
+    "company_id": "databricks",
+    "metric": "arr",
+    "value": 8000000000.0,
+    "unit": null,
+    "raw_text": "Databricks Raises $4B at $236B Valuation as Revenue Run Rate Tops $8B",
+    "qualifiers": [
+      "run_rate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "HPCwire",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNYllhQWtsWHFhTEYzeWdCLTRwRVVzRG5vV2NqQ1NjV0dwYXZqdm5PelVubUhKWHR2eVBMNmZpeGM4MWplSDlTcV85R1FNSXQ5N0xvZzVGUlJKNEh4cmdONHp0RFhKNkFJYy0wMHQ0NUZwTkN2WEVQemUwdFlXcWltbTNMR25IZTgwNzU5SDdCajdzTEtuTE5ibzFkdWkwUjhRbWU4aTJsYml1Z1VaSkE?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3375,
+    "derivation": null
+  },
+  {
+    "id": "clm_3a585cafd9",
+    "company_id": "databricks",
+    "metric": "arr",
+    "value": 8000000000.0,
+    "unit": null,
+    "raw_text": "Databricks crosses $8 billion revenue run-rate, raises $4 billion at $236 billion valuation",
+    "qualifiers": [
+      "run_rate"
+    ],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONzdEX1VielJDQ3FrWVJTdHV3SmJJWXd5d2tybjhsV250V2tpS1pHVG91ZVFvb2ZGSm9PZ1l4djl2SGZtSmRlUVh4TTl2ckM3UUloSFR5M0ZDQUFsbG1FVFZ2ekgyd1hxVk1fUHBaa3l6ZXl2b1hJS25sU3BDUUZ3cUVVSDJsWlZMRXJ2eWY5UkFyNmhjci00ZEZwUy14SENYQ1h6cC1oSTViVk5RdHFqRmlnWG9WRVBVTzBBYllCODl2bU5zWUpFdWd6bjl4b3FGODIyMlFPejlBWHdydWhKNTZlMTczakNveC1ObWtVMGpQbWPSAfgBQVVfeXFMTUo3Qlp5R28tTGZqanZ5Nk1VT1Jyb3k3THRmcmZjelM2Z2VBTEExWTNfdlUwcWc1MmdLMVFUWEtKOGZNcDFKNjNqSHQzaUZPb1lsaFZSeU9sOEM2VFZBZVhWcVBVbm9BZ1VMSllfYjhkY0MwRG5YRFVUaC1faU9TcTVuY2Zic1pVcjBHX3BiQTBZZ2toSS1pU3ZaNjk5OHRFVlVYRUJsNDJ4ZUR3VVI0cXZ1ZkUxOXVhVXJVNDhIRHFZTDhpZmUxTEFEcW10d2xvci1ZS1BFcGRQclJXcm1yWElnWlpoWmNBa2E0SFJTb0FsZ0ZTV0dQVE0?oc=5",
+      "locator": null,
+      "published_at": "2026-12-18"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.3375,
+    "derivation": null
+  },
+  {
+    "id": "clm_a1db31de12",
+    "company_id": "databricks",
+    "metric": "round_amount",
+    "value": 4000000000.0,
+    "unit": null,
+    "raw_text": "Databricks crosses $8 billion revenue run-rate, raises $4 billion at $236 billion valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONzdEX1VielJDQ3FrWVJTdHV3SmJJWXd5d2tybjhsV250V2tpS1pHVG91ZVFvb2ZGSm9PZ1l4djl2SGZtSmRlUVh4TTl2ckM3UUloSFR5M0ZDQUFsbG1FVFZ2ekgyd1hxVk1fUHBaa3l6ZXl2b1hJS25sU3BDUUZ3cUVVSDJsWlZMRXJ2eWY5UkFyNmhjci00ZEZwUy14SENYQ1h6cC1oSTViVk5RdHFqRmlnWG9WRVBVTzBBYllCODl2bU5zWUpFdWd6bjl4b3FGODIyMlFPejlBWHdydWhKNTZlMTczakNveC1ObWtVMGpQbWPSAfgBQVVfeXFMTUo3Qlp5R28tTGZqanZ5Nk1VT1Jyb3k3THRmcmZjelM2Z2VBTEExWTNfdlUwcWc1MmdLMVFUWEtKOGZNcDFKNjNqSHQzaUZPb1lsaFZSeU9sOEM2VFZBZVhWcVBVbm9BZ1VMSllfYjhkY0MwRG5YRFVUaC1faU9TcTVuY2Zic1pVcjBHX3BiQTBZZ2toSS1pU3ZaNjk5OHRFVlVYRUJsNDJ4ZUR3VVI0cXZ1ZkUxOXVhVXJVNDhIRHFZTDhpZmUxTEFEcW10d2xvci1ZS1BFcGRQclJXcm1yWElnWlpoWmNBa2E0SFJTb0FsZ0ZTV0dQVE0?oc=5",
+      "locator": null,
+      "published_at": "2026-12-18"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_fe5118ec49",
+    "company_id": "databricks",
+    "metric": "valuation",
+    "value": 236000000000.0,
+    "unit": null,
+    "raw_text": "Databricks crosses $8 billion revenue run-rate, raises $4 billion at $236 billion valuation",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "ET Enterprise AI",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxONzdEX1VielJDQ3FrWVJTdHV3SmJJWXd5d2tybjhsV250V2tpS1pHVG91ZVFvb2ZGSm9PZ1l4djl2SGZtSmRlUVh4TTl2ckM3UUloSFR5M0ZDQUFsbG1FVFZ2ekgyd1hxVk1fUHBaa3l6ZXl2b1hJS25sU3BDUUZ3cUVVSDJsWlZMRXJ2eWY5UkFyNmhjci00ZEZwUy14SENYQ1h6cC1oSTViVk5RdHFqRmlnWG9WRVBVTzBBYllCODl2bU5zWUpFdWd6bjl4b3FGODIyMlFPejlBWHdydWhKNTZlMTczakNveC1ObWtVMGpQbWPSAfgBQVVfeXFMTUo3Qlp5R28tTGZqanZ5Nk1VT1Jyb3k3THRmcmZjelM2Z2VBTEExWTNfdlUwcWc1MmdLMVFUWEtKOGZNcDFKNjNqSHQzaUZPb1lsaFZSeU9sOEM2VFZBZVhWcVBVbm9BZ1VMSllfYjhkY0MwRG5YRFVUaC1faU9TcTVuY2Zic1pVcjBHX3BiQTBZZ2toSS1pU3ZaNjk5OHRFVlVYRUJsNDJ4ZUR3VVI0cXZ1ZkUxOXVhVXJVNDhIRHFZTDhpZmUxTEFEcW10d2xvci1ZS1BFcGRQclJXcm1yWElnWlpoWmNBa2E0SFJTb0FsZ0ZTV0dQVE0?oc=5",
+      "locator": null,
+      "published_at": "2026-12-18"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_cb7716f22a",
+    "company_id": "databricks",
+    "metric": "round_amount",
+    "value": 4000000000.0,
+    "unit": null,
+    "raw_text": "Databricks raises $4 billion at $236 billion valuation as revenue surges",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Investing.com Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX3dUMzVTZXZWemE3d2pXR0lfbnZoMkNGMnNOWHhQRVNETWJJR2p5X0d0SlBlY1d1NzdyQjNkT3FZUktrYzVIckNoU0t2VnhlM0N3Zmd6a3Q1ZVZxSHhMZmFvOWZ6TnBEejFCNmZxN040dUttYklSc2F4bmR5a0lMa3RNZ0RIc2V0QUF3dnhJb1RqTEJtd0RUM0FMUzYzMnNOYjRsNGtzY2I2WmVDRm1CZnlCaWEtejRkbnF5c3lOQmZBZWFl?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
+    "derivation": null
+  },
+  {
+    "id": "clm_5b82fbed1d",
+    "company_id": "databricks",
+    "metric": "valuation",
+    "value": 236000000000.0,
+    "unit": null,
+    "raw_text": "Databricks raises $4 billion at $236 billion valuation as revenue surges",
+    "qualifiers": [],
+    "speaker": {
+      "name": null,
+      "role": "unknown"
+    },
+    "source": {
+      "type": "news",
+      "name": "Investing.com Nigeria",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX3dUMzVTZXZWemE3d2pXR0lfbnZoMkNGMnNOWHhQRVNETWJJR2p5X0d0SlBlY1d1NzdyQjNkT3FZUktrYzVIckNoU0t2VnhlM0N3Zmd6a3Q1ZVZxSHhMZmFvOWZ6TnBEejFCNmZxN040dUttYklSc2F4bmR5a0lMa3RNZ0RIc2V0QUF3dnhJb1RqTEJtd0RUM0FMUzYzMnNOYjRsNGtzY2I2WmVDRm1CZnlCaWEtejRkbnF5c3lOQmZBZWFl?oc=5",
+      "locator": null,
+      "published_at": "2026-12-16"
+    },
+    "extracted_at": "2027-01-02T12:07:12.557922",
+    "extractor_model": "gemini-3.5-flash-lite",
+    "base_confidence": 0.375,
     "derivation": null
   },
   {
@@ -786,54 +1104,6 @@
     "derivation": null
   },
   {
-    "id": "clm_cb7716f22a",
-    "company_id": "databricks",
-    "metric": "round_amount",
-    "value": 4000000000.0,
-    "unit": "USD",
-    "raw_text": "Databricks raises $4 billion",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Investing.com Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX3dUMzVTZXZWemE3d2pXR0lfbnZoMkNGMnNOWHhQRVNETWJJR2p5X0d0SlBlY1d1NzdyQjNkT3FZUktrYzVIckNoU0t2VnhlM0N3Zmd6a3Q1ZVZxSHhMZmFvOWZ6TnBEejFCNmZxN040dUttYklSc2F4bmR5a0lMa3RNZ0RIc2V0QUF3dnhJb1RqTEJtd0RUM0FMUzYzMnNOYjRsNGtzY2I2WmVDRm1CZnlCaWEtejRkbnF5c3lOQmZBZWFl?oc=5",
-      "locator": null,
-      "published_at": "2026-12-16"
-    },
-    "extracted_at": "2026-12-24T12:13:20.113824",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
-    "id": "clm_5b82fbed1d",
-    "company_id": "databricks",
-    "metric": "valuation",
-    "value": 236000000000.0,
-    "unit": "USD",
-    "raw_text": "$236 billion valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "unknown"
-    },
-    "source": {
-      "type": "news",
-      "name": "Investing.com Nigeria",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNX3dUMzVTZXZWemE3d2pXR0lfbnZoMkNGMnNOWHhQRVNETWJJR2p5X0d0SlBlY1d1NzdyQjNkT3FZUktrYzVIckNoU0t2VnhlM0N3Zmd6a3Q1ZVZxSHhMZmFvOWZ6TnBEejFCNmZxN040dUttYklSc2F4bmR5a0lMa3RNZ0RIc2V0QUF3dnhJb1RqTEJtd0RUM0FMUzYzMnNOYjRsNGtzY2I2WmVDRm1CZnlCaWEtejRkbnF5c3lOQmZBZWFl?oc=5",
-      "locator": null,
-      "published_at": "2026-12-16"
-    },
-    "extracted_at": "2026-12-24T12:13:20.113824",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.375,
-    "derivation": null
-  },
-  {
     "id": "clm_082994f61e",
     "company_id": "databricks",
     "metric": "round_amount",
@@ -1025,80 +1295,6 @@
       "published_at": "2026-08-14"
     },
     "extracted_at": "2026-08-20T05:29:24.095297",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.4725,
-    "derivation": null
-  },
-  {
-    "id": "clm_c9993e3a02",
-    "company_id": "databricks",
-    "metric": "round_amount",
-    "value": 4000000000.0,
-    "unit": null,
-    "raw_text": "raises $4 billion",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck8zd1ZTLVBfVE5jTDk4M3RHVVh3SkVwNnIzX2lobk5pb1Rfd3JmMVRRbDdSVlFqaEtHbk81dmw2cVpveFJUaTU5UUJUTnF2UHkyMmN2cmJhV2pVNTRXa3pNNXBRWkxmM1ZxcHZLeXZfZkY2ZmhiVmVVbjkweE10bENIa3hKYzJlekg0Yms4RGY0dlRKeXJtaTZPM3BUenptVU9rRTQzdHVxTGNQWlc2X1k5alNRYjlzb1ByTHlaLXE?oc=5",
-      "locator": null,
-      "published_at": "2026-12-16"
-    },
-    "extracted_at": "2026-12-22T12:40:16.906943",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_6db276ffdd",
-    "company_id": "databricks",
-    "metric": "valuation",
-    "value": 236000000000.0,
-    "unit": null,
-    "raw_text": "$236 billion valuation",
-    "qualifiers": [],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck8zd1ZTLVBfVE5jTDk4M3RHVVh3SkVwNnIzX2lobk5pb1Rfd3JmMVRRbDdSVlFqaEtHbk81dmw2cVpveFJUaTU5UUJUTnF2UHkyMmN2cmJhV2pVNTRXa3pNNXBRWkxmM1ZxcHZLeXZfZkY2ZmhiVmVVbjkweE10bENIa3hKYzJlekg0Yms4RGY0dlRKeXJtaTZPM3BUenptVU9rRTQzdHVxTGNQWlc2X1k5alNRYjlzb1ByTHlaLXE?oc=5",
-      "locator": null,
-      "published_at": "2026-12-16"
-    },
-    "extracted_at": "2026-12-22T12:40:16.906943",
-    "extractor_model": "gemini-3.5-flash-lite",
-    "base_confidence": 0.525,
-    "derivation": null
-  },
-  {
-    "id": "clm_41e40e5beb",
-    "company_id": "databricks",
-    "metric": "arr",
-    "value": 8000000000.0,
-    "unit": null,
-    "raw_text": "revenue run-rate hits $8 billion",
-    "qualifiers": [
-      "run_rate"
-    ],
-    "speaker": {
-      "name": null,
-      "role": "journalist"
-    },
-    "source": {
-      "type": "news",
-      "name": "Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNck8zd1ZTLVBfVE5jTDk4M3RHVVh3SkVwNnIzX2lobk5pb1Rfd3JmMVRRbDdSVlFqaEtHbk81dmw2cVpveFJUaTU5UUJUTnF2UHkyMmN2cmJhV2pVNTRXa3pNNXBRWkxmM1ZxcHZLeXZfZkY2ZmhiVmVVbjkweE10bENIa3hKYzJlekg0Yms4RGY0dlRKeXJtaTZPM3BUenptVU9rRTQzdHVxTGNQWlc2X1k5alNRYjlzb1ByTHlaLXE?oc=5",
-      "locator": null,
-      "published_at": "2026-12-16"
-    },
-    "extracted_at": "2026-12-22T12:40:16.906943",
     "extractor_model": "gemini-3.5-flash-lite",
     "base_confidence": 0.4725,
     "derivation": null
@@ -2925,7 +3121,7 @@
       "locator": null,
       "published_at": "2026-12-17"
     },
-    "extracted_at": "2027-01-01T13:31:07.081239",
+    "extracted_at": "2027-01-02T12:07:12.557922",
     "extractor_model": "derive-engine",
     "base_confidence": 0.4658,
     "derivation": {

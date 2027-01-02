@@ -1,15 +1,15 @@
-# OpenPitch Data Quality Report - 2027-01-01
+# OpenPitch Data Quality Report - 2027-01-02
 
 ## Summary
 
-- Profiles generated (canonical private issuers): 721
+- Profiles generated (canonical private issuers): 730
 - Historical alias profiles excluded from totals: 41
-- Watchlist candidates: 1519
+- Watchlist candidates: 1521
 - Top-50 cards: 50
-- Profiles with at least one metric: 591
-- Critical issues: 105
+- Profiles with at least one metric: 600
+- Critical issues: 107
 - Warnings: 108
-- Discovery backlog (auto-discovered, awaiting first pipeline run): 795
+- Discovery backlog (auto-discovered, awaiting first pipeline run): 788
 
 ## Top-50 Companies With No Metrics
 
@@ -22,6 +22,7 @@ None.
 ## Top-50 Missing ARR / Revenue
 
 - Devoted Health
+- Kling AI
 - OpenEvidence
 - Checkout.com
 - Chainalysis
@@ -119,6 +120,8 @@ None.
 - Kairos Materials
 - Kallyope
 - Karat Financial
+- Klarity
+- Kore.ai
 - Krea
 - Lean Technologies
 - Pickle
@@ -207,6 +210,7 @@ Malformed values withheld by the shape rule: none.
 - Interline Therapeutics: malformed/non-dedicated issuer website quarantined from collection and links.
 - Kasisto: malformed/non-dedicated issuer website quarantined from collection and links.
 - Keyplay: malformed/non-dedicated issuer website quarantined from collection and links.
+- Kinoa: malformed/non-dedicated issuer website quarantined from collection and links.
 - Aleph Alpha: lifecycle closed — Combination completed under Cohere name; reported combined transaction valuation is not a standalone Aleph Alpha valuation.
 - Anthropic: lifecycle closed — Listed issuer; historical private-company data only.
 - Anysphere (Cursor): lifecycle closed — Became wholly owned by SpaceX; transaction consideration is not a standalone private valuation.
@@ -236,7 +240,6 @@ Malformed values withheld by the shape rule: none.
 ## Single-Source Core Metrics
 
 - OpenAI: headcount
-- Databricks: headcount
 - Scale AI: headcount
 - Etched: headcount
 - Cyera: headcount
@@ -250,7 +253,6 @@ Malformed values withheld by the shape rule: none.
 - Airwallex: arr
 - ElevenLabs: headcount
 - Replit: total_funding
-- Flexport: arr
 
 ## Review Rule
 

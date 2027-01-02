@@ -10,26 +10,26 @@
   "segment": "global",
   "in_universe": true,
   "vc_attention_score": 84.3,
-  "universe_rank": 29,
+  "universe_rank": 30,
   "metrics": {
-    "headcount_growth": {
-      "metric": "headcount_growth",
-      "value": 1000.0,
-      "unit": "pct",
+    "arr": {
+      "metric": "arr",
+      "value": 190000000.0,
+      "unit": "USD",
       "range": null,
-      "as_of": "2026-09-27",
+      "as_of": "2026-02-09",
       "estimate_type": "reported",
-      "confidence": 0.352,
+      "confidence": 0.031,
       "supporting_claims": [
-        "clm_ea357f3d7c"
+        "clm_1a7ff164fc"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 1000.0,
-        "change_pct": -0.0,
-        "since": "2026-09-27"
+        "previous": 190000000.0,
+        "change_pct": 0.0,
+        "since": "2026-02-09"
       },
-      "history_ref": "history/harvey/headcount_growth.jsonl",
+      "history_ref": "history/harvey/arr.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
@@ -50,8 +50,8 @@
         "clm_f302c73dcc",
         "clm_fa8e506ccd",
         "clm_b4f0d9ac91",
-        "clm_bab3279b69",
         "clm_f79fadbe43",
+        "clm_bab3279b69",
         "clm_26ec1ada19",
         "clm_7adf8bf127",
         "clm_7adf8bf127",
@@ -84,7 +84,7 @@
       "contradiction": true,
       "delta": {
         "previous": 15500000000.0,
-        "change_pct": 0.0,
+        "change_pct": -0.0,
         "since": "2026-09-10"
       },
       "history_ref": "history/harvey/valuation.jsonl",
@@ -92,31 +92,31 @@
       "confirmed_value": null,
       "confirmed_as_of": null
     },
-    "arr": {
-      "metric": "arr",
-      "value": 190000000.0,
-      "unit": "USD",
+    "headcount_growth": {
+      "metric": "headcount_growth",
+      "value": 1000.0,
+      "unit": "pct",
       "range": null,
-      "as_of": "2026-02-09",
+      "as_of": "2026-09-27",
       "estimate_type": "reported",
-      "confidence": 0.031,
+      "confidence": 0.35,
       "supporting_claims": [
-        "clm_1a7ff164fc"
+        "clm_ea357f3d7c"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 190000000.0,
-        "change_pct": 0.0,
-        "since": "2026-02-09"
+        "previous": 1000.0,
+        "change_pct": -0.0,
+        "since": "2026-09-27"
       },
-      "history_ref": "history/harvey/arr.jsonl",
+      "history_ref": "history/harvey/headcount_growth.jsonl",
       "unconfirmed": false,
       "confirmed_value": null,
       "confirmed_as_of": null
     },
     "round_amount": {
       "metric": "round_amount",
-      "value": 548805414.81,
+      "value": 548806514.16,
       "unit": "USD",
       "range": {
         "low": 550000000.0,
@@ -141,7 +141,7 @@
       ],
       "contradiction": false,
       "delta": {
-        "previous": 548804316.45,
+        "previous": 548805414.81,
         "change_pct": 0.0,
         "since": "2026-09-11"
       },
@@ -152,20 +152,20 @@
     },
     "revenue_multiple": {
       "metric": "revenue_multiple",
-      "value": 110.0,
+      "value": 155.0,
       "unit": "x",
       "range": null,
-      "as_of": "2026-03-25",
+      "as_of": "2026-09-11",
       "estimate_type": "reported",
-      "confidence": 0.024,
+      "confidence": 0.099,
       "supporting_claims": [
-        "drv_4f4074eba1"
+        "drv_9951985d53"
       ],
       "contradiction": false,
       "delta": {
-        "previous": 110.0,
+        "previous": 155.0,
         "change_pct": 0.0,
-        "since": "2026-03-25"
+        "since": "2026-09-11"
       },
       "history_ref": "history/harvey/revenue_multiple.jsonl",
       "unconfirmed": false,
@@ -174,10 +174,10 @@
     }
   },
   "quarantined_claims": {
-    "round_amount": 3,
+    "round_amount": 4,
     "total_funding": 14,
     "latest_round": 5,
     "arr": 1
   },
-  "last_updated": "2027-01-01"
+  "last_updated": "2027-01-02"
 }

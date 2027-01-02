@@ -31,10 +31,8 @@
         "clm_119c251f23",
         "clm_a219044c7b",
         "clm_bb5161db06",
-        "clm_cb7716f22a",
         "clm_082994f61e",
         "clm_c37a24ca96",
-        "clm_c9993e3a02",
         "clm_bdf783ec59",
         "clm_36b69ae42f",
         "clm_84543000a5",
@@ -44,7 +42,7 @@
       "delta": {
         "previous": 4000000000.0,
         "change_pct": -0.0,
-        "since": "2026-12-20"
+        "since": "2026-12-17"
       },
       "history_ref": "history/databricks/round_amount.jsonl",
       "unconfirmed": false,
@@ -53,7 +51,7 @@
     },
     "valuation": {
       "metric": "valuation",
-      "value": 214809402069.95,
+      "value": 215677735006.8,
       "unit": "USD",
       "range": {
         "low": 134000000000.0,
@@ -87,14 +85,16 @@
         "clm_067757d0cb",
         "clm_a25f4d5d07",
         "clm_e36d09bfbd",
+        "clm_6db276ffdd",
+        "clm_47e8fe9eb9",
+        "clm_fe5118ec49",
+        "clm_5b82fbed1d",
         "clm_592621d1d5",
         "clm_6cfbfdb558",
         "clm_63b33a55b6",
         "clm_812e4b012d",
-        "clm_5b82fbed1d",
         "clm_40baaafa74",
         "clm_c1a9faa973",
-        "clm_6db276ffdd",
         "clm_2e84207d2e",
         "clm_fa49db95f2",
         "clm_c596afc325",
@@ -103,7 +103,7 @@
       "contradiction": false,
       "delta": {
         "previous": 214809402069.95,
-        "change_pct": -0.0,
+        "change_pct": 0.4,
         "since": "2026-12-20"
       },
       "history_ref": "history/databricks/valuation.jsonl",
@@ -113,16 +113,17 @@
     },
     "arr": {
       "metric": "arr",
-      "value": 7624004010.81,
+      "value": 7598210032.88,
       "unit": "USD",
       "range": {
-        "low": 8000000000.0,
+        "low": 7000000000.0,
         "high": 8000000000.0
       },
-      "as_of": "2026-12-20",
+      "as_of": "2027-01-02",
       "estimate_type": "consensus",
       "confidence": 0.97,
       "supporting_claims": [
+        "clm_2e819ca76d",
         "clm_6eb11d243d",
         "clm_6009a03fe3",
         "clm_45e6e79641",
@@ -144,19 +145,21 @@
         "clm_94f79619e4",
         "clm_fd8a1eb188",
         "clm_88dc222b9a",
+        "clm_41e40e5beb",
+        "clm_e77d7dee1d",
+        "clm_3a585cafd9",
         "clm_eb3ad68ccd",
         "clm_99ae6f1c39",
         "clm_cd4dfb9179",
         "clm_6321aa95b0",
         "clm_5cb798a7f6",
-        "clm_41e40e5beb",
         "clm_3bc540ce72",
         "clm_e6fe025c2c"
       ],
       "contradiction": false,
       "delta": {
         "previous": 7624004010.81,
-        "change_pct": 0.0,
+        "change_pct": -0.3,
         "since": "2026-12-20"
       },
       "history_ref": "history/databricks/arr.jsonl",
@@ -166,19 +169,22 @@
     },
     "headcount": {
       "metric": "headcount",
-      "value": 12000.0,
+      "value": 6000.0,
       "unit": "count",
-      "range": null,
-      "as_of": "2026-12-07",
+      "range": {
+        "low": 6000.0,
+        "high": 12000.0
+      },
+      "as_of": "2027-01-02",
       "estimate_type": "reported",
-      "confidence": 0.522,
+      "confidence": 0.6,
       "supporting_claims": [
-        "clm_ea947c49df"
+        "clm_fd75c52d4a"
       ],
-      "contradiction": false,
+      "contradiction": true,
       "delta": {
         "previous": 12000.0,
-        "change_pct": 0.0,
+        "change_pct": -50.0,
         "since": "2026-12-07"
       },
       "history_ref": "history/databricks/headcount.jsonl",
@@ -193,7 +199,7 @@
       "range": null,
       "as_of": "2026-12-17",
       "estimate_type": "consensus",
-      "confidence": 0.784,
+      "confidence": 0.78,
       "supporting_claims": [
         "clm_388484a66e",
         "clm_5ddcbd568a",
@@ -218,7 +224,7 @@
       "range": null,
       "as_of": "2026-12-17",
       "estimate_type": "reported",
-      "confidence": 0.411,
+      "confidence": 0.408,
       "supporting_claims": [
         "drv_55b3c6c16c"
       ],
@@ -235,8 +241,9 @@
     }
   },
   "quarantined_claims": {
+    "round_amount": 4,
     "total_funding": 8,
     "latest_round": 4
   },
-  "last_updated": "2027-01-01"
+  "last_updated": "2027-01-02"
 }
